@@ -5,25 +5,24 @@ build:
   render: never
   list: always
 brand: Beef Casino
-description: 'Informação independente sobre Beef Casino: dados dos jogos, condições de bónus, pagamentos
-  e jogo responsável.'
-author: Equipa editorial Beef Casino
+description: "Beef Casino — informação independente sobre jogos de slots, condições de bónus, métodos de pagamento e jogo responsável."
+author: "Equipa editorial da Beef Casino"
 locale: pt-PT
 market_label: Casino online
 currency: EUR
-operator_name: Beef Casino
-affiliate_link: /go/bonus
+operator_name: ''
+affiliate_link: ''
 affiliate_cta: Ver bônus
 affiliate_cta_bonus: Consultar condições do bónus
 affiliate_cta_register: Conhecer oferta
-email: 'info@instant.com'
-phone: '+49 10 111 0253'
-address: 'Level 7, The Plaza Business Centre, Bisazza Street, Sliema, SLM 1640, Malta'
+email: ''
+phone: ''
+address: ''
 year: 2026
 og_image: /images/hero-casino-neon.webp
 layout_variant: proof-first
-verification_status: owner_confirmed
-contact_verification_required: false
+verification_status: pending
+contact_verification_required: true
 menu:
 - name: Início
   pageRef: /
