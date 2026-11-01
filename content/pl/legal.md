@@ -2,7 +2,7 @@
 title: Informacje prawne i prywatność
 description: 'Informacje prawne, prywatność, pliki cookie i ważne dane dotyczące serwisu informacyjnego.'
 type: page
-seo_title: Informacje prawne i prywatność | Instant Casino
+seo_title: Informacje prawne i prywatność | Beef Casino
 lastmod: '2026-10-30'
 article_review_status: editorial-review-pending
 build:
@@ -16,7 +16,7 @@ slug: legal
 screenshots:
 - /images/guides/privacy-documents.webp
 screenshots_alt: 'Laptop z wykresami i wydrukowanymi dokumentami na biurku jako ilustracja informacji prawnych i prywatności'
-screenshots_caption: 'Zdjęcie ilustracyjne laptopa z wykresami i wydrukowanymi dokumentami; nie są to oficjalne dokumenty Instant Casino.'
+screenshots_caption: 'Zdjęcie ilustracyjne laptopa z wykresami i wydrukowanymi dokumentami; nie są to oficjalne dokumenty Beef Casino.'
 screenshots_note: 'Zdjęcie ilustracyjne do poradnika prawnego i prywatności; nie przedstawia oficjalnych dokumentów ani wypisu z rejestru.'
 ---
 ## Informacje prawne i prywatność
@@ -27,9 +27,9 @@ Ten przewodnik porządkuje istniejące informacje według tematów, aby łatwiej
 
 ## 1. Zakres i kontakt
 
-Instant Casino to serwis informacyjny i porównawczy poświęcony tematyce kasyn internetowych. Niniejsza informacja opisuje rodzaje przetwarzania, które mogą wystąpić podczas odwiedzania strony lub kontaktu z redakcją. Szczegóły techniczne zależą również od faktycznie wykorzystywanego hostingu i poczty elektronicznej.
+Beef Casino to serwis informacyjny i porównawczy poświęcony tematyce kasyn internetowych. Niniejsza informacja opisuje rodzaje przetwarzania, które mogą wystąpić podczas odwiedzania strony lub kontaktu z redakcją. Szczegóły techniczne zależą również od faktycznie wykorzystywanego hostingu i poczty elektronicznej.
 
-W sprawach prywatności skontaktuj się z redakcją Instant Casino: [info@instant.com](mailto:info@instant.com) lub telefonicznie pod numerem [+49 10 111 0253](tel:+49101110253). Przekazuj tylko dane potrzebne do rozpatrzenia zgłoszenia.
+W sprawach prywatności skontaktuj się z redakcją Beef Casino: contact details pending verification lub telefonicznie pod numerem contact details pending verification. Przekazuj tylko dane potrzebne do rozpatrzenia zgłoszenia.
 
 ## 2. Techniczne dane dostępu
 
@@ -117,16 +117,16 @@ Korzystaj z ustawień zgody dostępnych na stronie. Usunięcie danych przegląda
 
 ## Witryna i kontakt z redakcją
 
-**Redakcja Instant Casino**
+**Redakcja Beef Casino**
 
-- E-mail: [info@instant.com](mailto:info@instant.com)
-- Telefon: [+49 10 111 0253](tel:+49101110253)
+- E-mail: contact details pending verification
+- Telefon: contact details pending verification
 
 Ta strona dotyczy portalu informacyjnego i porównawczego o tematyce kasyn online. Podane kontakty służą sprawom redakcyjnym, korektom, uwagom o źródłach i ogólnym zapytaniom.
 
 ## Charakter serwisu
 
-Instant Casino publikuje informacje redakcyjne i porównania dotyczące gier, bonusów, metod płatności i powiązanych tematów. Serwis nie przyjmuje stawek od graczy, nie prowadzi kont graczy i nie obsługuje wpłat ani wypłat jako operator hazardowy. Sprawy konta i płatności należy kierować do właściwego operatora.
+Beef Casino publikuje informacje redakcyjne i porównania dotyczące gier, bonusów, metod płatności i powiązanych tematów. Serwis nie przyjmuje stawek od graczy, nie prowadzi kont graczy i nie obsługuje wpłat ani wypłat jako operator hazardowy. Sprawy konta i płatności należy kierować do właściwego operatora.
 
 ## Treści redakcyjne i aktualizacje
 
@@ -157,6 +157,6 @@ Wydawca przekazał następujące dane spółki dotyczące tej witryny:
 
 [Oficjalny rejestr licencjobiorców MGA](https://www.mga.org.mt/licensee-hub/licensee-register/) jest podstawowym źródłem do sprawdzenia aktualnego posiadacza licencji, dozwolonych działań i statusu. Dane spółki można sprawdzić w [Malta Business Registry](https://www.mbr.mt/). Linki umożliwiają niezależną weryfikację; ta strona nie jest bieżącym odpisem z rejestru, a sam podany numer nie potwierdza, że licencja jest obecnie aktywna ani że obejmuje tę witrynę lub wszystkie rynki.
 
-Instant Casino publikuje treści informacyjne i porównawcze. Witryna nie przyjmuje stawek, nie prowadzi kont graczy ani nie przetwarza wpłat i wypłat. Informacje o spółce lub licencji nie dowodzą, że wszystkie omawiane tu kasyna zewnętrzne mają zezwolenie w Twojej jurysdykcji.
+Beef Casino publikuje treści informacyjne i porównawcze. Witryna nie przyjmuje stawek, nie prowadzi kont graczy ani nie przetwarza wpłat i wypłat. Informacje o spółce lub licencji nie dowodzą, że wszystkie omawiane tu kasyna zewnętrzne mają zezwolenie w Twojej jurysdykcji.
 
 **Ostatnia aktualizacja: 29 października 2026 r.**
