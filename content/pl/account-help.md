@@ -3,7 +3,7 @@ title: Konto, rejestracja, logowanie i częste pytania
 description: 'Informacje o rejestracji, logowaniu, weryfikacji tożsamości, prywatności i ochronie konta.'
 type: page
 seo_title: Konto, rejestracja, logowanie i częste pytania | Beef Casino
-lastmod: '2026-10-30'
+lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
   render: always
