@@ -4,13 +4,13 @@ type: site_settings
 build:
   render: never
   list: always
-brand: Instant Casino
-description: Instant Casinoに関する独立した情報：ゲームデータ、ボーナス条件、決済方法、責任ある利用の案内。
-author: Instant Casino編集チーム
+brand: Beef Casino
+description: Beef Casinoに関する独立した情報：ゲームデータ、ボーナス条件、決済方法、責任ある利用の案内。
+author: Beef Casino編集チーム
 locale: ja-JP
 market_label: オンラインカジノ
 currency: EUR
-operator_name: Instant Casino カジノ
+operator_name: Beef Casino カジノ
 affiliate_link: /go/bonus
 affiliate_cta: ボーナスを見る
 affiliate_cta_bonus: ボーナス条件を確認
@@ -191,7 +191,7 @@ ui:
   editorial_by: 編集チーム
   last_updated: 最終更新
   public_profile: 公開プロフィール
-  author_profiles_pending: Instant Casinoの執筆者と公開されている職業プロフィールを紹介します。
+  author_profiles_pending: Beef Casinoの執筆者と公開されている職業プロフィールを紹介します。
   related_content: 関連記事
   related_content_title: 関連ページ
   related_bonuses: ボーナスと条件
@@ -260,7 +260,7 @@ ui:
   flexible_text: PC、タブレット、スマートフォンに合わせて表示を調整します。
   responsibility: 責任ある利用
   responsibility_text: 成人のみ。予算を決め、参加前に条件を確認してください。
-  final_label: Instant Casinoガイド
+  final_label: Beef Casinoガイド
   final_title: 最新条件を確認しませんか？
   final_text: 現在のオファーページを開き、続行する前に適用条件を確認してください。
   to_offer: オファーを見る
@@ -273,7 +273,7 @@ ui:
   favorite: お気に入り
   hero_slide: メインバナー
   comparison: 比較
-seo_title: 編集方針と確認方法 | Instant Casino
+seo_title: 編集方針と確認方法 | Beef Casino
 verification_note: オファー、利用可否、決済方法、限度額は国・アカウント・提供元の最新表示によって異なる場合があります。取引前に適用条件を確認してください。
 lastmod: '2026-10-28'
 ---
