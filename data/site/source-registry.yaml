@@ -1,11 +1,11 @@
-status: owner_confirmed
+status: pending
 records:
 - key: operator_identity
   description: Operator identity, licence/jurisdiction and official domain
-  source_url: https://Instant Casino.com/
+  source_url: ''
   source_type: primary
-  last_verified: '2026-10-17'
-  verification_note: 'Site owner confirms that operator identity, licensing and official-domain information have been reviewed and approved.'
+  last_verified: ''
+  verification_note: 'Beef Casino publisher and operator identity, licensing, jurisdiction and official domain are awaiting primary-source verification.'
 - key: welcome_offer
   description: Current welcome offer, wagering, minimum deposit and expiry
   source_url: ''
