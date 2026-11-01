@@ -150,7 +150,7 @@ Wydawca przekazał następujące dane spółki dotyczące tej witryny:
 
 - **Zarejestrowana nazwa prawna:** Instant Gaming plc
 - **Numer rejestracyjny spółki:** C59314
-- **Podany adres siedziby:** Level 7, The Plaza Business Centre, Bisazza Street, Sliema, SLM 1640, Malta
+- **Podany adres siedziby:** Dane kontaktowe zostaną opublikowane po weryfikacji.
 - **Organ regulacyjny wskazany przez wydawcę:** [Malta Gaming Authority (MGA)](https://www.mga.org.mt/licensee-hub/licensee-register/)
 - **Podany numer licencji:** MGA/CRP/237/2013
 - **Podany typ licencji i pierwotna data wydania:** B2C Gaming Service Licence; 1 sierpnia 2018 r.
