@@ -148,9 +148,17 @@ Beef Casinoの[公式FAQ](https://www.instantcasino.com/faq)では、現在の�
 
 ### 運営者とライセンス
 
-運営者およびライセンスの情報は、Beef Casinoの実際の運営者を最新の公式一次情報で確認した後にのみ掲載します。
+**カジノ運営会社:** GALAKTIKA N.V.（キュラソー、会社登録番号 140803）、Scharlooweg 39, Willemstad, Curaçao。
 
-Source: [official Beef Casino privacy policy]({{< relref "legal" >}}).
+**カジノ利用規約に記載されたライセンス:** Curaçao Gaming Authority、OGL/2024/169/0146、2024年10月28日発行。これは運営会社が掲載しているライセンス番号です。現在の有効性と対象範囲は規制当局で確認してください。キュラソーのライセンスは、すべての国での営業許可を意味するものではありません。
+
+**決済処理会社:** Unionstar Limited（キプロス、登録番号 HE 356131）、Agias Fylaxeos & Zinonos Rossidi 2, 1st Floor, 3082 Limassol, Cyprus。
+
+**プレイヤーサポート:** 24時間年中無休のライブチャット、メール help-beef@support.win（[Casino City](https://online.casinocity.com/casinos/beef-casino/)にも掲載）、Telegram [@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot)。公式お問い合わせページには電話番号の掲載がありません。
+
+公式サイトにはスロット、ライブカジノ、インスタントゲーム、テーブルゲーム、スポーツ、eスポーツが掲載されています。利用規約では18歳以上を条件とし、利用制限地域を定めています。登録前に最新の対象外地域一覧を確認してください。これらはカジノ運営会社の情報であり、この独立した情報サイトの発行者情報ではありません。
+
+出典: [BEEF Casino公式利用規約](https://beef.casino/terms-and-conditions)、[公式お問い合わせページ](https://beef.casino/contacts)、[公式プライバシーポリシー](https://beef.casino/privacy-policy)。
 
 ### アカウント、出金、ボーナス有効化については運営者の公式サポートに問い合わせてください。編集内容の修正依頼にはURLと該当箇所を記載してください。パスワード、ワンタイムコード、カード情報全桁を共有しないでください。
 
@@ -264,11 +272,11 @@ Source: [official Beef Casino privacy policy]({{< relref "legal" >}}).
 
 ## このサイト自体がカジノ運営者ですか？
 
-運営者およびライセンスの情報は、Beef Casinoの実際の運営者を最新の公式一次情報で確認した後にのみ掲載します。
+運営者とライセンスの情報は上記の法的情報に記載しています。これはカジノ運営会社 GALAKTIKA N.V. に関する情報であり、この独立した情報サイトの発行者に関する情報ではありません。
 
 ### Operator details
 
-運営者およびライセンスの情報は、Beef Casinoの実際の運営者を最新の公式一次情報で確認した後にのみ掲載します。
+運営者とライセンスの情報は上記の法的情報に記載しています。これはカジノ運営会社 GALAKTIKA N.V. に関する情報であり、この独立した情報サイトの発行者に関する情報ではありません。
 
 Source: [official Beef Casino privacy policy]({{< relref "legal" >}}).
 

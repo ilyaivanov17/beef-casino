@@ -3,7 +3,7 @@ title: 法的情報とプライバシー
 description: '法的情報、プライバシー、Cookie、および本情報サイトに関する重要事項です。'
 type: page
 seo_title: 法的情報とプライバシー | Beef Casino
-lastmod: '2026-10-30'
+lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -144,19 +144,26 @@ Beef Casinoは、ゲーム、ボーナス、決済方法などに関する編集
 
 文章、画像、その他の資料は適用される知的財産法により保護されます。法律上認められた範囲を超えて再利用する場合は、権利者の許可が必要です。
 
-## 発行者および会社情報
+## カジノ運営会社情報 — BEEF Casino
 
-発行者から、このウェブサイトに関する会社情報として以下が提供されています。
+以下は、このガイドで取り上げるカジノブランドの情報です。この情報は、独立した情報サイトの**発行者**を特定したり、発行者にライセンスを与えたりするものではありません。
 
-- **登記上の法人名:** Instant Gaming plc
-- **会社登録番号:** C59314
-- **提示された登記住所:** 連絡先は確認後に掲載します。
-- **発行者が示したギャンブル規制当局:** [Malta Gaming Authority (MGA)](https://www.mga.org.mt/licensee-hub/licensee-register/)
-- **提示されたライセンス参照番号:** MGA/CRP/237/2013
-- **提示されたライセンス種別と当初発行日:** B2C Gaming Service Licence、2018年8月1日
+- **カジノ公式サイト:** [beef.casino](https://beef.casino/)
+- **運営会社:** GALAKTIKA N.V.
+- **キュラソー会社登録番号:** 140803
+- **運営会社が記載する所在地:** Scharlooweg 39, Willemstad, Curaçao
+- **運営会社の利用規約に記載されたライセンス:** Curaçao Gaming Authority、**OGL/2024/169/0146**、2024年10月28日発行
+- **決済処理会社:** Unionstar Limited（キプロス、登録番号 HE 356131）、Agias Fylaxeos & Zinonos Rossidi 2, 1st Floor, 3082 Limassol, Cyprus
+- **プレイヤーサポート:** 24時間年中無休のライブチャット、メール **help-beef@support.win**（[Casino City](https://online.casinocity.com/casinos/beef-casino/)にも掲載）、Telegram **[@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot)**
+- **電話:** 公式お問い合わせページに電話番号の掲載はありません。
+- **公式サイトに掲載されているサービス:** スロット、ライブカジノ、インスタントゲーム、テーブルゲーム、スポーツ、eスポーツ
+- **利用規約上の最低年齢:** 18歳
+- **地域制限:** 利用規約には、登録、入金、リアルマネーでのプレイが禁止されている国・地域が記載されています。登録前に[公式利用規約](https://beef.casino/terms-and-conditions)で最新の全リストを確認してください。
 
-ライセンス保有者、認可された活動、現在の状態を確認するには、[MGA公式ライセンス登録簿](https://www.mga.org.mt/licensee-hub/licensee-register/)を参照してください。会社情報は[Malta Business Registry](https://www.mbr.mt/)で確認できます。これらのリンクは独立した確認のために掲載しています。このページは登録簿のリアルタイムの写しではなく、上記の番号だけではライセンスが現在有効であること、または本サイトやすべての市場を対象としていることを証明しません。
+上記の番号は、カジノ運営会社が利用規約で公表しているライセンス参照番号です。このページは規制当局の登録簿のリアルタイムの写しではなく、ライセンスの現況や対象範囲を独立して証明するものではありません。キュラソーのライセンスはドイツのGGLライセンスではなく、ドイツまたは他の特定の国で営業できることを自動的に意味しません。居住地で適用される法律と規制当局の要件を確認してください。
 
-Beef Casinoは情報提供および比較コンテンツを掲載しています。本サイトは賭け金を受け付けず、プレイヤーアカウントを運営せず、入出金を処理しません。会社やライセンスに関する情報は、ここで紹介するすべての第三者カジノが利用者の法域で認可されていることを意味しません。
+この独立サイトは情報・比較ポータルです。賭けを受け付けず、プレイヤーアカウントを運営せず、カジノの入出金を処理しません。上記のサポート窓口はプレイヤーアカウントに関する連絡先であり、このサイトへの編集上またはプライバシーに関する問い合わせ先ではありません。
 
-**最終更新日：2026年10月29日**
+**一次情報:** [BEEF Casino公式利用規約](https://beef.casino/terms-and-conditions)、[公式お問い合わせページ](https://beef.casino/contacts)、[公式プライバシーポリシー](https://beef.casino/privacy-policy)。サポートメールの独立した掲載元: [Casino City](https://online.casinocity.com/casinos/beef-casino/)。
+
+**最終更新日: 2026年11月1日**

@@ -113,9 +113,17 @@ Prüfe zuerst den Transaktionsstatus und mögliche Dokumentenanforderungen im of
 
 ### Betreiber und Lizenz
 
-Betreiber- und Lizenzangaben werden erst veröffentlicht, wenn die tatsächliche Betreiberidentität für Beef Casino anhand aktueller offizieller Primärquellen geprüft wurde.
+**Casino-Betreiber:** GALAKTIKA N.V., Curaçao, Handelsregisternummer 140803, Scharlooweg 39, Willemstad, Curaçao.
 
-Quelle: [offizielle Datenschutzseite von Beef Casino]({{< relref "legal" >}}).
+**In den Casino-Bedingungen angegebene Lizenz:** Curaçao Gaming Authority, OGL/2024/169/0146, ausgestellt am 28. Oktober 2024. Dies ist die vom Betreiber veröffentlichte Lizenzreferenz. Geltungsbereich und aktueller Status müssen bei der Aufsichtsbehörde geprüft werden; eine Lizenz aus Curaçao ist nicht automatisch eine Erlaubnis für jedes Land.
+
+**Zahlungsabwicklung:** Unionstar Limited, Zypern, Registernummer HE 356131, Agias Fylaxeos & Zinonos Rossidi 2, 1. Stock, 3082 Limassol, Zypern.
+
+**Spieler-Support:** Live-Chat rund um die Uhr; E-Mail help-beef@support.win (ebenfalls bei [Casino City](https://online.casinocity.com/casinos/beef-casino/) aufgeführt); Telegram [@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot). Auf der offiziellen Kontaktseite ist keine Telefonnummer angegeben.
+
+Die offizielle Website führt Slots, Live-Casino, Instant Games, Tischspiele, Sport und E-Sport auf. Laut Bedingungen gilt ein Mindestalter von 18 Jahren; außerdem sind bestimmte Länder ausgeschlossen. Prüfe vor einer Registrierung die vollständige aktuelle Länderliste. Diese Angaben betreffen den Casino-Betreiber und nicht den Herausgeber dieses unabhängigen Informationsportals.
+
+Quellen: [offizielle BEEF-Casino-Bedingungen](https://beef.casino/terms-and-conditions), [offizielle Kontaktseite](https://beef.casino/contacts), [offizielle Datenschutzerklärung](https://beef.casino/privacy-policy).
 
 ## Offizielle Quellen
 

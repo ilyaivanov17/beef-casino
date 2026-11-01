@@ -3,7 +3,7 @@ title: Información legal y privacidad
 description: 'Información legal, privacidad, cookies y detalles importantes de este sitio informativo.'
 type: page
 seo_title: Información legal y privacidad | Beef Casino
-lastmod: '2026-10-30'
+lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -144,19 +144,26 @@ Los enlaces a sitios de terceros se ofrecen como fuentes o recursos adicionales.
 
 Los textos, imágenes y demás materiales están protegidos por las normas de propiedad intelectual aplicables. Su reutilización fuera de las excepciones legales requiere autorización del titular correspondiente.
 
-## Datos del editor y de la empresa
+## Datos del operador del casino — BEEF Casino
 
-El editor ha facilitado los siguientes datos societarios para este sitio web:
+Los siguientes datos describen la marca de casino analizada en esta guía. No identifican ni otorgan licencia al **editor** de este portal informativo independiente.
 
-- **Nombre legal registrado:** Instant Gaming plc
-- **Número de registro mercantil:** C59314
-- **Domicilio social indicado:** Los datos de contacto se publicarán después de verificarlos.
-- **Regulador de juego indicado por el editor:** [Malta Gaming Authority (MGA)](https://www.mga.org.mt/licensee-hub/licensee-register/)
-- **Referencia de licencia facilitada:** MGA/CRP/237/2013
-- **Tipo de licencia y fecha de emisión inicial facilitados:** B2C Gaming Service Licence; 1 de agosto de 2018
+- **Sitio oficial del casino:** [beef.casino](https://beef.casino/)
+- **Operador:** GALAKTIKA N.V.
+- **Número de sociedad en Curaçao:** 140803
+- **Domicilio indicado por el operador:** Scharlooweg 39, Willemstad, Curaçao
+- **Licencia indicada en los términos del operador:** Curaçao Gaming Authority, **OGL/2024/169/0146**, concedida el 28 de octubre de 2024
+- **Procesador de pagos:** Unionstar Limited, Chipre, n.º de registro HE 356131; Agias Fylaxeos & Zinonos Rossidi 2, 1.ª planta, 3082 Limassol, Chipre
+- **Atención al jugador:** chat en vivo 24/7; correo **help-beef@support.win** (también incluido por [Casino City](https://online.casinocity.com/casinos/beef-casino/)); Telegram **[@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot)**
+- **Teléfono:** la página oficial de contacto no publica un número de teléfono.
+- **Productos que muestra el sitio oficial:** tragamonedas, casino en vivo, juegos instantáneos, juegos de mesa, apuestas deportivas y eSports
+- **Edad mínima en los términos:** 18 años
+- **Restricciones territoriales:** los términos enumeran países y territorios donde se prohíben el registro, los depósitos o el juego con dinero real. Lee la lista completa y vigente en los [términos oficiales](https://beef.casino/terms-and-conditions) antes de registrarte.
 
-El [registro oficial de licenciatarios de la MGA](https://www.mga.org.mt/licensee-hub/licensee-register/) es la fuente principal para comprobar el titular, las actividades autorizadas y el estado actual de una licencia. Los datos societarios pueden comprobarse en el [Malta Business Registry](https://www.mbr.mt/). Estos enlaces permiten una verificación independiente; esta página no es una consulta registral en tiempo real y la referencia indicada, por sí sola, no confirma que la licencia siga activa ni que cubra este sitio web o todos los mercados.
+El número indicado es la referencia de licencia publicada por el operador del casino en sus términos. Esta página no es una extracción en tiempo real del registro del regulador y no certifica de forma independiente el estado ni el alcance actual de la licencia. Una licencia de Curaçao no es una licencia alemana de la GGL ni demuestra automáticamente que el casino esté autorizado en Alemania o en cualquier otro país concreto. Comprueba las normas y autoridades competentes en tu lugar de residencia.
 
-Beef Casino publica contenido informativo y comparativo. Este sitio no acepta apuestas, no gestiona cuentas de jugadores ni procesa depósitos o retiradas. La información sobre una empresa o una licencia no demuestra que todos los casinos de terceros analizados aquí estén autorizados en tu jurisdicción.
+Este sitio independiente es un portal informativo y comparativo. No acepta apuestas, no gestiona cuentas de jugadores ni procesa depósitos o retiradas del casino. Los contactos de soporte anteriores son para asuntos de cuentas de jugadores, no para consultas editoriales o de privacidad de este sitio.
 
-**Última actualización: 29 de octubre de 2026**
+**Fuentes primarias:** [términos de BEEF Casino](https://beef.casino/terms-and-conditions), [página oficial de contacto](https://beef.casino/contacts), [política de privacidad oficial](https://beef.casino/privacy-policy). Fuente independiente del correo de soporte: [Casino City](https://online.casinocity.com/casinos/beef-casino/).
+
+**Última actualización: 1 de noviembre de 2026**

@@ -148,9 +148,17 @@ Najczęstsze tematy to rejestracja konta, weryfikacja, warunki bonusów, płatno
 
 ### Operator i licencja
 
-Dane operatora i licencji zostaną opublikowane dopiero po potwierdzeniu rzeczywistej tożsamości operatora Beef Casino na podstawie aktualnych oficjalnych źródeł pierwotnych.
+**Operator kasyna:** GALAKTIKA N.V., Curaçao, numer rejestrowy 140803, Scharlooweg 39, Willemstad, Curaçao.
 
-Source: [official Beef Casino privacy policy]({{< relref "legal" >}}).
+**Licencja podana w regulaminie kasyna:** Curaçao Gaming Authority, OGL/2024/169/0146, wydana 28 października 2024 r. Jest to numer licencji opublikowany przez operatora. Aktualny status i zakres należy sprawdzić u regulatora; licencja Curaçao nie oznacza automatycznie zezwolenia na działalność w każdym kraju.
+
+**Obsługa płatności:** Unionstar Limited, Cypr, numer rejestrowy HE 356131, Agias Fylaxeos & Zinonos Rossidi 2, 1st Floor, 3082 Limassol, Cypr.
+
+**Wsparcie graczy:** czat na żywo 24/7; e-mail help-beef@support.win (adres podaje również [Casino City](https://online.casinocity.com/casinos/beef-casino/)); Telegram [@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot). Oficjalna strona kontaktowa nie podaje numeru telefonu.
+
+Oficjalna witryna wymienia automaty, kasyno na żywo, gry instant, gry stołowe, zakłady sportowe i e-sport. Regulamin określa minimalny wiek 18 lat i wskazuje kraje objęte ograniczeniami. Przed rejestracją sprawdź pełną, aktualną listę. Dane te dotyczą operatora kasyna, a nie wydawcy tego niezależnego portalu informacyjnego.
+
+Źródła: [oficjalny regulamin BEEF Casino](https://beef.casino/terms-and-conditions), [oficjalna strona kontaktowa](https://beef.casino/contacts), [oficjalna polityka prywatności](https://beef.casino/privacy-policy).
 
 ### W sprawach dostępu do konta, wypłat i aktywacji bonusu skontaktuj się z oficjalnym wsparciem operatora. Zgłoszenie redakcyjne powinno zawierać adres URL i dokładny fragment tekstu. Nigdy nie udostępniaj hasła, kodu jednorazowego ani pełnych danych karty.
 
@@ -264,11 +272,11 @@ Graj tylko tam, gdzie jest to legalne, i ustal stały budżet. Nie stawiaj pieni
 
 ## Czy ten projekt sam jest kasynem?
 
-Dane operatora i licencji zostaną opublikowane dopiero po potwierdzeniu rzeczywistej tożsamości operatora Beef Casino na podstawie aktualnych oficjalnych źródeł pierwotnych.
+Dane operatora i licencji podano powyżej w informacji prawnej. Dotyczą one GALAKTIKA N.V., operatora kasyna, a nie wydawcy tego niezależnego portalu informacyjnego.
 
 ### Operator details
 
-Dane operatora i licencji zostaną opublikowane dopiero po potwierdzeniu rzeczywistej tożsamości operatora Beef Casino na podstawie aktualnych oficjalnych źródeł pierwotnych.
+Dane operatora i licencji podano powyżej w informacji prawnej. Dotyczą one GALAKTIKA N.V., operatora kasyna, a nie wydawcy tego niezależnego portalu informacyjnego.
 
 Source: [official Beef Casino privacy policy]({{< relref "legal" >}}).
 
