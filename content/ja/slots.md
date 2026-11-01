@@ -2,7 +2,7 @@
 title: スロットガイド：基本とゲームプロフィール
 description: "35タイトルのゲーム仕様、編集部の分析、バージョンごとの確認ポイントをまとめたスロットガイド."
 type: page
-seo_title: "スロットガイド：35タイトルのプロフィールとゲームの仕組み | Instant Casino"
+seo_title: "スロットガイド：35タイトルのプロフィールとゲームの仕組み | Beef Casino"
 lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
