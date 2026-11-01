@@ -3,7 +3,7 @@ title: 'Beef Casino: wyjaśniamy gry, bonusy i płatności'
 description: 'Przejrzyste informacje o mechanice gier, warunkach bonusów, płatnościach i bezpieczeństwie konta.'
 type: page
 seo_title: Beef Casino — niezależny przewodnik informacyjny | Beef Casino
-lastmod: '2026-10-28'
+lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
   render: always
