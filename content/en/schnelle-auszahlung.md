@@ -20,7 +20,7 @@ page_faq:
 
 Searching for a **casino with fast withdrawals** sounds straightforward: choose a method, submit a request and receive the money. In reality, a payout has several stages. An operator may review a request quickly, while the subsequent transfer through a payment provider or bank takes longer.
 
-This guide explains how to compare payout terms without relying on blanket promises or unverifiable rankings. Instant Casino is an information website and does not operate player accounts or process payments.
+This guide explains how to compare payout terms without relying on blanket promises or unverifiable rankings. Beef Casino is an information website and does not operate player accounts or process payments.
 
 ## What does “fast withdrawal” mean?
 
