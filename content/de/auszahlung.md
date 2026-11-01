@@ -2,7 +2,7 @@
 title: 'Casino-Auszahlung: Dauer, Ablauf und mögliche Verzögerungen'
 description: Wie Casino-Auszahlungen ablaufen, welche Rolle KYC, Zahlungsmethode und Bank spielen und was du bei einer verspäteten Zahlung prüfen solltest.
 type: page
-seo_title: 'Casino-Auszahlung: Dauer, KYC und Auszahlungslimits | Instant Casino'
+seo_title: 'Casino-Auszahlung: Dauer, KYC und Auszahlungslimits | Beef Casino'
 lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
@@ -24,7 +24,7 @@ page_faq:
 
 Eine Auszahlungsdauer lässt sich nicht seriös mit einer einzigen Zahl für alle Casinos und Zahlungsmethoden beschreiben. Zwischen dem Klick auf „Auszahlung“ und dem Geldeingang können mehrere voneinander getrennte Schritte liegen: die Prüfung durch den Anbieter, eine mögliche Identitätskontrolle und die Verarbeitung durch Zahlungsdienstleister oder Bank.
 
-Dieser Leitfaden erklärt, wie du diese Schritte auseinanderhältst und welche Angaben du vor einem Auszahlungsantrag prüfen solltest. Er ist eine allgemeine Orientierung, keine Bestätigung konkreter Auszahlungszeiten oder -bedingungen eines bestimmten Betreibers. Instant Casino ist eine Informationsseite und verwaltet keine Spielerkonten oder Zahlungen.
+Dieser Leitfaden erklärt, wie du diese Schritte auseinanderhältst und welche Angaben du vor einem Auszahlungsantrag prüfen solltest. Er ist eine allgemeine Orientierung, keine Bestätigung konkreter Auszahlungszeiten oder -bedingungen eines bestimmten Betreibers. Beef Casino ist eine Informationsseite und verwaltet keine Spielerkonten oder Zahlungen.
 
 ## Das Wichtigste vor dem Auszahlungsantrag
 
