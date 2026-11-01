@@ -1,7 +1,7 @@
 ---
-title: Autorzy Instant Casino
-description: Poznaj siedmiu współtwórców Instant Casino, ich specjalizacje oraz linki do publicznych profili zawodowych.
-seo_title: Autorzy i redakcja | Instant Casino
+title: Autorzy Beef Casino
+description: Poznaj siedmiu współtwórców Beef Casino, ich specjalizacje oraz linki do publicznych profili zawodowych.
+seo_title: Autorzy i redakcja | Beef Casino
 type: authors
 date: 2026-09-27
 lastmod: '2026-10-17'
@@ -10,7 +10,7 @@ build:
   list: always
 ---
 
-## Zespół redakcyjny Instant Casino
+## Zespół redakcyjny Beef Casino
 
 Ta strona przedstawia siedem osób współpracujących przy projekcie. Każdy profil opisuje specjalizację i odsyła do publicznych źródeł, aby czytelnicy mogli zapoznać się z doświadczeniem w iGamingu, dziennikarstwie kasynowym, analizie gier, bonusach i pracy redakcyjnej.
 
