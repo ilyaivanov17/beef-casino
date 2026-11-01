@@ -3,7 +3,7 @@ title: 'Beef Casino: Spiele, Boni und Zahlungen verstehen'
 description: 'Kompakte, verständliche Informationen zu Spielmechaniken, Bonusbedingungen, Zahlungen und Kontosicherheit.'
 type: page
 seo_title: Beef Casino – unabhängiger Informationsleitfaden | Beef Casino
-lastmod: '2026-10-28'
+lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
   render: always
