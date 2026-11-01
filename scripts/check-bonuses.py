@@ -2,6 +2,7 @@
 """Validate the single-source bonus data file without asserting live validity."""
 from pathlib import Path
 import sys
+import tomllib
 try:
     import yaml
 except ImportError:
@@ -11,8 +12,19 @@ path = Path("data/bonuses.yaml")
 if not path.is_file():
     sys.exit("ERROR: data/bonuses.yaml is missing.")
 items = yaml.safe_load(path.read_text(encoding="utf-8"))
-if not isinstance(items, list) or len(items) != 3:
-    sys.exit("ERROR: data/bonuses.yaml must contain exactly three offer records.")
+if items is None:
+    items = []
+if not isinstance(items, list):
+    sys.exit("ERROR: data/bonuses.yaml must be a YAML list.")
+config = tomllib.loads(Path("hugo.toml").read_text(encoding="utf-8"))
+production_ready = bool(config.get("params", {}).get("productionReady", False))
+if production_ready and len(items) != 3:
+    sys.exit("ERROR: productionReady=true requires exactly three verified offer records.")
+if not production_ready and not items:
+    print("OK: no bonus records are published while the project is in pre-launch mode.")
+    raise SystemExit(0)
+if len(items) != 3:
+    sys.exit("ERROR: provide exactly three offer records or leave the list empty before launch.")
 seen = set()
 for item in items:
     if not isinstance(item, dict):
