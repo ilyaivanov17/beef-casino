@@ -3,7 +3,7 @@ title: 'Beef Casino: games, bonuses and payments explained'
 description: 'Clear, practical information about game mechanics, bonus terms, payments and account security.'
 type: page
 seo_title: Beef Casino – independent information guide | Beef Casino
-lastmod: '2026-10-28'
+lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
   render: always
