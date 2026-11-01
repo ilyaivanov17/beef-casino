@@ -2,7 +2,7 @@
 title: スロットガイド：テーマ・変動性・比較
 description: 'フリースピン、ワイルド、スキャッター、ボーナスラウンドなどの機能を解説します。'
 type: page
-seo_title: スロットガイド：テーマ・変動性・比較 | Instant Casino
+seo_title: スロットガイド：テーマ・変動性・比較 | Beef Casino
 lastmod: '2026-10-28'
 article_review_status: editorial-review-pending
 build:
