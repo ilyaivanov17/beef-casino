@@ -4,25 +4,25 @@ type: site_settings
 build:
   render: never
   list: always
-brand: Instant Casino
-description: Instant Casinoに関する独立した情報：ゲームデータ、ボーナス条件、決済方法、責任ある利用の案内。
-author: Instant Casino編集チーム
+brand: Beef Casino
+description: Beef Casinoに関する独立した情報：ゲームデータ、ボーナス条件、決済方法、責任ある利用の案内。
+author: Beef Casino編集チーム
 locale: ja-JP
 market_label: オンラインカジノ
 currency: EUR
-operator_name: Instant Casino カジノ
-affiliate_link: /go/bonus
-affiliate_cta: ボーナスを見る
-affiliate_cta_bonus: ボーナス条件を確認
-affiliate_cta_register: オファーを見る
-email: 'info@instant.com'
-phone: '+49 10 111 0253'
-address: 'Level 7, The Plaza Business Centre, Bisazza Street, Sliema, SLM 1640, Malta'
+operator_name: ''
+affiliate_link: /bonuses/
+affiliate_cta: 情報を見る
+affiliate_cta_bonus: 条件を読む
+affiliate_cta_register: 詳細を見る
+email: ''
+phone: ''
+address: ''
 year: 2026
-og_image: /images/hero-casino-neon.webp
+og_image: /images/hero-premium.webp
 layout_variant: proof-first
-verification_status: owner_confirmed
-contact_verification_required: false
+verification_status: pending_verification
+contact_verification_required: true
 menu:
 - name: ホーム
   pageRef: /
@@ -134,7 +134,7 @@ ui:
   bonus_type_vip: VIP特典
   bonus_type_free_spins: フリースピン
   independent_portal: 独立した情報サイト
-  affiliate_notice: 一部のリンクはアフィリエイトリンクです。リンク経由で提供元を訪問した場合、サイトが紹介料を受け取ることがあります。
+  affiliate_notice: '運営事業者と条件の確認が完了するまで、提携オファーは掲載しません。'
   data_status: 編集上の注記
   pending_verification: 運営事業者の最新条件を確認
   view_operator: ボーナスを見る
@@ -191,7 +191,7 @@ ui:
   editorial_by: 編集チーム
   last_updated: 最終更新
   public_profile: 公開プロフィール
-  author_profiles_pending: Instant Casinoの執筆者と公開されている職業プロフィールを紹介します。
+  author_profiles_pending: Beef Casinoの執筆者と公開されている職業プロフィールを紹介します。
   related_content: 関連記事
   related_content_title: 関連ページ
   related_bonuses: ボーナスと条件
@@ -260,7 +260,7 @@ ui:
   flexible_text: PC、タブレット、スマートフォンに合わせて表示を調整します。
   responsibility: 責任ある利用
   responsibility_text: 成人のみ。予算を決め、参加前に条件を確認してください。
-  final_label: Instant Casinoガイド
+  final_label: Beef Casinoガイド
   final_title: 最新条件を確認しませんか？
   final_text: 現在のオファーページを開き、続行する前に適用条件を確認してください。
   to_offer: オファーを見る
@@ -273,7 +273,7 @@ ui:
   favorite: お気に入り
   hero_slide: メインバナー
   comparison: 比較
-seo_title: 編集方針と確認方法 | Instant Casino
+seo_title: 編集方針と確認方法 | Beef Casino
 verification_note: オファー、利用可否、決済方法、限度額は国・アカウント・提供元の最新表示によって異なる場合があります。取引前に適用条件を確認してください。
 lastmod: '2026-10-28'
 ---
