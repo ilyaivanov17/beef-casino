@@ -39,8 +39,8 @@ The material is editorial information. RTP figures, bonus terms, payment details
 
 **Beef Casino Editorial Team**
 
-- Email: [info@instant.com](mailto:info@instant.com)
-- Phone: [+49 10 111 0253](tel:+49101110253)
+- Email: Contact details will be published after verification.
+- Phone: Contact details will be published after verification.
 
 Use these contact details for editorial corrections, source questions, broken links, accessibility issues and business enquiries. Include the page URL and the exact passage whenever possible.
 
