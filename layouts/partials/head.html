@@ -32,7 +32,7 @@
 {{ with $keywords }}<meta name="keywords" content="{{ delimit . ", " }}">{{ end }}
 {{ $isAuthorProfile := eq .Type "author" }}
 {{ $reviewTest := .Params.test | default dict }}
-{{/* Indexing policy: all public pages are indexable. Only tracking/redirect URLs under /go/ are excluded. */}}
+{{/* Indexing stays disabled for this new brand until operator, legal and editorial sources are verified. */}}
 {{ $path := strings.TrimSuffix "/" .RelPermalink }}
 {{ $isGoRoute := or (eq $path "/go") (hasPrefix $path "/go/") }}
 {{ $isIndexable := and .Site.Params.indexingEnabled (not $isGoRoute) }}
@@ -53,8 +53,6 @@
 <meta name="twitter:description" content="{{ $description }}">
 <meta name="twitter:image" content="{{ $og | absURL }}">
 <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
-<link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="any">
-<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
 
 {{ $default := .Site.Home.Permalink }}
 {{ $hasGerman := false }}
