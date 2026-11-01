@@ -4,14 +4,14 @@ type: site_settings
 build:
   render: never
   list: always
-brand: Instant Casino
-description: 'Niezależne informacje o Instant Casino: dane gier, warunki bonusów, płatności i odpowiedzialna
+brand: Beef Casino
+description: 'Niezależne informacje o Beef Casino: dane gier, warunki bonusów, płatności i odpowiedzialna
   gra.'
-author: Zespół redakcyjny Instant Casino
+author: Zespół redakcyjny Beef Casino
 locale: pl-PL
 market_label: Kasyno online
 currency: EUR
-operator_name: Instant Casino
+operator_name: Beef Casino
 affiliate_link: /go/bonus
 affiliate_cta: Zobacz bonus
 affiliate_cta_bonus: Sprawdź warunki bonusu
@@ -196,7 +196,7 @@ ui:
   editorial_by: Redakcja
   last_updated: Ostatnia aktualizacja
   public_profile: Profil publiczny
-  author_profiles_pending: Poznaj osoby współtworzące Instant Casino i sprawdź ich publiczne profile zawodowe.
+  author_profiles_pending: Poznaj osoby współtworzące Beef Casino i sprawdź ich publiczne profile zawodowe.
   related_content: Powiązane treści
   related_content_title: Powiązane strony
   related_bonuses: Bonusy i warunki
@@ -268,7 +268,7 @@ ui:
   flexible_text: Układ dostosowuje się do komputera, tabletu i telefonu.
   responsibility: Odpowiedzialna gra
   responsibility_text: Tylko dla dorosłych. Ustal budżet i przeczytaj warunki przed udziałem.
-  final_label: Przewodnik Instant Casino
+  final_label: Przewodnik Beef Casino
   final_title: Sprawdź aktualne warunki
   final_text: Otwórz aktualną ofertę i sprawdź obowiązujące warunki przed kontynuowaniem.
   to_offer: Zobacz ofertę
@@ -281,7 +281,7 @@ ui:
   favorite: Ulubione
   hero_slide: Baner główny
   comparison: Porównanie
-seo_title: Polityka redakcyjna i metoda weryfikacji | Instant Casino
+seo_title: Polityka redakcyjna i metoda weryfikacji | Beef Casino
 verification_note: Oferty, dostępność, metody płatności i limity mogą zależeć od kraju, konta i aktualnych
   informacji operatora. Przed transakcją sprawdź warunki dotyczące Ciebie.
 lastmod: '2026-10-28'
