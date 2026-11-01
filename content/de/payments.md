@@ -2,8 +2,8 @@
 title: Einzahlungen, Auszahlungen und Zahlungsmethoden
 description: 'Einzahlungen und Auszahlungen vergleichen: mögliche Gebühren, Bearbeitungszeiten und Verifizierung.'
 type: page
-seo_title: Einzahlungen, Auszahlungen und Zahlungsmethoden | Instant Casino
-lastmod: '2026-10-28'
+seo_title: Einzahlungen, Auszahlungen und Zahlungsmethoden | Beef Casino
+lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -29,7 +29,7 @@ screenshots_note: 'Illustrative redaktionelle Grafik, kein echter Screenshot ein
 
 Eine Zahlungsmethode ist nicht allein deshalb gut geeignet, weil neben ihrem Logo „Sofort“ oder „gebührenfrei“ steht. Entscheidend ist, ob sie für dein Land und Konto verfügbar ist, welche Kosten entstehen und ob sie auch für eine spätere Auszahlung genutzt werden kann.
 
-**Instant Casino ist ein Informationsportal, kein Glücksspielanbieter.** Wir betreiben keine Kasse, nehmen keine Einzahlungen an und können weder Zahlungsmethoden für ein Spielerkonto freischalten noch eine Zahlung bearbeiten. Die Angaben in diesem Ratgeber erklären typische Abläufe. Verbindlich sind ausschließlich die aktuellen Bedingungen des jeweiligen Anbieters und die Informationen, die dort vor der Transaktion angezeigt werden.
+**Beef Casino ist ein Informationsportal, kein Glücksspielanbieter.** Wir betreiben keine Kasse, nehmen keine Einzahlungen an und können weder Zahlungsmethoden für ein Spielerkonto freischalten noch eine Zahlung bearbeiten. Die Angaben in diesem Ratgeber erklären typische Abläufe. Verbindlich sind ausschließlich die aktuellen Bedingungen des jeweiligen Anbieters und die Informationen, die dort vor der Transaktion angezeigt werden.
 
 ## Vor der Zahlung: Anbieter und Domain prüfen
 
