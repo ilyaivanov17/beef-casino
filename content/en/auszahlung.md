@@ -2,7 +2,7 @@
 title: 'Casino withdrawals: timing, verification and delays'
 description: Understand withdrawal stages, identity checks, payment-method rules and what to do when a casino payout is delayed.
 type: page
-seo_title: 'Casino withdrawals: timing, KYC and payout limits | Instant Casino'
+seo_title: 'Casino withdrawals: timing, KYC and payout limits | Beef Casino'
 lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
@@ -20,7 +20,7 @@ page_faq:
 
 A withdrawal is not always a single transaction. After you submit a request, the operator may review it, request verification and then pass the payment to a provider, card network or bank. Each stage can have a different timeframe.
 
-This guide explains the process in general terms. It does not promise a payout time or confirm the terms of a particular operator. Instant Casino is an information website; it does not hold player balances or process payments.
+This guide explains the process in general terms. It does not promise a payout time or confirm the terms of a particular operator. Beef Casino is an information website; it does not hold player balances or process payments.
 
 ## Before you request a withdrawal
 
