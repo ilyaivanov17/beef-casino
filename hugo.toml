@@ -1,6 +1,6 @@
-# Production canonical domain supplied for this project.
-baseURL = 'https://instant.slot-reviews.com/'
-title = "Instant Casino"
+# Beef Casino domain configuration.
+baseURL = 'https://beef.slot-reviews.com/'
+title = "Beef Casino"
 defaultContentLanguage = 'de'
 defaultContentLanguageInSubdir = false
 # Each language's Markdown lives in its own folder. German remains the root URL language.
@@ -46,24 +46,24 @@ disableKinds = ['taxonomy', 'term']
     locale = 'ja-JP'
     weight = 6
 [params]
-  # Production content and source records have been approved by the site owner.
-  productionReady = true
-  indexingEnabled = true  # All public content pages are indexable; /go/ tracking routes are excluded.
-  authorProfilesIndexable = true  # Keep the author index and existing author profiles visible; do not delete or replace author records.
+  # New brand setup: source, operator, contact and offer records are not yet verified.
+  productionReady = false
+  indexingEnabled = false  # Keep every page noindex until Beef Casino content and legal details are verified.
+  authorProfilesIndexable = false  # Review author identities and bios before indexing.
   showExternalRatings = false
-  googleAnalyticsID = 'G-6FFL182CLD'
+  
 
 
 # Central design controls: routine brand/visual tuning happens here, not across templates.
 [params.design]
-  background = '#050b18'
-  surface = '#0d1728'
-  surface_raised = '#121f33'
-  text = '#f5f7fb'
-  muted = '#aebbd0'
-  accent = '#f4bd50'
-  accent_hover = '#ffcf6d'
-  border = 'rgba(173, 190, 220, 0.16)'
+  background = '#101010'
+  surface = '#1b1b1b'
+  surface_raised = '#252321'
+  text = '#f7f2ec'
+  muted = '#b8aaa0'
+  accent = '#d96a3f'
+  accent_hover = '#ed8054'
+  border = 'rgba(236, 216, 201, 0.16)'
   radius = '18px'
   content_width = '1240px'
   hero_height = '360px'
@@ -73,8 +73,8 @@ disableKinds = ['taxonomy', 'term']
   section_spacing = '1.7rem'
 
 [params.images]
-  hero = '/images/instant-casino-hero.webp'
-  social = '/images/instant-casino-social.webp'
+  hero = '/images/hero-casino-neon.webp'
+  social = '/images/og-default.png'
 
 [params.images.guides]
   slots = '/images/guides/slots-casino.webp'
