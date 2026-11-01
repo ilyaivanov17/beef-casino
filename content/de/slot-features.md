@@ -2,7 +2,7 @@
 title: 'Slot-Leitfaden: Themen, Volatilität und Vergleich'
 description: 'Freispiele, Wilds, Scatter, Bonusspiele und weitere typische Slot-Funktionen erklärt.'
 type: page
-seo_title: 'Slot-Leitfaden: Themen, Volatilität und Vergleich | Instant Casino'
+seo_title: 'Slot-Leitfaden: Themen, Volatilität und Vergleich | Beef Casino'
 lastmod: '2026-10-28'
 article_review_status: editorial-review-pending
 build:
