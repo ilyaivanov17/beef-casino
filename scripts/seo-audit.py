@@ -2,7 +2,7 @@
 """Static SEO/content audit for Beef Casino Hugo project; does not replace a Hugo build."""
 from __future__ import annotations
 from pathlib import Path
-import argparse, re, sys, collections
+import argparse, re, sys, collections, tomllib
 try:
     import yaml
 except ImportError:
@@ -131,12 +131,23 @@ def main():
         for lang in LANGS[1:]:
             dui=settings['de'].get('ui',{}); ui=settings.get(lang,{}).get('ui',{})
             # Meaningful text strings left exactly in German are usually translation misses; proper names and common terms are skipped.
-            allow={'FAQ','Cookies','Cashback','LinkedIn','Website','Code','Minimum','Maximum','Instant Casino','RTP','SEO','VIP','Live','OK','EUR','USD','BTC','ETH','KYC','URL','JSON-LD'}
+            allow={'FAQ','Cookies','Cashback','LinkedIn','Website','Code','Minimum','Maximum','Beef Casino','RTP','SEO','VIP','Live','OK','EUR','USD','BTC','ETH','KYC','URL','JSON-LD'}
             same=[k for k,v in dui.items() if isinstance(v,str) and len(v)>10 and v==ui.get(k) and v not in allow and not re.search(r'^[0-9 ./+→–-]+$',v)]
             if same: warnings.append(f'{lang}: {len(same)} UI strings unchanged from German: {same[:12]}')
-    cfg=(root/'hugo.toml').read_text(encoding='utf-8') if (root/'hugo.toml').exists() else ''
-    for token in ["defaultContentLanguage = 'de'",'indexingEnabled = true','authorProfilesIndexable = true']:
-        if token not in cfg: errors.append(f'Missing expected Hugo config: {token}')
+    cfg_path = root/'hugo.toml'
+    cfg = cfg_path.read_text(encoding='utf-8') if cfg_path.exists() else ''
+    cfg_data = tomllib.loads(cfg) if cfg else {}
+    params = cfg_data.get('params', {})
+    if "defaultContentLanguage = 'de'" not in cfg:
+        errors.append("Missing expected Hugo config: defaultContentLanguage = 'de'")
+    if params.get('productionReady', False):
+        if not params.get('indexingEnabled', False):
+            errors.append('productionReady=true requires indexingEnabled=true')
+    else:
+        if params.get('indexingEnabled', False):
+            errors.append('Pre-launch mode must keep indexingEnabled=false')
+        if params.get('authorProfilesIndexable', False):
+            errors.append('Pre-launch mode must keep authorProfilesIndexable=false')
     if 'baseURL' not in cfg or not re.search(r"baseURL\s*=\s*'https://[^']+'", cfg):
         errors.append('baseURL must be an HTTPS URL in hugo.toml')
     elif 'instantcasino.example' in cfg:
