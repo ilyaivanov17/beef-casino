@@ -2,7 +2,7 @@
 title: Konto, Registrierung, Login und häufige Fragen
 description: 'Hinweise zu Kontoerstellung, Anmeldung, Verifizierung, Datenschutz und sicherem Kontozugriff.'
 type: page
-seo_title: Konto, Registrierung, Login und häufige Fragen | Instant Casino
+seo_title: Konto, Registrierung, Login und häufige Fragen | Beef Casino
 lastmod: '2026-10-30'
 article_review_status: editorial-review-pending
 build:
@@ -29,7 +29,7 @@ screenshots_note: 'Illustrative redaktionelle Grafik, kein echter Screenshot ein
 
 ## Konto, Registrierung und sichere Anmeldung
 
-Auf dieser Seite geht es um Konten bei Online-Glücksspielanbietern – nicht um ein Konto bei Instant Casino. **Instant Casino ist ein unabhängiges Informationsportal. Wir bieten keine Spielerkonten, nehmen keine Registrierungen entgegen und verwalten weder Einzahlungen noch Auszahlungen.** Deshalb können wir auch keine Passwörter zurücksetzen, Dokumente verifizieren oder Kontosperren aufheben.
+Auf dieser Seite geht es um Konten bei Online-Glücksspielanbietern – nicht um ein Konto bei Beef Casino. **Beef Casino ist ein unabhängiges Informationsportal. Wir bieten keine Spielerkonten, nehmen keine Registrierungen entgegen und verwalten weder Einzahlungen noch Auszahlungen.** Deshalb können wir auch keine Passwörter zurücksetzen, Dokumente verifizieren oder Kontosperren aufheben.
 
 Wenn du bereits ein Konto bei einem Glücksspielanbieter hast oder eines eröffnen möchtest, nutze ausschließlich dessen offizielle Website und Support-Kanäle. Die folgenden Hinweise helfen dir, die wichtigsten Punkte zu prüfen, ohne bestimmte Registrierungsabläufe oder Dokumentenanforderungen für alle Anbieter zu behaupten.
 
@@ -67,7 +67,7 @@ So gehst du sicher vor:
 4. Befolge die Hinweise des Anbieters zum Schwärzen nicht benötigter Kartendaten.
 5. Bewahre die Bestätigung der Einreichung auf und frage bei Unklarheiten über den offiziellen Support nach.
 
-Sende Ausweiskopien, vollständige Kartendaten, Passwörter oder Einmalcodes nicht an private Messenger-Kontakte oder unbekannte E-Mail-Adressen. Eine redaktionelle Informationsseite wie Instant Casino benötigt keine KYC-Dokumente von Spielern.
+Sende Ausweiskopien, vollständige Kartendaten, Passwörter oder Einmalcodes nicht an private Messenger-Kontakte oder unbekannte E-Mail-Adressen. Eine redaktionelle Informationsseite wie Beef Casino benötigt keine KYC-Dokumente von Spielern.
 
 ## Sicher anmelden und das Konto schützen
 
@@ -87,9 +87,9 @@ Wenn dadurch eine Auszahlung verzögert wird, dokumentiere Datum, Status und Ref
 
 ## Häufige Fragen zu Konto und Verifizierung
 
-### Kann ich mich bei Instant Casino registrieren oder einloggen?
+### Kann ich mich bei Beef Casino registrieren oder einloggen?
 
-Nein. Instant Casino ist ein Informationsportal und stellt keine Spielerkonten bereit. Registrierung und Login finden ausschließlich auf der offiziellen Website des jeweiligen Glücksspielanbieters statt.
+Nein. Beef Casino ist ein Informationsportal und stellt keine Spielerkonten bereit. Registrierung und Login finden ausschließlich auf der offiziellen Website des jeweiligen Glücksspielanbieters statt.
 
 ### Welche Dokumente brauche ich für KYC?
 
@@ -115,7 +115,7 @@ Prüfe zuerst den Transaktionsstatus und mögliche Dokumentenanforderungen im of
 
 Laut der offiziellen Datenschutzseite ist der Betreiber GALAKTIKA N.V., Scharlooweg 39, Willemstad, Curaçao, Registernummer 140803. Dort wird die Lizenz der Curaçao Gaming Authority mit der Nummer OGL/2024/169/0146 und Ausstellungsdatum 28. Oktober 2024 genannt. Die offiziellen Betreiberangaben stehen auf der Website des Anbieters; dieses Projekt selbst ist ein Informations- und Vergleichsangebot.
 
-Quelle: [offizielle Datenschutzseite von Instant Casino]({{< relref "legal" >}}).
+Quelle: [offizielle Datenschutzseite von Beef Casino]({{< relref "legal" >}}).
 
 ## Offizielle Quellen
 
