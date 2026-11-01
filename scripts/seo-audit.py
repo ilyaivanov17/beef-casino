@@ -137,7 +137,7 @@ def main():
     cfg=(root/'hugo.toml').read_text(encoding='utf-8') if (root/'hugo.toml').exists() else ''
     if "defaultContentLanguage = 'de'" not in cfg:
         errors.append("Missing expected Hugo config: defaultContentLanguage = 'de'")
-    production_ready = bool(re.search(r"productionReady\\s*=\\s*true", cfg))
+    production_ready = bool(re.search(r"productionReady\s*=\s*true", cfg))
     if production_ready:
         for token in ("indexingEnabled = true", "authorProfilesIndexable = true"):
             if token not in cfg: errors.append(f"Production-ready config is missing: {token}")
