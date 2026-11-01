@@ -46,10 +46,10 @@ disableKinds = ['taxonomy', 'term']
     locale = 'ja-JP'
     weight = 6
 [params]
-  # Production content and source records have been approved by the site owner.
+  # Pre-launch safety defaults: keep indexing, partner links and operator claims disabled until verified.
   productionReady = false
-  indexingEnabled = false  # All public content pages are indexable; /go/ tracking routes are excluded.
-  authorProfilesIndexable = false  # Keep the author index and existing author profiles visible; do not delete or replace author records.
+  indexingEnabled = false  # Keep every public page noindex until the Beef Casino launch review is complete.
+  authorProfilesIndexable = false  # Re-enable only after author permissions and profiles are confirmed.
   showExternalRatings = false
   googleAnalyticsID = ''
 
