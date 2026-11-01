@@ -3,7 +3,7 @@ title: Conta, registo, início de sessão e perguntas frequentes
 description: 'Orientações sobre registo, início de sessão, verificação, privacidade e segurança da conta.'
 type: page
 seo_title: Conta, registo, início de sessão e perguntas frequentes | Beef Casino
-lastmod: '2026-10-30'
+lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
   render: always
