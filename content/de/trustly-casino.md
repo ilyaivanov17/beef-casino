@@ -20,7 +20,7 @@ page_faq:
 
 Trustly ist ein Zahlungsdienst für **Pay by Bank**: Eine Zahlung wird direkt von einem Bankkonto an einen Händler abgewickelt. Wer nach „Trustly Casino“ sucht, sollte deshalb zwei Dinge auseinanderhalten: die Funktionsweise des Zahlungsdienstes und die Frage, ob ein bestimmter Glücksspielanbieter Trustly tatsächlich anbietet und dafür rechtlich zugelassen ist.
 
-Dieser Ratgeber erklärt den allgemeinen Ablauf und die Punkte, die du vor einer Zahlung oder Auszahlung prüfen solltest. Er bestätigt nicht, dass Trustly bei Instant Casino oder einem bestimmten Casino verfügbar ist.
+Dieser Ratgeber erklärt den allgemeinen Ablauf und die Punkte, die du vor einer Zahlung oder Auszahlung prüfen solltest. Er bestätigt nicht, dass Trustly bei Beef Casino oder einem bestimmten Casino verfügbar ist.
 
 ## Was ist Trustly?
 
