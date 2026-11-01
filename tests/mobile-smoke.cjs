@@ -302,7 +302,7 @@ async function inspectPage(page, path, expectedCards = null) {
   }
   await desktop.close();
 
-  // Verify the German bonus calculator inputs, calculation and post-result offer CTA.
+  // Verify the German informational calculator and ensure no unverified partner CTA appears.
   const calculatorPage = await browser.newPage({ viewport: { width: 1280, height: 900 } });
   await calculatorPage.goto('http://127.0.0.1:4173/slots/', { waitUntil: 'networkidle' });
   const calculator = calculatorPage.locator('[data-wager-form]');
@@ -318,20 +318,20 @@ async function inspectPage(page, path, expectedCards = null) {
     await calculator.locator('[name="contribution"]').fill('20');
     await calculator.locator('button[type="submit"]').click();
     const resultText = await calculator.locator('[data-wager-result]').textContent();
-    const ctaVisible = await calculator.locator('[data-wager-cta]').isVisible();
-    const calculatorOk = resultText.includes('6.000,00') && resultText.includes('30.000,00') && ctaVisible;
-    console.log(`${calculatorOk ? 'OK' : 'FAIL'} bonus calculator result and offer CTA: ${resultText.trim()}`);
+    const ctaCount = await calculator.locator('[data-wager-cta]').count();
+    const calculatorOk = resultText.includes('6.000,00') && resultText.includes('30.000,00') && ctaCount === 0;
+    console.log(`${calculatorOk ? 'OK' : 'FAIL'} bonus calculator result; unverified partner CTA count=${ctaCount}: ${resultText.trim()}`);
     if (!calculatorOk) failed = true;
   }
   await calculatorPage.close();
 
-  // Verify that the same localized offers, casino overview and calculator exist in every other language.
+  // Verify that the localized informational calculator exists and that unverified offers/rankings stay hidden.
   const localizedCases = [
-    { path: '/en/slots/', heading: 'Check bonus offers' },
-    { path: '/pl/slots/', heading: 'Sprawdź oferty bonusowe' },
-    { path: '/es/slots/', heading: 'Consultar ofertas de bonos' },
-    { path: '/pt/slots/', heading: 'Consultar ofertas de bónus' },
-    { path: '/ja/slots/', heading: 'ボーナスオファーを確認' }
+    { path: '/en/slots/', heading: 'Bonus wagering calculator' },
+    { path: '/pl/slots/', heading: 'Kalkulator obrotu bonusem' },
+    { path: '/es/slots/', heading: 'Calculadora de requisitos de apuesta' },
+    { path: '/pt/slots/', heading: 'Calculadora de requisitos de aposta' },
+    { path: '/ja/slots/', heading: 'ボーナス賭け条件計算ツール' }
   ];
   for (const item of localizedCases) {
     const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
@@ -341,6 +341,7 @@ async function inspectPage(page, path, expectedCards = null) {
     const headingVisible = await page.getByRole('heading', { name: item.heading }).count() === 1;
     const hubTableCount = await page.locator('table').count();
     const externalReviewLinks = await page.locator('a[href*="askgamblers.com"], a[href*="reddit.com"], a[href*="lcb.org"]').count();
+    const unverifiedOfferElements = await page.locator('.de-offer-card, .de-casino-ranking, a[href*="/go/"]').count();
     const bonanzaText = await page.locator('#bonanza').evaluate(el => {
       let node = el.nextElementSibling;
       while (node && node.tagName !== 'P') node = node.nextElementSibling;
@@ -354,7 +355,7 @@ async function inspectPage(page, path, expectedCards = null) {
       '/ja/slots/': /クラスター配当/
     }[item.path].test(bonanzaText);
     const cardAuthorCount = await page.locator('.slot-game-card-author').count();
-    const hubOk = hubTableCount >= 1 && externalReviewLinks === 0 &&
+    const hubOk = hubTableCount === 0 && externalReviewLinks === 0 && unverifiedOfferElements === 0 &&
       bonanzaText.includes('Megaways') && !bonanzaWrongClaim;
     const profilePath = item.path.replace('/slots/', '/slots/bonanza/');
     const profileResponse = await page.goto('http://127.0.0.1:4173' + profilePath, { waitUntil: 'networkidle' });
@@ -391,11 +392,11 @@ async function inspectPage(page, path, expectedCards = null) {
       await form.locator('[name="contribution"]').fill('20');
       await form.locator('button[type="submit"]').click();
       const resultText = await form.locator('[data-wager-result]').textContent();
-      const ctaVisible = await form.locator('[data-wager-cta]').isVisible();
-      calculationOk = /6[.,\s]?000/.test(resultText) && /30[.,\s]?000/.test(resultText) && ctaVisible;
+      const ctaCount = await form.locator('[data-wager-cta]').count();
+      calculationOk = /6[.,\s]?000/.test(resultText) && /30[.,\s]?000/.test(resultText) && ctaCount === 0;
     }
     const localizedOk = hubExists && headingVisible && calculationOk && contentOk;
-    console.log(`${localizedOk ? 'OK' : 'FAIL'} localized hub ${item.path} heading=${headingVisible} calculator=${hubExists} calculation=${calculationOk} hubTables=${hubTableCount} profileTables=${profileTableCount} canonical=${Boolean(canonical?.includes('/slots/bonanza/'))} hreflang=${hreflangCount} externalReviewLinks=${externalReviewLinks} content=${contentOk}`);
+    console.log(`${localizedOk ? 'OK' : 'FAIL'} localized hub ${item.path} heading=${headingVisible} calculator=${hubExists} calculation=${calculationOk} hubTables=${hubTableCount} unverifiedOffers=${unverifiedOfferElements} profileTables=${profileTableCount} canonical=${Boolean(canonical?.includes('/slots/bonanza/'))} hreflang=${hreflangCount} externalReviewLinks=${externalReviewLinks} content=${contentOk}`);
     if (!localizedOk) failed = true;
     await page.close();
   }
