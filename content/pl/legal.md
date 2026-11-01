@@ -2,8 +2,8 @@
 title: Informacje prawne i prywatność
 description: 'Informacje prawne, prywatność, pliki cookie i ważne dane dotyczące serwisu informacyjnego.'
 type: page
-seo_title: Informacje prawne i prywatność | Instant Casino
-lastmod: '2026-10-30'
+seo_title: Informacje prawne i prywatność | Beef Casino
+lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -16,7 +16,7 @@ slug: legal
 screenshots:
 - /images/guides/privacy-documents.webp
 screenshots_alt: 'Laptop z wykresami i wydrukowanymi dokumentami na biurku jako ilustracja informacji prawnych i prywatności'
-screenshots_caption: 'Zdjęcie ilustracyjne laptopa z wykresami i wydrukowanymi dokumentami; nie są to oficjalne dokumenty Instant Casino.'
+screenshots_caption: 'Zdjęcie ilustracyjne laptopa z wykresami i wydrukowanymi dokumentami; nie są to oficjalne dokumenty Beef Casino.'
 screenshots_note: 'Zdjęcie ilustracyjne do poradnika prawnego i prywatności; nie przedstawia oficjalnych dokumentów ani wypisu z rejestru.'
 ---
 ## Informacje prawne i prywatność
@@ -27,9 +27,8 @@ Ten przewodnik porządkuje istniejące informacje według tematów, aby łatwiej
 
 ## 1. Zakres i kontakt
 
-Instant Casino to serwis informacyjny i porównawczy poświęcony tematyce kasyn internetowych. Niniejsza informacja opisuje rodzaje przetwarzania, które mogą wystąpić podczas odwiedzania strony lub kontaktu z redakcją. Szczegóły techniczne zależą również od faktycznie wykorzystywanego hostingu i poczty elektronicznej.
+Beef Casino to serwis informacyjny i porównawczy poświęcony tematyce kasyn internetowych. Niniejsza informacja opisuje rodzaje przetwarzania, które mogą wystąpić podczas odwiedzania strony lub kontaktu z redakcją. Szczegóły techniczne zależą również od faktycznie wykorzystywanego hostingu i poczty elektronicznej.
 
-W sprawach prywatności skontaktuj się z redakcją Instant Casino: [info@instant.com](mailto:info@instant.com) lub telefonicznie pod numerem [+49 10 111 0253](tel:+49101110253). Przekazuj tylko dane potrzebne do rozpatrzenia zgłoszenia.
 
 ## 2. Techniczne dane dostępu
 
@@ -117,16 +116,14 @@ Korzystaj z ustawień zgody dostępnych na stronie. Usunięcie danych przegląda
 
 ## Witryna i kontakt z redakcją
 
-**Redakcja Instant Casino**
+**Redakcja Beef Casino**
 
-- E-mail: [info@instant.com](mailto:info@instant.com)
-- Telefon: [+49 10 111 0253](tel:+49101110253)
 
-Ta strona dotyczy portalu informacyjnego i porównawczego o tematyce kasyn online. Podane kontakty służą sprawom redakcyjnym, korektom, uwagom o źródłach i ogólnym zapytaniom.
+Dane kontaktowe w sprawach prywatności i redakcyjnych zostaną opublikowane po weryfikacji.
 
 ## Charakter serwisu
 
-Instant Casino publikuje informacje redakcyjne i porównania dotyczące gier, bonusów, metod płatności i powiązanych tematów. Serwis nie przyjmuje stawek od graczy, nie prowadzi kont graczy i nie obsługuje wpłat ani wypłat jako operator hazardowy. Sprawy konta i płatności należy kierować do właściwego operatora.
+Beef Casino publikuje informacje redakcyjne i porównania dotyczące gier, bonusów, metod płatności i powiązanych tematów. Serwis nie przyjmuje stawek od graczy, nie prowadzi kont graczy i nie obsługuje wpłat ani wypłat jako operator hazardowy. Sprawy konta i płatności należy kierować do właściwego operatora.
 
 ## Treści redakcyjne i aktualizacje
 
@@ -144,19 +141,6 @@ Linki do zewnętrznych stron służą jako dodatkowe źródła lub oferty. Za ic
 
 Teksty, obrazy i inne materiały podlegają właściwym przepisom o prawach własności intelektualnej. Wykorzystanie wykraczające poza dozwolone prawem wyjątki wymaga zgody właściwego uprawnionego.
 
-## Dane wydawcy i spółki
+## Dane wydawcy i informacje regulacyjne
 
-Wydawca przekazał następujące dane spółki dotyczące tej witryny:
-
-- **Zarejestrowana nazwa prawna:** Instant Gaming plc
-- **Numer rejestracyjny spółki:** C59314
-- **Podany adres siedziby:** Level 7, The Plaza Business Centre, Bisazza Street, Sliema, SLM 1640, Malta
-- **Organ regulacyjny wskazany przez wydawcę:** [Malta Gaming Authority (MGA)](https://www.mga.org.mt/licensee-hub/licensee-register/)
-- **Podany numer licencji:** MGA/CRP/237/2013
-- **Podany typ licencji i pierwotna data wydania:** B2C Gaming Service Licence; 1 sierpnia 2018 r.
-
-[Oficjalny rejestr licencjobiorców MGA](https://www.mga.org.mt/licensee-hub/licensee-register/) jest podstawowym źródłem do sprawdzenia aktualnego posiadacza licencji, dozwolonych działań i statusu. Dane spółki można sprawdzić w [Malta Business Registry](https://www.mbr.mt/). Linki umożliwiają niezależną weryfikację; ta strona nie jest bieżącym odpisem z rejestru, a sam podany numer nie potwierdza, że licencja jest obecnie aktywna ani że obejmuje tę witrynę lub wszystkie rynki.
-
-Instant Casino publikuje treści informacyjne i porównawcze. Witryna nie przyjmuje stawek, nie prowadzi kont graczy ani nie przetwarza wpłat i wypłat. Informacje o spółce lub licencji nie dowodzą, że wszystkie omawiane tu kasyna zewnętrzne mają zezwolenie w Twojej jurysdykcji.
-
-**Ostatnia aktualizacja: 29 października 2026 r.**
+Tożsamość wydawcy oraz dane spółki, rejestracji, licencji i kontaktu dotyczące Beef Casino nie zostały jeszcze zweryfikowane. Zostaną dodane przed publicznym uruchomieniem wyłącznie na podstawie możliwych do sprawdzenia źródeł pierwotnych. Do tego czasu strona nie podaje adresu spółki ani licencji hazardowej.
