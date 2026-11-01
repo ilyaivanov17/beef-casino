@@ -2,8 +2,8 @@
 title: 'Przewodnik po slotach: funkcje i mechanika'
 description: 'Poznaj RTP, zmienność i mechanikę bez traktowania ich jako prognozy wyników.'
 type: page
-seo_title: 'Przewodnik po slotach: funkcje i mechanika | Instant Casino'
-lastmod: '2026-10-30'
+seo_title: 'Przewodnik po slotach: funkcje i mechanika | Beef Casino'
+lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
   render: always
