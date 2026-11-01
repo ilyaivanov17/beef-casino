@@ -1,7 +1,7 @@
 ---
-title: Autoren von Instant Casino
-description: 'Autorenprofile von Instant Casino: sieben Mitwirkende, ihre Fachgebiete und Links zu öffentlichen Berufsprofilen.'
-seo_title: Öffentliche Autorenprofile | Instant Casino
+title: Autoren von Beef Casino
+description: 'Autorenprofile von Beef Casino: sieben Mitwirkende, ihre Fachgebiete und Links zu öffentlichen Berufsprofilen.'
+seo_title: Öffentliche Autorenprofile | Beef Casino
 type: authors
 date: 2026-09-27
 lastmod: '2026-10-17'
@@ -10,7 +10,7 @@ build:
   list: always
 ---
 
-## Redaktionsteam von Instant Casino
+## Redaktionsteam von Beef Casino
 
 Diese Seite stellt die sieben Autoren vor, die an diesem Projekt mitarbeiten. Die Profile nennen ihre Fachgebiete, ordnen ihren beruflichen Hintergrund ein und verlinken auf öffentliche Profile. Dadurch können Leser nachvollziehen, welche Erfahrung die jeweilige Person in den Themen iGaming, Casino-Journalismus, Spielanalysen, Boni oder redaktioneller Arbeit mitbringt.
 
