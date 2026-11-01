@@ -113,7 +113,7 @@ Prüfe zuerst den Transaktionsstatus und mögliche Dokumentenanforderungen im of
 
 ### Betreiber und Lizenz
 
-Laut der offiziellen Datenschutzseite ist der Betreiber GALAKTIKA N.V., Scharlooweg 39, Willemstad, Curaçao, Registernummer 140803. Dort wird die Lizenz der Curaçao Gaming Authority mit der Nummer OGL/2024/169/0146 und Ausstellungsdatum 28. Oktober 2024 genannt. Die offiziellen Betreiberangaben stehen auf der Website des Anbieters; dieses Projekt selbst ist ein Informations- und Vergleichsangebot.
+Betreiber- und Lizenzangaben werden erst veröffentlicht, wenn die tatsächliche Betreiberidentität für Beef Casino anhand aktueller offizieller Primärquellen geprüft wurde.
 
 Quelle: [offizielle Datenschutzseite von Beef Casino]({{< relref "legal" >}}).
 
