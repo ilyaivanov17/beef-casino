@@ -2,7 +2,7 @@
 title: 'Juego responsable: riesgos, límites y protección'
 description: 'Identifica riesgos, establece límites y encuentra recursos para jugar de forma más segura.'
 type: page
-seo_title: 'Juego responsable: riesgos, límites y protección | Instant Casino'
+seo_title: 'Juego responsable: riesgos, límites y protección | Beef Casino'
 lastmod: '2026-10-28'
 article_review_status: editorial-review-pending
 build:
