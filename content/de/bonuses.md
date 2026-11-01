@@ -3,11 +3,9 @@ title: Casino-Bonusbedingungen richtig verstehen
 description: Umsatzbedingungen, Fristen, Spielgewichtung, Höchsteinsätze und Auszahlungsregeln verständlich erklärt.
 type: page
 author: cristina-tudose
-seo_title: Casino-Bonusbedingungen verstehen | Instant Casino
-lastmod: '2026-10-30'
-article_review_status: editorial-approved
-reviewed_by: Cristina Tudose
-review_date: '2026-10-30'
+seo_title: Casino-Bonusbedingungen verstehen | Beef Casino
+lastmod: '2026-11-01'
+article_review_status: editorial-review-pending
 build:
   render: always
   list: always
@@ -167,4 +165,4 @@ Das BIÖG bietet telefonische Beratung; OASIS ermöglicht eine Selbstsperre im d
 
 *Offizielle Quellen zuletzt am 30.10.2026 geprüft. Vor Freigabe erneut Links, Telefonnummern, Zeiten und Rechtsangaben kontrollieren.*
 
-*Hinweis: Instant Casino kann über gekennzeichnete Affiliate-Links eine Provision erhalten.*
+*Hinweis: Beef Casino kann über gekennzeichnete Affiliate-Links eine Provision erhalten.*
