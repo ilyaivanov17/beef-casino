@@ -115,9 +115,11 @@ def main():
         except Exception as exc:
             errors.append(str(exc))
             continue
-        for key in ("brand", "description", "author", "affiliate_link", "affiliate_cta", "affiliate_cta_bonus", "locale", "ui", "verification_status"):
+        for key in ("brand", "description", "author", "affiliate_cta", "affiliate_cta_bonus", "locale", "ui", "verification_status"):
             if not settings[lang].get(key):
                 errors.append(f"{settings_path}: missing {key}")
+        if cfg.get("params", {}).get("productionReady", False) and not settings[lang].get("affiliate_link"):
+            errors.append(f"{settings_path}: productionReady=true requires a verified affiliate_link")
         if settings[lang].get("layout_variant") not in {"proof-first", "editorial", "compact"}:
             errors.append(f"{settings_path}: invalid layout_variant")
 
@@ -130,7 +132,7 @@ def main():
                     errors.append(f"content/editorial/settings.{lang}.md: missing ui keys {missing}")
     verification_status = settings.get("de", {}).get("verification_status")
     if verification_status not in {"verified", "confirmed", "owner_confirmed"}:
-        warnings.append("verification_status should be owner_confirmed, confirmed or verified")
+        warnings.append("verification_status is pending; verify legal and source details before launch")
 
     configured = tuple(cfg.get("languages", {}).keys())
     if configured != configured:  # keep simple deterministic flow for older Python linters
