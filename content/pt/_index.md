@@ -1,8 +1,8 @@
 ---
-title: 'Instant Casino: jogos, bónus e pagamentos explicados'
+title: 'Beef Casino: jogos, bónus e pagamentos explicados'
 description: 'Informação clara sobre mecânicas de jogo, condições de bónus, pagamentos e segurança da conta.'
 type: page
-seo_title: 'Instant Casino: guia informativo independente | Instant Casino'
+seo_title: 'Beef Casino: guia informativo independente | Beef Casino'
 lastmod: '2026-10-28'
 article_review_status: editorial-review-pending
 build:
@@ -10,9 +10,9 @@ build:
   list: always
 ---
 
-## Como a Instant Casino pesquisa e explica informação sobre casinos
+## Como a Beef Casino pesquisa e explica informação sobre casinos
 
-A Instant Casino é um site informativo independente sobre jogos de casino online, mecânicas de slots, promoções, métodos de pagamento e segurança das contas. O nosso objetivo é esclarecer os detalhes importantes — não prometer ganhos, pressionar os leitores a depositar ou apresentar o jogo como fonte de rendimento. Não operamos um casino, não aceitamos apostas, não guardamos saldos de jogadores e não processamos depósitos ou levantamentos.
+A Beef Casino é um site informativo independente sobre jogos de casino online, mecânicas de slots, promoções, métodos de pagamento e segurança das contas. O nosso objetivo é esclarecer os detalhes importantes — não prometer ganhos, pressionar os leitores a depositar ou apresentar o jogo como fonte de rendimento. Não operamos um casino, não aceitamos apostas, não guardamos saldos de jogadores e não processamos depósitos ou levantamentos.
 
 ### Experiência, conhecimento e responsabilidade editorial
 
