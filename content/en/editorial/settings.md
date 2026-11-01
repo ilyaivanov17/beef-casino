@@ -4,14 +4,14 @@ type: site_settings
 build:
   render: never
   list: always
-brand: Instant Casino
-description: 'Independent Instant Casino information: game data, bonus terms, payment methods and responsible-play
+brand: Beef Casino
+description: 'Independent Beef Casino information: game data, bonus terms, payment methods and responsible-play
   guidance.'
-author: Instant Casino Editorial Team
+author: Beef Casino Editorial Team
 locale: en-US
 market_label: Online casino
 currency: EUR
-operator_name: Instant Casino
+operator_name: Beef Casino
 affiliate_link: /go/bonus
 affiliate_cta: View bonus
 affiliate_cta_bonus: Check bonus terms
@@ -197,7 +197,7 @@ ui:
   editorial_by: Editorial team
   last_updated: Last updated
   public_profile: Public profile
-  author_profiles_pending: Meet the Instant Casino contributors and explore their public professional profiles.
+  author_profiles_pending: Meet the Beef Casino contributors and explore their public professional profiles.
   related_content: Related content
   related_content_title: Related pages
   related_bonuses: Bonuses and terms
@@ -269,7 +269,7 @@ ui:
   flexible_text: The layout adapts to desktop, tablet and mobile.
   responsibility: Responsible play
   responsibility_text: Adults only. Set a budget and read the terms before participating.
-  final_label: Instant Casino guide
+  final_label: Beef Casino guide
   final_title: Ready to review the current terms?
   final_text: Open the current offer page and check the applicable terms before proceeding.
   to_offer: View offer
@@ -282,7 +282,7 @@ ui:
   favorite: Favourite
   hero_slide: Main banner
   comparison: Comparison
-seo_title: Editorial policy and review method | Instant Casino
+seo_title: Editorial policy and review method | Beef Casino
 verification_note: Offers, availability, payment routes and limits can vary by country, account and the provider’s
   current display. Check the terms that apply to you before a transaction.
 lastmod: '2026-10-28'
