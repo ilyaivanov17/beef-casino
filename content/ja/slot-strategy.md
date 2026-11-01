@@ -2,8 +2,8 @@
 title: スロットガイド：機能とゲームの仕組み
 description: 'RTP、ボラティリティ、ゲームの仕組みを結果予測と混同せずに理解します。'
 type: page
-seo_title: スロットガイド：機能とゲームの仕組み | Instant Casino
-lastmod: '2026-10-30'
+seo_title: スロットガイド：機能とゲームの仕組み | Beef Casino
+lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
   render: always
