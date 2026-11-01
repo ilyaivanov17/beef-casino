@@ -3,7 +3,7 @@ title: 'Beef Casino：ゲーム・ボーナス・決済ガイド'
 description: 'ゲームの仕組み、ボーナス条件、決済、アカウントの安全性についてわかりやすく解説します。'
 type: page
 seo_title: Beef Casino：独立した情報ガイド | Beef Casino
-lastmod: '2026-10-28'
+lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
   render: always
