@@ -2,7 +2,7 @@
 title: 'Slot guide: fundamentals and game profiles'
 description: "35 slot profiles with game mechanics, editorial analysis and version-specific checks."
 type: page
-seo_title: "Slot guide: 35 game profiles and mechanics | Instant Casino"
+seo_title: "Slot guide: 35 game profiles and mechanics | Beef Casino"
 lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
