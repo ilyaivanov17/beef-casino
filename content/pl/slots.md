@@ -2,7 +2,7 @@
 title: 'Przewodnik po slotach: podstawy i profile gier'
 description: "35 profili automatów z opisem mechanik, analizą redakcyjną i wskazówkami dotyczącymi weryfikacji wersji gry."
 type: page
-seo_title: "Przewodnik po slotach: 35 profili i mechaniki gier | Instant Casino"
+seo_title: "Przewodnik po slotach: 35 profili i mechaniki gier | Beef Casino"
 lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
