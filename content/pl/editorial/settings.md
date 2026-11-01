@@ -12,7 +12,7 @@ locale: pl-PL
 market_label: Kasyno online
 currency: EUR
 operator_name: ''
-affiliate_link: /bonuses/
+affiliate_link: ''
 affiliate_cta: Zobacz informacje
 affiliate_cta_bonus: Przeczytaj warunki
 affiliate_cta_register: Zobacz szczegóły
