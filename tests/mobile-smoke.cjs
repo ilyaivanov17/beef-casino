@@ -308,8 +308,12 @@ async function inspectPage(page, path, expectedCards = null) {
   const calculator = calculatorPage.locator('[data-wager-form]');
   const calculatorExists = await calculator.count() === 1;
   if (!calculatorExists) {
-    console.log('FAIL German bonus calculator is missing');
-    failed = true;
+    const offersSectionCount = await calculatorPage.locator('.de-affiliate-hub').count();
+    const offerCardCount = await calculatorPage.locator('.de-offer-card').count();
+    const copyCodeCount = await calculatorPage.locator('[data-copy-code]').count();
+    const safePrelaunchState = offersSectionCount === 0 && offerCardCount === 0 && copyCodeCount === 0;
+    console.log(`${safePrelaunchState ? 'OK' : 'FAIL'} no bonus calculator or unverified offers are rendered: sections=${offersSectionCount} cards=${offerCardCount} promoCodes=${copyCodeCount}`);
+    if (!safePrelaunchState) failed = true;
   } else {
     await calculator.locator('[name="deposit"]').fill('100');
     await calculator.locator('[name="bonus"]').fill('100');
@@ -354,8 +358,11 @@ async function inspectPage(page, path, expectedCards = null) {
       '/ja/slots/': /クラスター配当/
     }[item.path].test(bonanzaText);
     const cardAuthorCount = await page.locator('.slot-game-card-author').count();
-    const hubOk = hubTableCount >= 1 && externalReviewLinks === 0 &&
-      bonanzaText.includes('Megaways') && !bonanzaWrongClaim;
+    const offerCardCount = await page.locator('.de-offer-card').count();
+    const copyCodeCount = await page.locator('[data-copy-code]').count();
+    const offersSuppressed = !hubExists && !headingVisible && offerCardCount === 0 && copyCodeCount === 0 && hubTableCount === 0;
+    const hubOk = (offersSuppressed || (hubExists && headingVisible && hubTableCount >= 1)) &&
+      externalReviewLinks === 0 && bonanzaText.includes('Megaways') && !bonanzaWrongClaim;
     const profilePath = item.path.replace('/slots/', '/slots/bonanza/');
     const profileResponse = await page.goto('http://127.0.0.1:4173' + profilePath, { waitUntil: 'networkidle' });
     const profileTableCount = await page.locator('table').count();
@@ -394,7 +401,10 @@ async function inspectPage(page, path, expectedCards = null) {
       const ctaVisible = await form.locator('[data-wager-cta]').isVisible();
       calculationOk = /6[.,\s]?000/.test(resultText) && /30[.,\s]?000/.test(resultText) && ctaVisible;
     }
-    const localizedOk = hubExists && headingVisible && calculationOk && contentOk;
+    const noOffersExpected = !hubExists && !headingVisible &&
+      await page.locator('.de-affiliate-hub, .de-offer-card, [data-copy-code]').count() === 0;
+    const offersStateOk = hubExists ? (headingVisible && calculationOk) : noOffersExpected;
+    const localizedOk = offersStateOk && contentOk;
     console.log(`${localizedOk ? 'OK' : 'FAIL'} localized hub ${item.path} heading=${headingVisible} calculator=${hubExists} calculation=${calculationOk} hubTables=${hubTableCount} profileTables=${profileTableCount} canonical=${Boolean(canonical?.includes('/slots/bonanza/'))} hreflang=${hreflangCount} externalReviewLinks=${externalReviewLinks} content=${contentOk}`);
     if (!localizedOk) failed = true;
     await page.close();
