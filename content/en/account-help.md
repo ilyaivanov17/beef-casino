@@ -3,7 +3,7 @@ title: Account, registration, login and common questions
 description: 'Guidance on registration, login, identity checks, privacy and keeping an account secure.'
 type: page
 seo_title: Account, registration, login and common questions | Beef Casino
-lastmod: '2026-10-30'
+lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
   render: always
