@@ -52,9 +52,8 @@
 <meta name="twitter:title" content="{{ $title }}">
 <meta name="twitter:description" content="{{ $description }}">
 <meta name="twitter:image" content="{{ $og | absURL }}">
-<link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="any">
 <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
-<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
+<link rel="alternate icon" href="{{ "favicon.ico" | relURL }}" sizes="any">
 
 {{ $default := .Site.Home.Permalink }}
 {{ $hasGerman := false }}
