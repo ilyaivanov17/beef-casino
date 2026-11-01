@@ -116,6 +116,8 @@ def main():
             errors.append(str(exc))
             continue
         for key in ("brand", "description", "author", "affiliate_link", "affiliate_cta", "affiliate_cta_bonus", "locale", "ui", "verification_status"):
+            if key == "affiliate_link" and not bool(cfg.get("params", {}).get("productionReady", False)):
+                continue
             if not settings[lang].get(key):
                 errors.append(f"{settings_path}: missing {key}")
         if settings[lang].get("layout_variant") not in {"proof-first", "editorial", "compact"}:
