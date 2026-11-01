@@ -2,7 +2,7 @@
 title: 'Guía de tragamonedas: fundamentos y perfiles'
 description: "35 perfiles de tragamonedas con mecánicas, análisis editorial y pautas para comprobar cada versión."
 type: page
-seo_title: "Guía de tragamonedas: 35 perfiles y mecánicas de juego | Instant Casino"
+seo_title: "Guía de tragamonedas: 35 perfiles y mecánicas de juego | Beef Casino"
 lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
