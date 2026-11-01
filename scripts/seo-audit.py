@@ -135,8 +135,16 @@ def main():
             same=[k for k,v in dui.items() if isinstance(v,str) and len(v)>10 and v==ui.get(k) and v not in allow and not re.search(r'^[0-9 ./+→–-]+$',v)]
             if same: warnings.append(f'{lang}: {len(same)} UI strings unchanged from German: {same[:12]}')
     cfg=(root/'hugo.toml').read_text(encoding='utf-8') if (root/'hugo.toml').exists() else ''
-    for token in ["defaultContentLanguage = 'de'",'indexingEnabled = true','authorProfilesIndexable = true']:
-        if token not in cfg: errors.append(f'Missing expected Hugo config: {token}')
+    if "defaultContentLanguage = 'de'" not in cfg:
+        errors.append("Missing expected Hugo config: defaultContentLanguage = 'de'")
+    production_ready = bool(re.search(r"productionReady\\s*=\\s*true", cfg))
+    if production_ready:
+        for token in ("indexingEnabled = true", "authorProfilesIndexable = true"):
+            if token not in cfg: errors.append(f"Production-ready config is missing: {token}")
+    else:
+        # A new brand must remain out of search until its operator, legal and source records are checked.
+        for token in ("indexingEnabled = false", "authorProfilesIndexable = false"):
+            if token not in cfg: errors.append(f"Pre-launch config must explicitly keep: {token}")
     if 'baseURL' not in cfg or not re.search(r"baseURL\s*=\s*'https://[^']+'", cfg):
         errors.append('baseURL must be an HTTPS URL in hugo.toml')
     elif 'instantcasino.example' in cfg:
