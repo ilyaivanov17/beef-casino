@@ -61,8 +61,8 @@ jobs:
 
       - name: Run mobile layout smoke tests
         run: |
-          python3 -m http.server 4173 --directory public >/tmp/instant-casino-preview.log 2>&1 &
-          echo $! > /tmp/instant-casino-preview.pid
+          python3 -m http.server 4173 --directory public >/tmp/beef-casino-preview.log 2>&1 &
+          echo $! > /tmp/beef-casino-preview.pid
           for i in $(seq 1 30); do curl -fsS http://127.0.0.1:4173/ >/dev/null && break; sleep 1; done
           node tests/mobile-smoke.cjs
           kill "$(cat /tmp/instant-casino-preview.pid)" || true
@@ -70,7 +70,7 @@ jobs:
       - name: Upload static site artifact
         uses: actions/upload-artifact@v4
         with:
-          name: instant-casino-public
+          name: beef-casino-public
           path: public/
           if-no-files-found: error
           retention-days: 14
