@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Static SEO/content audit for Instant Casino Hugo project; does not replace a Hugo build."""
+"""Static SEO/content audit for Beef Casino Hugo project; does not replace a Hugo build."""
 from __future__ import annotations
 from pathlib import Path
 import argparse, re, sys, collections
