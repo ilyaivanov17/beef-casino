@@ -5,24 +5,24 @@ build:
   render: never
   list: always
 brand: Beef Casino
-description: Beef Casino — moderne Lobby für Spiele, Boni, Aktionen und kompakte Hinweise.
-author: Beef Casino Redaktion
+description: "Beef Casino — unabhängige Informationen zu Spielautomaten, Bonusbedingungen, Zahlungsmethoden und verantwortungsvollem Spielen."
+author: "Beef Casino Redaktion"
 locale: de_DE
 market_label: Online-Casino
 currency: EUR
-operator_name: Beef Casino
-affiliate_link: /go/bonus
+operator_name: ''
+affiliate_link: ''
 affiliate_cta: Bonus öffnen
 affiliate_cta_bonus: Boni prüfen
 affiliate_cta_register: Angebot entdecken
-email: 'info@instant.com'
-phone: '+49 10 111 0253'
-address: 'Level 7, The Plaza Business Centre, Bisazza Street, Sliema, SLM 1640, Malta'
+email: ''
+phone: ''
+address: ''
 year: 2026
 og_image: /images/hero-casino-neon.webp
 layout_variant: proof-first
-verification_status: owner_confirmed
-contact_verification_required: false
+verification_status: pending
+contact_verification_required: true
 menu:
 - name: Startseite
   pageRef: /
