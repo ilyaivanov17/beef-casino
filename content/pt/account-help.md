@@ -2,8 +2,8 @@
 title: Conta, registo, início de sessão e perguntas frequentes
 description: 'Orientações sobre registo, início de sessão, verificação, privacidade e segurança da conta.'
 type: page
-seo_title: Conta, registo, início de sessão e perguntas frequentes | Instant Casino
-lastmod: '2026-10-30'
+seo_title: Conta, registo, início de sessão e perguntas frequentes | Beef Casino
+lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -129,7 +129,7 @@ Pode ser necessário verificar a idade e a identidade. Utilize a área oficial d
 
 Os requisitos de aposta e os prazos de levantamento dependem da oferta e do método de pagamento. Consulte as condições antes de depositar ou pedir um pagamento.
 
-A [FAQ oficial do Instant Casino](https://www.instantcasino.com/faq) indica atualmente um depósito mínimo de 20 €. O limite aplicável pode variar consoante o método de pagamento e a conta; confirme o valor apresentado na caixa antes de depositar.
+A [FAQ oficial do Beef Casino](https://www.instantcasino.com/faq) indica atualmente um depósito mínimo de 20 €. O limite aplicável pode variar consoante o método de pagamento e a conta; confirme o valor apresentado na caixa antes de depositar.
 
 ## Encontre a resposta detalhada
 
@@ -137,20 +137,20 @@ Os temas mais comuns incluem registo, verificação, condições dos bónus, pag
 
 | Pergunta | Resposta breve | Detalhes |
 | --- | --- | --- |
-| [Como me registo no Instant Casino?]({{< relref "account-help" >}}) | Abra o site oficial, selecione «Registar» e preencha corretamente os dados solicitados. Confirme o e-mail ou outros dados de contacto exigidos e conclua a verificação de identidade se for pedida. Utilize apenas os… | [Detalhes]({{< relref "account-help" >}}) |
+| [Como me registo no Beef Casino?]({{< relref "account-help" >}}) | Abra o site oficial, selecione «Registar» e preencha corretamente os dados solicitados. Confirme o e-mail ou outros dados de contacto exigidos e conclua a verificação de identidade se for pedida. Utilize apenas os… | [Detalhes]({{< relref "account-help" >}}) |
 | [Está confirmado algum bónus de boas-vindas atualmente?]({{< relref "account-help" >}}) | Até ao momento, não verificámos condições oficiais atuais que confirmem uma oferta de boas-vindas específica. Os registos anteriores de FAQ ou do catálogo não provam que uma promoção continue disponível. Consulte as condições completas na conta ou página oficial antes de aderir. | [Detalhes]({{< relref "account-help" >}}) |
 | [Como levantar os ganhos?]({{< relref "account-help" >}}) | Abra a caixa e selecione uma opção de levantamento disponível para a sua conta. Introduza o montante e os dados pedidos e reveja o resumo antes de confirmar. O catálogo indica prazos desde imediato até três dias… | [Detalhes]({{< relref "account-help" >}}) |
 | [Existe uma aplicação móvel?]({{< relref "account-help" >}}) | O registo do projeto não contém um URL confirmado para descarregar uma aplicação. O site adaptável pode ser aberto no navegador do telemóvel. Não descarregue uma suposta aplicação de uma página externa sem verificar… | [Detalhes]({{< relref "account-help" >}}) |
 | [Como é avaliada a imparcialidade das slots?]({{< relref "account-help" >}}) | Nos jogos regulados, os geradores de números aleatórios e os parâmetros são normalmente verificados por processos adequados de teste e certificação. Isso não significa que um jogo ou sessão tenha de produzir… | [Detalhes]({{< relref "account-help" >}}) |
 | [O que fazer se um jogo bloquear?]({{< relref "account-help" >}}) | Registe a hora e a mensagem de erro. Evite atualizar repetidamente a página enquanto uma ronda ou transação possa estar em curso. Depois, consulte o histórico do jogo e o saldo. | [Detalhes]({{< relref "account-help" >}}) |
-| [Este projeto é um casino?]({{< relref "account-help" >}}) | Não. Este site publica informação editorial sobre Instant Casino; é um portal informativo e comparativo e não opera jogos de casino nem contas de jogadores. Questões sobre contas, depósitos, levantamentos ou bónus… | [Detalhes]({{< relref "account-help" >}}) |
+| [Este projeto é um casino?]({{< relref "account-help" >}}) | Não. Este site publica informação editorial sobre Beef Casino; é um portal informativo e comparativo e não opera jogos de casino nem contas de jogadores. Questões sobre contas, depósitos, levantamentos ou bónus… | [Detalhes]({{< relref "account-help" >}}) |
 | [Como funciona o modelo de afiliados?]({{< relref "account-help" >}}) | Se utilizar um link de parceiro identificado, o portal poderá receber uma comissão. A divulgação ajuda a compreender a relação comercial. | [Detalhes]({{< relref "account-help" >}}) |
 
 ### Operador e licença
 
 A política de privacidade oficial do operador identifica a GALAKTIKA N.V., Scharlooweg 39, Willemstad, Curaçao, número de registo 140803. Indica a licença da Curaçao Gaming Authority OGL/2024/169/0146, emitida em 28 de outubro de 2024. Estes dados referem-se ao operador do casino; este projeto é um site editorial de informação e comparação.
 
-Source: [official Instant Casino privacy policy]({{< relref "legal" >}}).
+Source: [official Beef Casino privacy policy]({{< relref "legal" >}}).
 
 ### Para questões de acesso à conta, levantamentos ou ativação de bónus, contacte o apoio oficial do operador. Para uma correção editorial, indique o URL e o trecho exato. Nunca partilhe palavras-passe, códigos de utilização única ou os dados completos do cartão.
 
@@ -238,7 +238,7 @@ Jogue apenas onde o jogo é legal para si e defina um orçamento fixo. Nunca apo
 
 ## Está confirmado algum bónus de boas-vindas atualmente?
 
-Até ao momento, não verificámos condições oficiais atuais que confirmem uma oferta de boas-vindas específica da Instant Casino. Os registos anteriores de FAQ ou do catálogo não provam que uma promoção esteja atualmente disponível. Por esse motivo, não apresentamos como confirmados qualquer valor de bónus, número de rodadas grátis, código promocional ou requisito de aposta. Verifique as condições completas de qualquer promoção apresentada na sua conta oficial. Para orientações gerais, consulte o nosso [guia sobre condições dos bónus]({{< relref "bonuses" >}}).
+Até ao momento, não verificámos condições oficiais atuais que confirmem uma oferta de boas-vindas específica da Beef Casino. Os registos anteriores de FAQ ou do catálogo não provam que uma promoção esteja atualmente disponível. Por esse motivo, não apresentamos como confirmados qualquer valor de bónus, número de rodadas grátis, código promocional ou requisito de aposta. Verifique as condições completas de qualquer promoção apresentada na sua conta oficial. Para orientações gerais, consulte o nosso [guia sobre condições dos bónus]({{< relref "bonuses" >}}).
 
 ### Resposta e próximos passos
 
@@ -270,15 +270,15 @@ Este projeto é um site editorial de informação e comparação; não opera jog
 
 A política de privacidade oficial do operador identifica a GALAKTIKA N.V., Scharlooweg 39, Willemstad, Curaçao, número de registo 140803. Indica a licença da Curaçao Gaming Authority OGL/2024/169/0146, emitida em 28 de outubro de 2024. Estes dados referem-se ao operador do casino; este projeto é um site editorial de informação e comparação.
 
-Source: [official Instant Casino privacy policy]({{< relref "legal" >}}).
+Source: [official Beef Casino privacy policy]({{< relref "legal" >}}).
 
 For account-specific matters, contact the official operator support. This editorial website is separate from the operator and does not process deposits, withdrawals or player verification.
 
 ---
 
-## Como me registo no Instant Casino?
+## Como me registo no Beef Casino?
 
-## Como me registo no Instant Casino?
+## Como me registo no Beef Casino?
 
 Abra o site oficial, selecione «Registar» e preencha corretamente os dados solicitados. Confirme o e-mail ou outros dados de contacto exigidos e conclua a verificação de identidade se for pedida. Utilize apenas os seus próprios dados.
 
