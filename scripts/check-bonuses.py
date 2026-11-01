@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the single-source bonus data file without asserting live validity."""
+"""Validate configured bonus records without inferring live validity."""
 from pathlib import Path
 import sys
 try:
@@ -11,8 +11,11 @@ path = Path("data/bonuses.yaml")
 if not path.is_file():
     sys.exit("ERROR: data/bonuses.yaml is missing.")
 items = yaml.safe_load(path.read_text(encoding="utf-8"))
-if not isinstance(items, list) or len(items) != 3:
-    sys.exit("ERROR: data/bonuses.yaml must contain exactly three offer records.")
+if not isinstance(items, list):
+    sys.exit("ERROR: data/bonuses.yaml must be a YAML list.")
+if not items:
+    print("OK: no offers are configured; the promotions section remains hidden until offers are verified.")
+    sys.exit(0)
 seen = set()
 for item in items:
     if not isinstance(item, dict):
