@@ -20,7 +20,7 @@ page_faq:
 
 Procurar um **casino com levantamentos rápidos** parece simples: escolher um método, enviar o pedido e receber o dinheiro. Na prática, um pagamento tem várias etapas. O operador pode analisar o pedido rapidamente, enquanto a transferência seguinte através de um prestador de pagamentos ou banco demora mais.
 
-Este guia explica como comparar as condições sem depender de promessas genéricas ou classificações difíceis de verificar. A Instant Casino é um site informativo e não gere contas de jogadores nem processa pagamentos.
+Este guia explica como comparar as condições sem depender de promessas genéricas ou classificações difíceis de verificar. A Beef Casino é um site informativo e não gere contas de jogadores nem processa pagamentos.
 
 ## O que significa «levantamento rápido»?
 
