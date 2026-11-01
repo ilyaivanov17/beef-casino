@@ -2,7 +2,7 @@
 title: 'Levantamentos em casinos: prazos, verificação e atrasos'
 description: Como funciona um levantamento, qual o papel da verificação e do método de pagamento e o que verificar em caso de atraso.
 type: page
-seo_title: 'Levantamentos em casinos: prazos, KYC e limites | Instant Casino'
+seo_title: 'Levantamentos em casinos: prazos, KYC e limites | Beef Casino'
 lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
@@ -20,7 +20,7 @@ page_faq:
 
 Um levantamento pode envolver várias etapas: pedido, análise do operador, eventual verificação e processamento pelo prestador de pagamentos ou banco. Cada etapa pode ter um prazo diferente.
 
-Este guia apresenta informação geral. Não garante prazos nem condições de um operador específico. A Instant Casino é um site informativo; não guarda saldos de jogadores nem processa pagamentos.
+Este guia apresenta informação geral. Não garante prazos nem condições de um operador específico. A Beef Casino é um site informativo; não guarda saldos de jogadores nem processa pagamentos.
 
 ## O que verificar antes de pedir um levantamento
 
