@@ -2,8 +2,8 @@
 title: 'Sicher spielen: Risiken, Limits und Schutz'
 description: 'Risiken erkennen, Grenzen setzen und Hilfsangebote für verantwortungsvolles Spielen finden.'
 type: page
-seo_title: 'Sicher spielen: Risiken, Limits und Schutz | Instant Casino'
-lastmod: '2026-10-28'
+seo_title: 'Sicher spielen: Risiken, Limits und Schutz | Beef Casino'
+lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -19,7 +19,7 @@ screenshots_note: 'Illustrative redaktionelle Grafik, kein echter Screenshot ein
 
 Glücksspiel kann Geld kosten und bei manchen Menschen zu erheblichen Problemen führen. Ein Limit macht ein Spiel nicht risikofrei. Es hilft nur dann, wenn du es vorab festlegst und dich daran hältst. Spiele nicht mit Geld für Miete, Lebensmittel, Rechnungen oder andere notwendige Ausgaben – und versuche niemals, Verluste durch höhere Einsätze zurückzugewinnen.
 
-Instant Casino ist ein Informationsportal und kein Glücksspielanbieter. Wir können keine Kontolimits setzen, keine Spielersperre eintragen und keine Beratung im Einzelfall leisten. Die folgenden Anlaufstellen und Hinweise beziehen sich auf Deutschland.
+Beef Casino ist ein Informationsportal und kein Glücksspielanbieter. Wir können keine Kontolimits setzen, keine Spielersperre eintragen und keine Beratung im Einzelfall leisten. Die folgenden Anlaufstellen und Hinweise beziehen sich auf Deutschland.
 
 ## Ein persönliches Limit ist keine Gewinnstrategie
 
@@ -103,4 +103,4 @@ Nein. Keine Strategie garantiert einen Gewinn oder macht Glücksspiel zu einer v
 - [GGL: Einzahlungslimit und Höchsteinsatz](https://www.gluecksspiel-behoerde.de/de/fuer-spielende/informationen-fuer-spielende-faqs/faq-einzahlungslimit-und-hoechsteinsatz) – gesetzliche Grenzen für erlaubte Online-Angebote.
 - [GGL: Spielerschutzmaßnahmen](https://www.gluecksspiel-behoerde.de/de/fuer-spielende/die-spielerschutzmassnahmen-des-gluestv21-im-ueberblick) – Überblick über Maßnahmen nach dem Glücksspielstaatsvertrag.
 
-*Instant Casino ist ein redaktionelles Informationsportal und keine Beratungsstelle. Bei akuter Belastung oder Kontrollverlust wende dich direkt an eine qualifizierte Beratungsstelle.*
+*Beef Casino ist ein redaktionelles Informationsportal und keine Beratungsstelle. Bei akuter Belastung oder Kontrollverlust wende dich direkt an eine qualifizierte Beratungsstelle.*
