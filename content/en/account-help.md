@@ -122,9 +122,17 @@ Common topics include account registration, verification, bonus terms, payments,
 
 ### Operator and licence
 
-Operator and licence details will be published only after Beef Casino’s actual operator identity has been verified against current official primary sources.
+**Casino operator:** GALAKTIKA N.V., Curaçao company no. 140803, Scharlooweg 39, Willemstad, Curaçao.
 
-Source: [official Beef Casino privacy policy]({{< relref "legal" >}}).
+**Licence stated in the casino’s terms:** Curaçao Gaming Authority, OGL/2024/169/0146, issued 28 October 2024. This is the licence reference published by the operator. Its current scope and status should be checked with the regulator; a Curaçao licence is not, by itself, authorisation for every country.
+
+**Payment processor:** Unionstar Limited, Cyprus company no. HE 356131, Agias Fylaxeos & Zinonos Rossidi 2, 1st Floor, 3082 Limassol, Cyprus.
+
+**Player support:** 24/7 live chat; email help-beef@support.win (also listed by [Casino City](https://online.casinocity.com/casinos/beef-casino/)); Telegram [@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot). The official contact page does not publish a telephone number.
+
+The official site lists slots, live casino, instant games, table games, sports and esports. The terms set a minimum age of 18 and name restricted territories; check the full current list before registering. These are details of the casino brand, not the publisher of this independent guide.
+
+Sources: [official BEEF Casino terms](https://beef.casino/terms-and-conditions), [official contacts page](https://beef.casino/contacts), [official privacy policy](https://beef.casino/privacy-policy).
 
 ### For account access, withdrawals or bonus activation, contact the official operator support team. For an editorial correction, send the URL and the exact passage. Never share a password, one-time code or complete card details.
 
