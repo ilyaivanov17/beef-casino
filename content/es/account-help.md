@@ -148,7 +148,7 @@ Los temas habituales son el registro, la verificación, las condiciones de los b
 
 ### Operador y licencia
 
-La política de privacidad oficial del operador identifica a GALAKTIKA N.V., Scharlooweg 39, Willemstad, Curaçao, número de registro 140803. Indica la licencia de la Curaçao Gaming Authority OGL/2024/169/0146, emitida el 28 de octubre de 2024. Estos datos corresponden al operador del casino; este proyecto es un sitio editorial de información y comparación.
+Los datos del operador y de la licencia solo se publicarán cuando la identidad real del operador de Beef Casino se haya verificado mediante fuentes primarias oficiales y actuales.
 
 Source: [official Beef Casino privacy policy]({{< relref "legal" >}}).
 
@@ -264,11 +264,11 @@ Juega solo donde sea legal para ti y establece un presupuesto fijo. No apuestes 
 
 ## ¿Este proyecto es un casino?
 
-Este proyecto es un sitio editorial de información y comparación; no opera juegos de casino ni cuentas de jugadores. La política de privacidad oficial identifica a GALAKTIKA N.V. como operador.
+Los datos del operador y de la licencia solo se publicarán cuando la identidad real del operador de Beef Casino se haya verificado mediante fuentes primarias oficiales y actuales.
 
 ### Operator details
 
-La política de privacidad oficial del operador identifica a GALAKTIKA N.V., Scharlooweg 39, Willemstad, Curaçao, número de registro 140803. Indica la licencia de la Curaçao Gaming Authority OGL/2024/169/0146, emitida el 28 de octubre de 2024. Estos datos corresponden al operador del casino; este proyecto es un sitio editorial de información y comparación.
+Los datos del operador y de la licencia solo se publicarán cuando la identidad real del operador de Beef Casino se haya verificado mediante fuentes primarias oficiales y actuales.
 
 Source: [official Beef Casino privacy policy]({{< relref "legal" >}}).
 
