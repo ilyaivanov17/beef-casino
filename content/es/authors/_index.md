@@ -1,8 +1,8 @@
 ---
-title: Autores de Instant Casino
-description: Conoce a los siete colaboradores de Instant Casino, sus especialidades y enlaces a perfiles profesionales
+title: Autores de Beef Casino
+description: Conoce a los siete colaboradores de Beef Casino, sus especialidades y enlaces a perfiles profesionales
   públicos.
-seo_title: Autores y equipo editorial | Instant Casino
+seo_title: Autores y equipo editorial | Beef Casino
 type: authors
 date: 2026-09-27
 lastmod: '2026-10-17'
@@ -11,7 +11,7 @@ build:
   list: always
 ---
 
-## Equipo editorial de Instant Casino
+## Equipo editorial de Beef Casino
 
 Esta página presenta a las siete personas que colaboran en el proyecto. Cada perfil resume su especialidad y enlaza con fuentes públicas para que los lectores puedan consultar su experiencia en iGaming, periodismo de casinos, análisis de juegos, bonos y trabajo editorial.
 
