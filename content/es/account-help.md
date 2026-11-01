@@ -272,11 +272,11 @@ Juega solo donde sea legal para ti y establece un presupuesto fijo. No apuestes 
 
 ## ¿Este proyecto es un casino?
 
-Los datos del operador y de la licencia solo se publicarán cuando la identidad real del operador de Beef Casino se haya verificado mediante fuentes primarias oficiales y actuales.
+Los datos del operador y de la licencia figuran arriba en la información legal. Se refieren a GALAKTIKA N.V., el operador del casino, y no al editor de este portal informativo independiente.
 
 ### Operator details
 
-Los datos del operador y de la licencia solo se publicarán cuando la identidad real del operador de Beef Casino se haya verificado mediante fuentes primarias oficiales y actuales.
+Los datos del operador y de la licencia figuran arriba en la información legal. Se refieren a GALAKTIKA N.V., el operador del casino, y no al editor de este portal informativo independiente.
 
 Source: [official Beef Casino privacy policy]({{< relref "legal" >}}).
 
