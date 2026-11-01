@@ -3,7 +3,7 @@ title: Cuenta, registro, acceso y preguntas frecuentes
 description: 'Información sobre registro, inicio de sesión, verificación, privacidad y seguridad de la cuenta.'
 type: page
 seo_title: Cuenta, registro, acceso y preguntas frecuentes | Beef Casino
-lastmod: '2026-10-30'
+lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
   render: always

@@ -3,7 +3,7 @@ title: アカウント・登録・ログイン・よくある質問
 description: '登録、ログイン、本人確認、プライバシー、アカウント保護に関するガイドです。'
 type: page
 seo_title: アカウント・登録・ログイン・よくある質問 | Beef Casino
-lastmod: '2026-10-30'
+lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
   render: always
