@@ -58,7 +58,7 @@ Beef Casino ist nicht der Betreiber der auf externen Websites angebotenen Glück
 **Beef Casino Redaktion**
 
 
-Nutze diese Kontaktwege für redaktionelle Korrekturen, Hinweise auf fehlerhafte Links, Fragen zu Quellen und geschäftliche Anfragen. Nenne möglichst die betroffene URL, die konkrete Textstelle und – wenn vorhanden – eine belastbare Quelle.
+Kontaktangaben für redaktionelle Korrekturen und geschäftliche Anfragen werden nach ihrer Verifizierung veröffentlicht.
 
 Bei einer Korrekturanfrage helfen insbesondere:
 
