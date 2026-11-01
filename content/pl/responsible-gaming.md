@@ -2,7 +2,7 @@
 title: 'Odpowiedzialna gra: ryzyko, limity i ochrona'
 description: 'Poznaj ryzyko, ustal limity i znajdź pomoc dotyczącą bezpieczniejszej gry.'
 type: page
-seo_title: 'Odpowiedzialna gra: ryzyko, limity i ochrona | Instant Casino'
+seo_title: 'Odpowiedzialna gra: ryzyko, limity i ochrona | Beef Casino'
 lastmod: '2026-10-28'
 article_review_status: editorial-review-pending
 build:
