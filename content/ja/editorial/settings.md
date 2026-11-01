@@ -11,7 +11,7 @@ locale: ja-JP
 market_label: オンラインカジノ
 currency: EUR
 operator_name: ''
-affiliate_link: /bonuses/
+affiliate_link: ''
 affiliate_cta: 情報を見る
 affiliate_cta_bonus: 条件を読む
 affiliate_cta_register: 詳細を見る
