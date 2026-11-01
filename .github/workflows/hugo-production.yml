@@ -1,4 +1,4 @@
-name: Hugo production build
+name: Beef Casino production build
 
 on:
   push:
