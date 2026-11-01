@@ -2,8 +2,8 @@
 title: 'Guía de tragamonedas: temas, volatilidad y comparación'
 description: 'Explicación de giros gratis, comodines, scatters, rondas de bonificación y otras funciones.'
 type: page
-seo_title: 'Guía de tragamonedas: temas, volatilidad y comparación | Instant Casino'
-lastmod: '2026-10-28'
+seo_title: 'Guía de tragamonedas: temas, volatilidad y comparación | Beef Casino'
+lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
   render: always
