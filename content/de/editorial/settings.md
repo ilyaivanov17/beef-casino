@@ -4,13 +4,13 @@ type: site_settings
 build:
   render: never
   list: always
-brand: Instant Casino
-description: Instant Casino — moderne Lobby für Spiele, Boni, Aktionen und kompakte Hinweise.
-author: Instant Casino Redaktion
+brand: Beef Casino
+description: Beef Casino — moderne Lobby für Spiele, Boni, Aktionen und kompakte Hinweise.
+author: Beef Casino Redaktion
 locale: de_DE
 market_label: Online-Casino
 currency: EUR
-operator_name: Instant Casino
+operator_name: Beef Casino
 affiliate_link: /go/bonus
 affiliate_cta: Bonus öffnen
 affiliate_cta_bonus: Boni prüfen
@@ -198,7 +198,7 @@ ui:
   editorial_by: Redaktion
   last_updated: Aktualisiert
   public_profile: Öffentliches Profil
-  author_profiles_pending: Lerne die Mitwirkenden von Instant Casino und ihre öffentlichen beruflichen Profile
+  author_profiles_pending: Lerne die Mitwirkenden von Beef Casino und ihre öffentlichen beruflichen Profile
     kennen.
   related_content: Weiterführende Inhalte
   related_content_title: Passende Seiten
@@ -273,7 +273,7 @@ ui:
   flexible_text: 'Desktop, Tablet oder Smartphone: Die Lobby passt sich an.'
   responsibility: Verantwortung
   responsibility_text: 18+, Budget setzen und Bedingungen vor einer Teilnahme prüfen.
-  final_label: Instant Casino Bonusbereich
+  final_label: Beef Casino Bonusbereich
   final_title: Bereit für die nächste Runde?
   final_text: Öffne die aktuelle Angebotsseite und prüfe dort die geltenden Bedingungen, bevor du fortfährst.
   to_offer: Zum Angebot
@@ -287,7 +287,7 @@ ui:
   favorite: Favorit
   hero_slide: Hauptbanner
   comparison: Vergleich
-seo_title: Site settings | Instant Casino
+seo_title: Site settings | Beef Casino
 verification_note: Angebote, Verfügbarkeit, Zahlungswege und Limits können je nach Land, Konto und aktueller
   Anbieteranzeige variieren. Prüfe die für dich geltenden Bedingungen vor einer Transaktion.
 lastmod: '2026-10-28'
