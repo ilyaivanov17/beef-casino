@@ -1,6 +1,6 @@
 ---
 title: 'Über Beef Casino: Redaktion, Autoren und Methodik'
-description: 'Redaktionelle Methodik, Quellenprüfung, Affiliate-Transparenz und Kontakt des Instant-Casino-Informationsportals.'
+description: 'Redaktionelle Methodik, Quellenprüfung, Affiliate-Transparenz und Kontakt des Beef Casino-Informationsportals.'
 type: page
 seo_title: 'Über Beef Casino: Redaktion, Autoren und Methodik | Beef Casino'
 lastmod: '2026-11-01'
@@ -57,8 +57,8 @@ Beef Casino ist nicht der Betreiber der auf externen Websites angebotenen Glück
 
 **Beef Casino Redaktion**
 
-- E-Mail: [info@instant.com](mailto:info@instant.com)
-- Telefon: [+49 10 111 0253](tel:+49101110253)
+- E-Mail: Kontaktdaten werden nach Prüfung veröffentlicht.
+- Telefon: Kontaktdaten werden nach Prüfung veröffentlicht.
 
 Nutze diese Kontaktwege für redaktionelle Korrekturen, Hinweise auf fehlerhafte Links, Fragen zu Quellen und geschäftliche Anfragen. Nenne möglichst die betroffene URL, die konkrete Textstelle und – wenn vorhanden – eine belastbare Quelle.
 
