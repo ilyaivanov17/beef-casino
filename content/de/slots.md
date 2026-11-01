@@ -2,7 +2,7 @@
 title: 'Slot-Leitfaden: Grundlagen und Spielprofile'
 description: "35 Slot-Profile mit Spielmechaniken, redaktioneller Einordnung und Hinweisen zur Prüfung der jeweiligen Spielversion."
 type: page
-seo_title: "Slot-Leitfaden: 35 Spielprofile und Mechaniken | Instant Casino"
+seo_title: "Slot-Leitfaden: 35 Spielprofile und Mechaniken | Beef Casino"
 lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
