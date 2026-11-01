@@ -1,8 +1,8 @@
 ---
-title: 'Instant Casino: games, bonuses and payments explained'
+title: 'Beef Casino: games, bonuses and payments explained'
 description: 'Clear, practical information about game mechanics, bonus terms, payments and account security.'
 type: page
-seo_title: Instant Casino – independent information guide | Instant Casino
+seo_title: Beef Casino – independent information guide | Beef Casino
 lastmod: '2026-10-28'
 article_review_status: editorial-review-pending
 build:
@@ -10,9 +10,9 @@ build:
   list: always
 ---
 
-## How Instant Casino researches and explains casino information
+## How Beef Casino researches and explains casino information
 
-Instant Casino is an independent informational website about online casino games, slot mechanics, promotions, payment methods and account security. Our purpose is to help readers understand the details behind a game or offer—not to promise winnings, encourage deposits or present gambling as a way to earn money. We do not operate a casino, accept bets, hold player balances or process deposits and withdrawals.
+Beef Casino is an independent informational website about online casino games, slot mechanics, promotions, payment methods and account security. Our purpose is to help readers understand the details behind a game or offer—not to promise winnings, encourage deposits or present gambling as a way to earn money. We do not operate a casino, accept bets, hold player balances or process deposits and withdrawals.
 
 ### Experience, expertise and editorial responsibility
 
