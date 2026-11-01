@@ -13,7 +13,7 @@ slug: trustly-casino
 
 Trustly to usługa płatnicza typu **Pay by Bank**, która obsługuje płatność bezpośrednio z rachunku bankowego na rzecz sprzedawcy. Szukając kasyna obsługującego Trustly, rozdziel dwie kwestie: sposób działania usługi oraz to, czy konkretny operator rzeczywiście ją oferuje i ma zezwolenie wymagane w danym kraju.
 
-Ten poradnik opisuje ogólny proces i kontrole, które warto przeprowadzić przed wpłatą lub zleceniem wypłaty. Nie potwierdza dostępności Trustly w Instant Casino ani w żadnym konkretnym kasynie.
+Ten poradnik opisuje ogólny proces i kontrole, które warto przeprowadzić przed wpłatą lub zleceniem wypłaty. Nie potwierdza dostępności Trustly w Beef Casino ani w żadnym konkretnym kasynie.
 
 ## Czym jest Trustly?
 
