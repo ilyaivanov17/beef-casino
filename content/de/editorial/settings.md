@@ -11,7 +11,7 @@ locale: de_DE
 market_label: Online-Casino
 currency: EUR
 operator_name: ''
-affiliate_link: /bonuses/
+affiliate_link: ''
 affiliate_cta: Angebote ansehen
 affiliate_cta_bonus: Bedingungen lesen
 affiliate_cta_register: Mehr erfahren
