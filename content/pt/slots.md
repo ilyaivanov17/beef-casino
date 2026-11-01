@@ -2,7 +2,7 @@
 title: 'Guia de slots: fundamentos e perfis de jogos'
 description: "35 perfis de slots com mecânicas, análise editorial e orientações para verificar cada versão."
 type: page
-seo_title: "Guia de slots: 35 perfis e mecânicas de jogo | Instant Casino"
+seo_title: "Guia de slots: 35 perfis e mecânicas de jogo | Beef Casino"
 lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
