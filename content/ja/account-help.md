@@ -148,7 +148,8 @@ Beef Casinoの[公式FAQ](https://www.instantcasino.com/faq)では、現在の�
 
 ### 運営者とライセンス
 
-運営者の公式プライバシーポリシーには、運営会社GALAKTIKA N.V.、住所Scharlooweg 39, Willemstad, Curaçao、登録番号140803と記載されています。また、Curaçao Gaming Authorityのライセンス番号はOGL/2024/169/0146、発行日は2024年10月28日とされています。これらはカジノ運営者の情報であり、このプロジェクト自体は情報・比較サイトです。
+第三者の運営者に関する情報は、公式の一次資料を確認した後にのみ掲載します。現時点で、Beef Casino自体がギャンブル運営者であることや、ギャンブルライセンスを保有していることは主張していません。
+
 
 Source: [official Beef Casino privacy policy]({{< relref "legal" >}}).
 
@@ -264,11 +265,9 @@ Source: [official Beef Casino privacy policy]({{< relref "legal" >}}).
 
 ## このサイト自体がカジノ運営者ですか？
 
-このプロジェクトは情報・比較を提供する編集サイトであり、カジノゲームやプレイヤーアカウントを運営していません。公式プライバシーポリシーでは、運営者はGALAKTIKA N.V.と記載されています。
 
 ### Operator details
 
-運営者の公式プライバシーポリシーには、運営会社GALAKTIKA N.V.、住所Scharlooweg 39, Willemstad, Curaçao、登録番号140803と記載されています。また、Curaçao Gaming Authorityのライセンス番号はOGL/2024/169/0146、発行日は2024年10月28日とされています。これらはカジノ運営者の情報であり、このプロジェクト自体は情報・比較サイトです。
 
 Source: [official Beef Casino privacy policy]({{< relref "legal" >}}).
 
