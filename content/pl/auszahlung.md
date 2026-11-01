@@ -2,7 +2,7 @@
 title: 'Wypłaty z kasyna: czas, weryfikacja i opóźnienia'
 description: Jak przebiega wypłata, jaką rolę odgrywa KYC i metoda płatności oraz co sprawdzić przy opóźnieniu.
 type: page
-seo_title: 'Wypłaty z kasyna: czas, KYC i limity | Instant Casino'
+seo_title: 'Wypłaty z kasyna: czas, KYC i limity | Beef Casino'
 lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
@@ -20,7 +20,7 @@ page_faq:
 
 Wypłata może składać się z kilku etapów: złożenia wniosku, kontroli po stronie operatora, ewentualnej weryfikacji oraz przetworzenia przelewu przez dostawcę płatności lub bank. Każdy etap może mieć inny czas realizacji.
 
-Ten poradnik opisuje ogólne zasady. Nie gwarantuje konkretnego terminu ani warunków żadnego operatora. Instant Casino jest serwisem informacyjnym i nie przechowuje sald graczy ani nie realizuje płatności.
+Ten poradnik opisuje ogólne zasady. Nie gwarantuje konkretnego terminu ani warunków żadnego operatora. Beef Casino jest serwisem informacyjnym i nie przechowuje sald graczy ani nie realizuje płatności.
 
 ## Co sprawdzić przed zleceniem wypłaty
 
