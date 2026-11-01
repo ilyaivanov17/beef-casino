@@ -39,8 +39,8 @@ Treści mają charakter redakcyjny. Dane dotyczące RTP, bonusów, płatności i
 
 **Redakcja Beef Casino**
 
-- E-mail: [info@instant.com](mailto:info@instant.com)
-- Telefon: [+49 10 111 0253](tel:+49101110253)
+- E-mail: Dane kontaktowe zostaną opublikowane po weryfikacji.
+- Telefon: Dane kontaktowe zostaną opublikowane po weryfikacji.
 
 Skorzystaj z tych danych, aby zgłosić korektę, zapytać o źródła, poinformować o niedziałającym linku, problemie z dostępnością lub zaproponować współpracę. W miarę możliwości podaj adres strony i dokładny fragment tekstu.
 
