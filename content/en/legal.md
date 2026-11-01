@@ -137,7 +137,7 @@ The publisher has supplied the following company details for this website:
 
 - **Registered legal name:** Instant Gaming plc
 - **Company registration number:** C59314
-- **Registered address:** Level 7, The Plaza Business Centre, Bisazza Street, Sliema, SLM 1640, Malta
+- **Registered address:** Contact details will be published after verification.
 - **Gaming regulator named by the publisher:** [Malta Gaming Authority (MGA)](https://www.mga.org.mt/licensee-hub/licensee-register/)
 - **Licence reference supplied:** MGA/CRP/237/2013
 - **Licence type and original issue date supplied:** B2C Gaming Service Licence; 1 August 2018
