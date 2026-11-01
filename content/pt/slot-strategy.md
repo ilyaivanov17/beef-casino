@@ -2,8 +2,8 @@
 title: 'Guia de slots: funcionalidades e mecânicas'
 description: 'Compreenda RTP, volatilidade e mecânicas sem os tratar como previsões de resultados.'
 type: page
-seo_title: 'Guia de slots: funcionalidades e mecânicas | Instant Casino'
-lastmod: '2026-10-30'
+seo_title: 'Guia de slots: funcionalidades e mecânicas | Beef Casino'
+lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
   render: always
