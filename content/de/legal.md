@@ -145,7 +145,7 @@ Der Herausgeber hat für diese Website folgende Unternehmensdaten angegeben:
 
 - **Eingetragener Firmenname:** Instant Gaming plc
 - **Handelsregisternummer:** C59314
-- **Eingetragene Anschrift:** Level 7, The Plaza Business Centre, Bisazza Street, Sliema, SLM 1640, Malta
+- **Eingetragene Anschrift:** Kontaktdaten werden nach Prüfung veröffentlicht.
 - **Vom Herausgeber genannte Glücksspielaufsicht:** [Malta Gaming Authority (MGA)](https://www.mga.org.mt/licensee-hub/licensee-register/)
 - **Angegebene Lizenzreferenz:** MGA/CRP/237/2013
 - **Angegebener Lizenztyp und ursprüngliches Ausstellungsdatum:** B2C Gaming Service Licence; 1. August 2018
