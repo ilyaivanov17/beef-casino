@@ -29,8 +29,10 @@
           {{ end }}
         </select>
       </div>
-      <a href="{{ $settings.affiliate_link }}" class="lobby-ghost-cta">{{ partial "t.html" "sign_in" }}</a>
-      <a href="{{ $settings.affiliate_link }}" class="lobby-gold-cta">{{ $settings.affiliate_cta }}</a>
+      {{ with $settings.affiliate_link }}
+      <a href="{{ . }}" class="lobby-ghost-cta">{{ partial "t.html" "sign_in" }}</a>
+      <a href="{{ . }}" class="lobby-gold-cta">{{ $settings.affiliate_cta }}</a>
+      {{ end }}
       <button id="mobile-menu-btn" class="lobby-menu-btn md:hidden" aria-label="{{ partial "t.html" "menu" }}" aria-expanded="false" aria-controls="mobile-menu">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
@@ -52,7 +54,7 @@
           {{ end }}
         </select>
       </div>
-      <a href="{{ $settings.affiliate_link }}" class="lobby-gold-cta mobile-cta">{{ $settings.affiliate_cta }}</a>
+      {{ with $settings.affiliate_link }}<a href="{{ . }}" class="lobby-gold-cta mobile-cta">{{ $settings.affiliate_cta }}</a>{{ end }}
     </div>
   </nav>
 </header>
