@@ -2,8 +2,8 @@
 title: Legal information and privacy
 description: 'Legal information, privacy, cookies and important details about this informational website.'
 type: page
-seo_title: Legal information and privacy | Instant Casino
-lastmod: '2026-10-30'
+seo_title: Legal information and privacy | Beef Casino
+lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -16,7 +16,7 @@ slug: legal
 screenshots:
 - /images/guides/privacy-documents.webp
 screenshots_alt: 'Laptop displaying charts beside printed documents on an office desk, illustrating legal information and privacy'
-screenshots_caption: 'Editorial stock photo of a laptop with charts and printed documents; not an official Instant Casino document.'
+screenshots_caption: 'Editorial stock photo of a laptop with charts and printed documents; not an official Beef Casino document.'
 screenshots_note: 'Editorial stock photo for the legal and privacy guide; it is not an official document or registry extract.'
 ---
 ## Legal information and privacy
@@ -27,9 +27,8 @@ This guide groups existing information by topic so rules and limitations are eas
 
 ## 1. Scope and contact
 
-Instant Casino is an information and comparison website about online-casino topics. This notice describes the types of processing that may occur when you visit the site or contact the editorial team. The precise technical details also depend on the hosting and email services actually used.
+Beef Casino is an information and comparison website about online-casino topics. This notice describes the types of processing that may occur when you visit the site or contact the editorial team. The precise technical details also depend on the hosting and email services actually used.
 
-For privacy-related enquiries, contact the Instant Casino Editorial Team at [info@instant.com](mailto:info@instant.com) or by phone at [+49 10 111 0253](tel:+49101110253). Please provide only the information needed to handle your request.
 
 ## 2. Technical access data
 
@@ -61,7 +60,7 @@ Data should be retained only for as long as needed for the purpose or as require
 
 ## 9. Privacy rights
 
-Depending on the law that applies, you may have rights to access, rectify or erase personal data, restrict or object to processing, and request data portability. Where processing is based on consent, it may be withdrawn for the future. Use the contact details above for a privacy request. You may also complain to a competent data-protection authority.
+Contact details for privacy and editorial enquiries will be published after verification.
 
 ## 10. Updates
 
@@ -104,16 +103,14 @@ Use the consent controls shown on the website where available. Clearing browser 
 
 ## Website and editorial contact
 
-**Instant Casino Editorial Team**
+**Beef Casino Editorial Team**
 
-- Email: [info@instant.com](mailto:info@instant.com)
-- Phone: [+49 10 111 0253](tel:+49101110253)
 
-This page concerns an information and comparison website about online-casino topics. The contact details above are for editorial matters, corrections, source notes and general enquiries.
+Contact details for privacy and editorial enquiries will be published after verification.
 
 ## Nature of the website
 
-Instant Casino publishes editorial information and comparisons about games, bonuses, payment methods and related topics. The website does not accept player wagers, operate player accounts or process deposits and withdrawals as a gambling operator. Account and payment matters belong to the relevant operator.
+Beef Casino publishes editorial information and comparisons about games, bonuses, payment methods and related topics. The website does not accept player wagers, operate player accounts or process deposits and withdrawals as a gambling operator. Account and payment matters belong to the relevant operator.
 
 ## Editorial content and updates
 
@@ -131,19 +128,6 @@ External websites are linked as additional sources or offers. Their operators ar
 
 Texts, images and other materials are protected by applicable intellectual-property laws. Reuse beyond legally permitted exceptions requires permission from the relevant rights holder.
 
-## Publisher and company details
+## Publisher and regulatory details
 
-The publisher has supplied the following company details for this website:
-
-- **Registered legal name:** Instant Gaming plc
-- **Company registration number:** C59314
-- **Registered address:** Level 7, The Plaza Business Centre, Bisazza Street, Sliema, SLM 1640, Malta
-- **Gaming regulator named by the publisher:** [Malta Gaming Authority (MGA)](https://www.mga.org.mt/licensee-hub/licensee-register/)
-- **Licence reference supplied:** MGA/CRP/237/2013
-- **Licence type and original issue date supplied:** B2C Gaming Service Licence; 1 August 2018
-
-The MGA's [official Licensee Register](https://www.mga.org.mt/licensee-hub/licensee-register/) is the primary place to check the current licence holder, authorised activities and status. Company details can be checked through the [Malta Business Registry](https://www.mbr.mt/). These official registers are linked for independent verification; this page does not represent a live registry extract, and the licence reference above should not be taken on its own as confirmation that a licence is currently active or covers this website or every market.
-
-Instant Casino publishes informational and comparative content. It does not accept wagers, operate player accounts or process deposits and withdrawals through this website. Do not confuse information about a named company or gaming licence with proof that every third-party casino reviewed here is licensed in your jurisdiction.
-
-**Last updated: 29 October 2026**
+The publisher identity and the company, registration, licence and contact details for Beef Casino have not yet been verified. They will be added before public launch only after checking traceable primary sources. Until then, no company address or gambling licence is claimed on this page.
