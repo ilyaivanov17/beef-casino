@@ -272,11 +272,11 @@ Beef Casinoの[公式FAQ](https://www.instantcasino.com/faq)では、現在の�
 
 ## このサイト自体がカジノ運営者ですか？
 
-運営者およびライセンスの情報は、Beef Casinoの実際の運営者を最新の公式一次情報で確認した後にのみ掲載します。
+運営者とライセンスの情報は上記の法的情報に記載しています。これはカジノ運営会社 GALAKTIKA N.V. に関する情報であり、この独立した情報サイトの発行者に関する情報ではありません。
 
 ### Operator details
 
-運営者およびライセンスの情報は、Beef Casinoの実際の運営者を最新の公式一次情報で確認した後にのみ掲載します。
+運営者とライセンスの情報は上記の法的情報に記載しています。これはカジノ運営会社 GALAKTIKA N.V. に関する情報であり、この独立した情報サイトの発行者に関する情報ではありません。
 
 Source: [official Beef Casino privacy policy]({{< relref "legal" >}}).
 
