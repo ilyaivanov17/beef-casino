@@ -148,9 +148,17 @@ Los temas habituales son el registro, la verificación, las condiciones de los b
 
 ### Operador y licencia
 
-Los datos del operador y de la licencia solo se publicarán cuando la identidad real del operador de Beef Casino se haya verificado mediante fuentes primarias oficiales y actuales.
+**Operador del casino:** GALAKTIKA N.V., Curaçao, número de registro 140803, Scharlooweg 39, Willemstad, Curaçao.
 
-Source: [official Beef Casino privacy policy]({{< relref "legal" >}}).
+**Licencia indicada en los términos del casino:** Curaçao Gaming Authority, OGL/2024/169/0146, concedida el 28 de octubre de 2024. Esta es la referencia de licencia publicada por el operador. El alcance y el estado actuales deben comprobarse con el regulador; una licencia de Curaçao no constituye por sí sola una autorización para todos los países.
+
+**Procesador de pagos:** Unionstar Limited, Chipre, número de registro HE 356131, Agias Fylaxeos & Zinonos Rossidi 2, 1.ª planta, 3082 Limassol, Chipre.
+
+**Atención al jugador:** chat en vivo 24/7; correo help-beef@support.win (también incluido por [Casino City](https://online.casinocity.com/casinos/beef-casino/)); Telegram [@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot). La página oficial de contacto no publica un número de teléfono.
+
+El sitio oficial enumera tragamonedas, casino en vivo, juegos instantáneos, juegos de mesa, apuestas deportivas y eSports. Los términos fijan una edad mínima de 18 años e identifican territorios restringidos. Consulta la lista completa y vigente antes de registrarte. Estos datos describen al operador del casino, no al editor de este portal informativo independiente.
+
+Fuentes: [términos oficiales de BEEF Casino](https://beef.casino/terms-and-conditions), [página oficial de contacto](https://beef.casino/contacts), [política de privacidad oficial](https://beef.casino/privacy-policy).
 
 ### Para problemas de acceso, retiradas o activación de bonos, contacta con el soporte oficial del operador. Para una corrección editorial, incluye la URL y el fragmento exacto. No compartas contraseñas, códigos de un solo uso ni los datos completos de tu tarjeta.
 
