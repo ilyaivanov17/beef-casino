@@ -4,26 +4,26 @@ type: site_settings
 build:
   render: never
   list: always
-brand: Instant Casino
-description: 'Información independiente sobre Instant Casino: datos de juegos, condiciones de bonos, pagos y
+brand: Beef Casino
+description: 'Información independiente sobre Beef Casino: datos de juegos, condiciones de bonos, pagos y
   juego responsable.'
-author: Equipo editorial de Instant Casino
+author: Equipo editorial de Beef Casino
 locale: es-ES
 market_label: Casino online
 currency: EUR
-operator_name: Instant Casino
-affiliate_link: /go/bonus
-affiliate_cta: Ver bono
-affiliate_cta_bonus: Consultar condiciones del bono
-affiliate_cta_register: Ver oferta
-email: 'info@instant.com'
-phone: '+49 10 111 0253'
-address: 'Level 7, The Plaza Business Centre, Bisazza Street, Sliema, SLM 1640, Malta'
+operator_name: ''
+affiliate_link: ''
+affiliate_cta: Ver información
+affiliate_cta_bonus: Leer las condiciones
+affiliate_cta_register: Ver detalles
+email: ''
+phone: ''
+address: ''
 year: 2026
-og_image: /images/hero-casino-neon.webp
+og_image: /images/hero-premium.webp
 layout_variant: proof-first
-verification_status: owner_confirmed
-contact_verification_required: false
+verification_status: pending_verification
+contact_verification_required: true
 menu:
 - name: Inicio
   pageRef: /
@@ -136,8 +136,7 @@ ui:
   bonus_type_vip: Oferta VIP
   bonus_type_free_spins: Giros gratis
   independent_portal: Portal informativo independiente
-  affiliate_notice: Algunos enlaces son de afiliación. El sitio puede recibir una comisión si visitas al proveedor
-    a través de ellos.
+  affiliate_notice: 'No se publican ofertas de socios hasta verificar el operador y las condiciones.'
   data_status: Notas editoriales
   pending_verification: Consulta las condiciones vigentes del operador
   view_operator: Ver bono
@@ -198,7 +197,7 @@ ui:
   editorial_by: Equipo editorial
   last_updated: Última actualización
   public_profile: Perfil público
-  author_profiles_pending: Conoce a los colaboradores de Instant Casino y consulta sus perfiles profesionales
+  author_profiles_pending: Conoce a los colaboradores de Beef Casino y consulta sus perfiles profesionales
     públicos.
   related_content: Contenido relacionado
   related_content_title: Páginas relacionadas
@@ -272,7 +271,7 @@ ui:
   flexible_text: El diseño se adapta a ordenador, tableta y móvil.
   responsibility: Juego responsable
   responsibility_text: Solo adultos. Fija un presupuesto y lee las condiciones antes de participar.
-  final_label: Guía de Instant Casino
+  final_label: Guía de Beef Casino
   final_title: ¿Listo para revisar las condiciones actuales?
   final_text: Abre la oferta actual y comprueba las condiciones aplicables antes de continuar.
   to_offer: Ver oferta
@@ -285,7 +284,7 @@ ui:
   favorite: Favorito
   hero_slide: Banner principal
   comparison: Comparación
-seo_title: Política editorial y método de revisión | Instant Casino
+seo_title: Política editorial y método de revisión | Beef Casino
 verification_note: Las ofertas, la disponibilidad, los métodos de pago y los límites pueden variar según el
   país, la cuenta y la información actual del proveedor. Comprueba las condiciones aplicables antes de operar.
 lastmod: '2026-10-28'

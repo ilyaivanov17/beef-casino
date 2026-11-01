@@ -2,7 +2,7 @@
 title: 'Retiradas de casino: plazos, verificación y retrasos'
 description: Cómo funciona una retirada, qué papel tienen la verificación y el método de pago y qué revisar si se retrasa.
 type: page
-seo_title: 'Retiradas de casino: plazos, KYC y límites | Instant Casino'
+seo_title: 'Retiradas de casino: plazos, KYC y límites | Beef Casino'
 lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
@@ -20,7 +20,7 @@ page_faq:
 
 Una retirada puede incluir varias etapas: solicitud, revisión del operador, posible verificación y procesamiento por parte del proveedor de pago o del banco. Cada etapa puede tener un plazo distinto.
 
-Esta guía ofrece información general. No garantiza tiempos ni condiciones de un operador concreto. Instant Casino es una web informativa: no custodia saldos de jugadores ni procesa pagos.
+Esta guía ofrece información general. No garantiza tiempos ni condiciones de un operador concreto. Beef Casino es una web informativa: no custodia saldos de jugadores ni procesa pagos.
 
 ## Qué comprobar antes de solicitar una retirada
 

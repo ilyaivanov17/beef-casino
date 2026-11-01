@@ -25,7 +25,7 @@
     {{ end }}
   {{ end }}
 {{ end }}
-{{ $metaAuthor := $authorName | default ($settings.author | default "Instant Casino Redaktion") }}
+{{ $metaAuthor := $authorName | default ($settings.author | default "Beef Casino Editorial Team") }}
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $description }}">
 <meta name="author" content="{{ $metaAuthor }}">
@@ -52,9 +52,7 @@
 <meta name="twitter:title" content="{{ $title }}">
 <meta name="twitter:description" content="{{ $description }}">
 <meta name="twitter:image" content="{{ $og | absURL }}">
-<link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="any">
 <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
-<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
 
 {{ $default := .Site.Home.Permalink }}
 {{ $hasGerman := false }}

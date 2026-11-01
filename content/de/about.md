@@ -1,8 +1,8 @@
 ---
-title: 'Über Instant Casino: Redaktion, Autoren und Methodik'
-description: 'Redaktionelle Methodik, Quellenprüfung, Affiliate-Transparenz und Kontakt des Instant-Casino-Informationsportals.'
+title: 'Über Beef Casino: Redaktion, Autoren und Methodik'
+description: 'Redaktionelle Methodik, Quellenprüfung, Affiliate-Transparenz und Kontakt des Beef Casino-Informationsportals.'
 type: page
-seo_title: 'Über Instant Casino: Redaktion, Autoren und Methodik | Instant Casino'
+seo_title: 'Über Beef Casino: Redaktion, Autoren und Methodik | Beef Casino'
 lastmod: '2026-11-01'
 article_review_status: editorial-review-pending
 build:
@@ -20,7 +20,7 @@ screenshots_note: 'Illustrative redaktionelle Grafik, kein echter Screenshot ein
 
 ## Redaktionelle Methodik
 
-Instant Casino veröffentlicht Informationen zu Online-Casinospielen, Spielautomaten, Bonusbedingungen, Zahlungsmethoden und Kontosicherheit. Die Website ist ein Informations- und Vergleichsangebot. Sie nimmt selbst keine Spieleinsätze an, führt keine Spielerkonten und wickelt keine Ein- oder Auszahlungen ab. Für konkrete Konto- oder Zahlungsfragen ist der jeweilige Anbieter zuständig.
+Beef Casino veröffentlicht Informationen zu Online-Casinospielen, Spielautomaten, Bonusbedingungen, Zahlungsmethoden und Kontosicherheit. Die Website ist ein Informations- und Vergleichsangebot. Sie nimmt selbst keine Spieleinsätze an, führt keine Spielerkonten und wickelt keine Ein- oder Auszahlungen ab. Für konkrete Konto- oder Zahlungsfragen ist der jeweilige Anbieter zuständig.
 
 Unser Ziel ist, Bedingungen verständlich einzuordnen und überprüfbare Angaben von Einschätzungen zu trennen. Ein beworbener Bonusbetrag, ein Zahlungslogo oder ein hoher Jackpot allein sagt wenig über die tatsächlichen Regeln aus. Deshalb erläutern wir die Bedingungen, Einschränkungen und offenen Fragen, die für eine informierte Entscheidung relevant sind.
 
@@ -49,16 +49,16 @@ Die Namen, Fachgebiete und Links sind im [Autorenverzeichnis]({{< relref "author
 
 ## Affiliate-Transparenz
 
-Einige Links auf dieser Website können Affiliate-Links sein. Wenn Besucher über einen solchen Link einen externen Anbieter aufrufen oder dort eine qualifizierte Aktion ausführen, kann Instant Casino eine Provision erhalten. Kommerzielle Links sollen als solche erkennbar sein. Eine Provision ist kein Nachweis dafür, dass ein Angebot besser, sicherer oder für eine bestimmte Person geeignet ist. Maßgeblich bleiben die aktuellen Bedingungen des jeweiligen Anbieters und die rechtlichen Vorgaben des Aufenthaltslandes.
+Einige Links auf dieser Website können Affiliate-Links sein. Wenn Besucher über einen solchen Link einen externen Anbieter aufrufen oder dort eine qualifizierte Aktion ausführen, kann Beef Casino eine Provision erhalten. Kommerzielle Links sollen als solche erkennbar sein. Eine Provision ist kein Nachweis dafür, dass ein Angebot besser, sicherer oder für eine bestimmte Person geeignet ist. Maßgeblich bleiben die aktuellen Bedingungen des jeweiligen Anbieters und die rechtlichen Vorgaben des Aufenthaltslandes.
 
-Instant Casino ist nicht der Betreiber der auf externen Websites angebotenen Glücksspiele. Unternehmens- oder Lizenzangaben zu einem Casino dürfen nicht als Lizenz des Informationsportals verstanden werden. Umgekehrt bedeutet eine ausländische Betreiberlizenz nicht, dass das betreffende Angebot in jedem Land beworben oder genutzt werden darf.
+Beef Casino ist nicht der Betreiber der auf externen Websites angebotenen Glücksspiele. Unternehmens- oder Lizenzangaben zu einem Casino dürfen nicht als Lizenz des Informationsportals verstanden werden. Umgekehrt bedeutet eine ausländische Betreiberlizenz nicht, dass das betreffende Angebot in jedem Land beworben oder genutzt werden darf.
 
 ## Kontakt und Korrekturen
 
-**Instant Casino Redaktion**
+**Beef Casino Redaktion**
 
-- E-Mail: [info@instant.com](mailto:info@instant.com)
-- Telefon: [+49 10 111 0253](tel:+49101110253)
+- E-Mail: Kontaktdaten werden nach Prüfung veröffentlicht.
+- Telefon: Kontaktdaten werden nach Prüfung veröffentlicht.
 
 Nutze diese Kontaktwege für redaktionelle Korrekturen, Hinweise auf fehlerhafte Links, Fragen zu Quellen und geschäftliche Anfragen. Nenne möglichst die betroffene URL, die konkrete Textstelle und – wenn vorhanden – eine belastbare Quelle.
 

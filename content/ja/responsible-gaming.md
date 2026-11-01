@@ -2,7 +2,7 @@
 title: 責任あるプレイ：リスク・上限・保護
 description: 'ギャンブルのリスクを理解し、限度を設定し、相談先を確認しましょう。'
 type: page
-seo_title: 責任あるプレイ：リスク・上限・保護 | Instant Casino
+seo_title: 責任あるプレイ：リスク・上限・保護 | Beef Casino
 lastmod: '2026-10-28'
 article_review_status: editorial-review-pending
 build:

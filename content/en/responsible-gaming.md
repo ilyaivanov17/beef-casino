@@ -2,7 +2,7 @@
 title: 'Safer gambling: risks, limits and protection'
 description: 'Recognise gambling risks, set limits and find support for safer play.'
 type: page
-seo_title: 'Safer gambling: risks, limits and protection | Instant Casino'
+seo_title: 'Safer gambling: risks, limits and protection | Beef Casino'
 lastmod: '2026-10-28'
 article_review_status: editorial-review-pending
 build:

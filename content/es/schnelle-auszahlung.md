@@ -20,7 +20,7 @@ page_faq:
 
 Buscar un **casino con retiradas rápidas** parece sencillo: elegir un método, enviar la solicitud y recibir el dinero. En realidad, un pago tiene varias etapas. El operador puede revisar la solicitud con rapidez, mientras que la transferencia posterior mediante un proveedor de pagos o un banco puede tardar más.
 
-Esta guía explica cómo comparar las condiciones sin depender de promesas generales ni clasificaciones difíciles de verificar. Instant Casino es una web informativa y no gestiona cuentas de jugadores ni procesa pagos.
+Esta guía explica cómo comparar las condiciones sin depender de promesas generales ni clasificaciones difíciles de verificar. Beef Casino es una web informativa y no gestiona cuentas de jugadores ni procesa pagos.
 
 ## ¿Qué significa «retirada rápida»?
 

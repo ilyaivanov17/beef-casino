@@ -2,7 +2,7 @@
 title: Rechtliche Hinweise und Datenschutz
 description: 'Rechtliche Hinweise, Datenschutz, Cookies und wichtige Informationen zum Informationsangebot.'
 type: page
-seo_title: Rechtliche Hinweise und Datenschutz | Instant Casino
+seo_title: Rechtliche Hinweise und Datenschutz | Beef Casino
 lastmod: '2026-10-30'
 article_review_status: editorial-review-pending
 build:
@@ -16,20 +16,20 @@ slug: legal
 screenshots:
 - /images/guides/privacy-documents.webp
 screenshots_alt: 'Laptop mit Diagrammen neben gedruckten Unterlagen auf einem Bürotisch als Symbolbild zu Recht und Datenschutz'
-screenshots_caption: 'Symbolbild: Laptop mit Diagrammen und gedruckten Unterlagen; kein offizielles Dokument von Instant Casino.'
+screenshots_caption: 'Symbolbild: Laptop mit Diagrammen und gedruckten Unterlagen; kein offizielles Dokument von Beef Casino.'
 screenshots_note: 'Redaktionelles Symbolbild zu Recht und Datenschutz; keine offiziellen Unterlagen oder Registerauszüge.'
 ---
 ## Rechtliche Hinweise und Datenschutz
 
 Dieser Leitfaden bündelt vorhandene Informationen nach Themen, damit wichtige Regeln und Einschränkungen leichter vergleichbar sind. Spielregeln, RTP-Werte, Bonusbedingungen, Zahlungsoptionen und rechtliche Verfügbarkeit können sich je nach Version, Betreiber und Land ändern. Prüfe die Angaben direkt in der aktuell angebotenen Version.
 
-## Datenschutzerklärung — Instant Casino
+## Datenschutzerklärung — Beef Casino
 
 ## 1. Geltungsbereich und Kontakt
 
-Instant Casino ist ein Informations- und Vergleichsportal zu Online-Casino-Themen. Diese Datenschutzhinweise beschreiben die typischen Datenverarbeitungen, die bei einem Besuch dieser Website und bei einer Nachricht an die Redaktion entstehen können. Die tatsächlichen technischen Abläufe hängen auch von der eingesetzten Hosting- und E-Mail-Infrastruktur ab.
+Beef Casino ist ein Informations- und Vergleichsportal zu Online-Casino-Themen. Diese Datenschutzhinweise beschreiben die typischen Datenverarbeitungen, die bei einem Besuch dieser Website und bei einer Nachricht an die Redaktion entstehen können. Die tatsächlichen technischen Abläufe hängen auch von der eingesetzten Hosting- und E-Mail-Infrastruktur ab.
 
-Für Datenschutzanfragen erreichst du die Instant Casino Redaktion unter [info@instant.com](mailto:info@instant.com) oder telefonisch unter [+49 10 111 0253](tel:+49101110253). Bitte übermittle nur die Informationen, die zur Bearbeitung deiner Anfrage erforderlich sind.
+Für Datenschutzanfragen erreichst du die Beef Casino Redaktion unter contact details pending verification oder telefonisch unter contact details pending verification. Bitte übermittle nur die Informationen, die zur Bearbeitung deiner Anfrage erforderlich sind.
 
 ## 2. Technische Zugriffsdaten
 
@@ -71,7 +71,7 @@ Diese Hinweise können aktualisiert werden, wenn sich die Website, ihre Funktion
 
 ---
 
-## Cookie-Hinweise — Instant Casino
+## Cookie-Hinweise — Beef Casino
 
 ## Notwendige Technologien
 
@@ -108,20 +108,20 @@ Du kannst Cookies meist im Browser löschen oder blockieren; dadurch funktionier
 
 ---
 
-## Impressum — Instant Casino
+## Impressum — Beef Casino
 
 ## Website und redaktioneller Kontakt
 
-**Instant Casino Redaktion**
+**Beef Casino Redaktion**
 
-- E-Mail: [info@instant.com](mailto:info@instant.com)
-- Telefon: [+49 10 111 0253](tel:+49101110253)
+- E-Mail: contact details pending verification
+- Telefon: contact details pending verification
 
 Diese Seite gehört zu einem Informations- und Vergleichsportal über Online-Casino-Themen. Die genannten Kontaktdaten dienen redaktionellen Anliegen, Korrekturen, Quellenhinweisen und allgemeinen Anfragen.
 
 ## Art des Angebots
 
-Instant Casino veröffentlicht redaktionelle Informationen und Vergleiche zu Spielen, Boni, Zahlungsmethoden und verwandten Themen. Das Portal nimmt selbst keine Spielereinsätze entgegen, führt keine Spielerkonten und verarbeitet keine Ein- oder Auszahlungen als Glücksspielanbieter. Für konto- und zahlungsbezogene Anliegen ist der jeweilige Betreiber zuständig.
+Beef Casino veröffentlicht redaktionelle Informationen und Vergleiche zu Spielen, Boni, Zahlungsmethoden und verwandten Themen. Das Portal nimmt selbst keine Spielereinsätze entgegen, führt keine Spielerkonten und verarbeitet keine Ein- oder Auszahlungen als Glücksspielanbieter. Für konto- und zahlungsbezogene Anliegen ist der jeweilige Betreiber zuständig.
 
 ## Redaktionelle Inhalte und Aktualisierungen
 
@@ -145,13 +145,13 @@ Der Herausgeber hat für diese Website folgende Unternehmensdaten angegeben:
 
 - **Eingetragener Firmenname:** Instant Gaming plc
 - **Handelsregisternummer:** C59314
-- **Eingetragene Anschrift:** Level 7, The Plaza Business Centre, Bisazza Street, Sliema, SLM 1640, Malta
+- **Eingetragene Anschrift:** Kontaktdaten werden nach Prüfung veröffentlicht.
 - **Vom Herausgeber genannte Glücksspielaufsicht:** [Malta Gaming Authority (MGA)](https://www.mga.org.mt/licensee-hub/licensee-register/)
 - **Angegebene Lizenzreferenz:** MGA/CRP/237/2013
 - **Angegebener Lizenztyp und ursprüngliches Ausstellungsdatum:** B2C Gaming Service Licence; 1. August 2018
 
 Das [offizielle Lizenzregister der MGA](https://www.mga.org.mt/licensee-hub/licensee-register/) ist die maßgebliche Anlaufstelle, um aktuellen Lizenzinhaber, genehmigte Tätigkeiten und Status zu prüfen. Unternehmensangaben lassen sich über das [Malta Business Registry](https://www.mbr.mt/) überprüfen. Diese Links dienen der unabhängigen Prüfung; diese Seite ist kein Live-Auszug aus einem Register. Die angegebene Lizenzreferenz allein bestätigt nicht, dass eine Lizenz derzeit aktiv ist oder diese Website beziehungsweise alle Märkte abdeckt.
 
-Instant Casino veröffentlicht Informations- und Vergleichsinhalte. Über diese Website werden keine Einsätze angenommen, Spielerkonten geführt oder Ein- und Auszahlungen verarbeitet. Angaben zu einem Unternehmen oder einer Glücksspiellizenz sind kein Beleg dafür, dass jedes hier besprochene Drittanbieter-Casino in deiner Rechtsordnung lizenziert ist.
+Beef Casino veröffentlicht Informations- und Vergleichsinhalte. Über diese Website werden keine Einsätze angenommen, Spielerkonten geführt oder Ein- und Auszahlungen verarbeitet. Angaben zu einem Unternehmen oder einer Glücksspiellizenz sind kein Beleg dafür, dass jedes hier besprochene Drittanbieter-Casino in deiner Rechtsordnung lizenziert ist.
 
 **Stand: 29. Oktober 2026**

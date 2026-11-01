@@ -2,7 +2,7 @@
 title: 'Jogo responsável: riscos, limites e proteção'
 description: 'Reconheça os riscos, defina limites e encontre apoio para jogar com mais segurança.'
 type: page
-seo_title: 'Jogo responsável: riscos, limites e proteção | Instant Casino'
+seo_title: 'Jogo responsável: riscos, limites e proteção | Beef Casino'
 lastmod: '2026-10-28'
 article_review_status: editorial-review-pending
 build:
