@@ -148,9 +148,17 @@ Os temas mais comuns incluem registo, verificação, condições dos bónus, pag
 
 ### Operador e licença
 
-Os dados do operador e da licença só serão publicados depois de a identidade real do operador da Beef Casino ser verificada através de fontes primárias oficiais e atuais.
+**Operador do casino:** GALAKTIKA N.V., Curaçao, número de registo 140803, Scharlooweg 39, Willemstad, Curaçao.
 
-Source: [official Beef Casino privacy policy]({{< relref "legal" >}}).
+**Licença indicada nos termos do casino:** Curaçao Gaming Authority, OGL/2024/169/0146, emitida em 28 de outubro de 2024. Esta é a referência de licença publicada pelo operador. O âmbito e o estado atuais devem ser confirmados junto do regulador; uma licença de Curaçao não constitui, por si só, autorização para todos os países.
+
+**Processamento de pagamentos:** Unionstar Limited, Chipre, número de registo HE 356131, Agias Fylaxeos & Zinonos Rossidi 2, 1.º piso, 3082 Limassol, Chipre.
+
+**Apoio ao jogador:** chat ao vivo 24/7; e-mail help-beef@support.win (também indicado pela [Casino City](https://online.casinocity.com/casinos/beef-casino/)); Telegram [@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot). A página oficial de contactos não publica um número de telefone.
+
+O site oficial apresenta slots, casino ao vivo, jogos instantâneos, jogos de mesa, apostas desportivas e eSports. Os termos estabelecem uma idade mínima de 18 anos e identificam territórios restritos. Consulte a lista completa e atual antes de se registar. Estes dados dizem respeito ao operador do casino, não ao editor deste portal informativo independente.
+
+Fontes: [termos oficiais da BEEF Casino](https://beef.casino/terms-and-conditions), [página oficial de contactos](https://beef.casino/contacts), [política de privacidade oficial](https://beef.casino/privacy-policy).
 
 ### Para questões de acesso à conta, levantamentos ou ativação de bónus, contacte o apoio oficial do operador. Para uma correção editorial, indique o URL e o trecho exato. Nunca partilhe palavras-passe, códigos de utilização única ou os dados completos do cartão.
 
