@@ -12,7 +12,7 @@ locale: pt-PT
 market_label: Casino online
 currency: EUR
 operator_name: ''
-affiliate_link: /bonuses/
+affiliate_link: ''
 affiliate_cta: Ver informação
 affiliate_cta_bonus: Ler as condições
 affiliate_cta_register: Ver detalhes
