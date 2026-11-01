@@ -5,24 +5,24 @@ build:
   render: never
   list: always
 brand: Beef Casino
-description: Beef Casinoに関する独立した情報：ゲームデータ、ボーナス条件、決済方法、責任ある利用の案内。
-author: Beef Casino編集チーム
+description: "Beef Casino — スロット、ボーナス条件、決済方法、責任あるギャンブルに関する独立した情報。"
+author: "Beef Casino 編集部"
 locale: ja-JP
 market_label: オンラインカジノ
 currency: EUR
-operator_name: Beef Casino カジノ
-affiliate_link: /go/bonus
+operator_name: ''
+affiliate_link: ''
 affiliate_cta: ボーナスを見る
 affiliate_cta_bonus: ボーナス条件を確認
 affiliate_cta_register: オファーを見る
-email: 'info@instant.com'
-phone: '+49 10 111 0253'
-address: 'Level 7, The Plaza Business Centre, Bisazza Street, Sliema, SLM 1640, Malta'
+email: ''
+phone: ''
+address: ''
 year: 2026
 og_image: /images/hero-casino-neon.webp
 layout_variant: proof-first
-verification_status: owner_confirmed
-contact_verification_required: false
+verification_status: pending
+contact_verification_required: true
 menu:
 - name: ホーム
   pageRef: /
