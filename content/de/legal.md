@@ -141,7 +141,7 @@ Texte, Bilder und sonstige Inhalte unterliegen den jeweils anwendbaren Schutzrec
 
 ## Angaben zum Casino-Betreiber — BEEF Casino
 
-Die folgenden Angaben beschreiben die in diesem Leitfaden behandelte Casin marke. Sie identifizieren oder lizenzieren **nicht** den Herausgeber dieses unabhängigen Informationsportals.
+Die folgenden Angaben beschreiben die in diesem Leitfaden behandelte Casinomarke. Sie identifizieren oder lizenzieren **nicht** den Herausgeber dieses unabhängigen Informationsportals.
 
 - **Offizielle Casino-Website:** [beef.casino](https://beef.casino/)
 - **Betreiber:** GALAKTIKA N.V.
