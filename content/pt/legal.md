@@ -142,6 +142,16 @@ As ligações para sites de terceiros são disponibilizadas como fontes ou recur
 
 Textos, imagens e outros materiais estão protegidos pelas normas aplicáveis de propriedade intelectual. A reutilização fora das exceções legais requer autorização do titular dos direitos.
 
+## Nome do editor e licença anteriormente indicada
+
+O nome do editor fornecido para este site é **Beef Gaming plc**.
+
+A informação legal anterior indicava a licença **Malta Gaming Authority (MGA), MGA/CRP/237/2013**, descrita como uma B2C Gaming Service Licence com data de emissão inicial de 1 de agosto de 2018.
+
+**Importante:** O [selo dinâmico de autorização da MGA](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN) identifica atualmente **LeoVegas Gaming plc** como titular da licença e apresenta domínios como leovegas.com, expekt.com, royalpanda.com e gogocasino.com. Não indica Beef Gaming plc nem beef.casino. Assim, a referência anterior é mantida apenas como registo histórico. Não comprova que a Beef Gaming plc ou a Beef Casino detenha uma licença da MGA e não deve ser apresentada como licença atual deste site ou casino.
+
+Os dados de registo societário do editor e um contacto editorial/de privacidade verificado continuam por confirmar antes do lançamento.
+
 ## Dados do operador do casino — BEEF Casino
 
 Os dados seguintes descrevem a marca de casino analisada neste guia. Não identificam nem licenciam o **editor** deste portal informativo independente.
@@ -164,4 +174,4 @@ Este site independente é um portal informativo e comparativo. Não aceita apost
 
 **Fontes primárias:** [termos da BEEF Casino](https://beef.casino/terms-and-conditions), [página oficial de contactos](https://beef.casino/contacts), [política de privacidade oficial](https://beef.casino/privacy-policy). Fonte independente do e-mail de apoio: [Casino City](https://online.casinocity.com/casinos/beef-casino/).
 
-**Última atualização: 1 de novembro de 2026**
+**Última atualização: 2 de novembro de 2026**
