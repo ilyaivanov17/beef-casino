@@ -111,7 +111,7 @@ Uma promoção pode exigir um depósito mínimo e excluir determinados métodos 
 
 Nem todos os operadores permitem vários bónus ativos ao mesmo tempo. Aceitar uma nova promoção pode impedir a participação noutra ou terminar um bónus existente. Lê as regras de combinação antes de aderir a outra oferta.
 
-KYC significa «Know Your Customer». No mercado alemão regulado, a identidade é verificada antes de jogar. Em certos casos, podem ser pedidos documentos adicionais sobre a identidade ou os dados de pagamento. Envia documentos apenas através dos canais oficiais e seguros do operador e resolve verificações pendentes com antecedência.
+KYC significa «Know Your Customer» e refere-se à verificação do cliente. O operador pode solicitar documentos para confirmar a identidade, a idade ou a origem dos fundos, de acordo com a legislação aplicável e as suas condições. Envia documentos apenas através dos canais oficiais e seguros e confirma que verificações podem ser exigidas antes de depositar.
 
 
 
