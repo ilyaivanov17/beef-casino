@@ -28,7 +28,7 @@ Katalog autorów pomaga również dotrzeć do treści redakcyjnych. Deklarowane 
 | Cristina Tudose | Treści iGaming, copywriting, kasyna i SEO | [LinkedIn](https://ro.linkedin.com/in/cristina-tudose-b1b925168) · [Strona](https://cristinatudose.ro/) |
 | Dan Michalski | Hazard, kasyna, media i technologia | [LinkedIn](https://www.linkedin.com/in/danmichalski) · [Muck Rack](https://muckrack.com/dan-michalski) |
 | Dominic Field | Kasyna, sloty, poker i zakłady sportowe | [LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Strona](https://www.dominicfield.com/) |
-| Jon Pill | Strategia gier, poker i gry kasynowe | [Medium](https://medium.com/@zuza76hgtf) |
+| Jon Pill | Strategia gier, poker i gry kasynowe | [Casino Guru](https://www.casino.guru/team/jon-pill) |
 | Marco Ibarra | iGaming, recenzje slotów, bonusy i redakcyjne SEO | [LinkedIn](https://cl.linkedin.com/in/ibarram94/en) · [Strona](https://marco-ibarra.com/) |
 
 Otwórz profil, aby sprawdzić informacje zawodowe u źródła.
