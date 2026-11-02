@@ -14,8 +14,8 @@ photo: images/Dominic_Field.jpg
 bio: Dominic Fieldは、ギャンブル関連コンテンツに長年携わるフリーランスのiGamingライターです。オンラインカジノ、スロット、ポーカー、スポーツベッティング、iGaming業界の動向を扱っています。
 label: オンラインカジノ、スロット、ポーカー、スポーツベッティング、iGaming業界
 social:
-  linkedin: https://ph.linkedin.com/in/dominic-field-5aa70a1b
-  website: https://www.dominicfield.com/
+  linkedin: ''
+  website: https://cleobetraslots.wordpress.com/
   instagram: ''
   x: ''
 verified: false
@@ -27,6 +27,8 @@ article_review_status: editorial-review-pending
 build:
   render: never
   list: always
+medium: https://medium.com/@glowingwolf3930
+substack: https://substack.com/@dominicfield1
 ---
 
 ## プロフィール Dominic Field
@@ -47,8 +49,8 @@ Dominic Fieldは、ギャンブル関連コンテンツに長年携わるフリ�
 
 ### 公開されている職業プロフィール
 
-[LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Website](https://www.dominicfield.com/)
+[Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/)
 
 | 役割 | 専門分野 | 公開プロフィール | 担当領域 |
 | --- | --- | --- | --- |
-| フリーランスiGamingライター | オンラインカジノ、スロット、ポーカー、スポーツベッティング、iGaming業界 | [LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Website](https://www.dominicfield.com/) | オンラインカジノ、スロット、ポーカー、スポーツベッティング、iGaming業界 |
+| フリーランスiGamingライター | オンラインカジノ、スロット、ポーカー、スポーツベッティング、iGaming業界 | [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/) | オンラインカジノ、スロット、ポーカー、スポーツベッティング、iGaming業界 |
