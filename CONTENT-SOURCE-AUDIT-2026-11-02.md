@@ -267,3 +267,8 @@ Remediation on this branch:
 - Corrected a malformed Spanish About-page relref discovered during the edit.
 
 The homepage and author directories remain editorial-review-pending and non-indexable under the pre-launch controls. The actual publisher/contact identity is still a launch blocker.
+
+
+## 20. Author-directory template copy — shared locale settings
+
+The preview check exposed one final source of the old author-affiliation wording: the author-directory layout uses the `author_profiles_pending` string from each locale's site-settings content file, rather than the author index page's own description. Updated this shared UI string in DE / EN / PL / ES / PT / JA so the rendered directory now describes the profiles as public background references and explicitly says affiliation/publication permission are not verified. The six settings files are committed on this branch; confirm the rendered result in the latest Cloudflare preview after deployment completes.
