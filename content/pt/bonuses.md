@@ -5,9 +5,7 @@ type: page
 author: cristina-tudose
 seo_title: Condições dos bónus de casino explicadas | Beef Casino
 lastmod: '2026-11-02'
-article_review_status: editorial-approved
-reviewed_by: Cristina Tudose
-review_date: '2026-10-30'
+article_review_status: editorial-review-pending
 build:
   render: always
   list: always
