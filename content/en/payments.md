@@ -114,8 +114,8 @@ This detail page consolidates the payment information stored for Bank transfer. 
 | Detail | Stored value | What to check |
 |---|---|---|
 | Payment type | Bank transfer | Check whether the method is enabled for deposits, withdrawals or both. |
-| Minimum amount | EUR 50 | Currency conversion and fees may change the effective amount. |
-| Maximum amount | EUR 100000 | Additional daily, weekly or account limits may apply. |
+| Minimum amount | Check current cashier | Current details depend on country and account. |
+| Maximum amount | Check current cashier | Current details depend on country and account. |
 | Listed timing | 1–3 business days | This is not a guarantee; bank days and verification may cause delays. |
 | Bonus note | — | A payment method may be excluded from particular promotions. |
 
@@ -154,9 +154,9 @@ This detail page consolidates the payment information stored for Bitcoin. These 
 | Detail | Stored value | What to check |
 |---|---|---|
 | Payment type | Cryptocurrency | Check whether the method is enabled for deposits, withdrawals or both. |
-| Minimum amount | EUR 20 | Currency conversion and fees may change the effective amount. |
-| Maximum amount | EUR 50000 | Additional daily, weekly or account limits may apply. |
-| Listed timing | 10 minutes | This is not a guarantee; bank days and verification may cause delays. |
+| Minimum amount | Check current cashier | Current details depend on country and account. |
+| Maximum amount | Check current cashier | Current details depend on country and account. |
+| Listed timing | Check current cashier | Current details depend on country and account. |
 | Bonus note | +150% auf 1. deposit | A payment method may be excluded from particular promotions. |
 
 ### Compare other payment methods
@@ -194,9 +194,9 @@ This detail page consolidates the payment information stored for Ethereum. These
 | Detail | Stored value | What to check |
 |---|---|---|
 | Payment type | Cryptocurrency | Check whether the method is enabled for deposits, withdrawals or both. |
-| Minimum amount | EUR 20 | Currency conversion and fees may change the effective amount. |
-| Maximum amount | EUR 50000 | Additional daily, weekly or account limits may apply. |
-| Listed timing | 5 minutes | This is not a guarantee; bank days and verification may cause delays. |
+| Minimum amount | Check current cashier | Current details depend on country and account. |
+| Maximum amount | Check current cashier | Current details depend on country and account. |
+| Listed timing | Check current cashier | Current details depend on country and account. |
 | Bonus note | +150% auf 1. deposit | A payment method may be excluded from particular promotions. |
 
 ### Compare other payment methods
@@ -234,9 +234,9 @@ This detail page consolidates the payment information stored for Mastercard. The
 | Detail | Stored value | What to check |
 |---|---|---|
 | Payment type | Bank card | Check whether the method is enabled for deposits, withdrawals or both. |
-| Minimum amount | EUR 10 | Currency conversion and fees may change the effective amount. |
-| Maximum amount | EUR 5000 | Additional daily, weekly or account limits may apply. |
-| Listed timing | Instant | This is not a guarantee; bank days and verification may cause delays. |
+| Minimum amount | Check current cashier | Current details depend on country and account. |
+| Maximum amount | Check current cashier | Current details depend on country and account. |
+| Listed timing | Check current cashier | Current details depend on country and account. |
 | Bonus note | +100% on first deposit | A payment method may be excluded from particular promotions. |
 
 ### Compare other payment methods
@@ -274,9 +274,9 @@ This detail page consolidates the payment information stored for Neteller. These
 | Detail | Stored value | What to check |
 |---|---|---|
 | Payment type | E-wallet | Check whether the method is enabled for deposits, withdrawals or both. |
-| Minimum amount | EUR 10 | Currency conversion and fees may change the effective amount. |
-| Maximum amount | EUR 10000 | Additional daily, weekly or account limits may apply. |
-| Listed timing | Instant | This is not a guarantee; bank days and verification may cause delays. |
+| Minimum amount | Check current cashier | Current details depend on country and account. |
+| Maximum amount | Check current cashier | Current details depend on country and account. |
+| Listed timing | Check current cashier | Current details depend on country and account. |
 | Bonus note | +100% on first deposit | A payment method may be excluded from particular promotions. |
 
 ### Compare other payment methods
@@ -314,9 +314,9 @@ This detail page consolidates the payment information stored for Paysafecard. Th
 | Detail | Stored value | What to check |
 |---|---|---|
 | Payment type | Prepaid card | Check whether the method is enabled for deposits, withdrawals or both. |
-| Minimum amount | EUR 10 | Currency conversion and fees may change the effective amount. |
-| Maximum amount | EUR 1000 | Additional daily, weekly or account limits may apply. |
-| Listed timing | Instant | This is not a guarantee; bank days and verification may cause delays. |
+| Minimum amount | Check current cashier | Current details depend on country and account. |
+| Maximum amount | Check current cashier | Current details depend on country and account. |
+| Listed timing | Check current cashier | Current details depend on country and account. |
 | Bonus note | — | A payment method may be excluded from particular promotions. |
 
 ### Compare other payment methods
@@ -354,9 +354,9 @@ This detail page consolidates the payment information stored for Skrill. These v
 | Detail | Stored value | What to check |
 |---|---|---|
 | Payment type | E-wallet | Check whether the method is enabled for deposits, withdrawals or both. |
-| Minimum amount | EUR 10 | Currency conversion and fees may change the effective amount. |
-| Maximum amount | EUR 10000 | Additional daily, weekly or account limits may apply. |
-| Listed timing | Instant | This is not a guarantee; bank days and verification may cause delays. |
+| Minimum amount | Check current cashier | Current details depend on country and account. |
+| Maximum amount | Check current cashier | Current details depend on country and account. |
+| Listed timing | Check current cashier | Current details depend on country and account. |
 | Bonus note | +100% on first deposit | A payment method may be excluded from particular promotions. |
 
 ### Compare other payment methods
@@ -394,9 +394,9 @@ This detail page consolidates the payment information stored for Visa. These val
 | Detail | Stored value | What to check |
 |---|---|---|
 | Payment type | Bank card | Check whether the method is enabled for deposits, withdrawals or both. |
-| Minimum amount | EUR 10 | Currency conversion and fees may change the effective amount. |
-| Maximum amount | EUR 5000 | Additional daily, weekly or account limits may apply. |
-| Listed timing | Instant | This is not a guarantee; bank days and verification may cause delays. |
+| Minimum amount | Check current cashier | Current details depend on country and account. |
+| Maximum amount | Check current cashier | Current details depend on country and account. |
+| Listed timing | Check current cashier | Current details depend on country and account. |
 | Bonus note | +100% on first deposit | A payment method may be excluded from particular promotions. |
 
 ### Compare other payment methods
