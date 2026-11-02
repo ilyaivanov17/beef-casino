@@ -157,7 +157,7 @@ Esta página reúne os dados de pagamento guardados para Bitcoin. Os valores per
 | Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Prazo indicado | Consultar a caixa atual | Não confirmado de forma independente |
-| Nota de bónus | +150% auf 1. depósito | Um método pode estar excluído de determinadas promoções. |
+| Nota de bónus | Não confirmado; consulte as condições atuais da promoção | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
 
@@ -197,7 +197,7 @@ Esta página reúne os dados de pagamento guardados para Ethereum. Os valores pe
 | Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Prazo indicado | Consultar a caixa atual | Não confirmado de forma independente |
-| Nota de bónus | +150% auf 1. depósito | Um método pode estar excluído de determinadas promoções. |
+| Nota de bónus | Não confirmado; consulte as condições atuais da promoção | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
 
@@ -237,7 +237,7 @@ Esta página reúne os dados de pagamento guardados para Mastercard. Os valores 
 | Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Prazo indicado | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
-| Nota de bónus | +100% no primeiro depósito | Um método pode estar excluído de determinadas promoções. |
+| Nota de bónus | Não confirmado; consulte as condições atuais da promoção | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
 
@@ -277,7 +277,7 @@ Esta página reúne os dados de pagamento guardados para Neteller. Os valores pe
 | Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Prazo indicado | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
-| Nota de bónus | +100% no primeiro depósito | Um método pode estar excluído de determinadas promoções. |
+| Nota de bónus | Não confirmado; consulte as condições atuais da promoção | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
 
@@ -357,7 +357,7 @@ Esta página reúne os dados de pagamento guardados para Skrill. Os valores perm
 | Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Prazo indicado | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
-| Nota de bónus | +100% no primeiro depósito | Um método pode estar excluído de determinadas promoções. |
+| Nota de bónus | Não confirmado; consulte as condições atuais da promoção | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
 
@@ -397,7 +397,7 @@ Esta página reúne os dados de pagamento guardados para Visa. Os valores permit
 | Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Prazo indicado | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
-| Nota de bónus | +100% no primeiro depósito | Um método pode estar excluído de determinadas promoções. |
+| Nota de bónus | Não confirmado; consulte as condições atuais da promoção | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
 
