@@ -161,7 +161,7 @@ Los siguientes datos describen la marca de casino analizada en esta guía. No id
 - **Domicilio indicado por el operador:** Scharlooweg 39, Willemstad, Curaçao
 - **Procesador de pagos:** Unionstar Limited, Chipre, n.º de registro HE 356131; Agias Fylaxeos & Zinonos Rossidi 2, 1.ª planta, 3082 Limassol, Chipre
 - **Atención al jugador:** chat en vivo 24/7; correo **help-beef@support.win** (también incluido por [Casino City](https://online.casinocity.com/casinos/beef-casino/)); Telegram **[@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot)**
-- **Teléfono:** la página oficial de contacto no publica un número de teléfono.
+- **Teléfono:** +49 10 111 0278 (número de contacto facilitado).
 - **Productos que muestra el sitio oficial:** tragamonedas, casino en vivo, juegos instantáneos, juegos de mesa, apuestas deportivas y eSports
 - **Edad mínima en los términos:** 18 años
 - **Restricciones territoriales:** los términos enumeran países y territorios donde se prohíben el registro, los depósitos o el juego con dinero real. Lee la lista completa y vigente en los [términos oficiales](https://beef.casino/terms-and-conditions) antes de registrarte.
