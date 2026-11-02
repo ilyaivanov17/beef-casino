@@ -21,11 +21,12 @@ social:
   website: https://muckrack.com/dan-michalski
   instagram: ''
   x: ''
-verified: true
-contributor: true
-contributor_confirmed: true
+verified: false
+contributor: false
+contributor_confirmed: false
 name: Dan Michalski
-noindex: false
+noindex: true
+article_review_status: editorial-review-pending
 build:
   render: always
   list: always
@@ -41,6 +42,8 @@ Setor do jogo, media de casinos, análise editorial e tecnologia
 
 ### Contexto do perfil
 Este perfil resume informações profissionais disponíveis publicamente. As áreas indicadas descrevem a experiência profissional; não comprovam testes pessoais, resultados de jogo nem uma recomendação de qualquer operador.
+
+Este perfil é incluído apenas como referência profissional pública. A relação atual desta pessoa com a Beef Casino e a autorização para publicar esta biografia não foram confirmadas de forma independente. A inclusão não implica que contribua para este site, o recomende ou tenha revisto qualquer página.
 ### Como interpretar este perfil
 
 Ao comparar jogos e ofertas de casino, são importantes os termos completos, a versão concreta do jogo e as regras apresentadas para cada conta. As comparações editoriais devem separar os dados registados da interpretação e ligar às páginas de detalhe e a fontes primárias. Este perfil descreve a área profissional, mas não substitui a consulta das condições de uma oferta específica.
