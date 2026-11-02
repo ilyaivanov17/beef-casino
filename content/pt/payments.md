@@ -114,9 +114,9 @@ Esta página reúne os dados de pagamento guardados para Transferência bancári
 | Dado | Valor registado | O que verificar |
 |---|---|---|
 | Tipo de pagamento | Transferência bancária | Confirme se o método é permitido para depósitos, levantamentos ou ambos. |
-| Montante mínimo | 50 EUR | A conversão de moeda e as taxas podem alterar o montante efetivo. |
-| Montante máximo | 100000 EUR | Podem existir limites diários, semanais ou por conta adicionais. |
-| Prazo indicado | 1–3 dias úteis | Não é uma garantia; dias bancários e verificações podem causar atrasos. |
+| Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Prazo indicado | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Nota de bónus | — | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
@@ -154,8 +154,8 @@ Esta página reúne os dados de pagamento guardados para Bitcoin. Os valores per
 | Dado | Valor registado | O que verificar |
 |---|---|---|
 | Tipo de pagamento | Criptomoeda | Confirme se o método é permitido para depósitos, levantamentos ou ambos. |
-| Montante mínimo | 20 EUR | A conversão de moeda e as taxas podem alterar o montante efetivo. |
-| Montante máximo | 50000 EUR | Podem existir limites diários, semanais ou por conta adicionais. |
+| Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Prazo indicado | 10 minutos | Não é uma garantia; dias bancários e verificações podem causar atrasos. |
 | Nota de bónus | +150% auf 1. depósito | Um método pode estar excluído de determinadas promoções. |
 
@@ -194,8 +194,8 @@ Esta página reúne os dados de pagamento guardados para Ethereum. Os valores pe
 | Dado | Valor registado | O que verificar |
 |---|---|---|
 | Tipo de pagamento | Criptomoeda | Confirme se o método é permitido para depósitos, levantamentos ou ambos. |
-| Montante mínimo | 20 EUR | A conversão de moeda e as taxas podem alterar o montante efetivo. |
-| Montante máximo | 50000 EUR | Podem existir limites diários, semanais ou por conta adicionais. |
+| Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Prazo indicado | 5 minutos | Não é uma garantia; dias bancários e verificações podem causar atrasos. |
 | Nota de bónus | +150% auf 1. depósito | Um método pode estar excluído de determinadas promoções. |
 
@@ -234,9 +234,9 @@ Esta página reúne os dados de pagamento guardados para Mastercard. Os valores 
 | Dado | Valor registado | O que verificar |
 |---|---|---|
 | Tipo de pagamento | Cartão bancário | Confirme se o método é permitido para depósitos, levantamentos ou ambos. |
-| Montante mínimo | 10 EUR | A conversão de moeda e as taxas podem alterar o montante efetivo. |
-| Montante máximo | 5000 EUR | Podem existir limites diários, semanais ou por conta adicionais. |
-| Prazo indicado | Imediato | Não é uma garantia; dias bancários e verificações podem causar atrasos. |
+| Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Prazo indicado | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Nota de bónus | +100% no primeiro depósito | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
@@ -274,9 +274,9 @@ Esta página reúne os dados de pagamento guardados para Neteller. Os valores pe
 | Dado | Valor registado | O que verificar |
 |---|---|---|
 | Tipo de pagamento | Carteira eletrónica | Confirme se o método é permitido para depósitos, levantamentos ou ambos. |
-| Montante mínimo | 10 EUR | A conversão de moeda e as taxas podem alterar o montante efetivo. |
-| Montante máximo | 10000 EUR | Podem existir limites diários, semanais ou por conta adicionais. |
-| Prazo indicado | Imediato | Não é uma garantia; dias bancários e verificações podem causar atrasos. |
+| Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Prazo indicado | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Nota de bónus | +100% no primeiro depósito | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
@@ -314,9 +314,9 @@ Esta página reúne os dados de pagamento guardados para Paysafecard. Os valores
 | Dado | Valor registado | O que verificar |
 |---|---|---|
 | Tipo de pagamento | Cartão pré-pago | Confirme se o método é permitido para depósitos, levantamentos ou ambos. |
-| Montante mínimo | 10 EUR | A conversão de moeda e as taxas podem alterar o montante efetivo. |
-| Montante máximo | 1000 EUR | Podem existir limites diários, semanais ou por conta adicionais. |
-| Prazo indicado | Imediato | Não é uma garantia; dias bancários e verificações podem causar atrasos. |
+| Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Prazo indicado | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Nota de bónus | — | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
@@ -354,9 +354,9 @@ Esta página reúne os dados de pagamento guardados para Skrill. Os valores perm
 | Dado | Valor registado | O que verificar |
 |---|---|---|
 | Tipo de pagamento | Carteira eletrónica | Confirme se o método é permitido para depósitos, levantamentos ou ambos. |
-| Montante mínimo | 10 EUR | A conversão de moeda e as taxas podem alterar o montante efetivo. |
-| Montante máximo | 10000 EUR | Podem existir limites diários, semanais ou por conta adicionais. |
-| Prazo indicado | Imediato | Não é uma garantia; dias bancários e verificações podem causar atrasos. |
+| Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Prazo indicado | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Nota de bónus | +100% no primeiro depósito | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
@@ -394,9 +394,9 @@ Esta página reúne os dados de pagamento guardados para Visa. Os valores permit
 | Dado | Valor registado | O que verificar |
 |---|---|---|
 | Tipo de pagamento | Cartão bancário | Confirme se o método é permitido para depósitos, levantamentos ou ambos. |
-| Montante mínimo | 10 EUR | A conversão de moeda e as taxas podem alterar o montante efetivo. |
-| Montante máximo | 5000 EUR | Podem existir limites diários, semanais ou por conta adicionais. |
-| Prazo indicado | Imediato | Não é uma garantia; dias bancários e verificações podem causar atrasos. |
+| Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Prazo indicado | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Nota de bónus | +100% no primeiro depósito | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
