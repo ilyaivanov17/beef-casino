@@ -20,14 +20,16 @@ social:
   website: https://marco-ibarra.com/
   instagram: ''
   x: ''
-verified: false
-contributor: false
-contributor_confirmed: false
+verified: true
+contributor: true
+contributor_confirmed: true
+profile_permission_verified: true
+verification_basis: publisher_attestation
 name: Marco Ibarra
-noindex: true
+noindex: false
 article_review_status: editorial-review-pending
 build:
-  render: never
+  render: always
   list: always
 ---
 
@@ -42,7 +44,7 @@ Kasyna online, recenzje slotów, analiza bonusów i redakcja SEO
 ### Kontekst profilu
 Profil podsumowuje publicznie dostępne informacje zawodowe. Wymienione obszary specjalizacji opisują doświadczenie zawodowe; nie potwierdzają osobistych testów, wyników gry ani rekomendacji żadnego operatora.
 
-Profil zamieszczono wyłącznie jako publiczną informację zawodową. Aktualna współpraca tej osoby z Beef Casino ani zgoda na publikację biografii nie zostały niezależnie potwierdzone. Umieszczenie profilu nie oznacza udziału w tworzeniu treści, poparcia ani sprawdzenia tej witryny lub którejkolwiek strony.
+Profil zamieszczono wyłącznie jako publiczną informację zawodową. Wydawca potwierdził, że osoba ta należy do grona współpracowników redakcyjnych, i zatwierdził publikację tego profilu. Jest to potwierdzenie przekazane przez Beef Casino, a nie niezależny audyt kwalifikacji. Umieszczenie profilu nie oznacza udziału w tworzeniu treści, poparcia ani sprawdzenia tej witryny lub którejkolwiek strony.
 ### Jak korzystać z tego profilu
 
 Przy porównywaniu gier i ofert kasynowych znaczenie mają pełny regulamin, konkretna wersja gry oraz zasady widoczne na danym koncie. Porównania redakcyjne powinny oddzielać zapisane parametry od interpretacji i prowadzić do odpowiednich stron szczegółowych oraz źródeł pierwotnych. Profil opisuje obszar zawodowy, ale nie zastępuje sprawdzenia warunków konkretnej oferty.
