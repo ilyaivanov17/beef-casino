@@ -104,3 +104,10 @@ records:
   source_type: specialist_support_service
   last_verified: '2026-11-02'
   verification_note: 'Gambling Therapy describes a free global service with multilingual support and country-level referral information. Do not describe it as a government helpline or substitute it for local emergency services.'
+
+- key: cga_certificate_beefcasino_com
+  description: Curaçao Gaming Authority Certificate of Operation naming beefcasino.com and GALAKTIKA N.V.
+  source_url: 'https://cert.cga.cw/certificate?id=ZXlKcGRpSTZJbU4zUlN0RVpHRmpPSFJhZGsxaUszTTJSRlJaVVZFOVBTSXNJblpoYkhWbElqb2lhR1l6UkZKa05rSjFkbWxuY3k5c01sbGFTVmxoWnowOUlpd2liV0ZqSWpvaVlUZGpOakprTURsa1pUTTFaREpoTkRWak5qQTJabVJqTm1ZeE1HSTFNMkV6WkdOa01UUXlZVFF4WldOa01UTTNPRFJtWmpCbE5HTTFZVEUxTXpRMk5DSXNJblJoWnlJNklpSjk%3D'
+  source_type: regulator_primary
+  last_verified: '2026-11-02'
+  verification_note: 'The certificate states that beefcasino.com is operated by GALAKTIKA N.V. (company no. 140803) under OGL/2024/169/0146 and displays status Active. It names beefcasino.com, not beef.casino; do not extend this domain-specific evidence to another domain or infer local market permission. CGA register overviews do not guarantee ongoing validity.'
