@@ -1,13 +1,13 @@
 ---
 title: Dominic Field
 description: Dominic Fieldは、ギャンブル関連コンテンツに長年携わるフリーランスのiGamingライターです。オンラインカジノ、スロット、ポーカー、スポーツベッティング、iGaming業界の動向を扱っています。
-seo_title: Dominic Field – フリーランスiGamingライター | Instant Casino
+seo_title: Dominic Field – フリーランスiGamingライター | Beef Casino
 type: author
 slug: dominic-field
 aliases:
 - /ja/authors/author-6/
 date: '2026-09-27'
-lastmod: '2026-10-17'
+lastmod: '2026-11-02'
 author_id: author-6
 role: フリーランスiGamingライター
 photo: images/Dominic_Field.jpg
@@ -36,10 +36,8 @@ Dominic Fieldは、ギャンブル関連コンテンツに長年携わるフリ�
 
 オンラインカジノ、スロット、ポーカー、スポーツベッティング、iGaming業界
 
-### Instant Casinoでの編集上の役割
-
-Instant Casinoでは、このプロフィールはカジノ情報、ゲームの解説、キャンペーン条件の比較を扱う編集業務に関連しています。専門分野に応じて、利用可能なゲームデータをもとに仕組みを説明し、ボーナスを条件別に整理し、決済方法を登録済みの上限額や処理時間で比較します。
-
+### プロフィールについて
+このプロフィールは、公開されている職業情報をまとめたものです。記載された専門分野は職業上の経歴を示すものであり、個人的なテスト、ゲーム結果、特定事業者の推奨を証明するものではありません。
 ### このプロフィールの見方
 
 カジノゲームやキャンペーンを比較する際には、規約全文、ゲームのバージョン、アカウントに表示される条件が重要です。編集上の比較では、記録された数値と解釈を分け、詳細ページや一次情報へのリンクを示します。このプロフィールは職業上の専門分野を説明するもので、個々のキャンペーン条件の確認に代わるものではありません。
