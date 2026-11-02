@@ -73,7 +73,6 @@ Este aviso puede actualizarse cuando cambien el sitio, sus funciones o los requi
 
 ## Aviso sobre cookies
 
-## Aviso sobre cookies
 
 Las cookies y tecnologías similares pueden mantener funciones esenciales, recordar preferencias o medir el uso del sitio. El aviso debe describir las tecnologías que realmente estén activas.
 
