@@ -89,8 +89,8 @@ Tabela zestawia zapisane w projekcie kwoty minimalne i maksymalne oraz podane cz
 | [Skrill]({{< relref "payments" >}}) | Portfel elektroniczny | Check current cashier | Check current cashier | Not independently verified |
 | [Neteller]({{< relref "payments" >}}) | Portfel elektroniczny | Check current cashier | Check current cashier | Not independently verified |
 | [Paysafecard]({{< relref "payments" >}}) | Karta przedpłacona | Check current cashier | Check current cashier | Not independently verified |
-| [Bitcoin]({{< relref "payments" >}}) | Kryptowaluta | 20 EUR | 50000 EUR | 10 minut |
-| [Ethereum]({{< relref "payments" >}}) | Kryptowaluta | 20 EUR | 50000 EUR | 5 minut |
+| [Bitcoin]({{< relref "payments" >}}) | Kryptowaluta | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niepotwierdzone niezależnie |
+| [Ethereum]({{< relref "payments" >}}) | Kryptowaluta | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niepotwierdzone niezależnie |
 | [Przelew bankowy]({{< relref "payments" >}}) | Przelew bankowy | Check current cashier | Check current cashier | Not independently verified |
 
 ### Na jakie dane zwrócić uwagę?
@@ -114,9 +114,9 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Przelew bankowy. Warto
 | Parametr | Zapisana wartość | Co sprawdzić |
 |---|---|---|
 | Rodzaj płatności | Przelew bankowy | Sprawdź, czy metoda służy do wpłat, wypłat czy obu operacji. |
-| Minimalna kwota | 50 EUR | Przeliczenie waluty i opłaty mogą zmienić faktyczną kwotę. |
-| Maksymalna kwota | 100000 EUR | Mogą obowiązywać dodatkowe limity dzienne, tygodniowe lub konta. |
-| Podany czas | 1–3 dni robocze | To nie gwarancja; dni bankowe i weryfikacja mogą powodować opóźnienia. |
+| Minimalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
+| Maksymalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
+| Podany czas | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
 | Informacja o bonusie | — | Nie każda metoda musi kwalifikować się do każdej promocji. |
 
 ### Porównaj inne metody płatności
@@ -154,8 +154,8 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Bitcoin. Wartości sł
 | Parametr | Zapisana wartość | Co sprawdzić |
 |---|---|---|
 | Rodzaj płatności | Kryptowaluta | Sprawdź, czy metoda służy do wpłat, wypłat czy obu operacji. |
-| Minimalna kwota | 20 EUR | Przeliczenie waluty i opłaty mogą zmienić faktyczną kwotę. |
-| Maksymalna kwota | 50000 EUR | Mogą obowiązywać dodatkowe limity dzienne, tygodniowe lub konta. |
+| Minimalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
+| Maksymalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
 | Podany czas | 10 minut | To nie gwarancja; dni bankowe i weryfikacja mogą powodować opóźnienia. |
 | Informacja o bonusie | +150% auf 1. wpłata | Nie każda metoda musi kwalifikować się do każdej promocji. |
 
@@ -194,8 +194,8 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Ethereum. Wartości s�
 | Parametr | Zapisana wartość | Co sprawdzić |
 |---|---|---|
 | Rodzaj płatności | Kryptowaluta | Sprawdź, czy metoda służy do wpłat, wypłat czy obu operacji. |
-| Minimalna kwota | 20 EUR | Przeliczenie waluty i opłaty mogą zmienić faktyczną kwotę. |
-| Maksymalna kwota | 50000 EUR | Mogą obowiązywać dodatkowe limity dzienne, tygodniowe lub konta. |
+| Minimalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
+| Maksymalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
 | Podany czas | 5 minut | To nie gwarancja; dni bankowe i weryfikacja mogą powodować opóźnienia. |
 | Informacja o bonusie | +150% auf 1. wpłata | Nie każda metoda musi kwalifikować się do każdej promocji. |
 
@@ -234,9 +234,9 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Mastercard. Wartości 
 | Parametr | Zapisana wartość | Co sprawdzić |
 |---|---|---|
 | Rodzaj płatności | Karta płatnicza | Sprawdź, czy metoda służy do wpłat, wypłat czy obu operacji. |
-| Minimalna kwota | 10 EUR | Przeliczenie waluty i opłaty mogą zmienić faktyczną kwotę. |
-| Maksymalna kwota | 5000 EUR | Mogą obowiązywać dodatkowe limity dzienne, tygodniowe lub konta. |
-| Podany czas | Natychmiast | To nie gwarancja; dni bankowe i weryfikacja mogą powodować opóźnienia. |
+| Minimalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
+| Maksymalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
+| Podany czas | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
 | Informacja o bonusie | +100% do pierwszej wpłaty | Nie każda metoda musi kwalifikować się do każdej promocji. |
 
 ### Porównaj inne metody płatności
@@ -274,9 +274,9 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Neteller. Wartości s�
 | Parametr | Zapisana wartość | Co sprawdzić |
 |---|---|---|
 | Rodzaj płatności | Portfel elektroniczny | Sprawdź, czy metoda służy do wpłat, wypłat czy obu operacji. |
-| Minimalna kwota | 10 EUR | Przeliczenie waluty i opłaty mogą zmienić faktyczną kwotę. |
-| Maksymalna kwota | 10000 EUR | Mogą obowiązywać dodatkowe limity dzienne, tygodniowe lub konta. |
-| Podany czas | Natychmiast | To nie gwarancja; dni bankowe i weryfikacja mogą powodować opóźnienia. |
+| Minimalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
+| Maksymalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
+| Podany czas | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
 | Informacja o bonusie | +100% do pierwszej wpłaty | Nie każda metoda musi kwalifikować się do każdej promocji. |
 
 ### Porównaj inne metody płatności
@@ -285,7 +285,7 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Neteller. Wartości s�
 |---|---|---:|---:|---|
 | Paysafecard | Karta przedpłacona | Check current cashier | Check current cashier | Not independently verified |
 | Visa | Karta płatnicza | Check current cashier | Check current cashier | Not independently verified |
-| Ethereum | Kryptowaluta | 20 EUR | 50000 EUR | 5 minut |
+| Ethereum | Kryptowaluta | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niepotwierdzone niezależnie |
 
 ### Wpłaty i wypłaty
 
@@ -314,9 +314,9 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Paysafecard. Wartości
 | Parametr | Zapisana wartość | Co sprawdzić |
 |---|---|---|
 | Rodzaj płatności | Karta przedpłacona | Sprawdź, czy metoda służy do wpłat, wypłat czy obu operacji. |
-| Minimalna kwota | 10 EUR | Przeliczenie waluty i opłaty mogą zmienić faktyczną kwotę. |
-| Maksymalna kwota | 1000 EUR | Mogą obowiązywać dodatkowe limity dzienne, tygodniowe lub konta. |
-| Podany czas | Natychmiast | To nie gwarancja; dni bankowe i weryfikacja mogą powodować opóźnienia. |
+| Minimalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
+| Maksymalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
+| Podany czas | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
 | Informacja o bonusie | — | Nie każda metoda musi kwalifikować się do każdej promocji. |
 
 ### Porównaj inne metody płatności
@@ -325,7 +325,7 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Paysafecard. Wartości
 |---|---|---:|---:|---|
 | Visa | Karta płatnicza | Check current cashier | Check current cashier | Not independently verified |
 | Neteller | Portfel elektroniczny | Check current cashier | Check current cashier | Not independently verified |
-| Ethereum | Kryptowaluta | 20 EUR | 50000 EUR | 5 minut |
+| Ethereum | Kryptowaluta | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niepotwierdzone niezależnie |
 
 ### Wpłaty i wypłaty
 
@@ -354,9 +354,9 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Skrill. Wartości słu
 | Parametr | Zapisana wartość | Co sprawdzić |
 |---|---|---|
 | Rodzaj płatności | Portfel elektroniczny | Sprawdź, czy metoda służy do wpłat, wypłat czy obu operacji. |
-| Minimalna kwota | 10 EUR | Przeliczenie waluty i opłaty mogą zmienić faktyczną kwotę. |
-| Maksymalna kwota | 10000 EUR | Mogą obowiązywać dodatkowe limity dzienne, tygodniowe lub konta. |
-| Podany czas | Natychmiast | To nie gwarancja; dni bankowe i weryfikacja mogą powodować opóźnienia. |
+| Minimalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
+| Maksymalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
+| Podany czas | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
 | Informacja o bonusie | +100% do pierwszej wpłaty | Nie każda metoda musi kwalifikować się do każdej promocji. |
 
 ### Porównaj inne metody płatności
@@ -394,9 +394,9 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Visa. Wartości służ
 | Parametr | Zapisana wartość | Co sprawdzić |
 |---|---|---|
 | Rodzaj płatności | Karta płatnicza | Sprawdź, czy metoda służy do wpłat, wypłat czy obu operacji. |
-| Minimalna kwota | 10 EUR | Przeliczenie waluty i opłaty mogą zmienić faktyczną kwotę. |
-| Maksymalna kwota | 5000 EUR | Mogą obowiązywać dodatkowe limity dzienne, tygodniowe lub konta. |
-| Podany czas | Natychmiast | To nie gwarancja; dni bankowe i weryfikacja mogą powodować opóźnienia. |
+| Minimalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
+| Maksymalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
+| Podany czas | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
 | Informacja o bonusie | +100% do pierwszej wpłaty | Nie każda metoda musi kwalifikować się do każdej promocji. |
 
 ### Porównaj inne metody płatności
@@ -405,7 +405,7 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Visa. Wartości służ
 |---|---|---:|---:|---|
 | Paysafecard | Karta przedpłacona | Check current cashier | Check current cashier | Not independently verified |
 | Neteller | Portfel elektroniczny | Check current cashier | Check current cashier | Not independently verified |
-| Ethereum | Kryptowaluta | 20 EUR | 50000 EUR | 5 minut |
+| Ethereum | Kryptowaluta | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niepotwierdzone niezależnie |
 
 ### Wpłaty i wypłaty
 
