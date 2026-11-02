@@ -85,7 +85,7 @@ else:
                 errors.append(f"static/_redirects: missing localized legacy redirect {source} -> {target}")
 
 headers = Path("static/_headers").read_text(encoding="utf-8")
-if re.search(r"(?im)^\\s*X-Robots-Tag\\s*:\\s*noindex", headers):
+if re.search(r"(?im)^\s*X-Robots-Tag\s*:\s*noindex", headers):
     errors.append("static/_headers: site-wide X-Robots-Tag noindex must not block public indexing")
 
 if errors:
