@@ -142,15 +142,13 @@ As ligações para sites de terceiros são disponibilizadas como fontes ou recur
 
 Textos, imagens e outros materiais estão protegidos pelas normas aplicáveis de propriedade intelectual. A reutilização fora das exceções legais requer autorização do titular dos direitos.
 
-## Nome do editor e licença anteriormente indicada
+## Nome do editor e referência de licença MGA
 
 O nome do editor fornecido para este site é **Beef Gaming plc**.
 
-A informação legal anterior indicava a licença **Malta Gaming Authority (MGA), MGA/CRP/237/2013**, descrita como uma B2C Gaming Service Licence com data de emissão inicial de 1 de agosto de 2018.
+A referência **MGA/CRP/237/2013** apresenta atualmente o estado **Licensed** no [selo dinâmico de autorização da MGA](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN). No entanto, o registo identifica **LeoVegas Gaming plc** como titular da licença e apresenta domínios como leovegas.com, expekt.com, royalpanda.com e gogocasino.com. **Beef Gaming plc e beef.casino não constam como titular da licença nem como domínios autorizados.**
 
-**Importante:** O [selo dinâmico de autorização da MGA](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN) identifica atualmente **LeoVegas Gaming plc** como titular da licença e apresenta domínios como leovegas.com, expekt.com, royalpanda.com e gogocasino.com. Não indica Beef Gaming plc nem beef.casino. Assim, a referência anterior é mantida apenas como registo histórico. Não comprova que a Beef Gaming plc ou a Beef Casino detenha uma licença da MGA e não deve ser apresentada como licença atual deste site ou casino.
-
-Os dados de registo societário do editor e um contacto editorial/de privacidade verificado continuam por confirmar antes do lançamento.
+Assim, a licença mantém um estado ativo no registo da MGA, mas esse registo não comprova autorização da MGA para a Beef Gaming plc, GALAKTIKA N.V. ou beef.casino. O nome do editor **Beef Gaming plc** é reproduzido conforme fornecido pelo proprietário do site; não constitui uma identidade jurídica nem um titular de licença verificados de forma independente. O registo societário e os contactos editoriais/de privacidade verificados continuam a exigir confirmação documental oficial antes do lançamento.
 
 ## Dados do operador do casino — BEEF Casino
 
