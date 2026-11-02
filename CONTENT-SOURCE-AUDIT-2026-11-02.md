@@ -182,3 +182,20 @@ Added country-specific, official or public-authority support information to the 
 - EN: added Gambling Therapy as a free global multilingual online support service. The page directs readers to local official services for country-specific exclusion and does not imply that one country's self-exclusion register applies globally.
 - DE: rechecked BIÖG's official gambling-addiction counselling page. It confirms 0800 1 37 27 00 is free, with current published hours Monday-Thursday 10:00-22:00 and Friday-Sunday 10:00-18:00. Added GGL's official directory of counselling and support services and explicitly distinguish GGL's regulatory role from direct counselling.
 - All six responsible-gambling pages are now marked `editorial-review-pending`; country-specific phone numbers, hours, eligibility and links require a final human recheck before launch.
+
+## 14. Account-help cleanup — unsupported deposit and withdrawal figures
+
+A second pass over localized account-help guides found stale, unsupported commercial claims that were not covered by the payment-page cleanup:
+
+- PL, ES, PT, JA and EN still linked to `instantcasino.com/faq`, despite the current brand and domain being Beef Casino / `beef.casino`.
+- Those pages stated a universal €20 minimum deposit without a sufficiently current primary source.
+- PL, ES, PT, JA and EN still repeated catalogue claims of instant-to-three-business-day withdrawal processing.
+
+Remediation:
+- Removed the stale Instant Casino FAQ link and unsupported €20 figure in all five affected languages.
+- Replaced them with neutral wording: minimum deposit and available methods depend on the cashier, account, payment method and country; readers must check current operator terms.
+- Removed universal instant/three-day withdrawal promises in all five languages and stated that timing depends on payment method, checks and account.
+- Updated all five page dates and kept review status at `editorial-review-pending`.
+- DE was checked and did not contain these specific stale figures or the Instant Casino FAQ link.
+
+A follow-up text scan across all six account-help files found no remaining `instantcasino.com` FAQ link, €20 minimum-deposit statement or instant-to-three-business-day processing promise.
