@@ -68,7 +68,7 @@
 <link rel="alternate" hreflang="x-default" href="{{ $default }}">
 
 {{ with .OutputFormats.Get "RSS" }}
-<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ $brand }}">
+<link rel="alternate" type="application/rss+xml" href="{{ printf "%s%s" $canonicalBase .RelPermalink }}" title="{{ $brand }}">
 {{ end }}
 
 {{ if .IsPage }}
@@ -92,7 +92,7 @@
   "@context":"https://schema.org",
   "@type":"Organization",
   "name":{{ $brand | jsonify | safeJS }},
-  "url":{{ .Site.BaseURL | jsonify | safeJS }}
+  "url":{{ printf "%s/" $canonicalBase | jsonify | safeJS }}
 }
 </script>
 {{ end }}
@@ -120,8 +120,8 @@
   "description":{{ $description | jsonify | safeJS }},
   "inLanguage":{{ .Site.Language.Lang | jsonify | safeJS }},
   "mainEntityOfPage":{"@type":"WebPage","@id":{{ $canonicalURL | jsonify | safeJS }}},
-  "author":{{ if and $authorSlug $authorName }}{"@type":"Person","@id":{{ printf "%s%s/authors/%s/#person" $canonicalBase $.Site.LanguagePrefix $authorSlug | jsonify | safeJS }},"name":{{ $authorName | jsonify | safeJS }},"url":{{ printf "%s%s/authors/%s/" (strings.TrimSuffix "/" site.BaseURL) $.Site.LanguagePrefix $authorSlug | jsonify | safeJS }}}{{ else }}{"@type":"Organization","name":{{ $settings.author | jsonify | safeJS }}}{{ end }},
-  "publisher":{"@type":"Organization","name":{{ $brand | jsonify | safeJS }},"url":{{ .Site.BaseURL | jsonify | safeJS }}}
+  "author":{{ if and $authorSlug $authorName }}{"@type":"Person","@id":{{ printf "%s%s/authors/%s/#person" $canonicalBase $.Site.LanguagePrefix $authorSlug | jsonify | safeJS }},"name":{{ $authorName | jsonify | safeJS }},"url":{{ printf "%s%s/authors/%s/" $canonicalBase $.Site.LanguagePrefix $authorSlug | jsonify | safeJS }}}{{ else }}{"@type":"Organization","name":{{ $settings.author | jsonify | safeJS }}}{{ end }},
+  "publisher":{"@type":"Organization","name":{{ $brand | jsonify | safeJS }},"url":{{ printf "%s/" $canonicalBase | jsonify | safeJS }}}
   {{- with .Date }},"datePublished":{{ .Format "2006-01-02" | jsonify | safeJS }}{{ end }}
   {{- with .Lastmod }},"dateModified":{{ .Format "2006-01-02" | jsonify | safeJS }}{{ end }}
 }
@@ -130,7 +130,7 @@
   "@context":"https://schema.org",
   "@type":"WebPage",
   "name":{{ $title | jsonify | safeJS }},
-  "url":{{ .Permalink | jsonify | safeJS }},
+  "url":{{ $canonicalURL | jsonify | safeJS }},
   "description":{{ $description | jsonify | safeJS }},
   "inLanguage":{{ .Site.Language.Lang | jsonify | safeJS }},
   "isPartOf":{"@type":"WebSite","name":{{ $settings.brand | jsonify | safeJS }},"url":{{ .Site.BaseURL | jsonify | safeJS }}},
@@ -147,11 +147,11 @@
   "@context":"https://schema.org",
   "@type":"BreadcrumbList",
   "itemListElement":[
-    {"@type":"ListItem","position":1,"name":{{ partial "t.html" "home" | jsonify | safeJS }},"item":{{ .Site.Home.Permalink | jsonify | safeJS }}}
+    {"@type":"ListItem","position":1,"name":{{ partial "t.html" "home" | jsonify | safeJS }},"item":{{ printf "%s%s" $canonicalBase .Site.Home.RelPermalink | jsonify | safeJS }}}
     {{- if .Parent -}}
-    ,{"@type":"ListItem","position":2,"name":{{ .Parent.Title | jsonify | safeJS }},"item":{{ .Parent.Permalink | jsonify | safeJS }}}
+    ,{"@type":"ListItem","position":2,"name":{{ .Parent.Title | jsonify | safeJS }},"item":{{ printf "%s%s" $canonicalBase .Parent.RelPermalink | jsonify | safeJS }}}
     {{- end -}}
-    ,{"@type":"ListItem","position":{{ if .Parent }}3{{ else }}2{{ end }},"name":{{ .Title | jsonify | safeJS }},"item":{{ .Permalink | jsonify | safeJS }}}
+    ,{"@type":"ListItem","position":{{ if .Parent }}3{{ else }}2{{ end }},"name":{{ .Title | jsonify | safeJS }},"item":{{ $canonicalURL | jsonify | safeJS }}}
   ]
 }
 </script>
