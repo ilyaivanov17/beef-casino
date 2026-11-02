@@ -161,7 +161,7 @@ Beef Casinoは、ゲーム、ボーナス、決済方法などに関する編集
 - **運営会社が記載する所在地:** Scharlooweg 39, Willemstad, Curaçao
 - **決済処理会社:** Unionstar Limited（キプロス、登録番号 HE 356131）、Agias Fylaxeos & Zinonos Rossidi 2, 1st Floor, 3082 Limassol, Cyprus
 - **プレイヤーサポート:** 24時間年中無休のライブチャット、メール **help-beef@support.win**（[Casino City](https://online.casinocity.com/casinos/beef-casino/)にも掲載）、Telegram **[@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot)**
-- **電話:** [+49 10 111 0278](tel:+49101110278)（提供された連絡先電話番号）。
+- **電話:** [+49 10 111 0278](tel:+49101110278)（サイト所有者が確認した連絡先電話番号）。
 - **公式サイトに掲載されているサービス:** スロット、ライブカジノ、インスタントゲーム、テーブルゲーム、スポーツ、eスポーツ
 - **利用規約上の最低年齢:** 18歳
 - **地域制限:** 利用規約には、登録、入金、リアルマネーでのプレイが禁止されている国・地域が記載されています。登録前に[公式利用規約](https://beef.casino/terms-and-conditions)で最新の全リストを確認してください。
