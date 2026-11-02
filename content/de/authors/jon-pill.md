@@ -13,7 +13,7 @@ author_id: author-7
 role: Game Analyst und Glücksspieljournalist
 photo: images/Jon_Pill.webp
 bio: Jon Pill arbeitet seit 2015 als freiberuflicher Autor und Glücksspieljournalist. Seine Themen sind Spielstrategien, Poker
-  und Casinospiele; Er veröffentlicht Beiträge unter seinem Medium-Profil.
+  und Casinospiele. Er veröffentlicht Beiträge unter seinem Medium-Profil.
 label: Spielstrategien, Pokerregeln, Casinospiele und Analyse von Spielmechaniken
 social:
   linkedin: ''
