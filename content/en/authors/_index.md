@@ -6,7 +6,6 @@ type: authors
 date: 2026-09-27
 lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
-noindex: true
 build:
   render: always
   list: always
@@ -16,11 +15,11 @@ build:
 
 ## Public professional profiles
 
-The names and links below are public professional references included for background only. We have not independently confirmed that these people currently work with or contribute to Beef Casino, and publication permission has not been documented. Listing a person does not imply affiliation, endorsement or that they reviewed any page. Keep this directory non-indexable until each person's affiliation, permission to publish the profile and link accuracy have been verified.
+The names and links below are public professional references included for background only. We have not independently confirmed that these people currently work with or contribute to Beef Casino, and publication permission has not been documented. Listing a person does not imply affiliation, endorsement or that they reviewed any page. Individual profile pages are not published because affiliation and permission to publish biographies have not been confirmed. This directory lists only the public professional references linked below and does not imply that the individuals contribute to Beef Casino.
 
 This page lists seven public professional profiles for background only. The individuals’ current relationship with Beef Casino and permission to publish these profiles have not been independently confirmed.
 
-The author directory is also a useful route into the editorial content. The contributors’ stated areas help readers understand the background behind material about casino games, promotions and payments. A professional biography is not used as evidence for a particular game result or personal winnings.
+The directory is also a route into the editorial content. The listed individuals’ stated professional areas help readers understand the background behind material about casino games, promotions and payments. A professional biography is not used as evidence for a particular game result or personal winnings.
 
 | Author | Focus | Public profile |
 |---|---|---|
