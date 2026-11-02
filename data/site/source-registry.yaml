@@ -7,11 +7,11 @@ records:
   last_verified: '2026-11-02'
   verification_note: 'The operator terms identify GALAKTIKA N.V., Curaçao registration 140803, and publish licence reference OGL/2024/169/0146. This is an operator-published statement, not an independent live extract from the Curaçao Gaming Authority register and not evidence of authorization in Germany or any other specific market.'
 - key: operator_contact
-  description: Official support channels for casino player-account issues; not contact details for the independent Beef Casino editorial website
+  description: Official player-support channels for the BEEF Casino operator; not contact details for the independent Beef Casino editorial website
   source_url: 'https://beef.casino/contacts'
   source_type: operator_primary
   last_verified: '2026-11-02'
-  verification_note: 'The official contact page advertises 24/7 live chat, email and Telegram support. These channels belong to the casino operator and must not be presented as editorial or privacy contacts for this website.'
+  verification_note: 'The official contact page lists live chat available 24/7, an email link and Telegram @BEEF_ENsupport_bot. The operator-support email used in the localized legal pages is help-beef@support.win; the Cloudflare-protected email link is not exposed as plain text in the fetched page, while the same mailbox is independently listed by Casino City at https://online.casinocity.com/casinos/beef-casino/. No telephone number is published on the official contact page. The operator Terms identify GALAKTIKA N.V. (company no. 140803) at Scharlooweg 39, Willemstad, Curaçao. These are casino-player support and operator details only; they do not identify the publisher or provide a verified editorial/privacy contact for this independent website.'
 - key: regulator_license_register
   description: Current Curaçao Gaming Authority online gaming licence register and exact-domain certificate
   source_url: 'https://www.cga.cw/en/133i348441001'
