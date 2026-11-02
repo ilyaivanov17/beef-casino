@@ -214,3 +214,43 @@ Important scope limit: the certificate inspected names **beefcasino.com**, not *
 A diff review found English fallback labels left in localized payment tables in ES, PL, PT and JA ("Check current cashier" and "Not independently verified"). These labels have now been translated in all four affected payment guides. DE had no such English fallback labels. The payment amounts, limits and timing claims remain deliberately unverified and are still directed to the current cashier; no numerical payment claim has been reintroduced.
 
 A full human translation review is still required before launch.
+
+
+## 17. Second payment-table audit — residual figures and catalogue scope
+
+A deeper review of all six payment guides found residual data that the first pass had not removed:
+
+- EN retained a bank-transfer estimate of 1–3 business days and several method-specific promotion notes (including 100%/150% deposit claims).
+- PL retained 10-minute and 5-minute cryptocurrency timing estimates and method-specific promotion notes.
+- ES, PT and JA retained method-specific 100%/150% promotion notes in payment-detail tables.
+- The method names in the comparison tables were catalogue references, not independently verified evidence that the methods are currently offered to every account.
+
+Remediation on this branch:
+- Replaced the remaining EN bank-transfer estimate and PL crypto timing figures with cashier-check wording.
+- Removed the residual method-specific promotion percentages from EN, PL, ES, PT and JA payment guides; current offer terms must be checked separately.
+- Added explicit catalogue-scope caveats in EN, PL, ES, PT and JA: a method name in the project catalogue does not prove current account-level availability.
+- DE's payment guide contains no comparable stored method table or numerical processing promises in the reviewed content.
+
+The payment guides remain `editorial-review-pending`. No method, limit, fee, bonus eligibility or processing time should be treated as verified without current country/account-specific operator evidence.
+
+## 18. Publisher legal notice, privacy and author-profile audit
+
+### Publisher identity and contact
+
+A review of all six localized legal pages (DE / EN / PL / ES / PT / JA) confirms that they explicitly state the responsible publisher/legal entity and a working editorial/privacy contact have **not** been verified. Each page says the legal information is incomplete and must be completed before launch. This is the correct pre-launch warning, but it is not a substitute for the missing legal notice.
+
+**Launch blockers:** identify the actual publisher/controller; verify its legal form, registered/service address and contact channel; identify the hosting, email, analytics, consent and affiliate-tracking providers actually used; confirm data categories, purposes, legal bases, retention periods, international transfers, cookie/local-storage behaviour and processor arrangements; then have the privacy notice and any required imprint/legal notice reviewed for each target jurisdiction. Do not repurpose the casino operator's player-support email as the publisher's editorial/privacy contact.
+
+The cookie/privacy copy includes implementation-specific statements (for example, the `cookie_preferences` local-storage key and analytics being disabled). These must be checked against the built site and production infrastructure before they are represented as facts. The current project settings and content alone do not prove the actual production processing configuration.
+
+### Casino operator information versus publisher information
+
+The localized legal pages distinguish the casino operator from the publisher and attribute operator identity/licence information to the operator's terms. The regulator-issued CGA certificate currently inspected names `beefcasino.com`, not `beef.casino`; it therefore does not independently establish the licence/domain relationship for the latter. Keep the operator details clearly attributed and do not present the certificate as covering the editorial website domain or any local market permission.
+
+### Author profiles and permissions
+
+The six locale author directories previously described seven named people as contributors working on the project. That relationship had not been substantiated. The directories now describe the entries as public professional references only, state that current affiliation and permission to publish have not been independently verified, and clarify that listing does not imply authorship, endorsement or page review. The directories remain non-indexable pending verification.
+
+The seven repeated profile sections in each localized About page also contained generic statements asserting editorial contribution at Beef Casino. Those statements have been replaced with explicit neutral profile-context notices in all six About pages. Author-profile indexing must remain disabled until the publisher has documented each person's identity, current relationship (if any), accurate biography, public-link accuracy and written permission to publish the profile. Remove any profile for which those checks cannot be completed.
+
+All six About pages and all six author directories remain subject to independent editorial and translation review. No contributor is represented as having tested, reviewed or approved a page solely because a public professional profile is listed.
