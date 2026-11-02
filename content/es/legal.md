@@ -3,7 +3,7 @@ title: Información legal y privacidad
 description: 'Información legal, privacidad, cookies y detalles importantes de este sitio informativo.'
 type: page
 seo_title: Información legal y privacidad | Beef Casino
-lastmod: '2026-11-01'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -29,7 +29,7 @@ Esta guía reúne la información por temas para facilitar la comparación de re
 
 Beef Casino es un sitio informativo y comparativo sobre casinos en línea. Este aviso describe los tipos de tratamiento que pueden producirse al visitar la web o contactar con la redacción. Los detalles técnicos también dependen de los servicios de alojamiento y correo que se utilicen realmente.
 
-Para consultas sobre privacidad, contacta con el equipo editorial de Beef Casino en Los datos de contacto se publicarán después de verificarlos. o en el teléfono Los datos de contacto se publicarán después de verificarlos.. Facilita únicamente los datos necesarios para tramitar la solicitud.
+La entidad responsable y un canal de contacto verificado para consultas sobre privacidad todavía no se han confirmado. No envíes datos personales ni información confidencial a través de un canal no verificado. Antes del lanzamiento deben añadirse a este aviso la identidad de la entidad responsable y un medio de contacto operativo.
 
 ## 2. Datos técnicos de acceso
 
@@ -61,13 +61,13 @@ Los datos deben conservarse solo durante el tiempo necesario para la finalidad c
 
 ## 9. Derechos de privacidad
 
-Según la normativa aplicable, puedes tener derecho a acceder, rectificar o suprimir datos personales, limitar u oponerte al tratamiento y solicitar la portabilidad. Cuando el consentimiento sea la base, puedes retirarlo para el futuro. Utiliza los contactos anteriores para presentar una solicitud de privacidad. También puedes reclamar ante una autoridad competente de protección de datos.
+Según la normativa aplicable, puedes tener derecho a acceder, rectificar o suprimir datos personales, limitar u oponerte al tratamiento y solicitar la portabilidad. Cuando el consentimiento sea la base, puedes retirarlo para el futuro. Actualmente no se publica un canal de contacto verificado para solicitudes de privacidad; antes del lanzamiento deben añadirse la entidad responsable y sus datos de contacto. También puedes reclamar ante una autoridad competente de protección de datos.
 
 ## 10. Actualizaciones
 
 Este aviso puede actualizarse cuando cambien el sitio, sus funciones o los requisitos legales. La versión vigente se publicará en esta página.
 
-**Última actualización: 17 de octubre de 2026**
+**Última actualización: 2 de noviembre de 2026**
 
 ---
 
@@ -119,10 +119,9 @@ Utiliza los controles de consentimiento disponibles en el sitio. Borrar el almac
 
 **Equipo editorial de Beef Casino**
 
-- Correo electrónico: Los datos de contacto se publicarán después de verificarlos.
-- Teléfono: Los datos de contacto se publicarán después de verificarlos.
+- Estado del contacto: La entidad responsable y un canal operativo de contacto editorial aún no se han verificado.
 
-Esta página se refiere a un sitio informativo y comparativo sobre casinos en línea. Los datos anteriores se destinan a consultas editoriales, correcciones, referencias de fuentes y preguntas generales.
+Esta información legal está incompleta y no constituye un aviso legal completo. Antes del lanzamiento deben añadirse la identidad de la entidad responsable y los datos de contacto válidos a partir de documentación oficial.
 
 ## Naturaleza del sitio
 
