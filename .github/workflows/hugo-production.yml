@@ -46,7 +46,7 @@ jobs:
       - name: Validate generated sitemap
         run: python scripts/check-sitemap.py
 
-      - name: Validate generated canonical, hreflang and noindex tags
+      - name: Validate generated canonical, hreflang and public indexing tags
         run: python scripts/check-generated-seo.py
 
       - name: Check public output for leaked files
