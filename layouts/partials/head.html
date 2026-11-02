@@ -6,6 +6,9 @@
 {{ $settings := dict }}
 {{ with $settingsPage }}{{ $settings = .Params }}{{ end }}
 {{ $brand := $settings.brand | default site.Title }}
+{{/* Pin canonical SEO URLs to the explicitly approved production domain, regardless of preview build env. */}}
+{{ $canonicalBase := "https://beef.slot-reviews.com" }}
+{{ $canonicalURL := printf "%s%s" $canonicalBase .RelPermalink }}
 {{ $title := .Params.seo_title | default (cond .IsHome $brand (printf "%s | %s" .Title $brand)) }}
 {{ $description := .Params.description | default $settings.description }}
 {{ $keywords := .Params.keywords | default slice }}
@@ -35,13 +38,14 @@
 {{/* Indexing stays disabled until the launch review is complete; /go/ routes are excluded independently. */}}
 {{ $path := strings.TrimSuffix "/" .RelPermalink }}
 {{ $isGoRoute := or (eq $path "/go") (hasPrefix $path "/go/") }}
-{{ $isIndexable := and .Site.Params.indexingEnabled (not $isGoRoute) }}
+{{/* Fail closed: indexing requires an explicit launch-review code change, not an environment override. */}}
+{{ $isIndexable := false }}
 {{ if $isIndexable }}<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">{{ else }}<meta name="robots" content="noindex,follow,noarchive">{{ end }}
-<link rel="canonical" href="{{ .Permalink }}">
+<link rel="canonical" href="{{ $canonicalURL }}">
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
 <meta property="og:title" content="{{ $title }}">
 <meta property="og:description" content="{{ $description }}">
-<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:url" content="{{ $canonicalURL }}">
 <meta property="og:site_name" content="{{ $brand }}">
 <meta property="og:locale" content="{{ $settings.locale | default .Site.Language.Lang }}">
 {{ range .AllTranslations }}{{ if ne .Language.Lang $.Language.Lang }}{{ $translationSettings := .Site.GetPage "/editorial/settings" }}<meta property="og:locale:alternate" content="{{ $translationSettings.Params.locale | default .Language.Lang }}">{{ end }}{{ end }}
@@ -54,13 +58,13 @@
 <meta name="twitter:image" content="{{ $og | absURL }}">
 <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
 
-{{ $default := .Site.Home.Permalink }}
+{{ $default := printf "%s%s" $canonicalBase .Site.Home.RelPermalink }}
 {{ $hasGerman := false }}
 {{ range .AllTranslations }}
-  <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
+  <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ $canonicalURL }}">
   {{ if eq .Language.Lang "de" }}{{ $default = .Permalink }}{{ $hasGerman = true }}{{ end }}
 {{ end }}
-{{ if not $hasGerman }}{{ $default = .Site.Home.Permalink }}{{ end }}
+{{ if not $hasGerman }}{{ $default = printf "%s%s" $canonicalBase .Site.Home.RelPermalink }}{{ end }}
 <link rel="alternate" hreflang="x-default" href="{{ $default }}">
 
 {{ with .OutputFormats.Get "RSS" }}
@@ -78,7 +82,7 @@
   "@context":"https://schema.org",
   "@type":"WebSite",
   "name":{{ $settings.brand | jsonify | safeJS }},
-  "url":{{ .Site.BaseURL | jsonify | safeJS }},
+  "url":{{ printf "%s/" $canonicalBase | jsonify | safeJS }},
   "description":{{ $description | jsonify | safeJS }},
   "inLanguage":{{ .Site.Language.Lang | jsonify | safeJS }}
 }
@@ -104,7 +108,7 @@
 {{- with .Params.social.linkedin }}{{ $sameAs = $sameAs | append . }}{{ end -}}
 {{- with .Params.social.website }}{{ $sameAs = $sameAs | append . }}{{ end -}}
 {{- with .Params.muckrack }}{{ $sameAs = $sameAs | append . }}{{ end -}}
-{{- $person := dict "@context" "https://schema.org" "@type" "Person" "@id" (printf "%s#person" .Permalink) "name" .Title "url" .Permalink "jobTitle" (.Params.role | default "iGaming-Autor und Redakteur") "sameAs" $sameAs -}}
+{{- $person := dict "@context" "https://schema.org" "@type" "Person" "@id" (printf "%s#person" $canonicalURL) "name" .Title "url" $canonicalURL "jobTitle" (.Params.role | default "iGaming-Autor und Redakteur") "sameAs" $sameAs -}}
 {{- with .Params.photo }}{{ $person = merge $person (dict "image" (. | absURL)) }}{{ end -}}
 {{ $person | jsonify | safeJS }}
 {{ else if or (eq .Type "bonuses") (eq .Type "deposits") (eq .Type "slots") (eq .Type "faq") (eq .Type "page") }}
@@ -112,11 +116,11 @@
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":{{ $title | jsonify | safeJS }},
-  "url":{{ .Permalink | jsonify | safeJS }},
+  "url":{{ $canonicalURL | jsonify | safeJS }},
   "description":{{ $description | jsonify | safeJS }},
   "inLanguage":{{ .Site.Language.Lang | jsonify | safeJS }},
-  "mainEntityOfPage":{"@type":"WebPage","@id":{{ .Permalink | jsonify | safeJS }}},
-  "author":{{ if and $authorSlug $authorName }}{"@type":"Person","@id":{{ printf "%s%s/authors/%s/#person" (strings.TrimSuffix "/" site.BaseURL) $.Site.LanguagePrefix $authorSlug | jsonify | safeJS }},"name":{{ $authorName | jsonify | safeJS }},"url":{{ printf "%s%s/authors/%s/" (strings.TrimSuffix "/" site.BaseURL) $.Site.LanguagePrefix $authorSlug | jsonify | safeJS }}}{{ else }}{"@type":"Organization","name":{{ $settings.author | jsonify | safeJS }}}{{ end }},
+  "mainEntityOfPage":{"@type":"WebPage","@id":{{ $canonicalURL | jsonify | safeJS }}},
+  "author":{{ if and $authorSlug $authorName }}{"@type":"Person","@id":{{ printf "%s%s/authors/%s/#person" $canonicalBase $.Site.LanguagePrefix $authorSlug | jsonify | safeJS }},"name":{{ $authorName | jsonify | safeJS }},"url":{{ printf "%s%s/authors/%s/" (strings.TrimSuffix "/" site.BaseURL) $.Site.LanguagePrefix $authorSlug | jsonify | safeJS }}}{{ else }}{"@type":"Organization","name":{{ $settings.author | jsonify | safeJS }}}{{ end }},
   "publisher":{"@type":"Organization","name":{{ $brand | jsonify | safeJS }},"url":{{ .Site.BaseURL | jsonify | safeJS }}}
   {{- with .Date }},"datePublished":{{ .Format "2006-01-02" | jsonify | safeJS }}{{ end }}
   {{- with .Lastmod }},"dateModified":{{ .Format "2006-01-02" | jsonify | safeJS }}{{ end }}
@@ -130,7 +134,7 @@
   "description":{{ $description | jsonify | safeJS }},
   "inLanguage":{{ .Site.Language.Lang | jsonify | safeJS }},
   "isPartOf":{"@type":"WebSite","name":{{ $settings.brand | jsonify | safeJS }},"url":{{ .Site.BaseURL | jsonify | safeJS }}},
-  "author":{{ if .Params.author }}{"@type":"Person","@id":{{ printf "%sauthors/%s/#person" site.BaseURL .Params.author | jsonify | safeJS }},"name":{{ .Params.author_name | default "Marco Ibarra" | jsonify | safeJS }},"jobTitle":{{ .Params.author_role | default "iGaming-Autor und Redakteur" | jsonify | safeJS }},"url":{{ printf "%sauthors/%s/" site.BaseURL .Params.author | jsonify | safeJS }}}{{ else }}{"@type":"Organization","name":{{ $settings.author | jsonify | safeJS }}}{{ end }}
+  "author":{{ if .Params.author }}{"@type":"Person","@id":{{ printf "%sauthors/%s/#person" (printf "%s/" $canonicalBase) .Params.author | jsonify | safeJS }},"name":{{ .Params.author_name | default "Marco Ibarra" | jsonify | safeJS }},"jobTitle":{{ .Params.author_role | default "iGaming-Autor und Redakteur" | jsonify | safeJS }},"url":{{ printf "%sauthors/%s/" (printf "%s/" $canonicalBase) .Params.author | jsonify | safeJS }}}{{ else }}{"@type":"Organization","name":{{ $settings.author | jsonify | safeJS }}}{{ end }}
 }
 {{ end }}
 </script>
