@@ -61,7 +61,7 @@
 {{ $default := printf "%s%s" $canonicalBase .Site.Home.RelPermalink }}
 {{ $hasGerman := false }}
 {{ range .AllTranslations }}
-  <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ $canonicalURL }}">
+  <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ printf "%s%s" $canonicalBase .RelPermalink }}">
   {{ if eq .Language.Lang "de" }}{{ $default = printf "%s%s" $canonicalBase .RelPermalink }}{{ $hasGerman = true }}{{ end }}
 {{ end }}
 {{ if not $hasGerman }}{{ $default = printf "%s%s" $canonicalBase .Site.Home.RelPermalink }}{{ end }}
