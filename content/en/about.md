@@ -21,8 +21,6 @@ This guide groups existing information by topic so rules and limitations are eas
 
 The material is editorial information. RTP figures, bonus terms, payment details and legal availability must be checked against current primary sources before publication. Author profiles preserve the project’s recorded details and do not imply that a contributor has reviewed or approved every merged text.
 
-## Contact the Beef Casino editorial team
-
 ## Contact the editorial team
 
 **Contact status:** The responsible entity and a working editorial contact channel have not yet been verified, so no contact details are published.
@@ -48,8 +46,6 @@ Describe the topic, when the issue occurred and what needs attention. Share only
 Never send passwords, recovery codes, full payment-card data or another person's account details. Share personal information only when it is necessary to handle your request.
 
 ---
-
-## Editorial policy and comparison method | Beef Casino
 
 # Editorial policy and comparison method
 
