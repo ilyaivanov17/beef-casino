@@ -157,7 +157,7 @@ Die folgenden Angaben beschreiben die in diesem Leitfaden behandelte Casinomarke
 - **Laut Betreiber angegebene Anschrift:** Scharlooweg 39, Willemstad, Curaçao
 - **Zahlungsdienstleister:** Unionstar Limited, Zypern, Registernummer HE 356131; Agias Fylaxeos & Zinonos Rossidi 2, 1. Stock, 3082 Limassol, Zypern
 - **Spieler-Support:** Live-Chat rund um die Uhr; E-Mail **help-beef@support.win** (auch bei [Casino City](https://online.casinocity.com/casinos/beef-casino/) aufgeführt); Telegram **[@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot)**
-- **Telefon:** [+49 10 111 0278](tel:+49101110278) (angegebene Kontakttelefonnummer).
+- **Telefon:** [+49 10 111 0278](tel:+49101110278) (vom Website-Inhaber bestätigte Kontakttelefonnummer).
 - **Angebot laut offizieller Website:** Slots, Live-Casino, Instant Games, Tischspiele, Sport und E-Sport
 - **Mindestalter laut Bedingungen:** 18 Jahre
 - **Gebietsbeschränkungen:** Die Bedingungen nennen Länder und Gebiete, in denen Registrierung, Einzahlungen oder Echtgeldspiel untersagt sind. Lies vor einer Registrierung die vollständige aktuelle Liste in den [offiziellen Bedingungen](https://beef.casino/terms-and-conditions).
