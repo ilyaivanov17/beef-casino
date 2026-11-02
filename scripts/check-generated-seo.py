@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Validate generated HTML SEO tags against the pre-launch policy."""
+"""Validate generated HTML SEO tags and public indexing policy."""
 from pathlib import Path
 import re
 import sys
 from urllib.parse import urlsplit
 
 BASE = "https://beef.slot-reviews.com/"
-EXPECTED_ROBOTS = "noindex,follow,noarchive"
+EXPECTED_ROBOTS = "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1"
 
 def tags(html, name):
     return re.findall(r"<" + re.escape(name) + r"\b[^>]*>", html, flags=re.IGNORECASE)
@@ -50,8 +50,10 @@ for page in pages:
         continue
     if len(canonicals) != 1 or not canonicals[0].startswith(BASE):
         errors.append(f"{rel}: expected exactly one canonical under {BASE}, got {canonicals}")
-    if EXPECTED_ROBOTS not in robots:
-        errors.append(f"{rel}: expected robots={EXPECTED_ROBOTS}, got {robots}")
+    if "authors" in rel_parts and rel_parts[-1] == "index.html" and EXPECTED_ROBOTS not in robots:
+        errors.append(f"{rel}: author directory must be indexable, expected robots={EXPECTED_ROBOTS}, got {robots}")
+    elif EXPECTED_ROBOTS not in robots and not (rel.as_posix() == "404.html" or is_redirect):
+        errors.append(f"{rel}: expected public page robots={EXPECTED_ROBOTS}, got {robots}")
     for href in alternates:
         if not href.startswith(BASE):
             errors.append(f"{rel}: hreflang points outside canonical domain: {href}")
@@ -83,12 +85,12 @@ else:
                 errors.append(f"static/_redirects: missing localized legacy redirect {source} -> {target}")
 
 headers = Path("static/_headers").read_text(encoding="utf-8")
-if "X-Robots-Tag: noindex, follow" not in headers:
-    errors.append("static/_headers: missing site-wide X-Robots-Tag noindex safeguard")
+if re.search(r"(?im)^\\s*X-Robots-Tag\\s*:\\s*noindex", headers):
+    errors.append("static/_headers: site-wide X-Robots-Tag noindex must not block public indexing")
 
 if errors:
     print("SEO OUTPUT AUDIT: FAIL")
     print("\n".join(errors[:100]))
     sys.exit(1)
 
-print(f"SEO OUTPUT AUDIT: PASS ({len(pages)} HTML files scanned; canonical domain and noindex verified on content pages)")
+print(f"SEO OUTPUT AUDIT: PASS ({len(pages)} HTML files scanned; canonical domain and indexability verified on public pages)")
