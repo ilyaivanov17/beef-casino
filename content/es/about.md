@@ -3,7 +3,7 @@ title: 'Sobre Beef Casino: equipo editorial y metodología'
 description: 'Conoce nuestro método editorial, la revisión de fuentes y las responsabilidades del equipo.'
 type: page
 seo_title: 'Sobre Beef Casino: equipo editorial y metodología | Beef Casino'
-lastmod: '2026-10-28'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -37,12 +37,9 @@ El contenido es información editorial. Antes de publicar, los datos de RTP, bon
 
 ## Contacto con la redacción
 
-**Equipo editorial de Beef Casino**
+**Estado del contacto:** la entidad responsable y un canal operativo de contacto editorial aún no se han verificado, por lo que no se publican datos de contacto.
 
-- Correo electrónico: Los datos de contacto se publicarán después de verificarlos.
-- Teléfono: Los datos de contacto se publicarán después de verificarlos.
-
-Utiliza estos datos para enviar correcciones, preguntar por las fuentes, informar de enlaces rotos o problemas de accesibilidad y proponer colaboraciones. Siempre que puedas, incluye la URL y el fragmento exacto.
+Esta página no puede recibir consultas actualmente. No envíes datos personales ni información confidencial. Antes de publicar, deben confirmarse e incluirse la identidad de la entidad responsable y los datos de contacto válidos.
 
 Este sitio es un portal informativo y comparativo, no un operador de juego. Para asuntos de cuenta, depósitos, retiradas o bonos, contacta con el servicio oficial del operador correspondiente.
 
