@@ -21,8 +21,6 @@ Ten przewodnik porządkuje istniejące informacje według tematów, aby łatwiej
 
 Treści mają charakter redakcyjny. Dane dotyczące RTP, bonusów, płatności i dostępności prawnej należy przed publikacją sprawdzić w aktualnych źródłach pierwotnych. Profile zachowują informacje zapisane w projekcie i nie oznaczają, że autor sprawdził lub zatwierdził każdy połączony tekst.
 
-## Kontakt z redakcją Beef Casino
-
 ## Kontakt z redakcją
 
 **Status kontaktu:** podmiot odpowiedzialny i działający kanał kontaktu z redakcją nie zostały jeszcze zweryfikowane, dlatego dane kontaktowe nie są publikowane.
@@ -48,8 +46,6 @@ Opisz temat, czas wystąpienia problemu i to, co wymaga sprawdzenia. Przekazuj t
 Nie wysyłaj haseł, kodów odzyskiwania, pełnych danych karty płatniczej ani danych kont innych osób. Przekazuj dane osobowe tylko wtedy, gdy są niezbędne do obsługi zgłoszenia.
 
 ---
-
-## Polityka redakcyjna i metoda porównywania | Beef Casino
 
 # Polityka redakcyjna i metoda porównywania
 
