@@ -2,13 +2,13 @@
 title: Dominic Field
 description: Dominic Field é um redator freelancer de iGaming com experiência prolongada em conteúdos sobre
   jogo. Os seus temas incluem casinos online, slots,…
-seo_title: Dominic Field – Redator freelancer de iGaming | Instant Casino
+seo_title: Dominic Field – Redator freelancer de iGaming | Beef Casino
 type: author
 slug: dominic-field
 aliases:
 - /pt/authors/author-6/
 date: '2026-09-27'
-lastmod: '2026-10-17'
+lastmod: '2026-11-02'
 author_id: author-6
 role: Redator freelancer de iGaming
 photo: images/Dominic_Field.jpg
@@ -38,10 +38,8 @@ Dominic Field é um redator freelancer de iGaming com experiência prolongada em
 
 Casinos online, slots, póquer, apostas desportivas e setor de iGaming
 
-### Contributo editorial na Instant Casino
-
-Na Instant Casino, este perfil integra o trabalho editorial sobre informação de casinos, explicações de jogos e comparação das condições das ofertas. A área de especialidade orienta a abordagem: as mecânicas são explicadas com base nos dados disponíveis, os bónus são organizados pelas respetivas condições e os métodos de pagamento são comparados por limites e tempos indicados.
-
+### Contexto do perfil
+Este perfil resume informações profissionais disponíveis publicamente. As áreas indicadas descrevem a experiência profissional; não comprovam testes pessoais, resultados de jogo nem uma recomendação de qualquer operador.
 ### Como interpretar este perfil
 
 Ao comparar jogos e ofertas de casino, são importantes os termos completos, a versão concreta do jogo e as regras apresentadas para cada conta. As comparações editoriais devem separar os dados registados da interpretação e ligar às páginas de detalhe e a fontes primárias. Este perfil descreve a área profissional, mas não substitui a consulta das condições de uma oferta específica.
