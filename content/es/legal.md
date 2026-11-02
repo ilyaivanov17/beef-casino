@@ -142,6 +142,16 @@ Los enlaces a sitios de terceros se ofrecen como fuentes o recursos adicionales.
 
 Los textos, imágenes y demás materiales están protegidos por las normas de propiedad intelectual aplicables. Su reutilización fuera de las excepciones legales requiere autorización del titular correspondiente.
 
+## Nombre del editor y licencia indicada anteriormente
+
+El nombre del editor facilitado para este sitio web es **Beef Gaming plc**.
+
+En la información legal anterior figuraba la licencia **Malta Gaming Authority (MGA), MGA/CRP/237/2013**, descrita como una B2C Gaming Service Licence con fecha de emisión inicial de 1 de agosto de 2018.
+
+**Importante:** El [sello dinámico de autorización de la MGA](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN) identifica actualmente a **LeoVegas Gaming plc** como titular de esa licencia e incluye dominios como leovegas.com, expekt.com, royalpanda.com y gogocasino.com. No incluye Beef Gaming plc ni beef.casino. Por tanto, la referencia anterior se conserva únicamente como dato histórico. No demuestra que Beef Gaming plc o Beef Casino tenga una licencia de la MGA y no debe presentarse como una licencia vigente de este sitio web o casino.
+
+Los datos de registro societario del editor y un contacto editorial/de privacidad verificado siguen pendientes de confirmación antes del lanzamiento.
+
 ## Datos del operador del casino — BEEF Casino
 
 Los siguientes datos describen la marca de casino analizada en esta guía. No identifican ni otorgan licencia al **editor** de este portal informativo independiente.
@@ -164,4 +174,4 @@ Este sitio independiente es un portal informativo y comparativo. No acepta apues
 
 **Fuentes primarias:** [términos de BEEF Casino](https://beef.casino/terms-and-conditions), [página oficial de contacto](https://beef.casino/contacts), [política de privacidad oficial](https://beef.casino/privacy-policy). Fuente independiente del correo de soporte: [Casino City](https://online.casinocity.com/casinos/beef-casino/).
 
-**Última actualización: 1 de noviembre de 2026**
+**Última actualización: 2 de noviembre de 2026**
