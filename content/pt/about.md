@@ -64,7 +64,7 @@ Esta página explica como a Beef Casino organiza informações sobre jogos, bón
 
 Os dados que podem mudar — em especial condições de bónus, métodos de pagamento, limites e disponibilidade — devem ser confirmados nas informações atuais do fornecedor antes de serem utilizados. Se uma ficha do catálogo não tiver um valor, indicamo-lo como não especificado. Isso não significa que o valor seja zero nem que não exista uma restrição.
 
-Para informações sobre o operador e a licença, ligamos à política de privacidade oficial do fornecedor. Os dados empresariais desse documento referem-se ao operador do casino e não identificam automaticamente o editor deste site informativo. As fontes devem ser interpretadas conforme a sua função: fontes primárias são relevantes para as condições atuais do fornecedor; um site comparativo oferece uma perspetiva externa, mas não substitui os termos do próprio fornecedor.
+Para consultar a identidade do operador e as condições atuais, ligamos aos termos oficiais e à página de contactos do fornecedor. Esses dados referem-se ao operador do casino e não identificam automaticamente o editor deste site informativo. O estado da licença e os domínios autorizados devem ser confirmados no registo do regulador competente. As fontes devem ser interpretadas conforme a sua função: fontes primárias são relevantes para as condições atuais do fornecedor; um site comparativo oferece uma perspetiva externa, mas não substitui os termos do próprio fornecedor.
 
 ## Autores e contribuição editorial
 
