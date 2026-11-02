@@ -3,7 +3,7 @@ title: Legal information and privacy
 description: 'Legal information, privacy, cookies and important details about this informational website.'
 type: page
 seo_title: Legal information and privacy | Beef Casino
-lastmod: '2026-11-01'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -29,7 +29,7 @@ This guide groups existing information by topic so rules and limitations are eas
 
 Beef Casino is an information and comparison website about online-casino topics. This notice describes the types of processing that may occur when you visit the site or contact the editorial team. The precise technical details also depend on the hosting and email services actually used.
 
-For privacy-related enquiries, contact the Beef Casino Editorial Team at contact details pending verification or by phone at contact details pending verification. Please provide only the information needed to handle your request.
+The responsible legal entity and a verified contact channel for privacy enquiries have not yet been confirmed. Do not send personal or confidential information through an unverified channel. The responsible entity and a working contact method must be added to this notice before launch.
 
 ## 2. Technical access data
 
@@ -61,13 +61,13 @@ Data should be retained only for as long as needed for the purpose or as require
 
 ## 9. Privacy rights
 
-Depending on the law that applies, you may have rights to access, rectify or erase personal data, restrict or object to processing, and request data portability. Where processing is based on consent, it may be withdrawn for the future. Use the contact details above for a privacy request. You may also complain to a competent data-protection authority.
+Depending on the law that applies, you may have rights to access, rectify or erase personal data, restrict or object to processing, and request data portability. Where processing is based on consent, it may be withdrawn for the future. No verified contact channel for privacy requests is currently published; the responsible entity and contact details must be added before launch. You may also complain to a competent data-protection authority.
 
 ## 10. Updates
 
 This notice may be updated if the website, its features or legal requirements change. The current version will be published on this page.
 
-**Last updated: 17 October 2026**
+**Last updated: 2 November 2026**
 
 ---
 
@@ -106,10 +106,9 @@ Use the consent controls shown on the website where available. Clearing browser 
 
 **Beef Casino Editorial Team**
 
-- Email: contact details pending verification
-- Phone: contact details pending verification
+- Contact status: The responsible entity and a working editorial contact channel have not yet been verified.
 
-This page concerns an information and comparison website about online-casino topics. The contact details above are for editorial matters, corrections, source notes and general enquiries.
+This legal information is incomplete and is not a complete legal notice. The responsible entity and valid contact details must be added from official records before launch.
 
 ## Nature of the website
 
