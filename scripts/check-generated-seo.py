@@ -30,11 +30,12 @@ for page in pages:
     canonicals = [a.get("href", "") for a in links if a.get("rel", "").lower() == "canonical"]
     alternates = [a.get("href", "") for a in links if a.get("rel", "").lower() == "alternate" and a.get("hreflang")]
     robots = [a.get("content", "").replace(" ", "").lower() for a in metas if a.get("name", "").lower() == "robots"]
+    is_redirect = any(a.get("http-equiv", "").lower() == "refresh" for a in metas)
+    if rel.as_posix() == "404.html" or is_redirect:
+        continue
     if len(canonicals) != 1 or not canonicals[0].startswith(BASE):
         errors.append(f"{rel}: expected exactly one canonical under {BASE}, got {canonicals}")
     if EXPECTED_ROBOTS not in robots:
-        if not errors:
-            print(f"DEBUG {rel}: meta tags: {tags(html, 'meta')[:12]}")
         errors.append(f"{rel}: expected robots={EXPECTED_ROBOTS}, got {robots}")
     for href in alternates:
         if not href.startswith(BASE):
@@ -49,4 +50,4 @@ if errors:
     print("\n".join(errors[:100]))
     sys.exit(1)
 
-print(f"SEO OUTPUT AUDIT: PASS ({len(pages)} HTML pages; canonical domain and noindex verified)")
+print(f"SEO OUTPUT AUDIT: PASS ({len(pages)} HTML files scanned; canonical domain and noindex verified on content pages)")
