@@ -3,7 +3,7 @@ title: Depósitos, levantamentos e métodos de pagamento
 description: 'Compare depósitos e levantamentos, possíveis taxas, tempos de processamento e verificações.'
 type: page
 seo_title: Depósitos, levantamentos e métodos de pagamento | Beef Casino
-lastmod: '2026-10-28'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -80,18 +80,18 @@ Utilize apenas meios de pagamento que lhe pertençam ou que esteja autorizado a 
 
 ## Comparação direta dos métodos de pagamento
 
-A tabela reúne os valores mínimos, máximos e tempos de processamento guardados no projeto. O tempo indicado não é uma garantia de pagamento: dias bancários, congestionamento da rede, moeda da conta, verificação e limites internos podem afetar o processamento.
+Os montantes mínimos e máximos e os tempos anteriormente indicados não foram confirmados numa fonte pública atual do operador. Confirma todos os detalhes na caixa para o teu país e conta.
 
 | Método de pagamento | Tipo | Mínimo | Máximo | Tempo indicado |
 | --- | --- | --- | --- | --- |
-| [Visa]({{< relref "payments" >}}) | Cartão bancário | 10 EUR | 5000 EUR | Imediato |
-| [Mastercard]({{< relref "payments" >}}) | Cartão bancário | 10 EUR | 5000 EUR | Imediato |
-| [Skrill]({{< relref "payments" >}}) | Carteira eletrónica | 10 EUR | 10000 EUR | Imediato |
-| [Neteller]({{< relref "payments" >}}) | Carteira eletrónica | 10 EUR | 10000 EUR | Imediato |
-| [Paysafecard]({{< relref "payments" >}}) | Cartão pré-pago | 10 EUR | 1000 EUR | Imediato |
-| [Bitcoin]({{< relref "payments" >}}) | Criptomoeda | 20 EUR | 50000 EUR | 10 minutos |
-| [Ethereum]({{< relref "payments" >}}) | Criptomoeda | 20 EUR | 50000 EUR | 5 minutos |
-| [Transferência bancária]({{< relref "payments" >}}) | Transferência bancária | 50 EUR | 100000 EUR | 1–3 dias úteis |
+| [Visa]({{< relref "payments" >}}) | Cartão bancário | Check current cashier | Check current cashier | Not independently verified |
+| [Mastercard]({{< relref "payments" >}}) | Cartão bancário | Check current cashier | Check current cashier | Not independently verified |
+| [Skrill]({{< relref "payments" >}}) | Carteira eletrónica | Check current cashier | Check current cashier | Not independently verified |
+| [Neteller]({{< relref "payments" >}}) | Carteira eletrónica | Check current cashier | Check current cashier | Not independently verified |
+| [Paysafecard]({{< relref "payments" >}}) | Cartão pré-pago | Check current cashier | Check current cashier | Not independently verified |
+| [Bitcoin]({{< relref "payments" >}}) | Criptomoeda | Check current cashier | Check current cashier | Not independently verified |
+| [Ethereum]({{< relref "payments" >}}) | Criptomoeda | Check current cashier | Check current cashier | Not independently verified |
+| [Transferência bancária]({{< relref "payments" >}}) | Transferência bancária | Check current cashier | Check current cashier | Not independently verified |
 
 ### Que dados deve comparar?
 
@@ -123,9 +123,9 @@ Esta página reúne os dados de pagamento guardados para Transferência bancári
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | 10 EUR | 10000 EUR | Imediato |
-| Paysafecard | Cartão pré-pago | 10 EUR | 1000 EUR | Imediato |
-| Ethereum | Criptomoeda | 20 EUR | 50000 EUR | 5 minutos |
+| Neteller | Carteira eletrónica | Check current cashier | Check current cashier | Not independently verified |
+| Paysafecard | Cartão pré-pago | Check current cashier | Check current cashier | Not independently verified |
+| Ethereum | Criptomoeda | Check current cashier | Check current cashier | Not independently verified |
 
 ### Depósitos e levantamentos
 
@@ -163,9 +163,9 @@ Esta página reúne os dados de pagamento guardados para Bitcoin. Os valores per
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | 10 EUR | 10000 EUR | Imediato |
-| Transferência bancária | Transferência bancária | 50 EUR | 100000 EUR | 1–3 dias úteis |
-| Paysafecard | Cartão pré-pago | 10 EUR | 1000 EUR | Imediato |
+| Neteller | Carteira eletrónica | Check current cashier | Check current cashier | Not independently verified |
+| Transferência bancária | Transferência bancária | Check current cashier | Check current cashier | Not independently verified |
+| Paysafecard | Cartão pré-pago | Check current cashier | Check current cashier | Not independently verified |
 
 ### Depósitos e levantamentos
 
@@ -203,9 +203,9 @@ Esta página reúne os dados de pagamento guardados para Ethereum. Os valores pe
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | 10 EUR | 10000 EUR | Imediato |
-| Transferência bancária | Transferência bancária | 50 EUR | 100000 EUR | 1–3 dias úteis |
-| Paysafecard | Cartão pré-pago | 10 EUR | 1000 EUR | Imediato |
+| Neteller | Carteira eletrónica | Check current cashier | Check current cashier | Not independently verified |
+| Transferência bancária | Transferência bancária | Check current cashier | Check current cashier | Not independently verified |
+| Paysafecard | Cartão pré-pago | Check current cashier | Check current cashier | Not independently verified |
 
 ### Depósitos e levantamentos
 
@@ -243,9 +243,9 @@ Esta página reúne os dados de pagamento guardados para Mastercard. Os valores 
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | 10 EUR | 10000 EUR | Imediato |
-| Transferência bancária | Transferência bancária | 50 EUR | 100000 EUR | 1–3 dias úteis |
-| Paysafecard | Cartão pré-pago | 10 EUR | 1000 EUR | Imediato |
+| Neteller | Carteira eletrónica | Check current cashier | Check current cashier | Not independently verified |
+| Transferência bancária | Transferência bancária | Check current cashier | Check current cashier | Not independently verified |
+| Paysafecard | Cartão pré-pago | Check current cashier | Check current cashier | Not independently verified |
 
 ### Depósitos e levantamentos
 
@@ -283,9 +283,9 @@ Esta página reúne os dados de pagamento guardados para Neteller. Os valores pe
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Transferência bancária | Transferência bancária | 50 EUR | 100000 EUR | 1–3 dias úteis |
-| Paysafecard | Cartão pré-pago | 10 EUR | 1000 EUR | Imediato |
-| Ethereum | Criptomoeda | 20 EUR | 50000 EUR | 5 minutos |
+| Transferência bancária | Transferência bancária | Check current cashier | Check current cashier | Not independently verified |
+| Paysafecard | Cartão pré-pago | Check current cashier | Check current cashier | Not independently verified |
+| Ethereum | Criptomoeda | Check current cashier | Check current cashier | Not independently verified |
 
 ### Depósitos e levantamentos
 
@@ -323,9 +323,9 @@ Esta página reúne os dados de pagamento guardados para Paysafecard. Os valores
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | 10 EUR | 10000 EUR | Imediato |
-| Transferência bancária | Transferência bancária | 50 EUR | 100000 EUR | 1–3 dias úteis |
-| Ethereum | Criptomoeda | 20 EUR | 50000 EUR | 5 minutos |
+| Neteller | Carteira eletrónica | Check current cashier | Check current cashier | Not independently verified |
+| Transferência bancária | Transferência bancária | Check current cashier | Check current cashier | Not independently verified |
+| Ethereum | Criptomoeda | Check current cashier | Check current cashier | Not independently verified |
 
 ### Depósitos e levantamentos
 
@@ -363,9 +363,9 @@ Esta página reúne os dados de pagamento guardados para Skrill. Os valores perm
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | 10 EUR | 10000 EUR | Imediato |
-| Transferência bancária | Transferência bancária | 50 EUR | 100000 EUR | 1–3 dias úteis |
-| Paysafecard | Cartão pré-pago | 10 EUR | 1000 EUR | Imediato |
+| Neteller | Carteira eletrónica | Check current cashier | Check current cashier | Not independently verified |
+| Transferência bancária | Transferência bancária | Check current cashier | Check current cashier | Not independently verified |
+| Paysafecard | Cartão pré-pago | Check current cashier | Check current cashier | Not independently verified |
 
 ### Depósitos e levantamentos
 
@@ -403,9 +403,9 @@ Esta página reúne os dados de pagamento guardados para Visa. Os valores permit
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | 10 EUR | 10000 EUR | Imediato |
-| Transferência bancária | Transferência bancária | 50 EUR | 100000 EUR | 1–3 dias úteis |
-| Paysafecard | Cartão pré-pago | 10 EUR | 1000 EUR | Imediato |
+| Neteller | Carteira eletrónica | Check current cashier | Check current cashier | Not independently verified |
+| Transferência bancária | Transferência bancária | Check current cashier | Check current cashier | Not independently verified |
+| Paysafecard | Cartão pré-pago | Check current cashier | Check current cashier | Not independently verified |
 
 ### Depósitos e levantamentos
 
