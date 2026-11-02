@@ -2,9 +2,9 @@ name: Beef Casino production build
 
 on:
   push:
-    branches: [main]
+    branches: [main, content-audit-nov-2026]
   pull_request:
-    branches: [main]
+    branches: [main, improve/readability-accessibility-nov-2026]
   workflow_dispatch:
 
 permissions:
