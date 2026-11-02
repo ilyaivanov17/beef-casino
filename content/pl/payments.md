@@ -84,14 +84,14 @@ Tabela zestawia zapisane w projekcie kwoty minimalne i maksymalne oraz podane cz
 
 | Metoda płatności | Typ | Minimum | Maksimum | Podany czas |
 | --- | --- | --- | --- | --- |
-| [Visa]({{< relref "payments" >}}) | Karta płatnicza | Check current cashier | Check current cashier | Not independently verified |
-| [Mastercard]({{< relref "payments" >}}) | Karta płatnicza | Check current cashier | Check current cashier | Not independently verified |
-| [Skrill]({{< relref "payments" >}}) | Portfel elektroniczny | Check current cashier | Check current cashier | Not independently verified |
-| [Neteller]({{< relref "payments" >}}) | Portfel elektroniczny | Check current cashier | Check current cashier | Not independently verified |
-| [Paysafecard]({{< relref "payments" >}}) | Karta przedpłacona | Check current cashier | Check current cashier | Not independently verified |
+| [Visa]({{< relref "payments" >}}) | Karta płatnicza | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
+| [Mastercard]({{< relref "payments" >}}) | Karta płatnicza | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
+| [Skrill]({{< relref "payments" >}}) | Portfel elektroniczny | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
+| [Neteller]({{< relref "payments" >}}) | Portfel elektroniczny | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
+| [Paysafecard]({{< relref "payments" >}}) | Karta przedpłacona | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
 | [Bitcoin]({{< relref "payments" >}}) | Kryptowaluta | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niepotwierdzone niezależnie |
 | [Ethereum]({{< relref "payments" >}}) | Kryptowaluta | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niepotwierdzone niezależnie |
-| [Przelew bankowy]({{< relref "payments" >}}) | Przelew bankowy | Check current cashier | Check current cashier | Not independently verified |
+| [Przelew bankowy]({{< relref "payments" >}}) | Przelew bankowy | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
 
 ### Na jakie dane zwrócić uwagę?
 
@@ -123,9 +123,9 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Przelew bankowy. Warto
 
 | Metoda | Typ | Minimum | Maksimum | Podany czas |
 |---|---|---:|---:|---|
-| Paysafecard | Karta przedpłacona | Check current cashier | Check current cashier | Not independently verified |
-| Visa | Karta płatnicza | Check current cashier | Check current cashier | Not independently verified |
-| Neteller | Portfel elektroniczny | Check current cashier | Check current cashier | Not independently verified |
+| Paysafecard | Karta przedpłacona | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
+| Visa | Karta płatnicza | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
+| Neteller | Portfel elektroniczny | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
 
 ### Wpłaty i wypłaty
 
@@ -163,9 +163,9 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Bitcoin. Wartości sł
 
 | Metoda | Typ | Minimum | Maksimum | Podany czas |
 |---|---|---:|---:|---|
-| Paysafecard | Karta przedpłacona | Check current cashier | Check current cashier | Not independently verified |
-| Visa | Karta płatnicza | Check current cashier | Check current cashier | Not independently verified |
-| Neteller | Portfel elektroniczny | Check current cashier | Check current cashier | Not independently verified |
+| Paysafecard | Karta przedpłacona | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
+| Visa | Karta płatnicza | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
+| Neteller | Portfel elektroniczny | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
 
 ### Wpłaty i wypłaty
 
@@ -203,9 +203,9 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Ethereum. Wartości s�
 
 | Metoda | Typ | Minimum | Maksimum | Podany czas |
 |---|---|---:|---:|---|
-| Paysafecard | Karta przedpłacona | Check current cashier | Check current cashier | Not independently verified |
-| Visa | Karta płatnicza | Check current cashier | Check current cashier | Not independently verified |
-| Neteller | Portfel elektroniczny | Check current cashier | Check current cashier | Not independently verified |
+| Paysafecard | Karta przedpłacona | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
+| Visa | Karta płatnicza | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
+| Neteller | Portfel elektroniczny | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
 
 ### Wpłaty i wypłaty
 
@@ -243,9 +243,9 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Mastercard. Wartości 
 
 | Metoda | Typ | Minimum | Maksimum | Podany czas |
 |---|---|---:|---:|---|
-| Paysafecard | Karta przedpłacona | Check current cashier | Check current cashier | Not independently verified |
-| Visa | Karta płatnicza | Check current cashier | Check current cashier | Not independently verified |
-| Neteller | Portfel elektroniczny | Check current cashier | Check current cashier | Not independently verified |
+| Paysafecard | Karta przedpłacona | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
+| Visa | Karta płatnicza | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
+| Neteller | Portfel elektroniczny | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
 
 ### Wpłaty i wypłaty
 
@@ -283,8 +283,8 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Neteller. Wartości s�
 
 | Metoda | Typ | Minimum | Maksimum | Podany czas |
 |---|---|---:|---:|---|
-| Paysafecard | Karta przedpłacona | Check current cashier | Check current cashier | Not independently verified |
-| Visa | Karta płatnicza | Check current cashier | Check current cashier | Not independently verified |
+| Paysafecard | Karta przedpłacona | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
+| Visa | Karta płatnicza | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
 | Ethereum | Kryptowaluta | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niepotwierdzone niezależnie |
 
 ### Wpłaty i wypłaty
@@ -323,8 +323,8 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Paysafecard. Wartości
 
 | Metoda | Typ | Minimum | Maksimum | Podany czas |
 |---|---|---:|---:|---|
-| Visa | Karta płatnicza | Check current cashier | Check current cashier | Not independently verified |
-| Neteller | Portfel elektroniczny | Check current cashier | Check current cashier | Not independently verified |
+| Visa | Karta płatnicza | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
+| Neteller | Portfel elektroniczny | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
 | Ethereum | Kryptowaluta | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niepotwierdzone niezależnie |
 
 ### Wpłaty i wypłaty
@@ -363,9 +363,9 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Skrill. Wartości słu
 
 | Metoda | Typ | Minimum | Maksimum | Podany czas |
 |---|---|---:|---:|---|
-| Paysafecard | Karta przedpłacona | Check current cashier | Check current cashier | Not independently verified |
-| Visa | Karta płatnicza | Check current cashier | Check current cashier | Not independently verified |
-| Neteller | Portfel elektroniczny | Check current cashier | Check current cashier | Not independently verified |
+| Paysafecard | Karta przedpłacona | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
+| Visa | Karta płatnicza | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
+| Neteller | Portfel elektroniczny | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
 
 ### Wpłaty i wypłaty
 
@@ -403,8 +403,8 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Visa. Wartości służ
 
 | Metoda | Typ | Minimum | Maksimum | Podany czas |
 |---|---|---:|---:|---|
-| Paysafecard | Karta przedpłacona | Check current cashier | Check current cashier | Not independently verified |
-| Neteller | Portfel elektroniczny | Check current cashier | Check current cashier | Not independently verified |
+| Paysafecard | Karta przedpłacona | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
+| Neteller | Portfel elektroniczny | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niezweryfikowane niezależnie |
 | Ethereum | Kryptowaluta | Sprawdź w aktualnej kasie | Sprawdź w aktualnej kasie | Niepotwierdzone niezależnie |
 
 ### Wpłaty i wypłaty
