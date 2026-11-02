@@ -204,6 +204,8 @@ Przy porównywaniu gier i ofert kasynowych znaczenie mają pełny regulamin, kon
 
 Dominic Field jest niezależnym autorem treści z wieloletnim doświadczeniem w tematyce hazardowej. Pisze o kasynach online, slotach, pokerze, zakładach sportowych i rozwoju branży iGaming.
 
+**Profile publiczne:** [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/)
+
 ### Specjalizacja
 
 Kasyna online, sloty, poker, zakłady sportowe i branża iGaming
@@ -246,11 +248,11 @@ Przy porównywaniu gier i ofert kasynowych znaczenie mają pełny regulamin, kon
 
 ### Publiczne profile zawodowe
 
-[Medium](https://medium.com/@JonPill)
+[Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/)
 
 | Rola | Zakres | Profil publiczny | Specjalizacja |
 | --- | --- | --- | --- |
-| Analityk gier i dziennikarz hazardowy | Strategie gry, zasady pokera, gry kasynowe i analiza mechaniki | [Medium](https://medium.com/@JonPill) | Strategie gry, zasady pokera, gry kasynowe i analiza mechaniki |
+| Analityk gier i dziennikarz hazardowy | Strategie gry, zasady pokera, gry kasynowe i analiza mechaniki | [Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/) | Strategie gry, zasady pokera, gry kasynowe i analiza mechaniki |
 
 ---
 
