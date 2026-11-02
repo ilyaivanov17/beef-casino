@@ -50,8 +50,8 @@ Al comparar juegos y ofertas de casino importan las condiciones completas, la ve
 
 ### Perfiles profesionales públicos
 
-[Medium](https://medium.com/@JonPill)
+[Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/)
 
 | Puesto | Enfoque | Perfil público | Especialidad |
 | --- | --- | --- | --- |
-| Analista de juegos y periodista de juego | Estrategia de juego, reglas de póquer, juegos de casino y análisis de mecánicas | [Medium](https://medium.com/@JonPill) | Estrategia de juego, reglas de póquer, juegos de casino y análisis de mecánicas |
+| Analista de juegos y periodista de juego | Estrategia de juego, reglas de póquer, juegos de casino y análisis de mecánicas | [Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/) | Estrategia de juego, reglas de póquer, juegos de casino y análisis de mecánicas |
