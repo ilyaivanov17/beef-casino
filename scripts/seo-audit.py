@@ -112,7 +112,8 @@ def main():
             if not fm.get(key): errors.append(f'{p.relative_to(root)} missing {key}')
         # Individual author pages are intentionally not published until identity
         # and permission to publish their biography/contribution are verified.
-        is_author_profile = fm.get('type') == 'author' or 'authors' in p.relative_to(content).parts
+        # Author directories are public indexable reference pages; only individual type=author biographies are gated.
+        is_author_profile = fm.get('type') == 'author'
         if is_author_profile:
             if author_profiles_indexable:
                 if fm.get('noindex') is True:
