@@ -1,5 +1,126 @@
 # Production canonical domain supplied for this project.
 baseURL = 'https://beef.slot-reviews.com/'
+# Keep individual author pages out of generated output until identity, affiliation and publication permission are confirmed.
+ignoreFiles = ['authors/(arthur-mustoe|corey-levitan|cristina-tudose|dan-michalski|dominic-field|jon-pill|marco-ibarra)\\.mdtitle = "Beef Casino"
+defaultContentLanguage = 'de'
+defaultContentLanguageInSubdir = false
+# Each language's Markdown lives in its own folder. German remains the root URL language.
+enableRobotsTXT = true
+[minify]
+  minifyOutput = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+canonifyURLs = false
+enableGitInfo = false
+disableKinds = ['taxonomy', 'term']
+
+[languages]
+  [languages.de]
+    contentDir = 'content/de'
+    label = 'Deutsch'
+    locale = 'de-DE'
+    weight = 1
+  [languages.en]
+    contentDir = 'content/en'
+    label = 'English'
+    locale = 'en-US'
+    weight = 2
+  [languages.pl]
+    contentDir = 'content/pl'
+    label = 'Polski'
+    locale = 'pl-PL'
+    weight = 3
+  [languages.es]
+    contentDir = 'content/es'
+    label = 'Español'
+    locale = 'es-ES'
+    weight = 4
+  [languages.pt]
+    contentDir = 'content/pt'
+    label = 'Português'
+    locale = 'pt-PT'
+    weight = 5
+  [languages.ja]
+    contentDir = 'content/ja'
+    label = '日本語'
+    locale = 'ja-JP'
+    weight = 6
+[params]
+  # Pre-launch safety defaults: keep indexing, partner links and operator claims disabled until verified.
+  productionReady = false
+  indexingEnabled = false  # Keep every public page noindex until the Beef Casino launch review is complete.
+  authorProfilesIndexable = false  # Re-enable only after author permissions and profiles are confirmed.
+  showExternalRatings = false
+  affiliatePolicy = '' # Explicitly choose affiliate-links or no-affiliate-links before production readiness.
+  googleAnalyticsID = ''
+
+
+# Central design controls: routine brand/visual tuning happens here, not across templates.
+[params.design]
+  background = '#090909'
+  surface = '#171514'
+  surface_raised = '#211d1b'
+  text = '#fff7ef'
+  muted = '#c8bdb4'
+  accent = '#d74b38'
+  accent_hover = '#ee604b'
+  border = 'rgba(225, 190, 170, 0.16)'
+  radius = '18px'
+  content_width = '1240px'
+  hero_height = '360px'
+  hero_height_mobile = '410px'
+  card_image_height = '148px'
+  guide_columns = 3
+  section_spacing = '1.7rem'
+
+[params.images]
+  hero = '/images/hero-premium.webp'
+  social = '/images/og-default.webp'
+
+[params.images.guides]
+  slots = '/images/guides/slots-casino.webp'
+  bonuses = '/images/guides/bonuses-casino.webp'
+  payments = '/images/guides/payments-casino.webp'
+  account-help = '/images/guides/security-casino.webp'
+  responsible-gaming = '/images/guides/blackjack-casino.webp'
+  about = '/images/guides/live-casino.webp'
+  legal = '/images/guides/privacy-documents.webp'
+  slot-features = '/images/slots/gates-of-olympus.jpg'
+  slot-strategy = '/images/slots/book-of-dead.webp'
+  mega-fortune-progressive-jackpot = '/images/mega-fortune-editorial.webp'
+[imaging]
+  resampleFilter = 'Lanczos'
+
+[imaging.jpeg]
+  quality = 85
+
+[imaging.webp]
+  quality = 85
+
+[imaging.avif]
+  quality = 85
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    noClasses = false
+
+[sitemap]
+  changefreq = 'weekly'
+  priority = 0.5
+  filename = 'sitemap.xml'
+
+[outputs]
+  home = ['HTML', 'RSS']
+  section = ['HTML']
+  page = ['HTML']
+
+[privacy]
+  [privacy.googleAnalytics]
+    disable = true
+]
 title = "Beef Casino"
 defaultContentLanguage = 'de'
 defaultContentLanguageInSubdir = false
