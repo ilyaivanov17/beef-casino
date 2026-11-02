@@ -400,3 +400,18 @@ The LCB URL is the LCB publication homepage, not a Jon Pill-specific author page
 These confirmations do not resolve separate regulatory and privacy facts: the MGA entry's licensee/domain scope remains as described above; the CGA certificate inspected names 'beefcasino.com', not 'beef.casino'; and the independent website's publisher/privacy contact and full privacy/imprint details remain separate from the casino player-support telephone. The source registry therefore remains 'pending_verification' for the other outstanding operator, market, payment and privacy evidence.
 
 The individual author pages remain withheld from generated output by the existing pre-launch 'build.render: never' and noindex controls. This update synchronizes the source URLs and records owner confirmation; it does not by itself enable public author pages or change contributor/endorsement claims.
+
+## 28. Corrected source registry and final CI — 2026-11-02
+
+The initial CI run on the owner-confirmation update failed at Hugo's production build because an apostrophe in a single-quoted YAML scalar in 'data/site/source-registry.yaml' terminated the scalar early. The static content/SEO checks had passed; Hugo could not parse the data file.
+
+Corrective changes:
+- Reworded the affected source-registry note to avoid invalid YAML quoting.
+- Reworded the Jon Pill profile note to remove the remaining apostrophe inside a single-quoted scalar.
+- Preserved the owner-confirmed source provenance and the explicit distinction between owner confirmation and the public regulator register's licensee/domain scope.
+
+The corrected head '26bb66cbcad1da6c249dace538a272da13459b9b' passed the complete GitHub Actions workflow:
+- Run: https://github.com/ilyaivanov17/beef-casino/actions/runs/41446046774
+- All steps succeeded: static content/SEO validation, Hugo production build, sitemap validation, canonical/hreflang/noindex validation, public-output leak check, Playwright mobile smoke tests and artifact upload.
+
+This verifies the PR branch's build and checks at that commit. The PR remains Draft and unmerged; production is unchanged and the pre-launch noindex / disabled partner-CTA controls remain in place.
