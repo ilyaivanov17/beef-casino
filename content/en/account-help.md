@@ -120,11 +120,11 @@ Common topics include account registration, verification, bonus terms, payments,
 | [Is this project itself a casino?]({{< relref "account-help" >}}) | No. This website publishes editorial information about Beef Casino; it is an information and comparison portal and does not itself operate casino games or player accounts. Account, deposit, withdrawal and bonus… | [Open answer]({{< relref "account-help" >}}) |
 | [How does the affiliate model work?]({{< relref "account-help" >}}) | If you use a disclosed partner link, the portal may receive a commission. The disclosure helps readers understand the commercial relationship. | [Open answer]({{< relref "account-help" >}}) |
 
-### Operator and licence
+### Operator details
 
 **Casino operator:** GALAKTIKA N.V., Curaçao company no. 140803, Scharlooweg 39, Willemstad, Curaçao.
 
-**Licence stated in the casino’s terms:** Curaçao Gaming Authority, OGL/2024/169/0146, issued 28 October 2024. This is the licence reference published by the operator. Its current scope and status should be checked with the regulator; a Curaçao licence is not, by itself, authorisation for every country.
+
 
 **Payment processor:** Unionstar Limited, Cyprus company no. HE 356131, Agias Fylaxeos & Zinonos Rossidi 2, 1st Floor, 3082 Limassol, Cyprus.
 
