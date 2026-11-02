@@ -16,8 +16,8 @@ bio: Dominic Field é um redator freelancer de iGaming com experiência prolonga
   seus temas incluem casinos online, slots, póquer, apostas desportivas e a evolução do setor.
 label: Casinos online, slots, póquer, apostas desportivas e setor de iGaming
 social:
-  linkedin: https://ph.linkedin.com/in/dominic-field-5aa70a1b
-  website: https://www.dominicfield.com/
+  linkedin: ''
+  website: https://cleobetraslots.wordpress.com/
   instagram: ''
   x: ''
 verified: false
@@ -29,6 +29,8 @@ article_review_status: editorial-review-pending
 build:
   render: never
   list: always
+medium: https://medium.com/@glowingwolf3930
+substack: https://substack.com/@dominicfield1
 ---
 
 ## Sobre Dominic Field
@@ -49,8 +51,8 @@ Ao comparar jogos e ofertas de casino, são importantes os termos completos, a v
 
 ### Perfis profissionais públicos
 
-[LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Website](https://www.dominicfield.com/)
+[Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/)
 
 | Função | Foco | Perfil público | Especialidade |
 | --- | --- | --- | --- |
-| Redator freelancer de iGaming | Casinos online, slots, póquer, apostas desportivas e setor de iGaming | [LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Website](https://www.dominicfield.com/) | Casinos online, slots, póquer, apostas desportivas e setor de iGaming |
+| Redator freelancer de iGaming | Casinos online, slots, póquer, apostas desportivas e setor de iGaming | [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/) | Casinos online, slots, póquer, apostas desportivas e setor de iGaming |
