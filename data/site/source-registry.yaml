@@ -7,17 +7,17 @@ records:
   last_verified: '2026-11-02'
   verification_note: 'The operator terms identify GALAKTIKA N.V., Curaçao registration 140803, and publish licence reference OGL/2024/169/0146. This is an operator-published statement, not an independent live extract from the Curaçao Gaming Authority register and not evidence of authorization in Germany or any other specific market.'
 - key: publisher_identity_and_mga_licence_reference
-  description: Publisher name supplied for the independent Beef Casino information website and active MGA group-licence reference
+  description: Publisher name and MGA group-licence reference confirmed by the site owner for the independent Beef Casino information website
   source_url: 'https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN'
   source_type: regulator_primary_with_unverified_publisher_claim
   last_verified: '2026-11-02'
-  verification_note: 'The publisher name supplied for the website is Beef Gaming plc; its corporate registration and relationship to the site have not been independently verified. The MGA Dynamic Seal currently displays licence reference MGA/CRP/237/2013 with status Licensed, but identifies LeoVegas Gaming plc as the licensee and lists domains including leovegas.com, expekt.com, royalpanda.com and gogocasino.com. It does not list Beef Gaming plc or beef.casino. State the regulator status as Licensed while making clear that this does not establish MGA authorisation for Beef Gaming plc or beef.casino.'
+  verification_note: 'The site owner confirms Beef Gaming plc as the publisher and confirms use of MGA/CRP/237/2013 for the site's publisher/legal information. The MGA Dynamic Seal displays this reference with status Licensed, but identifies LeoVegas Gaming plc as the licensee and lists domains including leovegas.com, expekt.com, royalpanda.com and gogocasino.com; it does not list Beef Gaming plc or beef.casino. Treat the publisher identity and its asserted relationship to the licence as site-owner-confirmed. Do not state that the MGA register independently names Beef Gaming plc or beef.casino.'
 - key: operator_contact
   description: Official player-support channels for the BEEF Casino operator; not contact details for the independent Beef Casino editorial website
   source_url: 'https://beef.casino/contacts'
   source_type: operator_primary
   last_verified: '2026-11-02'
-  verification_note: 'The official contact page lists live chat available 24/7, an email link and Telegram @BEEF_ENsupport_bot. The operator-support email used in the localized legal pages is help-beef@support.win; the Cloudflare-protected email link is not exposed as plain text in the fetched page, while the same mailbox is independently listed by Casino City at https://online.casinocity.com/casinos/beef-casino/. The official contact page does not publish a telephone number. The number +49 10 111 0278 has been supplied by the website owner and added to the localized legal and account-help pages as a provided contact number; it has not been independently verified as an operator support line or confirmed on the official contact page. The operator Terms identify GALAKTIKA N.V. (company no. 140803) at Scharlooweg 39, Willemstad, Curaçao. Distinguish the owner-supplied telephone from first-party player-support channels.'
+  verification_note: 'The official contact page lists live chat available 24/7, an email link and Telegram @BEEF_ENsupport_bot. The operator-support email used in the localized legal pages is help-beef@support.win; the Cloudflare-protected email link is not exposed as plain text in the fetched page, while the same mailbox is independently listed by Casino City at https://online.casinocity.com/casinos/beef-casino/. The official contact page does not publish a telephone number. The site owner confirms +49 10 111 0278 as the telephone number to publish in localized Legal and Account Help pages. Record this as owner-confirmed; the absence of the number from the operator's contact page should not be described as independent first-party publication. The operator Terms identify GALAKTIKA N.V. (company no. 140803) at Scharlooweg 39, Willemstad, Curaçao. Keep live chat, email and Telegram as separate published support channels.'
 - key: regulator_license_register
   description: Current Curaçao Gaming Authority online gaming licence register and exact-domain certificate
   source_url: 'https://www.cga.cw/en/133i348441001'
@@ -123,4 +123,41 @@ records:
   source_url: 'https://www.casino.guru/team/jon-pill'
   source_type: secondary_profile
   last_verified: '2026-11-02'
-  verification_note: 'Casino Guru lists Jon Pill as a Game Analyst and describes his freelance writing/journalism background. This does not establish any Beef Casino affiliation or permission to publish. Conflicting Medium profile handles are present in the project and remain unverified; do not treat either as confirmed.'
+  verification_note: 'Casino Guru lists Jon Pill as a Game Analyst and describes his freelance writing/journalism background. This does not establish any Beef Casino affiliation or permission to publish. The site owner confirms https://medium.com/@JonPill as Jon Pill's Medium profile and https://lcb.org/ as a relevant LCB publication link. The LCB URL is the publication homepage rather than a Jon-specific author page.'
+
+- key: corey_levitan_medium_profile
+  description: Medium profile supplied and confirmed by the site owner for Corey Levitan
+  source_url: 'https://corey-levitan-merklin.medium.com/'
+  source_type: owner_confirmed_public_profile
+  last_verified: '2026-11-02'
+  verification_note: 'The site owner confirms this URL as Corey Levitan public Medium profile. The profile page resolves and identifies Corey Levitan; the URL is used as an external professional-profile reference, not evidence of a Beef Casino affiliation or endorsement.'
+- key: jon_pill_lcb_publication
+  description: LCB publication homepage supplied and confirmed by the site owner as a relevant Jon Pill publication link
+  source_url: 'https://lcb.org/'
+  source_type: owner_confirmed_publication_link
+  last_verified: '2026-11-02'
+  verification_note: 'The site owner confirms this LCB link as relevant to Jon Pill. The URL opens the LCB publication homepage, not a Jon-specific author page; label it as LCB/publication rather than a direct Jon Pill profile.'
+- key: jon_pill_medium_profile
+  description: Medium profile supplied and confirmed by the site owner for Jon Pill
+  source_url: 'https://medium.com/@JonPill'
+  source_type: owner_confirmed_public_profile
+  last_verified: '2026-11-02'
+  verification_note: 'The site owner confirms this as Jon Pill Medium profile and the profile handle to use consistently in all six locales.'
+- key: dominic_field_medium_profile
+  description: Medium profile supplied and confirmed by the site owner for Dominic Field
+  source_url: 'https://medium.com/@glowingwolf3930'
+  source_type: owner_confirmed_public_profile
+  last_verified: '2026-11-02'
+  verification_note: 'The site owner confirms this URL as a public profile link for Dominic Field.'
+- key: dominic_field_substack_profile
+  description: Substack profile supplied and confirmed by the site owner for Dominic Field
+  source_url: 'https://substack.com/@dominicfield1'
+  source_type: owner_confirmed_public_profile
+  last_verified: '2026-11-02'
+  verification_note: 'The site owner confirms this URL as a public profile link for Dominic Field.'
+- key: dominic_field_wordpress_site
+  description: WordPress site supplied and confirmed by the site owner for Dominic Field
+  source_url: 'https://cleobetraslots.wordpress.com/'
+  source_type: owner_confirmed_public_site
+  last_verified: '2026-11-02'
+  verification_note: 'The site owner confirms this URL as a public site link for Dominic Field.'
