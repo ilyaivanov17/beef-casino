@@ -33,6 +33,8 @@ for page in pages:
     if len(canonicals) != 1 or not canonicals[0].startswith(BASE):
         errors.append(f"{rel}: expected exactly one canonical under {BASE}, got {canonicals}")
     if EXPECTED_ROBOTS not in robots:
+        if not errors:
+            print(f"DEBUG {rel}: meta tags: {tags(html, 'meta')[:12]}")
         errors.append(f"{rel}: expected robots={EXPECTED_ROBOTS}, got {robots}")
     for href in alternates:
         if not href.startswith(BASE):
