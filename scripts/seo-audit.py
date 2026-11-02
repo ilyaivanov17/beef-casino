@@ -63,6 +63,8 @@ def is_settings(path: Path):
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[1]); args=ap.parse_args()
     root=args.root.resolve(); content=root/'content'; errors=[]; warnings=[]
+    # Configuration was parsed before page checks so author indexing policy can be enforced consistently.
+    author_profiles_indexable = bool(params.get('authorProfilesIndexable', False))
     files=list(content.rglob('*.md'))
     by_lang={l:[] for l in LANGS}; groups=collections.defaultdict(dict)
     for p in files:
@@ -79,7 +81,19 @@ def main():
         groups[stem][lang]=p; by_lang[lang].append((p,fm,body,whole))
         for key in ('title','description','seo_title','type'):
             if not fm.get(key): errors.append(f'{p.relative_to(root)} missing {key}')
-        if fm.get('noindex') is True: errors.append(f'Public page is noindex: {p.relative_to(root)}')
+        # Author pages are intentionally noindex until both their public identity
+        # and permission to publish their biography/contribution are verified.
+        is_author_profile = fm.get('type') == 'author' or 'authors' in p.relative_to(content).parts
+        if is_author_profile:
+            if author_profiles_indexable:
+                if fm.get('noindex') is True:
+                    errors.append(f'Author profile remains noindex while authorProfilesIndexable=true: {p.relative_to(root)}')
+                if fm.get('verified') is not True or fm.get('contributor_confirmed') is not True:
+                    errors.append(f'Author profile cannot be indexable until identity and contribution are confirmed: {p.relative_to(root)}')
+            elif fm.get('noindex') is not True:
+                errors.append(f'Unverified author profile must remain noindex: {p.relative_to(root)}')
+        elif fm.get('noindex') is True:
+            errors.append(f'Public page is noindex: {p.relative_to(root)}')
         if len(str(fm.get('seo_title',''))) > 75: warnings.append(f'Title >75 chars ({len(str(fm.get("seo_title")))}): {p.relative_to(root)}')
         if len(str(fm.get('description',''))) > 180: warnings.append(f'Description >180 chars ({len(str(fm.get("description")))}): {p.relative_to(root)}')
         if len(re.sub(r'\s+',' ',body).strip()) < 300 and p.name not in ('_index.md','_index.en.md','_index.pl.md','_index.es.md','_index.pt.md','_index.ja.md'):
