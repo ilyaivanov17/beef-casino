@@ -191,7 +191,7 @@ ui:
   editorial_by: 編集チーム
   last_updated: 最終更新
   public_profile: 公開プロフィール
-  author_profiles_pending: Beef Casinoの執筆者と公開されている職業プロフィールを紹介します。
+  author_profiles_pending: 公開されている職業プロフィールを参考情報として掲載しています。所属関係と掲載許可は未確認です。
   related_content: 関連記事
   related_content_title: 関連ページ
   related_bonuses: ボーナスと条件
