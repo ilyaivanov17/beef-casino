@@ -89,9 +89,9 @@ La tabla reúne los mínimos, máximos y tiempos de procesamiento almacenados en
 | [Skrill]({{< relref "payments" >}}) | Monedero electrónico | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 | [Neteller]({{< relref "payments" >}}) | Monedero electrónico | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 | [Paysafecard]({{< relref "payments" >}}) | Tarjeta prepago | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
-| [Bitcoin]({{< relref "payments" >}}) | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
-| [Ethereum]({{< relref "payments" >}}) | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
-| [Transferencia bancaria]({{< relref "payments" >}}) | Transferencia bancaria | Check current cashier | Check current cashier | Not independently verified |
+| [Bitcoin]({{< relref "payments" >}}) | Criptomoneda | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
+| [Ethereum]({{< relref "payments" >}}) | Criptomoneda | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
+| [Transferencia bancaria]({{< relref "payments" >}}) | Transferencia bancaria | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 
 ### Qué datos conviene comparar
 
@@ -123,9 +123,9 @@ Esta página reúne los datos de pago guardados para Transferencia bancaria. Los
 
 | Método | Tipo | Mínimo | Máximo | Plazo indicado |
 |---|---|---:|---:|---|
-| Bitcoin | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
+| Bitcoin | Criptomoneda | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 | Neteller | Monedero electrónico | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
-| Ethereum | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
+| Ethereum | Criptomoneda | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 
 ### Depósitos y retiradas
 
@@ -164,8 +164,8 @@ Esta página reúne los datos de pago guardados para Bitcoin. Los valores permit
 | Método | Tipo | Mínimo | Máximo | Plazo indicado |
 |---|---|---:|---:|---|
 | Neteller | Monedero electrónico | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
-| Transferencia bancaria | Transferencia bancaria | Check current cashier | Check current cashier | Not independently verified |
-| Ethereum | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
+| Transferencia bancaria | Transferencia bancaria | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
+| Ethereum | Criptomoneda | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 
 ### Depósitos y retiradas
 
@@ -203,9 +203,9 @@ Esta página reúne los datos de pago guardados para Ethereum. Los valores permi
 
 | Método | Tipo | Mínimo | Máximo | Plazo indicado |
 |---|---|---:|---:|---|
-| Bitcoin | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
+| Bitcoin | Criptomoneda | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 | Neteller | Monedero electrónico | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
-| Transferencia bancaria | Transferencia bancaria | Check current cashier | Check current cashier | Not independently verified |
+| Transferencia bancaria | Transferencia bancaria | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 
 ### Depósitos y retiradas
 
@@ -243,9 +243,9 @@ Esta página reúne los datos de pago guardados para Mastercard. Los valores per
 
 | Método | Tipo | Mínimo | Máximo | Plazo indicado |
 |---|---|---:|---:|---|
-| Bitcoin | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
+| Bitcoin | Criptomoneda | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 | Neteller | Monedero electrónico | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
-| Transferencia bancaria | Transferencia bancaria | Check current cashier | Check current cashier | Not independently verified |
+| Transferencia bancaria | Transferencia bancaria | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 
 ### Depósitos y retiradas
 
@@ -283,9 +283,9 @@ Esta página reúne los datos de pago guardados para Neteller. Los valores permi
 
 | Método | Tipo | Mínimo | Máximo | Plazo indicado |
 |---|---|---:|---:|---|
-| Bitcoin | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
-| Transferencia bancaria | Transferencia bancaria | Check current cashier | Check current cashier | Not independently verified |
-| Ethereum | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
+| Bitcoin | Criptomoneda | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
+| Transferencia bancaria | Transferencia bancaria | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
+| Ethereum | Criptomoneda | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 
 ### Depósitos y retiradas
 
@@ -323,9 +323,9 @@ Esta página reúne los datos de pago guardados para Paysafecard. Los valores pe
 
 | Método | Tipo | Mínimo | Máximo | Plazo indicado |
 |---|---|---:|---:|---|
-| Bitcoin | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
+| Bitcoin | Criptomoneda | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 | Neteller | Monedero electrónico | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
-| Transferencia bancaria | Transferencia bancaria | Check current cashier | Check current cashier | Not independently verified |
+| Transferencia bancaria | Transferencia bancaria | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 
 ### Depósitos y retiradas
 
@@ -363,9 +363,9 @@ Esta página reúne los datos de pago guardados para Skrill. Los valores permite
 
 | Método | Tipo | Mínimo | Máximo | Plazo indicado |
 |---|---|---:|---:|---|
-| Bitcoin | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
+| Bitcoin | Criptomoneda | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 | Neteller | Monedero electrónico | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
-| Transferencia bancaria | Transferencia bancaria | Check current cashier | Check current cashier | Not independently verified |
+| Transferencia bancaria | Transferencia bancaria | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 
 ### Depósitos y retiradas
 
@@ -403,9 +403,9 @@ Esta página reúne los datos de pago guardados para Visa. Los valores permiten 
 
 | Método | Tipo | Mínimo | Máximo | Plazo indicado |
 |---|---|---:|---:|---|
-| Bitcoin | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
+| Bitcoin | Criptomoneda | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 | Neteller | Monedero electrónico | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
-| Transferencia bancaria | Transferencia bancaria | Check current cashier | Check current cashier | Not independently verified |
+| Transferencia bancaria | Transferencia bancaria | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 
 ### Depósitos y retiradas
 
