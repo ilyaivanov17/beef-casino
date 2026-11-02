@@ -157,7 +157,7 @@ Esta página reúne los datos de pago guardados para Bitcoin. Los valores permit
 | Importe mínimo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Importe máximo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Plazo indicado | Consultar la caja actual | No verificado de forma independiente |
-| Nota de bono | +150% auf 1. depósito | Un método puede quedar excluido de determinadas promociones. |
+| Nota de bono | No verificado; consulta las condiciones actuales de la promoción | Un método puede quedar excluido de determinadas promociones. |
 
 ### Comparación con otros métodos
 
@@ -197,7 +197,7 @@ Esta página reúne los datos de pago guardados para Ethereum. Los valores permi
 | Importe mínimo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Importe máximo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Plazo indicado | Consultar la caja actual | No verificado de forma independiente |
-| Nota de bono | +150% auf 1. depósito | Un método puede quedar excluido de determinadas promociones. |
+| Nota de bono | No verificado; consulta las condiciones actuales de la promoción | Un método puede quedar excluido de determinadas promociones. |
 
 ### Comparación con otros métodos
 
@@ -237,7 +237,7 @@ Esta página reúne los datos de pago guardados para Mastercard. Los valores per
 | Importe mínimo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Importe máximo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Plazo indicado | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
-| Nota de bono | +100% en el primer depósito | Un método puede quedar excluido de determinadas promociones. |
+| Nota de bono | No verificado; consulta las condiciones actuales de la promoción | Un método puede quedar excluido de determinadas promociones. |
 
 ### Comparación con otros métodos
 
@@ -277,7 +277,7 @@ Esta página reúne los datos de pago guardados para Neteller. Los valores permi
 | Importe mínimo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Importe máximo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Plazo indicado | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
-| Nota de bono | +100% en el primer depósito | Un método puede quedar excluido de determinadas promociones. |
+| Nota de bono | No verificado; consulta las condiciones actuales de la promoción | Un método puede quedar excluido de determinadas promociones. |
 
 ### Comparación con otros métodos
 
@@ -357,7 +357,7 @@ Esta página reúne los datos de pago guardados para Skrill. Los valores permite
 | Importe mínimo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Importe máximo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Plazo indicado | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
-| Nota de bono | +100% en el primer depósito | Un método puede quedar excluido de determinadas promociones. |
+| Nota de bono | No verificado; consulta las condiciones actuales de la promoción | Un método puede quedar excluido de determinadas promociones. |
 
 ### Comparación con otros métodos
 
@@ -397,7 +397,7 @@ Esta página reúne los datos de pago guardados para Visa. Los valores permiten 
 | Importe mínimo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Importe máximo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Plazo indicado | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
-| Nota de bono | +100% en el primer depósito | Un método puede quedar excluido de determinadas promociones. |
+| Nota de bono | No verificado; consulta las condiciones actuales de la promoción | Un método puede quedar excluido de determinadas promociones. |
 
 ### Comparación con otros métodos
 
