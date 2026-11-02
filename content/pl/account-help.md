@@ -272,11 +272,11 @@ Graj tylko tam, gdzie jest to legalne, i ustal stały budżet. Nie stawiaj pieni
 
 ## Czy ten projekt sam jest kasynem?
 
-Dane operatora i licencji podano powyżej w informacji prawnej. Dotyczą one GALAKTIKA N.V., operatora kasyna, a nie wydawcy tego niezależnego portalu informacyjnego.
+Dane operatora kasyna podano powyżej w informacji prawnej. Dotyczą one GALAKTIKA N.V., a nie wydawcy tego niezależnego portalu informacyjnego.
 
 ### Operator details
 
-Dane operatora i licencji podano powyżej w informacji prawnej. Dotyczą one GALAKTIKA N.V., operatora kasyna, a nie wydawcy tego niezależnego portalu informacyjnego.
+Dane operatora kasyna podano powyżej w informacji prawnej. Dotyczą one GALAKTIKA N.V., a nie wydawcy tego niezależnego portalu informacyjnego.
 
 Source: [official Beef Casino privacy policy]({{< relref "legal" >}}).
 
