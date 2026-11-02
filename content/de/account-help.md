@@ -119,7 +119,7 @@ Prüfe zuerst den Transaktionsstatus und mögliche Dokumentenanforderungen im of
 
 **Zahlungsabwicklung:** Unionstar Limited, Zypern, Registernummer HE 356131, Agias Fylaxeos & Zinonos Rossidi 2, 1. Stock, 3082 Limassol, Zypern.
 
-**Spieler-Support:** Live-Chat rund um die Uhr; E-Mail help-beef@support.win (ebenfalls bei [Casino City](https://online.casinocity.com/casinos/beef-casino/) aufgeführt); Telegram [@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot). Telefon: [+49 10 111 0278](tel:+49101110278) (angegebene Kontakttelefonnummer).
+**Spieler-Support:** Live-Chat rund um die Uhr; E-Mail help-beef@support.win (ebenfalls bei [Casino City](https://online.casinocity.com/casinos/beef-casino/) aufgeführt); Telegram [@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot). Telefon: [+49 10 111 0278](tel:+49101110278) (vom Website-Inhaber bestätigte Kontakttelefonnummer).
 
 Die offizielle Website führt Slots, Live-Casino, Instant Games, Tischspiele, Sport und E-Sport auf. Laut Bedingungen gilt ein Mindestalter von 18 Jahren; außerdem sind bestimmte Länder ausgeschlossen. Prüfe vor einer Registrierung die vollständige aktuelle Länderliste. Diese Angaben betreffen den Casino-Betreiber und nicht den Herausgeber dieses unabhängigen Informationsportals.
 
