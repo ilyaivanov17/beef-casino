@@ -138,15 +138,13 @@ Links zu externen Websites werden als weiterführende Quellen oder Angebote bere
 
 Texte, Bilder und sonstige Inhalte unterliegen den jeweils anwendbaren Schutzrechten. Eine Nutzung außerhalb der gesetzlich erlaubten Grenzen bedarf der Zustimmung der zuständigen Rechteinhaber.
 
-## Herausgebername und zuvor angegebene Lizenz
+## Herausgebername und MGA-Lizenzreferenz
 
 Als Herausgebername für diese Website wurde **Beef Gaming plc** angegeben.
 
-In früheren rechtlichen Angaben wurde die Lizenz **Malta Gaming Authority (MGA), MGA/CRP/237/2013** genannt, beschrieben als B2C Gaming Service Licence mit ursprünglichem Ausstellungsdatum 1. August 2018.
+Die Lizenzreferenz **MGA/CRP/237/2013** wird im aktuellen [MGA-Autorisierungsregister](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN) mit dem Status **Licensed** geführt. Das Register nennt als Lizenznehmer jedoch **LeoVegas Gaming plc** und führt unter anderem leovegas.com, expekt.com, royalpanda.com und gogocasino.com auf. **Beef Gaming plc und beef.casino sind dort nicht als Lizenznehmer bzw. autorisierte Domains aufgeführt.**
 
-**Wichtiger Hinweis:** Das aktuelle [dynamische Autorisierungssiegel der MGA](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN) nennt **LeoVegas Gaming plc** als Lizenznehmer und führt unter anderem die Domains leovegas.com, expekt.com, royalpanda.com und gogocasino.com auf. Beef Gaming plc und beef.casino sind dort nicht aufgeführt. Die frühere Lizenzreferenz bleibt daher ausschließlich als historische Angabe erhalten. Sie ist kein Nachweis dafür, dass Beef Gaming plc oder Beef Casino eine MGA-Lizenz besitzt. Sie darf nicht als aktuelle Lizenz für diese Website oder das Casino verstanden werden.
-
-Die Registerdaten des Herausgebers sowie ein verifizierter redaktioneller Kontakt und Datenschutzkontakt müssen vor dem Start weiterhin bestätigt werden.
+Die Lizenz ist somit im MGA-Register aktiv; die Registerangaben belegen jedoch keine MGA-Lizenz für Beef Gaming plc, GALAKTIKA N.V. oder beef.casino. Die Herausgeberbezeichnung **Beef Gaming plc** wird als vom Websiteinhaber bereitgestellter Name wiedergegeben, nicht als unabhängig bestätigte juristische Identität oder Lizenzinhaber. Unternehmensregistrierung und redaktionelle/Datenschutz-Kontaktdaten müssen vor dem Start weiterhin anhand offizieller Unterlagen bestätigt werden.
 
 ## Angaben zum Casino-Betreiber — BEEF Casino
 
