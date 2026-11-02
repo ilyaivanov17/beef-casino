@@ -272,3 +272,18 @@ The homepage and author directories remain editorial-review-pending and non-inde
 ## 20. Author-directory template copy — shared locale settings
 
 The preview check exposed one final source of the old author-affiliation wording: the author-directory layout uses the `author_profiles_pending` string from each locale's site-settings content file, rather than the author index page's own description. Updated this shared UI string in DE / EN / PL / ES / PT / JA so the rendered directory now describes the profiles as public background references and explicitly says affiliation/publication permission are not verified. The six settings files are committed on this branch; confirm the rendered result in the latest Cloudflare preview after deployment completes.
+
+
+## 21. Latest preview and source-link validation
+
+The latest Cloudflare Pages branch preview deployed commit `63f16a1` successfully. A live fetch of the default-language homepage, About, authors, legal, EN authors and EN/PL/ES/PT/JA payment pages returned successfully. The inspected pages expose the expected production canonical URLs under `https://beef.slot-reviews.com/` and the pre-launch robots directive `noindex,follow,noarchive`.
+
+Rendered-copy checks confirmed:
+- The author-directory template now uses the revised pending-verification wording in DE and EN; the six locale settings files carry the same localized caveat.
+- The homepage no longer describes the listed profiles as confirmed contributors and no longer promises a working editorial/privacy contact.
+- Payment pages inspected in EN / PL / ES / PT / JA contain no residual 100% / 150% promotional claims or 1–3 day / 5–10 minute timing promises.
+- The checked internal page routes returned successfully; the earlier `/de/about/` 404 was a wrong path for the default-language locale, whose About page is at `/about/`.
+
+Direct fetch checks succeeded for the official CGA register landing page, GGL whitelist, Polish Ministry of Finance, KCPU, Spanish DGOJ/SELAE resources, Portuguese SRIJ licence/support/self-exclusion pages, Japanese NPA/CAA/MHLW resources, BIÖG and Gambling Therapy. The CGA certificate endpoint itself returned an automated-fetch bot block during this final link pass; the certificate details remain recorded with the strict beefcasino.com-only domain scope described above.
+
+The current GitHub Actions run for the latest audit commit is still in progress; report its final result separately after mobile Playwright smoke tests and artifact upload complete.
