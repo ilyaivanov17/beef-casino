@@ -2,13 +2,13 @@
 title: Cristina Tudose
 description: Cristina Tudose ist eine englisch- und rumänischsprachige Content-Autorin und Copywriterin mit
   Schwerpunkt iGaming. Zu ihren öffentlich beschriebenen…
-seo_title: Cristina Tudose – Content Writer / Copywriter • iGaming | Instant Casino
+seo_title: Cristina Tudose – Content Writer / Copywriter • iGaming | Beef Casino
 type: author
 slug: cristina-tudose
 aliases:
 - /authors/author-5/
 date: '2026-09-27'
-lastmod: '2026-10-17'
+lastmod: '2026-11-02'
 author_id: author-5
 role: Content Writer / Copywriter • iGaming
 photo: images/Cristina_Tudose.jpg
@@ -39,10 +39,8 @@ Cristina Tudose ist eine englisch- und rumänischsprachige Content-Autorin und C
 
 Mehrsprachige iGaming-Inhalte, Casino-Tests, Boni, Spielbeschreibungen und SEO
 
-### Redaktioneller Beitrag bei Instant Casino
-
-Bei Instant Casino arbeitet das Profil im thematischen Umfeld von Casino-Informationen, Spielbeschreibungen und dem Vergleich von Angebotsbedingungen. Die Einordnung der Inhalte folgt dem jeweiligen Fachgebiet: Spielmechaniken werden anhand der verfügbaren Spieldaten erklärt, Bonusangaben nach Bedingungen strukturiert und Zahlungsmethoden anhand der hinterlegten Limits und Zeitangaben verglichen.
-
+### Einordnung des Profils
+Dieses Profil fasst öffentlich zugängliche berufliche Angaben zusammen. Die genannten Fachgebiete beschreiben den beruflichen Hintergrund; sie belegen weder persönliche Tests noch Spielergebnisse oder eine Empfehlung für einen Anbieter.
 ### So ist das Profil einzuordnen
 
 Bei Casino- und Bonusinformationen zählen die vollständigen Bedingungen, die konkrete Spielversion und die für das jeweilige Konto angezeigten Regeln. Redaktionelle Vergleiche sollten Kennzahlen getrennt von Einschätzungen ausweisen und auf die entsprechenden Detailseiten und Primärinformationen verlinken. Dieses Profil beschreibt den beruflichen Schwerpunkt und ersetzt keine Prüfung einzelner Angebotsbedingungen.
