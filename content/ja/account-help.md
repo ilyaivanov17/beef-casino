@@ -154,7 +154,7 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 **決済処理会社:** Unionstar Limited（キプロス、登録番号 HE 356131）、Agias Fylaxeos & Zinonos Rossidi 2, 1st Floor, 3082 Limassol, Cyprus。
 
-**プレイヤーサポート:** 24時間年中無休のライブチャット、メール help-beef@support.win（[Casino City](https://online.casinocity.com/casinos/beef-casino/)にも掲載）、Telegram [@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot)。+49 10 111 0278（提供された連絡先電話番号）。
+**プレイヤーサポート:** 24時間年中無休のライブチャット、メール help-beef@support.win（[Casino City](https://online.casinocity.com/casinos/beef-casino/)にも掲載）、Telegram [@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot)。[+49 10 111 0278](tel:+49101110278)（提供された連絡先電話番号）。
 
 公式サイトにはスロット、ライブカジノ、インスタントゲーム、テーブルゲーム、スポーツ、eスポーツが掲載されています。利用規約では18歳以上を条件とし、利用制限地域を定めています。登録前に最新の対象外地域一覧を確認してください。これらはカジノ運営会社の情報であり、この独立した情報サイトの発行者情報ではありません。
 
