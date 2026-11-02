@@ -3,13 +3,13 @@ medium: https://medium.com/@Michalski_Dan
 title: Dan Michalski
 description: Dan Michalski ist ein langjähriger Journalist und Redakteur mit Schwerpunkten Glücksspiel, Casinos, Medien und
   Technologie. In öffentlichen…
-seo_title: Dan Michalski – Leitender Redakteur und Journalist | Instant Casino
+seo_title: Dan Michalski – Leitender Redakteur und Journalist | Beef Casino
 type: author
 slug: dan-michalski
 aliases:
 - /authors/author-2/
 date: '2026-09-27'
-lastmod: '2026-10-17'
+lastmod: '2026-11-02'
 author_id: author-2
 role: Leitender Redakteur und Journalist
 photo: images/Dan_Michalski.jpg
@@ -39,10 +39,8 @@ Dan Michalski ist ein langjähriger Journalist und Redakteur mit Schwerpunkten G
 
 Glücksspielbranche, Casino-Medien, redaktionelle Einordnung und Technologie
 
-### Redaktioneller Beitrag bei Instant Casino
-
-Bei Instant Casino arbeitet das Profil im thematischen Umfeld von Casino-Informationen, Spielbeschreibungen und dem Vergleich von Angebotsbedingungen. Die Einordnung der Inhalte folgt dem jeweiligen Fachgebiet: Spielmechaniken werden anhand der verfügbaren Spieldaten erklärt, Bonusangaben nach Bedingungen strukturiert und Zahlungsmethoden anhand der hinterlegten Limits und Zeitangaben verglichen.
-
+### Einordnung des Profils
+Dieses Profil fasst öffentlich zugängliche berufliche Angaben zusammen. Die genannten Fachgebiete beschreiben den beruflichen Hintergrund; sie belegen weder persönliche Tests noch Spielergebnisse oder eine Empfehlung für einen Anbieter.
 ### So ist das Profil einzuordnen
 
 Bei Casino- und Bonusinformationen zählen die vollständigen Bedingungen, die konkrete Spielversion und die für das jeweilige Konto angezeigten Regeln. Redaktionelle Vergleiche sollten Kennzahlen getrennt von Einschätzungen ausweisen und auf die entsprechenden Detailseiten und Primärinformationen verlinken. Dieses Profil beschreibt den beruflichen Schwerpunkt und ersetzt keine Prüfung einzelner Angebotsbedingungen.
