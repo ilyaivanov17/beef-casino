@@ -1,26 +1,20 @@
 #!/usr/bin/env python3
-"""Validate generated SEO head tags against the pre-launch production policy."""
-from html.parser import HTMLParser
+"""Validate generated HTML SEO tags against the pre-launch policy."""
 from pathlib import Path
+import re
 import sys
 
 BASE = "https://beef.slot-reviews.com/"
 EXPECTED_ROBOTS = "noindex,follow,noarchive"
 
-class HeadAudit(HTMLParser):
-    def __init__(self):
-        super().__init__()
-        self.canonicals = []
-        self.robots = []
-        self.hreflang = []
-    def handle_starttag(self, tag, attrs):
-        a = dict(attrs)
-        if tag == "link" and a.get("rel", "").lower() == "canonical":
-            self.canonicals.append(a.get("href", ""))
-        if tag == "link" and a.get("rel", "").lower() == "alternate" and a.get("hreflang"):
-            self.hreflang.append(a.get("href", ""))
-        if tag == "meta" and a.get("name", "").lower() == "robots":
-            self.robots.append(a.get("content", "").replace(" ", "").lower())
+def tags(html, name):
+    return re.findall(r"<" + re.escape(name) + r"\\b[^>]*>", html, flags=re.IGNORECASE)
+
+def attrs(tag):
+    found = {}
+    for match in re.finditer(r"""([a-zA-Z_:][-a-zA-Z0-9_:.]*)\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s>]+))""", tag):
+        found[match.group(1).lower()] = next(v for v in match.groups()[1:] if v is not None)
+    return found
 
 root = Path("public")
 pages = sorted(root.rglob("*.html"))
@@ -29,14 +23,18 @@ if not pages:
 
 errors = []
 for page in pages:
-    audit = HeadAudit()
-    audit.feed(page.read_text(encoding="utf-8", errors="replace"))
+    html = page.read_text(encoding="utf-8", errors="replace")
     rel = page.relative_to(root)
-    if len(audit.canonicals) != 1 or not audit.canonicals[0].startswith(BASE):
-        errors.append(f"{rel}: expected exactly one canonical under {BASE}, got {audit.canonicals}")
-    if EXPECTED_ROBOTS not in audit.robots:
-        errors.append(f"{rel}: expected robots={EXPECTED_ROBOTS}, got {audit.robots}")
-    for href in audit.hreflang:
+    links = [attrs(t) for t in tags(html, "link")]
+    metas = [attrs(t) for t in tags(html, "meta")]
+    canonicals = [a.get("href", "") for a in links if a.get("rel", "").lower() == "canonical"]
+    alternates = [a.get("href", "") for a in links if a.get("rel", "").lower() == "alternate" and a.get("hreflang")]
+    robots = [a.get("content", "").replace(" ", "").lower() for a in metas if a.get("name", "").lower() == "robots"]
+    if len(canonicals) != 1 or not canonicals[0].startswith(BASE):
+        errors.append(f"{rel}: expected exactly one canonical under {BASE}, got {canonicals}")
+    if EXPECTED_ROBOTS not in robots:
+        errors.append(f"{rel}: expected robots={EXPECTED_ROBOTS}, got {robots}")
+    for href in alternates:
         if not href.startswith(BASE):
             errors.append(f"{rel}: hreflang points outside canonical domain: {href}")
 
