@@ -27,6 +27,7 @@ name: Corey Levitan
 noindex: true
 article_review_status: editorial-review-pending
 article_review_status: editorial-review-pending
+article_review_status: editorial-review-pending
 build:
   render: always
   list: always
@@ -43,6 +44,8 @@ Las Vegas, Glücksspielnachrichten, Unterhaltung und Casino-Berichterstattung
 
 ### Einordnung des Profils
 Dieses Profil fasst öffentlich zugängliche berufliche Angaben zusammen. Die genannten Fachgebiete beschreiben den beruflichen Hintergrund; sie belegen weder persönliche Tests noch Spielergebnisse oder eine Empfehlung für einen Anbieter.
+
+Dieses Profil wird ausschließlich als öffentlich zugängliche berufliche Hintergrundinformation aufgeführt. Eine aktuelle Verbindung der Person zu Beef Casino und eine Freigabe zur Veröffentlichung dieser Biografie wurden nicht unabhängig bestätigt. Die Aufnahme bedeutet weder Mitarbeit noch Empfehlung oder Prüfung dieser Website oder einzelner Seiten.
 
 Dieses Profil wird ausschließlich als öffentlich zugängliche berufliche Hintergrundinformation aufgeführt. Eine aktuelle Verbindung der Person zu Beef Casino und eine Freigabe zur Veröffentlichung dieser Biografie wurden nicht unabhängig bestätigt. Die Aufnahme bedeutet weder Mitarbeit noch Empfehlung oder Prüfung dieser Website oder einzelner Seiten.
 
