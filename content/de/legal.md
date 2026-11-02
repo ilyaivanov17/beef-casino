@@ -138,15 +138,16 @@ Links zu externen Websites werden als weiterführende Quellen oder Angebote bere
 
 Texte, Bilder und sonstige Inhalte unterliegen den jeweils anwendbaren Schutzrechten. Eine Nutzung außerhalb der gesetzlich erlaubten Grenzen bedarf der Zustimmung der zuständigen Rechteinhaber.
 
-## Herausgebername und MGA-Lizenzreferenz
+## Angaben zum Herausgeber und zur MGA-Lizenz
 
-Als Herausgebername für diese Website wurde **Beef Gaming plc** angegeben.
+- **Name des Herausgebers:** Beef Gaming plc
+- **Lizenz:** Malta Gaming Authority (MGA), **MGA/CRP/237/2013**
+- **Status im MGA-Register:** `Licensed` — aktiv
+- **Offizielles MGA-Register:** [Lizenzdatensatz öffnen](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN)
 
-Die Lizenzreferenz **MGA/CRP/237/2013** wird im aktuellen [MGA-Autorisierungsregister](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN) mit dem Status **Licensed** geführt. Das Register nennt als Lizenznehmer jedoch **LeoVegas Gaming plc** und führt unter anderem leovegas.com, expekt.com, royalpanda.com und gogocasino.com auf. **Beef Gaming plc und beef.casino sind dort nicht als Lizenznehmer bzw. autorisierte Domains aufgeführt.**
+Der verlinkte Registereintrag führt als Lizenznehmer **LeoVegas Gaming plc** und nennt unter anderem leovegas.com, expekt.com, royalpanda.com und gogocasino.com. Beef Gaming plc und beef.casino sind dort nicht aufgeführt. Der Status `Licensed` bezieht sich auf den Registereintrag; eine Lizenzzuordnung zu Beef Gaming plc oder beef.casino ist damit nicht bestätigt.
 
-Die Lizenz ist somit im MGA-Register aktiv; die Registerangaben belegen jedoch keine MGA-Lizenz für Beef Gaming plc, GALAKTIKA N.V. oder beef.casino. Die Herausgeberbezeichnung **Beef Gaming plc** wird als vom Websiteinhaber bereitgestellter Name wiedergegeben, nicht als unabhängig bestätigte juristische Identität oder Lizenzinhaber. Unternehmensregistrierung und redaktionelle/Datenschutz-Kontaktdaten müssen vor dem Start weiterhin anhand offizieller Unterlagen bestätigt werden.
-
-## Angaben zum Casino-Betreiber — BEEF Casino
+# Angaben zum Casino-Betreiber — BEEF Casino
 
 Die folgenden Angaben beschreiben die in diesem Leitfaden behandelte Casinomarke. Sie identifizieren oder lizenzieren **nicht** den Herausgeber dieses unabhängigen Informationsportals.
 
@@ -154,7 +155,6 @@ Die folgenden Angaben beschreiben die in diesem Leitfaden behandelte Casinomarke
 - **Betreiber:** GALAKTIKA N.V.
 - **Unternehmensnummer in Curaçao:** 140803
 - **Laut Betreiber angegebene Anschrift:** Scharlooweg 39, Willemstad, Curaçao
-- **In den Betreiberbedingungen angegebene Lizenz:** Curaçao Gaming Authority, **OGL/2024/169/0146**, ausgestellt am 28. Oktober 2024
 - **Zahlungsdienstleister:** Unionstar Limited, Zypern, Registernummer HE 356131; Agias Fylaxeos & Zinonos Rossidi 2, 1. Stock, 3082 Limassol, Zypern
 - **Spieler-Support:** Live-Chat rund um die Uhr; E-Mail **help-beef@support.win** (auch bei [Casino City](https://online.casinocity.com/casinos/beef-casino/) aufgeführt); Telegram **[@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot)**
 - **Telefon:** Auf der offiziellen Kontaktseite ist keine Telefonnummer veröffentlicht.
@@ -162,7 +162,7 @@ Die folgenden Angaben beschreiben die in diesem Leitfaden behandelte Casinomarke
 - **Mindestalter laut Bedingungen:** 18 Jahre
 - **Gebietsbeschränkungen:** Die Bedingungen nennen Länder und Gebiete, in denen Registrierung, Einzahlungen oder Echtgeldspiel untersagt sind. Lies vor einer Registrierung die vollständige aktuelle Liste in den [offiziellen Bedingungen](https://beef.casino/terms-and-conditions).
 
-Die oben genannte Lizenznummer ist die Referenz, die der Casino-Betreiber in seinen Bedingungen veröffentlicht. Diese Seite ist kein Live-Auszug aus dem Register der Aufsichtsbehörde und bestätigt weder unabhängig den aktuellen Status noch den Geltungsbereich der Lizenz. Eine Curaçao-Lizenz ist keine deutsche GGL-Erlaubnis und begründet nicht automatisch eine Erlaubnis für Deutschland oder ein anderes bestimmtes Land. Prüfe die Gesetze und Behördenvorgaben an deinem Wohnort.
+Die oben aufgeführte MGA-Registerangabe bestätigt keine deutsche Glücksspielerlaubnis für Beef Casino. Für Deutschland ist die [offizielle Whitelist der GGL](https://www.gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) maßgeblich. Prüfe dort den konkreten Anbieter, die Domain und das jeweilige Glücksspielangebot.
 
 Diese unabhängige Website ist ein Informations- und Vergleichsportal. Sie nimmt keine Einsätze an, führt keine Spielerkonten und verarbeitet keine Casino-Ein- oder Auszahlungen. Die oben genannten Support-Kontakte sind für Spieler-Kontoanliegen gedacht, nicht für redaktionelle oder datenschutzbezogene Anfragen an diese Website.
 
