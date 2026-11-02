@@ -3417,3 +3417,29 @@ svg.slot-search-icon{
 .de-calculator-form>[data-wager-cta]:not([hidden]){display:inline-flex;margin-top:.25rem;min-height:48px}
 .de-calculator-submit{min-height:48px}
 @media(max-width:420px){.de-calculator-field-help{font-size:.72rem}}
+
+
+/* Editorial reading comfort: avoid stretched word spacing and keep anchored headings clear of the sticky header. */
+.prose {
+  text-align: start;
+  line-height: 1.75;
+}
+.prose p {
+  max-width: 78ch;
+}
+.prose :where(h2, h3, h4)[id] {
+  scroll-margin-top: 6.5rem;
+}
+:lang(ja) .prose {
+  hyphens: none;
+  line-break: strict;
+}
+@media (max-width: 640px) {
+  .prose {
+    font-size: .97rem;
+    line-height: 1.8;
+  }
+  .prose p {
+    max-width: 100%;
+  }
+}

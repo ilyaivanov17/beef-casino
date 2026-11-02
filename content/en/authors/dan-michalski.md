@@ -3,13 +3,13 @@ medium: https://medium.com/@Michalski_Dan
 title: Dan Michalski
 description: Dan Michalski is a long-time journalist and editor whose areas include gambling, casinos, media and technology.
   Public journalism profiles list work…
-seo_title: Dan Michalski – Senior editor and journalist | Instant Casino
+seo_title: Dan Michalski – Senior editor and journalist | Beef Casino
 type: author
 slug: dan-michalski
 aliases:
 - /en/authors/author-2/
 date: '2026-09-27'
-lastmod: '2026-10-17'
+lastmod: '2026-11-02'
 author_id: author-2
 role: Senior editor and journalist
 photo: images/Dan_Michalski.jpg
@@ -21,13 +21,14 @@ social:
   website: https://muckrack.com/dan-michalski
   instagram: ''
   x: ''
-verified: true
-contributor: true
-contributor_confirmed: true
+verified: false
+contributor: false
+contributor_confirmed: false
 name: Dan Michalski
-noindex: false
+noindex: true
+article_review_status: editorial-review-pending
 build:
-  render: always
+  render: never
   list: always
 ---
 
@@ -39,10 +40,10 @@ Dan Michalski is a long-time journalist and editor whose areas include gambling,
 
 Gambling industry, casino media, editorial analysis and technology
 
-### Editorial contribution at Instant Casino
+### Profile context
+This profile summarises publicly available professional information. The listed subject areas describe professional background; they do not verify personal testing, game outcomes or an endorsement of any operator.
 
-At Instant Casino, this profile belongs to the editorial work covering casino information, game explainers and comparisons of offer terms. The subject area shapes the approach: game mechanics are explained through available game data, bonus details are structured by their conditions, and payment methods are compared using the listed limits and processing times.
-
+This profile is included as a public professional reference only. The person's current relationship with Beef Casino and permission to publish this biography have not been independently verified. Listing does not imply that the person contributes to, endorses or reviewed this website or any page.
 ### How to use this profile
 
 When comparing casino games and offers, the full terms, the specific game version and the rules shown for the relevant account matter. Editorial comparisons should separate recorded figures from interpretation and link to relevant detail pages and primary information. This profile describes professional subject areas; it does not replace checking the terms of an individual offer.

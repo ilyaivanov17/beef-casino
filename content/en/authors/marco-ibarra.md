@@ -2,13 +2,13 @@
 title: Marco Ibarra
 description: Marco Ibarra is a bilingual iGaming writer, editor and manager. His areas of focus include online
   casinos, slot reviews, bonus analysis and…
-seo_title: Marco Ibarra – iGaming writer and editor | Instant Casino
+seo_title: Marco Ibarra – iGaming writer and editor | Beef Casino
 type: author
 slug: marco-ibarra
 aliases:
 - /en/authors/author-3/
 date: '2026-09-27'
-lastmod: '2026-10-17'
+lastmod: '2026-11-02'
 author_id: author-3
 role: iGaming writer and editor
 photo: images/Marco_Ibarra.jpg
@@ -20,13 +20,14 @@ social:
   website: https://marco-ibarra.com/
   instagram: ''
   x: ''
-verified: true
-contributor: true
-contributor_confirmed: true
+verified: false
+contributor: false
+contributor_confirmed: false
 name: Marco Ibarra
-noindex: false
+noindex: true
+article_review_status: editorial-review-pending
 build:
-  render: always
+  render: never
   list: always
 ---
 
@@ -38,10 +39,10 @@ Marco Ibarra is a bilingual iGaming writer, editor and manager. His areas of foc
 
 Online casinos, slot reviews, bonus analysis and SEO-focused editing
 
-### Editorial contribution at Instant Casino
+### Profile context
+This profile summarises publicly available professional information. The listed subject areas describe professional background; they do not verify personal testing, game outcomes or an endorsement of any operator.
 
-At Instant Casino, this profile belongs to the editorial work covering casino information, game explainers and comparisons of offer terms. The subject area shapes the approach: game mechanics are explained through available game data, bonus details are structured by their conditions, and payment methods are compared using the listed limits and processing times.
-
+This profile is included as a public professional reference only. The person's current relationship with Beef Casino and permission to publish this biography have not been independently verified. Listing does not imply that the person contributes to, endorses or reviewed this website or any page.
 ### How to use this profile
 
 When comparing casino games and offers, the full terms, the specific game version and the rules shown for the relevant account matter. Editorial comparisons should separate recorded figures from interpretation and link to relevant detail pages and primary information. This profile describes professional subject areas; it does not replace checking the terms of an individual offer.

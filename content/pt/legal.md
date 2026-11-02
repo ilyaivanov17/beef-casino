@@ -3,7 +3,7 @@ title: Informações legais e privacidade
 description: 'Informação legal, privacidade, cookies e detalhes importantes deste site informativo.'
 type: page
 seo_title: Informações legais e privacidade | Beef Casino
-lastmod: '2026-11-01'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -29,7 +29,7 @@ Este guia reúne informações por tema para facilitar a comparação de regras 
 
 A Beef Casino é um site informativo e comparativo sobre casinos online. Este aviso descreve os tipos de tratamento que podem ocorrer quando visita o site ou contacta a redação. Os detalhes técnicos também dependem dos serviços de alojamento e correio eletrónico efetivamente utilizados.
 
-Para questões de privacidade, contacte a equipa editorial da Beef Casino através de Os dados de contacto serão publicados após verificação. ou pelo telefone Os dados de contacto serão publicados após verificação.. Forneça apenas os dados necessários para tratar do pedido.
+A entidade responsável e um canal de contacto verificado para questões de privacidade ainda não foram confirmados. Não envie dados pessoais ou informações confidenciais através de um canal não verificado. Antes do lançamento, este aviso deve identificar a entidade responsável e indicar um meio de contacto funcional.
 
 ## 2. Dados técnicos de acesso
 
@@ -61,19 +61,18 @@ Os dados devem ser conservados apenas durante o tempo necessário para a finalid
 
 ## 9. Direitos de privacidade
 
-Consoante a legislação aplicável, pode ter direito de acesso, retificação ou eliminação, limitação ou oposição ao tratamento e portabilidade dos dados. Quando o consentimento for a base, pode retirá-lo para o futuro. Utilize os contactos acima para apresentar um pedido de privacidade. Também pode reclamar junto de uma autoridade competente de proteção de dados.
+Consoante a legislação aplicável, pode ter direito de acesso, retificação ou eliminação, limitação ou oposição ao tratamento e portabilidade dos dados. Quando o consentimento for a base, pode retirá-lo para o futuro. Atualmente não está publicado um canal de contacto verificado para pedidos de privacidade; antes do lançamento, devem ser indicados a entidade responsável e os respetivos contactos. Também pode reclamar junto de uma autoridade competente de proteção de dados.
 
 ## 10. Atualizações
 
 Este aviso pode ser atualizado quando o site, as suas funcionalidades ou os requisitos legais mudarem. A versão atual será publicada nesta página.
 
-**Atualizado em: 17 de outubro de 2026**
+**Atualizado em: 2 de novembro de 2026**
 
 ---
 
 ## Aviso de cookies
 
-## Aviso de cookies
 
 Os cookies e tecnologias semelhantes podem manter funções essenciais, guardar preferências ou medir a utilização do site. O aviso deve refletir as tecnologias realmente ativas.
 
@@ -119,10 +118,9 @@ Utilize os controlos de consentimento disponibilizados no site. Limpar o armazen
 
 **Equipa editorial da Beef Casino**
 
-- E-mail: Os dados de contacto serão publicados após verificação.
-- Telefone: Os dados de contacto serão publicados após verificação.
+- Estado do contacto: A entidade responsável e um canal funcional de contacto editorial ainda não foram verificados.
 
-Esta página diz respeito a um site informativo e comparativo sobre casinos online. Os contactos acima destinam-se a assuntos editoriais, correções, referências a fontes e questões gerais.
+Esta informação legal está incompleta e não constitui um aviso legal completo. Antes do lançamento, devem ser acrescentados a identidade da entidade responsável e os contactos válidos, com base em documentação oficial.
 
 ## Natureza do site
 
@@ -144,7 +142,16 @@ As ligações para sites de terceiros são disponibilizadas como fontes ou recur
 
 Textos, imagens e outros materiais estão protegidos pelas normas aplicáveis de propriedade intelectual. A reutilização fora das exceções legais requer autorização do titular dos direitos.
 
-## Dados do operador do casino — BEEF Casino
+## Dados do editor e licença MGA
+
+- **Nome do editor:** Beef Gaming plc
+- **Licença:** Malta Gaming Authority (MGA), **MGA/CRP/237/2013**
+- **Estado no registo da MGA:** `Licensed` — ativa
+- **Registo oficial da MGA:** [Abrir o registo da licença](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN)
+
+O registo indicado identifica **LeoVegas Gaming plc** como titular da licença e apresenta domínios como leovegas.com, expekt.com, royalpanda.com e gogocasino.com. Não indica Beef Gaming plc nem beef.casino. O estado `Licensed` aplica-se a essa entrada do registo; este registo não comprova que a Beef Gaming plc seja titular da licença nem que esta abranja beef.casino.
+
+# Dados do operador do casino — BEEF Casino
 
 Os dados seguintes descrevem a marca de casino analisada neste guia. Não identificam nem licenciam o **editor** deste portal informativo independente.
 
@@ -152,18 +159,17 @@ Os dados seguintes descrevem a marca de casino analisada neste guia. Não identi
 - **Operador:** GALAKTIKA N.V.
 - **Número de registo da empresa em Curaçao:** 140803
 - **Morada indicada pelo operador:** Scharlooweg 39, Willemstad, Curaçao
-- **Licença indicada nos termos do operador:** Curaçao Gaming Authority, **OGL/2024/169/0146**, emitida em 28 de outubro de 2024
 - **Processador de pagamentos:** Unionstar Limited, Chipre, n.º de registo HE 356131; Agias Fylaxeos & Zinonos Rossidi 2, 1.º piso, 3082 Limassol, Chipre
 - **Apoio ao jogador:** chat ao vivo 24/7; e-mail **help-beef@support.win** (também indicado pela [Casino City](https://online.casinocity.com/casinos/beef-casino/)); Telegram **[@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot)**
-- **Telefone:** a página oficial de contactos não publica um número de telefone.
+- **Telefone:** [+49 10 111 0278](tel:+49101110278) (número de contacto confirmado pelo proprietário do site).
 - **Produtos apresentados no site oficial:** slots, casino ao vivo, jogos instantâneos, jogos de mesa, apostas desportivas e eSports
 - **Idade mínima nos termos:** 18 anos
 - **Restrições territoriais:** os termos enumeram países e territórios onde o registo, os depósitos ou o jogo a dinheiro real são proibidos. Leia a lista completa e atual nos [termos oficiais](https://beef.casino/terms-and-conditions) antes de se registar.
 
-O número acima é a referência de licença publicada pelo operador do casino nos seus termos. Esta página não é uma extração em tempo real do registo do regulador e não certifica de forma independente o estado ou o âmbito atual da licença. Uma licença de Curaçao não é uma licença alemã da GGL nem demonstra automaticamente que o casino está autorizado na Alemanha ou em qualquer outro país específico. Confirme as regras e os reguladores aplicáveis no seu local de residência.
+O registo da MGA acima não constitui uma licença portuguesa para explorar jogos e apostas online. Em Portugal, apenas entidades licenciadas pelo SRIJ podem explorar jogos e apostas online. O Beef Casino não foi identificado na lista oficial de entidades licenciadas consultada para esta revisão; por isso, não o apresentamos como operador autorizado em Portugal. Consulte a [lista oficial do SRIJ](https://www.srij.turismodeportugal.pt/pt/jogos-e-apostas-online/entidades-licenciadas).
 
 Este site independente é um portal informativo e comparativo. Não aceita apostas, não gere contas de jogadores nem processa depósitos ou levantamentos do casino. Os contactos de apoio acima destinam-se a assuntos de contas de jogadores, não a pedidos editoriais ou de privacidade deste site.
 
 **Fontes primárias:** [termos da BEEF Casino](https://beef.casino/terms-and-conditions), [página oficial de contactos](https://beef.casino/contacts), [política de privacidade oficial](https://beef.casino/privacy-policy). Fonte independente do e-mail de apoio: [Casino City](https://online.casinocity.com/casinos/beef-casino/).
 
-**Última atualização: 1 de novembro de 2026**
+**Última atualização: 2 de novembro de 2026**

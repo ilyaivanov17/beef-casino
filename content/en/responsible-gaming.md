@@ -3,7 +3,7 @@ title: 'Safer gambling: risks, limits and protection'
 description: 'Recognise gambling risks, set limits and find support for safer play.'
 type: page
 seo_title: 'Safer gambling: risks, limits and protection | Beef Casino'
-lastmod: '2026-10-28'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -38,3 +38,10 @@ Gambling is for adults only and may be restricted by jurisdiction. If play stops
 ### A budget is a limit, not a target
 
 Never use money needed for rent, food, bills or debt payments. Do not borrow to gamble or treat a bonus as income. If you cannot keep the limits you set, stop playing and use independent support services in your country. Self-exclusion tools, blocking software and help from a trusted person can create distance from gambling. This website is informational and does not provide medical care. Gambling is for adults only and involves a risk of financial loss.
+
+
+## Independent support in multiple languages
+
+If gambling is affecting you or someone close to you, you can contact **[Gambling Therapy](https://www.gamblingtherapy.org/)**, a free global service offering online advice and emotional support in multiple languages. Its website provides live support, peer-support groups and information about local services.
+
+Support and self-exclusion arrangements differ by country. Use the official regulator or public-health service for your place of residence to confirm which local measures apply. Do not assume that a national self-exclusion register covers an operator that is not licensed in that country.

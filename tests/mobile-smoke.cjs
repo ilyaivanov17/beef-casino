@@ -38,7 +38,41 @@ async function inspectPage(page, path, expectedCards = null) {
       }
     }));
 
+    // Lightweight accessibility smoke checks on each sampled route.
+    const controlsWithoutNames = [...document.querySelectorAll('input:not([type="hidden"]), select, textarea')]
+      .filter(control => !control.getAttribute('aria-label') &&
+        !control.getAttribute('aria-labelledby') &&
+        !(control.labels && control.labels.length) &&
+        !control.closest('label'))
+      .map(control => ({ tag: control.tagName.toLowerCase(), type: control.type || '', id: control.id }));
+    const unnamedButtons = [...document.querySelectorAll('button')]
+      .filter(button => !button.getAttribute('aria-label') &&
+        !button.getAttribute('aria-labelledby') &&
+        !button.getAttribute('title') &&
+        !button.textContent.trim())
+      .map(button => button.id || button.className || 'unnamed button');
+    const unnamedLinks = [...document.querySelectorAll('a[href]')]
+      .filter(link => !link.getAttribute('aria-label') &&
+        !link.getAttribute('aria-labelledby') &&
+        !link.getAttribute('title') &&
+        !link.textContent.trim() &&
+        ![...link.querySelectorAll('img[alt]')].some(image => image.alt.trim()))
+      .map(link => link.getAttribute('href'));
+    const accessibility = {
+      language: document.documentElement.lang,
+      mainLandmarks: document.querySelectorAll('main').length,
+      h1Count: document.querySelectorAll('h1').length,
+      skipLink: Boolean(document.querySelector('a.skip-link')),
+      skipTarget: Boolean(document.querySelector('a.skip-link') &&
+        document.querySelector(document.querySelector('a.skip-link').getAttribute('href'))),
+      imagesMissingAlt: [...document.querySelectorAll('img')].filter(image => !image.hasAttribute('alt')).length,
+      controlsWithoutNames,
+      unnamedButtons,
+      unnamedLinks
+    };
+
     return {
+      accessibility,
       width: document.documentElement.clientWidth,
       scrollWidth: document.documentElement.scrollWidth,
       title: document.title,
@@ -83,16 +117,27 @@ async function inspectPage(page, path, expectedCards = null) {
     result.profileStatuses.every(status => status === 200)
   );
   const tableStructureOk = expectedCards === null || result.tables.length === 0;
+  const a11y = result.accessibility;
+  const accessibilityOk = Boolean(a11y.language) &&
+    a11y.mainLandmarks === 1 &&
+    a11y.h1Count === 1 &&
+    a11y.skipLink &&
+    a11y.skipTarget &&
+    a11y.imagesMissingAlt === 0 &&
+    a11y.controlsWithoutNames.length === 0 &&
+    a11y.unnamedButtons.length === 0 &&
+    a11y.unnamedLinks.length === 0;
   const ok = Boolean(response) &&
     response.status() === 200 &&
     result.title &&
     result.scrollWidth <= result.width + 1 &&
     errors.length === 0 &&
     galleryOk &&
-    tableStructureOk;
+    tableStructureOk &&
+    accessibilityOk;
 
-  if (!ok) console.log(`  diagnostics ${path}: title=${Boolean(result.title)} pageOverflow=${result.scrollWidth > result.width + 1} galleryOk=${galleryOk} tableStructureOk=${tableStructureOk} profileRoutes=${result.profileStatuses.filter(status => status === 200).length}/${result.profileStatuses.length} tableHeaders=${Math.max(0, ...result.tables.map(table => table.headers))} tableCells=${Math.max(0, ...result.tables.map(table => table.cells))} tableSample=${JSON.stringify(result.tables[0]?.sample || '')} tableWrappers=${result.tables.length} tablesWithContent=${result.tables.filter(table => table.headers > 0 && table.cells > 0).length}`);
-  console.log(`${ok ? 'OK' : 'FAIL'} ${path} status=${response?.status()} viewport=${result.width}/${result.scrollWidth} cards=${result.cards} images=${result.images.filter(image => image.loaded).length}/${result.images.length} profileLinks=${result.anchors.filter(Boolean).length}/${result.anchors.length} profileRoutes=${result.profileStatuses.filter(status => status === 200).length}/${result.profileStatuses.length} tables=${result.tables.length} tableScroll=${result.tables.filter(table => table.scrollWidth > table.clientWidth + 1).length} jsErrors=${errors.length}`);
+  if (!ok) console.log(`  diagnostics ${path}: title=${Boolean(result.title)} pageOverflow=${result.scrollWidth > result.width + 1} galleryOk=${galleryOk} tableStructureOk=${tableStructureOk} accessibilityOk=${accessibilityOk} a11y=${JSON.stringify(a11y)} profileRoutes=${result.profileStatuses.filter(status => status === 200).length}/${result.profileStatuses.length} tableHeaders=${Math.max(0, ...result.tables.map(table => table.headers))} tableCells=${Math.max(0, ...result.tables.map(table => table.cells))} tableSample=${JSON.stringify(result.tables[0]?.sample || '')} tableWrappers=${result.tables.length} tablesWithContent=${result.tables.filter(table => table.headers > 0 && table.cells > 0).length}`);
+  console.log(`${ok ? 'OK' : 'FAIL'} ${path} status=${response?.status()} viewport=${result.width}/${result.scrollWidth} cards=${result.cards} images=${result.images.filter(image => image.loaded).length}/${result.images.length} profileLinks=${result.anchors.filter(Boolean).length}/${result.anchors.length} profileRoutes=${result.profileStatuses.filter(status => status === 200).length}/${result.profileStatuses.length} tables=${result.tables.length} tableScroll=${result.tables.filter(table => table.scrollWidth > table.clientWidth + 1).length} a11y=${accessibilityOk ? 'pass' : 'fail'} jsErrors=${errors.length}`);
   return { ok, result };
 }
 

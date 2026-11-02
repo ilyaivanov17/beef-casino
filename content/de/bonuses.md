@@ -4,7 +4,7 @@ description: Umsatzbedingungen, Fristen, Spielgewichtung, Höchsteinsätze und A
 type: page
 author: cristina-tudose
 seo_title: Casino-Bonusbedingungen verstehen | Beef Casino
-lastmod: '2026-10-30'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -144,7 +144,7 @@ Ein festgelegter Betrag muss 30-mal umgesetzt werden. Ob nur der Bonus oder Einz
 Nein. Die Gewichtung hängt von der Aktion und den aufgeführten Spielen ab.
 
 ### Was bedeutet Max Cashout?
-Es ist eine Obergrenze für die Auszahlung aus einem Bonus. Bei einem Limit von 100 Euro können von 500 Euro bonusbezogenem Gewinn höchstens 100 Euro auszahlbar sein, wenn die Klausel diesen Gewinn erfasst.
+30x ist ein Umsatzmultiplikator: Ein bestimmter Betrag muss 30-mal umgesetzt werden. Bei 100 Euro Bonus und 30x auf den Bonus sind das 3.000 Euro an anrechenbaren Einsätzen. Bezieht sich die Vorgabe auf Einzahlung plus Bonus, ist die Berechnungsgrundlage höher. Prüfe in den Aktionsbedingungen, welcher Betrag zählt und welche Spiele angerechnet werden.
 
 ### Kann ich vor Erfüllung des Umsatzes auszahlen?
 Das kann zum Verlust des Bonus und damit verbundener Gewinne führen. Lies die Regeln vor dem Auszahlungsantrag.

@@ -3,7 +3,7 @@ title: Información legal y privacidad
 description: 'Información legal, privacidad, cookies y detalles importantes de este sitio informativo.'
 type: page
 seo_title: Información legal y privacidad | Beef Casino
-lastmod: '2026-11-01'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -29,7 +29,7 @@ Esta guía reúne la información por temas para facilitar la comparación de re
 
 Beef Casino es un sitio informativo y comparativo sobre casinos en línea. Este aviso describe los tipos de tratamiento que pueden producirse al visitar la web o contactar con la redacción. Los detalles técnicos también dependen de los servicios de alojamiento y correo que se utilicen realmente.
 
-Para consultas sobre privacidad, contacta con el equipo editorial de Beef Casino en Los datos de contacto se publicarán después de verificarlos. o en el teléfono Los datos de contacto se publicarán después de verificarlos.. Facilita únicamente los datos necesarios para tramitar la solicitud.
+La entidad responsable y un canal de contacto verificado para consultas sobre privacidad todavía no se han confirmado. No envíes datos personales ni información confidencial a través de un canal no verificado. Antes del lanzamiento deben añadirse a este aviso la identidad de la entidad responsable y un medio de contacto operativo.
 
 ## 2. Datos técnicos de acceso
 
@@ -61,19 +61,18 @@ Los datos deben conservarse solo durante el tiempo necesario para la finalidad c
 
 ## 9. Derechos de privacidad
 
-Según la normativa aplicable, puedes tener derecho a acceder, rectificar o suprimir datos personales, limitar u oponerte al tratamiento y solicitar la portabilidad. Cuando el consentimiento sea la base, puedes retirarlo para el futuro. Utiliza los contactos anteriores para presentar una solicitud de privacidad. También puedes reclamar ante una autoridad competente de protección de datos.
+Según la normativa aplicable, puedes tener derecho a acceder, rectificar o suprimir datos personales, limitar u oponerte al tratamiento y solicitar la portabilidad. Cuando el consentimiento sea la base, puedes retirarlo para el futuro. Actualmente no se publica un canal de contacto verificado para solicitudes de privacidad; antes del lanzamiento deben añadirse la entidad responsable y sus datos de contacto. También puedes reclamar ante una autoridad competente de protección de datos.
 
 ## 10. Actualizaciones
 
 Este aviso puede actualizarse cuando cambien el sitio, sus funciones o los requisitos legales. La versión vigente se publicará en esta página.
 
-**Última actualización: 17 de octubre de 2026**
+**Última actualización: 2 de noviembre de 2026**
 
 ---
 
 ## Aviso sobre cookies
 
-## Aviso sobre cookies
 
 Las cookies y tecnologías similares pueden mantener funciones esenciales, recordar preferencias o medir el uso del sitio. El aviso debe describir las tecnologías que realmente estén activas.
 
@@ -119,10 +118,9 @@ Utiliza los controles de consentimiento disponibles en el sitio. Borrar el almac
 
 **Equipo editorial de Beef Casino**
 
-- Correo electrónico: Los datos de contacto se publicarán después de verificarlos.
-- Teléfono: Los datos de contacto se publicarán después de verificarlos.
+- Estado del contacto: La entidad responsable y un canal operativo de contacto editorial aún no se han verificado.
 
-Esta página se refiere a un sitio informativo y comparativo sobre casinos en línea. Los datos anteriores se destinan a consultas editoriales, correcciones, referencias de fuentes y preguntas generales.
+Esta información legal está incompleta y no constituye un aviso legal completo. Antes del lanzamiento deben añadirse la identidad de la entidad responsable y los datos de contacto válidos a partir de documentación oficial.
 
 ## Naturaleza del sitio
 
@@ -144,7 +142,16 @@ Los enlaces a sitios de terceros se ofrecen como fuentes o recursos adicionales.
 
 Los textos, imágenes y demás materiales están protegidos por las normas de propiedad intelectual aplicables. Su reutilización fuera de las excepciones legales requiere autorización del titular correspondiente.
 
-## Datos del operador del casino — BEEF Casino
+## Datos del editor y licencia MGA
+
+- **Nombre del editor:** Beef Gaming plc
+- **Licencia:** Malta Gaming Authority (MGA), **MGA/CRP/237/2013**
+- **Estado en el registro de la MGA:** `Licensed` — vigente
+- **Registro oficial de la MGA:** [Abrir el registro de la licencia](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN)
+
+El registro enlazado identifica a **LeoVegas Gaming plc** como titular e incluye dominios como leovegas.com, expekt.com, royalpanda.com y gogocasino.com. No incluye Beef Gaming plc ni beef.casino. El estado `Licensed` corresponde a esa entrada del registro; este dato no acredita que Beef Gaming plc sea titular de la licencia ni que cubra beef.casino.
+
+# Datos del operador del casino — BEEF Casino
 
 Los siguientes datos describen la marca de casino analizada en esta guía. No identifican ni otorgan licencia al **editor** de este portal informativo independiente.
 
@@ -152,18 +159,17 @@ Los siguientes datos describen la marca de casino analizada en esta guía. No id
 - **Operador:** GALAKTIKA N.V.
 - **Número de sociedad en Curaçao:** 140803
 - **Domicilio indicado por el operador:** Scharlooweg 39, Willemstad, Curaçao
-- **Licencia indicada en los términos del operador:** Curaçao Gaming Authority, **OGL/2024/169/0146**, concedida el 28 de octubre de 2024
 - **Procesador de pagos:** Unionstar Limited, Chipre, n.º de registro HE 356131; Agias Fylaxeos & Zinonos Rossidi 2, 1.ª planta, 3082 Limassol, Chipre
 - **Atención al jugador:** chat en vivo 24/7; correo **help-beef@support.win** (también incluido por [Casino City](https://online.casinocity.com/casinos/beef-casino/)); Telegram **[@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot)**
-- **Teléfono:** la página oficial de contacto no publica un número de teléfono.
+- **Teléfono:** [+49 10 111 0278](tel:+49101110278) (número de contacto confirmado por el propietario del sitio).
 - **Productos que muestra el sitio oficial:** tragamonedas, casino en vivo, juegos instantáneos, juegos de mesa, apuestas deportivas y eSports
 - **Edad mínima en los términos:** 18 años
 - **Restricciones territoriales:** los términos enumeran países y territorios donde se prohíben el registro, los depósitos o el juego con dinero real. Lee la lista completa y vigente en los [términos oficiales](https://beef.casino/terms-and-conditions) antes de registrarte.
 
-El número indicado es la referencia de licencia publicada por el operador del casino en sus términos. Esta página no es una extracción en tiempo real del registro del regulador y no certifica de forma independiente el estado ni el alcance actual de la licencia. Una licencia de Curaçao no es una licencia alemana de la GGL ni demuestra automáticamente que el casino esté autorizado en Alemania o en cualquier otro país concreto. Comprueba las normas y autoridades competentes en tu lugar de residencia.
+Las condiciones del operador incluyen España entre los territorios restringidos. La DGOJ publica el registro oficial de operadores autorizados y sus dominios. No presentamos Beef Casino como disponible ni autorizado para jugar desde España. Consulta el [buscador oficial de la DGOJ](https://www.ordenacionjuego.es/en/operadores-juego/operadores-licencia/operadores).
 
 Este sitio independiente es un portal informativo y comparativo. No acepta apuestas, no gestiona cuentas de jugadores ni procesa depósitos o retiradas del casino. Los contactos de soporte anteriores son para asuntos de cuentas de jugadores, no para consultas editoriales o de privacidad de este sitio.
 
 **Fuentes primarias:** [términos de BEEF Casino](https://beef.casino/terms-and-conditions), [página oficial de contacto](https://beef.casino/contacts), [política de privacidad oficial](https://beef.casino/privacy-policy). Fuente independiente del correo de soporte: [Casino City](https://online.casinocity.com/casinos/beef-casino/).
 
-**Última actualización: 1 de noviembre de 2026**
+**Última actualización: 2 de noviembre de 2026**

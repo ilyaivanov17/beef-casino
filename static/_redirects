@@ -19,3 +19,27 @@
 /*.zip /404.html 404
 /*.bak /404.html 404
 /*.sql /404.html 404
+
+# Keep unverified individual author biographies out of legacy URLs: return to the noindex directory.
+/authors/:slug/ /authors/ 301
+/en/authors/:slug/ /en/authors/ 301
+/pl/authors/:slug/ /pl/authors/ 301
+/es/authors/:slug/ /es/authors/ 301
+/pt/authors/:slug/ /pt/authors/ 301
+/ja/authors/:slug/ /ja/authors/ 301
+# Localized legacy editorial routes now resolve to the corresponding About page.
+/en/editorial-policy/ /en/about/ 301
+/en/contacts/ /en/about/ 301
+/en/editorial/ /en/about/ 301
+/pl/editorial-policy/ /pl/about/ 301
+/pl/contacts/ /pl/about/ 301
+/pl/editorial/ /pl/about/ 301
+/es/editorial-policy/ /es/about/ 301
+/es/contacts/ /es/about/ 301
+/es/editorial/ /es/about/ 301
+/pt/editorial-policy/ /pt/about/ 301
+/pt/contacts/ /pt/about/ 301
+/pt/editorial/ /pt/about/ 301
+/ja/editorial-policy/ /ja/about/ 301
+/ja/contacts/ /ja/about/ 301
+/ja/editorial/ /ja/about/ 301

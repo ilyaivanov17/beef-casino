@@ -2,13 +2,13 @@
 title: Arthur Mustoe
 description: Arthur Mustoe ist ein freiberuflicher Content-Autor aus Großbritannien, der sich auf iGaming und
   Casinos spezialisiert. Seine öffentlichen…
-seo_title: Arthur Mustoe – Senior Content Writer • iGaming und Casino | Instant Casino
+seo_title: Arthur Mustoe – Senior Content Writer • iGaming und Casino | Beef Casino
 type: author
 slug: arthur-mustoe
 aliases:
 - /authors/author-4/
 date: '2026-09-27'
-lastmod: '2026-10-17'
+lastmod: '2026-11-02'
 author_id: author-4
 role: Senior Content Writer • iGaming und Casino
 photo: images/arthur_mustoe.jpg
@@ -21,13 +21,14 @@ social:
   website: https://casinoreviews.com/
   instagram: ''
   x: ''
-verified: true
-contributor: true
-contributor_confirmed: true
+verified: false
+contributor: false
+contributor_confirmed: false
 name: Arthur Mustoe
-noindex: false
+noindex: true
+article_review_status: editorial-review-pending
 build:
-  render: always
+  render: never
   list: always
 ---
 
@@ -39,10 +40,12 @@ Arthur Mustoe ist ein freiberuflicher Content-Autor aus Großbritannien, der sic
 
 Casino- und Slot-Tests, Spielregeln, Anbieterinformationen und Compliance-orientierte Inhalte
 
-### Redaktioneller Beitrag bei Instant Casino
+### Einordnung des Profils
+Dieses Profil fasst öffentlich zugängliche berufliche Angaben zusammen. Die genannten Fachgebiete beschreiben den beruflichen Hintergrund; sie belegen weder persönliche Tests noch Spielergebnisse oder eine Empfehlung für einen Anbieter.
 
-Bei Instant Casino arbeitet das Profil im thematischen Umfeld von Casino-Informationen, Spielbeschreibungen und dem Vergleich von Angebotsbedingungen. Die Einordnung der Inhalte folgt dem jeweiligen Fachgebiet: Spielmechaniken werden anhand der verfügbaren Spieldaten erklärt, Bonusangaben nach Bedingungen strukturiert und Zahlungsmethoden anhand der hinterlegten Limits und Zeitangaben verglichen.
+Dieses Profil wird ausschließlich als öffentlich zugängliche berufliche Hintergrundinformation aufgeführt. Eine aktuelle Verbindung der Person zu Beef Casino und eine Freigabe zur Veröffentlichung dieser Biografie wurden nicht unabhängig bestätigt. Die Aufnahme bedeutet weder Mitarbeit noch Empfehlung oder Prüfung dieser Website oder einzelner Seiten.
 
+Dieses Profil wird ausschließlich als öffentlich zugängliche berufliche Hintergrundinformation aufgeführt. Eine aktuelle Verbindung der Person zu Beef Casino und eine Freigabe zur Veröffentlichung dieser Biografie wurden nicht unabhängig bestätigt. Die Aufnahme bedeutet weder Mitarbeit noch Empfehlung oder Prüfung dieser Website oder einzelner Seiten.
 ### So ist das Profil einzuordnen
 
 Bei Casino- und Bonusinformationen zählen die vollständigen Bedingungen, die konkrete Spielversion und die für das jeweilige Konto angezeigten Regeln. Redaktionelle Vergleiche sollten Kennzahlen getrennt von Einschätzungen ausweisen und auf die entsprechenden Detailseiten und Primärinformationen verlinken. Dieses Profil beschreibt den beruflichen Schwerpunkt und ersetzt keine Prüfung einzelner Angebotsbedingungen.

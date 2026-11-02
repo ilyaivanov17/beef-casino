@@ -3,7 +3,7 @@ title: 'Über Beef Casino: Redaktion, Autoren und Methodik'
 description: 'Redaktionelle Methodik, Quellenprüfung, Affiliate-Transparenz und Kontakt des Beef Casino-Informationsportals.'
 type: page
 seo_title: 'Über Beef Casino: Redaktion, Autoren und Methodik | Beef Casino'
-lastmod: '2026-11-01'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -14,7 +14,6 @@ aliases:
 - /editorial/
 slug: about
 screenshots:
-- /images/guides/casino-editorial.webp
 screenshots_note: 'Illustrative redaktionelle Grafik, kein echter Screenshot einer Betreiberoberfläche.'
 ---
 
@@ -43,7 +42,7 @@ Wir behaupten keine persönlichen Tests, Spielrunden, Auszahlungen oder eigenen 
 
 ## Autoren und redaktionelle Verantwortung
 
-Die Beiträge werden unter den im Projekt veröffentlichten Autorenprofilen geführt. Die Profile beschreiben berufliche Schwerpunkte und verlinken auf öffentliche Berufsprofile oder veröffentlichte Arbeiten. Ein Autorenprofil allein beweist nicht, dass die betreffende Person jede einzelne Seite persönlich getestet, geprüft oder freigegeben hat.
+Die im Projekt aufgeführten öffentlichen Berufsprofile beschreiben berufliche Schwerpunkte und verlinken auf öffentlich zugängliche berufliche Informationen. Ihre Aufnahme bestätigt weder eine aktuelle Zusammenarbeit mit Beef Casino noch die Urheberschaft oder Prüfung einer bestimmten Seite. Ein Profil allein belegt nicht, dass die betreffende Person Inhalte getestet, geprüft oder freigegeben hat.
 
 Die Namen, Fachgebiete und Links sind im [Autorenverzeichnis]({{< relref "authors" >}}) zusammengefasst. Bei Spiel- und Bonusinformationen unterscheiden wir zwischen dokumentierten Fakten, Angaben des Anbieters und redaktioneller Einordnung.
 
@@ -55,12 +54,9 @@ Beef Casino ist nicht der Betreiber der auf externen Websites angebotenen Glück
 
 ## Kontakt und Korrekturen
 
-**Beef Casino Redaktion**
+**Kontaktstatus:** Die verantwortliche Stelle und ein erreichbarer redaktioneller Kontaktweg sind noch nicht verifiziert und werden deshalb nicht veröffentlicht.
 
-- E-Mail: Kontaktdaten werden nach Prüfung veröffentlicht.
-- Telefon: Kontaktdaten werden nach Prüfung veröffentlicht.
-
-Nutze diese Kontaktwege für redaktionelle Korrekturen, Hinweise auf fehlerhafte Links, Fragen zu Quellen und geschäftliche Anfragen. Nenne möglichst die betroffene URL, die konkrete Textstelle und – wenn vorhanden – eine belastbare Quelle.
+Diese Seite kann derzeit keine Anfragen entgegennehmen. Bitte sende keine personenbezogenen oder vertraulichen Informationen. Vor Veröffentlichung müssen die Identität der verantwortlichen Stelle und gültige Kontaktangaben ergänzt werden.
 
 Bei einer Korrekturanfrage helfen insbesondere:
 

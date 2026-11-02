@@ -4,10 +4,8 @@ description: Guia prático sobre requisitos de aposta, prazos, contribuição do
 type: page
 author: cristina-tudose
 seo_title: Condições dos bónus de casino explicadas | Beef Casino
-lastmod: '2026-10-30'
-article_review_status: editorial-approved
-reviewed_by: Cristina Tudose
-review_date: '2026-10-30'
+lastmod: '2026-11-02'
+article_review_status: editorial-review-pending
 build:
   render: always
   list: always
@@ -31,6 +29,12 @@ screenshots_note: 'Ilustração editorial; não é uma captura de uma interface 
 Um bónus de 500 € pode parecer mais atrativo do que 50 rodadas grátis. Mas o valor anunciado não explica o que tens de fazer para utilizar o bónus ou levantar os ganhos. Confirma o requisito de aposta, os jogos elegíveis, o prazo de validade e as regras de levantamento antes de aceitar a promoção.
 
 Os detalhes importantes nem sempre aparecem junto ao valor anunciado. Lê as condições completas antes de aderir ou depositar. Este guia explica termos comuns; não descreve uma oferta atual da Beef Casino. Aplicam-se sempre as condições da promoção concreta e as regras do país em causa.
+
+## Importante: disponibilidade e enquadramento legal em Portugal
+
+Esta página em português não significa que o Beef Casino esteja disponível ou autorizado a oferecer jogo em Portugal. O SRIJ informa que apenas entidades licenciadas pelo regulador podem explorar jogos e apostas online em Portugal e publica a lista oficial de operadores, domínios e licenças. Não interpretes este guia como um convite para jogar nem como confirmação de autorização local.
+
+- [SRIJ: entidades licenciadas para jogos e apostas online](https://www.srij.turismodeportugal.pt/pt/jogos-e-apostas-online/entidades-licenciadas)
 
 ## O que deves verificar primeiro
 
@@ -85,7 +89,6 @@ Consoante a promoção, o código pode ter de ser introduzido durante o registo,
 
 As condições podem definir uma aposta máxima por ronda enquanto o bónus estiver ativo. O limite pode ser inferior ao permitido tecnicamente pelo jogo. Confirma se também se aplica a rodadas grátis ou funcionalidades especiais.
 
-No mercado alemão regulado, a aposta máxima geral nas slots virtuais é de 1 € por ronda. Desde 1 de julho de 2026, é possível um aumento por etapas: primeiro até 3 € e, numa segunda fase, até 5 €. O operador tem de possuir a autorização correspondente da GGL. A aposta até 3 € só pode ser concedida a pessoas com 21 anos ou mais. A segunda fase, dos 3 € aos 5 €, exige ainda pelo menos 90 dias prévios sem indicadores de comportamento de jogo problemático e monitorização especial por parte do operador. O jogador não tem direito automático a um limite superior: o operador decide se o oferece e concede. A exceção está, por enquanto, limitada até 31 de dezembro de 2027. Uma promoção pode impor um limite de bónus inferior. Consulta as orientações da GGL e as condições do operador autorizado.
 
 Alguns jogos podem não contar para os requisitos de aposta. Se uma regra da promoção for violada, as consequências possíveis — consoante a cláusula e as circunstâncias — podem incluir o cancelamento do bónus ou dos ganhos associados. Uma suspeita de manipulação pode levar a verificações adicionais ou medidas na conta. Não são consequências automáticas de qualquer erro.
 
@@ -101,25 +104,18 @@ Pedir um levantamento antes de concluir os requisitos pode levar ao cancelamento
 
 Uma promoção pode exigir um depósito mínimo e excluir determinados métodos de pagamento. Um método disponível para depósitos normais não é necessariamente elegível para um bónus. Confirma ambos os pontos antes de depositar.
 
-No mercado alemão regulado, os depósitos e levantamentos têm de utilizar uma conta de pagamento em nome da pessoa que joga; os meios de pagamento anónimos são excluídos. Além disso, aplica-se, em regra, um limite agregado de depósitos de 1.000 € por mês civil entre operadores de jogo online. Em casos específicos pode ser autorizado um limite superior, mediante requisitos adicionais. Este limite legal não deve ser confundido com o depósito mínimo de uma promoção.
 
 ## Vários bónus e verificação de identidade
 
 Nem todos os operadores permitem vários bónus ativos ao mesmo tempo. Aceitar uma nova promoção pode impedir a participação noutra ou terminar um bónus existente. Lê as regras de combinação antes de aderir a outra oferta.
 
-KYC significa «Know Your Customer». No mercado alemão regulado, a identidade é verificada antes de jogar. Em certos casos, podem ser pedidos documentos adicionais sobre a identidade ou os dados de pagamento. Envia documentos apenas através dos canais oficiais e seguros do operador e resolve verificações pendentes com antecedência.
+KYC significa «Know Your Customer» e refere-se à verificação do cliente. O operador pode solicitar documentos para confirmar a identidade, a idade ou a origem dos fundos, de acordo com a legislação aplicável e as suas condições. Envia documentos apenas através dos canais oficiais e seguros e confirma que verificações podem ser exigidas antes de depositar.
 
-## Publicidade de bónus e jogo mais seguro na Alemanha
 
-A publicidade de jogo permitido na Alemanha está sujeita ao Tratado Estatal sobre o Jogo de 2021. A GGL explica que a publicidade de bónus deve indicar claramente, entre outros aspetos, quem pode beneficiar, o motivo e a duração da promoção e o valor da vantagem. A publicidade não deve criar pressão temporal inadequada nem minimizar os riscos. As FAQ da GGL são orientações, não uma decisão vinculativa para cada caso.
 
 Define um orçamento antes de considerar uma promoção. Não o aumentes para cumprir um requisito de aposta e não tentes recuperar perdas continuando a jogar.
 
-O **Instituto Federal de Saúde Pública da Alemanha (BIÖG, anteriormente BZgA)** disponibiliza uma linha telefónica gratuita e anónima para problemas relacionados com o jogo através do número **0800 1 37 27 00**. O atendimento funciona de segunda a quinta-feira, das 10:00 às 22:00, e de sexta-feira a domingo, das 10:00 às 18:00, durante 363 dias por ano (encerra a 24 e 31 de dezembro). Quem pretender excluir-se pode pedir a autoexclusão através do **OASIS**, o sistema nacional alemão de bloqueio do jogo. A duração habitual é de um ano; pode ser pedida uma duração individual inferior, mas nunca abaixo de três meses. A exclusão não termina automaticamente: é necessário pedir o levantamento depois de cumprido o prazo mínimo. O OASIS é um sistema de bloqueio, não um serviço de aconselhamento.
 
-- [BIÖG: serviços de aconselhamento](https://www.check-dein-spiel.de/hilfe-fuer-spieler/telefon-beratung/)
-- [OASIS: informações para jogadores](https://rp-darmstadt.hessen.de/sicherheit-und-kommunales/gluecksspiel/spielersperrsystem-oasis/spieler-faqs)
-- [GGL: apoio e aconselhamento](https://gluecksspiel-behoerde.de/de/fuer-spielende/gluecksspielsucht-beratungs-und-hilfsangebote)
 
 ## Lista de verificação antes de ativar
 
@@ -155,15 +151,9 @@ Isso pode cancelar o bónus e os ganhos associados. Consulta as regras antes de 
 Nem sempre. Algumas promoções não podem ser combinadas ou permitem apenas um bónus ativo.
 
 ### Onde posso procurar ajuda para problemas com o jogo?
-O BIÖG disponibiliza informação e aconselhamento; o OASIS permite pedir autoexclusão no mercado alemão regulado.
 
 ## Fontes e atualização
 
-- [BIÖG: linha de apoio para problemas com o jogo](https://www.bioeg.de/service/beratungsangebote/gluecksspielsucht/)
-- [Conselho Regional de Darmstadt: FAQ do OASIS](https://rp-darmstadt.hessen.de/sicherheit-und-kommunales/gluecksspiel/spielersperrsystem-oasis/spieler-faqs)
-- [GGL: FAQ sobre publicidade de jogo](https://gluecksspiel-behoerde.de/de/fuer-spielende/informationen-fuer-spielende-faqs/faq-gluecksspielwerbung)
-- [GGL: medidas de proteção do jogador](https://www.gluecksspiel-behoerde.de/de/fuer-spielende/die-spielerschutzmassnahmen-des-gluestv21-im-ueberblick)
-- [GGL: limites de depósito e aposta máxima](https://gluecksspiel-behoerde.de/de/fuer-spielende/informationen-fuer-spielende-faqs/faq-einzahlungslimit-und-hoechsteinsatz)
 
 *Fontes oficiais verificadas em 30/10/2026. Antes da aprovação, confirma novamente as ligações, contactos, horários e informações legais.*
 

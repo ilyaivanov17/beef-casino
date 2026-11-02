@@ -3,7 +3,7 @@ title: 'Sicher spielen: Risiken, Limits und Schutz'
 description: 'Risiken erkennen, Grenzen setzen und Hilfsangebote für verantwortungsvolles Spielen finden.'
 type: page
 seo_title: 'Sicher spielen: Risiken, Limits und Schutz | Beef Casino'
-lastmod: '2026-10-28'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -99,6 +99,7 @@ Nein. Keine Strategie garantiert einen Gewinn oder macht Glücksspiel zu einer v
 ## Offizielle Hilfs- und Informationsstellen
 
 - [BIÖG: Telefonberatung zur Glücksspielsucht](https://www.bioeg.de/service/beratungsangebote/gluecksspielsucht/) – Telefonnummer, Beratungszeiten und Hilfsangebote.
+- [GGL: Beratungs- und Hilfsangebote bei Glücksspielsucht](https://www.gluecksspiel-behoerde.de/de/fuer-spielende/gluecksspielsucht-beratungs-und-hilfsangebote) – offizielle Übersicht über weitere Beratungsstellen; die GGL selbst bietet keine Beratung an.
 - [Regierungspräsidium Darmstadt: OASIS – Fragen und Antworten](https://rp-darmstadt.hessen.de/sicherheit-und-kommunales/gluecksspiel/spielersperrsystem-oasis/spieler-faqs) – Dauer und Aufhebung von Selbst- und Fremdsperren.
 - [GGL: Einzahlungslimit und Höchsteinsatz](https://www.gluecksspiel-behoerde.de/de/fuer-spielende/informationen-fuer-spielende-faqs/faq-einzahlungslimit-und-hoechsteinsatz) – gesetzliche Grenzen für erlaubte Online-Angebote.
 - [GGL: Spielerschutzmaßnahmen](https://www.gluecksspiel-behoerde.de/de/fuer-spielende/die-spielerschutzmassnahmen-des-gluestv21-im-ueberblick) – Überblick über Maßnahmen nach dem Glücksspielstaatsvertrag.

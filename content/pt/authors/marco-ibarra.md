@@ -2,13 +2,13 @@
 title: Marco Ibarra
 description: Marco Ibarra é um autor, editor e gestor bilingue de iGaming. As suas áreas de especialidade incluem
   casinos online, análises de slots, análise de…
-seo_title: Marco Ibarra – Autor e editor de iGaming | Instant Casino
+seo_title: Marco Ibarra – Autor e editor de iGaming | Beef Casino
 type: author
 slug: marco-ibarra
 aliases:
 - /pt/authors/author-3/
 date: '2026-09-27'
-lastmod: '2026-10-17'
+lastmod: '2026-11-02'
 author_id: author-3
 role: Autor e editor de iGaming
 photo: images/Marco_Ibarra.jpg
@@ -20,13 +20,14 @@ social:
   website: https://marco-ibarra.com/
   instagram: ''
   x: ''
-verified: true
-contributor: true
-contributor_confirmed: true
+verified: false
+contributor: false
+contributor_confirmed: false
 name: Marco Ibarra
-noindex: false
+noindex: true
+article_review_status: editorial-review-pending
 build:
-  render: always
+  render: never
   list: always
 ---
 
@@ -38,10 +39,10 @@ Marco Ibarra é um autor, editor e gestor bilingue de iGaming. As suas áreas de
 
 Casinos online, análises de slots, análise de bónus e edição orientada para SEO
 
-### Contributo editorial na Instant Casino
+### Contexto do perfil
+Este perfil resume informações profissionais disponíveis publicamente. As áreas indicadas descrevem a experiência profissional; não comprovam testes pessoais, resultados de jogo nem uma recomendação de qualquer operador.
 
-Na Instant Casino, este perfil integra o trabalho editorial sobre informação de casinos, explicações de jogos e comparação das condições das ofertas. A área de especialidade orienta a abordagem: as mecânicas são explicadas com base nos dados disponíveis, os bónus são organizados pelas respetivas condições e os métodos de pagamento são comparados por limites e tempos indicados.
-
+Este perfil é incluído apenas como referência profissional pública. A relação atual desta pessoa com a Beef Casino e a autorização para publicar esta biografia não foram confirmadas de forma independente. A inclusão não implica que contribua para este site, o recomende ou tenha revisto qualquer página.
 ### Como interpretar este perfil
 
 Ao comparar jogos e ofertas de casino, são importantes os termos completos, a versão concreta do jogo e as regras apresentadas para cada conta. As comparações editoriais devem separar os dados registados da interpretação e ligar às páginas de detalhe e a fontes primárias. Este perfil descreve a área profissional, mas não substitui a consulta das condições de uma oferta específica.

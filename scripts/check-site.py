@@ -15,6 +15,15 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 LANGS = ("de", "en", "pl", "es", "pt", "ja")
 REQUIRED_FRONT_MATTER = {"title", "description", "seo_title", "type"}
 
+UNRESOLVED_PUBLIC_PLACEHOLDERS = (
+    r"contact details pending verification",
+    r"Los datos de contacto se publicarán después de verificarlos",
+    r"Os dados de contacto serão publicados após verificação",
+    r"連絡先は確認後に掲載します",
+    r"\[Kontaktadresse vor Veröffentlichung ergänzen\]",
+    r"\[Ladungsfähige Anschrift vor Veröffentlichung ergänzen\]",
+)
+
 HARDCODED_TEMPLATE_MARKERS = (
     'aria-label="Primary navigation"',
     '<label class="sr-only" for="language-select">Language</label>',
@@ -118,8 +127,6 @@ def main():
         for key in ("brand", "description", "author", "affiliate_cta", "affiliate_cta_bonus", "locale", "ui", "verification_status"):
             if not settings[lang].get(key):
                 errors.append(f"{settings_path}: missing {key}")
-        if cfg.get("params", {}).get("productionReady", False) and not settings[lang].get("affiliate_link"):
-            errors.append(f"{settings_path}: productionReady=true requires a verified affiliate_link")
         if settings[lang].get("layout_variant") not in {"proof-first", "editorial", "compact"}:
             errors.append(f"{settings_path}: invalid layout_variant")
 
@@ -130,9 +137,6 @@ def main():
                 missing = sorted(reference_keys - set(settings[lang].get("ui", {})))
                 if missing:
                     errors.append(f"content/editorial/settings.{lang}.md: missing ui keys {missing}")
-    verification_status = settings.get("de", {}).get("verification_status")
-    if verification_status not in {"verified", "confirmed", "owner_confirmed"}:
-        warnings.append("verification_status is pending; verify legal and source details before launch")
 
     configured = tuple(cfg.get("languages", {}).keys())
     if configured != configured:  # keep simple deterministic flow for older Python linters
@@ -147,10 +151,15 @@ def main():
         if os.path.basename(os.path.dirname(path)) == "editorial" and os.path.basename(path).startswith("settings"):
             continue
         try:
-            fm, _ = read_front_matter(path)
+            fm, body = read_front_matter(path)
         except Exception as exc:
             errors.append(str(exc))
             continue
+        source_text = open(path, encoding="utf-8").read()
+        for placeholder in UNRESOLVED_PUBLIC_PLACEHOLDERS:
+            if re.search(placeholder, source_text, flags=re.IGNORECASE):
+                errors.append(f"{path}: unresolved public-facing placeholder: {placeholder}")
+
         # Validate every local screenshot reference against Hugo's static directory.
         screenshots = fm.get("screenshots", [])
         if isinstance(screenshots, str):
@@ -161,9 +170,14 @@ def main():
                 if not os.path.isfile(asset_path):
                     errors.append(f"{path}: screenshot asset is missing: {image_ref}")
 
-        # Files marked build.render=never are source/configuration records, not public pages.
+        # Non-rendered author profiles remain source content and must still pass locale/content checks.
+        # Other build.render=never files are configuration records, not public pages.
         build_settings = fm.get("build", {})
-        if isinstance(build_settings, dict) and str(build_settings.get("render", "")).strip("'\"") == "never":
+        if (
+            isinstance(build_settings, dict)
+            and str(build_settings.get("render", "")).strip("'\"") == "never"
+            and fm.get("type") != "author"
+        ):
             continue
         key, lang = page_key(path, os.path.join(root, "content"))
         pages[key][lang] = path
@@ -197,34 +211,53 @@ def main():
     if production_ready and not indexing_enabled:
         errors.append("indexingEnabled must be true when productionReady=true")
     elif not indexing_enabled:
-        warnings.append("Indexing is intentionally disabled until legal/operator/source details are verified")
+        warnings.append("Public indexing is disabled; enable indexingEnabled before publishing")
     author_profiles_indexable = bool(cfg.get("params", {}).get("authorProfilesIndexable", False))
     show_external_ratings = bool(cfg.get("params", {}).get("showExternalRatings", False))
     if production_ready:
+        for lang, locale_settings in settings.items():
+            if locale_settings.get("verification_status") != "verified":
+                errors.append(f"productionReady=true requires verification_status=verified for locale {lang}")
+            if locale_settings.get("contact_verification_required") is not False:
+                errors.append(f"productionReady=true requires contact_verification_required=false for locale {lang}")
+            if not locale_settings.get("email") or not locale_settings.get("address"):
+                errors.append(f"productionReady=true requires verified email and address for locale {lang}")
         de_settings = settings.get("de", {})
-        if not de_settings.get("email") or not de_settings.get("address"):
-            errors.append("productionReady=true requires real email and address in content/editorial/settings.md")
-        if "promo-fieryplay.com" in str(de_settings.get("affiliate_link", "")):
-            errors.append("productionReady=true but affiliate_link still uses the template destination")
-        # productionReady selects production-mode behaviour. Owner-confirmed
-        # editorial and source records are accepted by the release checks.
-        if de_settings.get("verification_status") not in {"verified", "confirmed", "owner_confirmed"}:
-            warnings.append("productionReady=true while editorial approval is outstanding")
+        if not de_settings.get("operator_name"):
+            errors.append("productionReady=true requires the responsible legal entity in content/de/editorial/settings.md")
+        affiliate_policy = cfg.get("params", {}).get("affiliatePolicy", "")
+        if affiliate_policy not in {"affiliate-links", "no-affiliate-links"}:
+            errors.append("productionReady=true requires params.affiliatePolicy to be explicitly set to affiliate-links or no-affiliate-links")
+        elif affiliate_policy == "affiliate-links":
+            for lang, locale_settings in settings.items():
+                if not str(locale_settings.get("affiliate_link", "")).startswith("https://"):
+                    errors.append(f"affiliatePolicy=affiliate-links requires an HTTPS affiliate_link for locale {lang}")
+        elif affiliate_policy == "no-affiliate-links":
+            for lang, locale_settings in settings.items():
+                if locale_settings.get("affiliate_link"):
+                    errors.append(f"affiliatePolicy=no-affiliate-links requires affiliate_link to remain empty for locale {lang}")
         registry_path = os.path.join(root, "data", "site", "source-registry.yaml")
         registry = load_yaml(registry_path) if os.path.exists(registry_path) else {}
-        if registry.get("status") not in {"verified", "confirmed", "owner_confirmed"}:
-            warnings.append("source-registry.yaml is awaiting site-owner approval")
+        if registry.get("status") != "verified":
+            errors.append("productionReady=true requires source-registry.yaml status=verified")
+        records = registry.get("records", [])
+        if not records:
+            errors.append("productionReady=true requires documented primary-source records")
+        for record in records:
+            if not isinstance(record, dict) or not str(record.get("source_url", "")).startswith("https://") or not record.get("last_verified"):
+                errors.append(f"productionReady=true requires an HTTPS source_url and last_verified date for every source record: {record.get('key', 'unknown') if isinstance(record, dict) else 'invalid record'}")
     if author_profiles_indexable:
-        author_files = glob.glob(os.path.join(root, "content", "de", "authors", "author-*.md"))
         unconfirmed = []
-        for author_path in author_files:
-            if re.search(r"\.(en|pl|es|pt|ja|fr)\.md$", author_path):
-                continue
-            author_data, _ = read_front_matter(author_path)
-            if not author_data.get("contributor_confirmed"):
-                unconfirmed.append(author_data.get("title", os.path.basename(author_path)))
+        for lang in LANGS:
+            author_files = glob.glob(os.path.join(root, "content", lang, "authors", "*.md"))
+            for author_path in author_files:
+                if os.path.basename(author_path).startswith("_"):
+                    continue
+                author_data, _ = read_front_matter(author_path)
+                if not author_data.get("contributor_confirmed") or not author_data.get("profile_permission_verified"):
+                    unconfirmed.append(f"{lang}/{author_data.get('title', os.path.basename(author_path))}")
         if unconfirmed:
-            errors.append(f"authorProfilesIndexable=true requires contributor confirmation for: {', '.join(unconfirmed)}")
+            errors.append("authorProfilesIndexable=true requires contributor confirmation and profile_permission_verified=true for every localized author profile: " + ", ".join(unconfirmed[:30]))
     if show_external_ratings:
         reviews_path = os.path.join(root, "data", "site", "reviews.yaml")
         reviews_data = load_yaml(reviews_path) if os.path.exists(reviews_path) else {}

@@ -3,23 +3,11 @@ title: 'About Beef Casino: editorial team and methodology'
 description: 'Learn how our editorial process works, how sources are checked and who is responsible for the content.'
 type: page
 seo_title: 'About Beef Casino: editorial team and methodology | Beef Casino'
-lastmod: '2026-10-28'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
   list: always
-aliases:
-- /en/authors/
-- /en/editorial-policy/
-- /en/contacts/
-- /en/editorial/
-- /en/authors/arthur-mustoe/
-- /en/authors/corey-levitan/
-- /en/authors/cristina-tudose/
-- /en/authors/dan-michalski/
-- /en/authors/dominic-field/
-- /en/authors/jon-pill/
-- /en/authors/marco-ibarra/
 slug: about
 screenshots:
 - /images/guides/casino-editorial.webp
@@ -33,16 +21,11 @@ This guide groups existing information by topic so rules and limitations are eas
 
 The material is editorial information. RTP figures, bonus terms, payment details and legal availability must be checked against current primary sources before publication. Author profiles preserve the project’s recorded details and do not imply that a contributor has reviewed or approved every merged text.
 
-## Contact the Beef Casino editorial team
-
 ## Contact the editorial team
 
-**Beef Casino Editorial Team**
+**Contact status:** The responsible entity and a working editorial contact channel have not yet been verified, so no contact details are published.
 
-- Email: Contact details will be published after verification.
-- Phone: Contact details will be published after verification.
-
-Use these contact details for editorial corrections, source questions, broken links, accessibility issues and business enquiries. Include the page URL and the exact passage whenever possible.
+This page cannot currently receive enquiries. Do not send personal or confidential information. The responsible entity and valid contact details must be confirmed and added before publication.
 
 This is an information and comparison website, not a gambling operator. For casino account, deposit, withdrawal or bonus issues, contact the operator through its official support channel.
 
@@ -64,8 +47,6 @@ Never send passwords, recovery codes, full payment-card data or another person's
 
 ---
 
-## Editorial policy and comparison method | Beef Casino
-
 # Editorial policy and comparison method
 
 This page explains how Beef Casino organises information about games, bonus offers, payment methods and common questions. The aim is a transparent comparison: promotional headlines are considered alongside the terms that actually affect a decision.
@@ -83,11 +64,11 @@ This page explains how Beef Casino organises information about games, bonus offe
 
 Details that may change—especially bonus terms, payment methods, limits and availability—should be checked against the provider’s current information before use. If a catalogue entry does not contain a value, we label it as not listed. That does not mean the value is zero or that no restriction exists.
 
-For operator and licence information, we link to the provider’s official privacy notice. Company details in that notice refer to the casino operator and do not automatically identify the publisher of this information website. Sources need to be read according to their role: primary sources are relevant for current provider terms; a comparison website offers an external perspective but does not replace the provider’s own terms.
+For operator identity and current conditions, we link to the provider’s official terms and contact pages. Those details refer to the casino operator and do not automatically identify the publisher of this information website. Licence status and authorised domains should be checked against the relevant regulator’s register. Sources need to be read according to their role: primary sources are relevant for current provider terms; a comparison website offers an external perspective but does not replace the provider’s own terms.
 
 ## Authors and editorial contribution
 
-Author profiles describe each contributor’s subject focus and link to public professional profiles. A profile helps readers understand the topics an author covers; it is not a substitute for evidence on an individual page. We do not claim to have completed a real-money test unless a documented test result exists. Technical data, editorial assessment and player opinions should remain distinguishable.
+The listed public professional profiles describe subject areas and link to public professional sources. Their inclusion does not establish any current relationship with Beef Casino, contribution to this website or review of a specific page. We do not claim to have completed a real-money test unless a documented test result exists. Technical data, editorial assessment and player opinions should remain distinguishable.
 
 ## Affiliate disclosure
 
@@ -101,6 +82,10 @@ Related pages: [author profiles]({{< relref "about" >}}), [FAQ]({{< relref "acco
 
 ---
 
+## Public profile note
+
+The public profiles below are included as background references only. The individuals’ current relationship with Beef Casino and permission to publish these biographies have not been independently verified. A listing does not imply authorship, endorsement or review of any Beef Casino page.
+
 ## Arthur Mustoe
 
 ## About Arthur Mustoe
@@ -111,9 +96,9 @@ Arthur Mustoe is a UK-based freelance content writer specialising in iGaming and
 
 Casino and slot reviews, game rules, provider information and compliance-aware content
 
-### Editorial contribution at Beef Casino
+### Public profile context
 
-At Beef Casino, this profile belongs to the editorial work covering casino information, game explainers and comparisons of offer terms. The subject area shapes the approach: game mechanics are explained through available game data, bonus details are structured by their conditions, and payment methods are compared using the listed limits and processing times.
+This profile describes public professional information only. The person’s current relationship with Beef Casino and permission to publish this biography have not been independently verified. The listing does not imply authorship, endorsement or review of any Beef Casino page.
 
 ### How to use this profile
 
@@ -139,9 +124,9 @@ Corey Levitan covers entertainment, dining and gambling in Las Vegas. His career
 
 Las Vegas, gambling news, entertainment and casino journalism
 
-### Editorial contribution at Beef Casino
+### Public profile context
 
-At Beef Casino, this profile belongs to the editorial work covering casino information, game explainers and comparisons of offer terms. The subject area shapes the approach: game mechanics are explained through available game data, bonus details are structured by their conditions, and payment methods are compared using the listed limits and processing times.
+This profile describes public professional information only. The person’s current relationship with Beef Casino and permission to publish this biography have not been independently verified. The listing does not imply authorship, endorsement or review of any Beef Casino page.
 
 ### How to use this profile
 
@@ -167,9 +152,9 @@ Cristina Tudose is an English- and Romanian-speaking content writer and copywrit
 
 Multilingual iGaming content, casino reviews, bonuses, game descriptions and SEO
 
-### Editorial contribution at Beef Casino
+### Public profile context
 
-At Beef Casino, this profile belongs to the editorial work covering casino information, game explainers and comparisons of offer terms. The subject area shapes the approach: game mechanics are explained through available game data, bonus details are structured by their conditions, and payment methods are compared using the listed limits and processing times.
+This profile describes public professional information only. The person’s current relationship with Beef Casino and permission to publish this biography have not been independently verified. The listing does not imply authorship, endorsement or review of any Beef Casino page.
 
 ### How to use this profile
 
@@ -195,9 +180,9 @@ Dan Michalski is a long-time journalist and editor whose areas include gambling,
 
 Gambling industry, casino media, editorial analysis and technology
 
-### Editorial contribution at Beef Casino
+### Public profile context
 
-At Beef Casino, this profile belongs to the editorial work covering casino information, game explainers and comparisons of offer terms. The subject area shapes the approach: game mechanics are explained through available game data, bonus details are structured by their conditions, and payment methods are compared using the listed limits and processing times.
+This profile describes public professional information only. The person’s current relationship with Beef Casino and permission to publish this biography have not been independently verified. The listing does not imply authorship, endorsement or review of any Beef Casino page.
 
 ### How to use this profile
 
@@ -219,13 +204,15 @@ When comparing casino games and offers, the full terms, the specific game versio
 
 Dominic Field is a freelance iGaming writer with long-standing experience in gambling content. His subject areas include online casinos, slots, poker, sports betting and developments across the iGaming industry.
 
+**Public profiles:** [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/)
+
 ### Areas of expertise
 
 Online casinos, slots, poker, sports betting and the iGaming industry
 
-### Editorial contribution at Beef Casino
+### Public profile context
 
-At Beef Casino, this profile belongs to the editorial work covering casino information, game explainers and comparisons of offer terms. The subject area shapes the approach: game mechanics are explained through available game data, bonus details are structured by their conditions, and payment methods are compared using the listed limits and processing times.
+This profile describes public professional information only. The person’s current relationship with Beef Casino and permission to publish this biography have not been independently verified. The listing does not imply authorship, endorsement or review of any Beef Casino page.
 
 ### How to use this profile
 
@@ -251,9 +238,9 @@ Jon Pill has worked as a freelance writer and gambling journalist since 2015. Hi
 
 Game strategy, poker rules, casino games and analysis of game mechanics
 
-### Editorial contribution at Beef Casino
+### Public profile context
 
-At Beef Casino, this profile belongs to the editorial work covering casino information, game explainers and comparisons of offer terms. The subject area shapes the approach: game mechanics are explained through available game data, bonus details are structured by their conditions, and payment methods are compared using the listed limits and processing times.
+This profile describes public professional information only. The person’s current relationship with Beef Casino and permission to publish this biography have not been independently verified. The listing does not imply authorship, endorsement or review of any Beef Casino page.
 
 ### How to use this profile
 
@@ -261,11 +248,11 @@ When comparing casino games and offers, the full terms, the specific game versio
 
 ### Public professional profiles
 
-[Medium](https://medium.com/@JonPill)
+[Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/)
 
 | Role | Focus | Public profile | Specialty |
 | --- | --- | --- | --- |
-| Game analyst and gambling journalist | Game strategy, poker rules, casino games and analysis of game mechanics | [Medium](https://medium.com/@JonPill) | Game strategy, poker rules, casino games and analysis of game mechanics |
+| Game analyst and gambling journalist | Game strategy, poker rules, casino games and analysis of game mechanics | [Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/) | Game strategy, poker rules, casino games and analysis of game mechanics |
 
 ---
 
@@ -279,9 +266,9 @@ Marco Ibarra is a bilingual iGaming writer, editor and manager. His areas of foc
 
 Online casinos, slot reviews, bonus analysis and SEO-focused editing
 
-### Editorial contribution at Beef Casino
+### Public profile context
 
-At Beef Casino, this profile belongs to the editorial work covering casino information, game explainers and comparisons of offer terms. The subject area shapes the approach: game mechanics are explained through available game data, bonus details are structured by their conditions, and payment methods are compared using the listed limits and processing times.
+This profile describes public professional information only. The person’s current relationship with Beef Casino and permission to publish this biography have not been independently verified. The listing does not imply authorship, endorsement or review of any Beef Casino page.
 
 ### How to use this profile
 

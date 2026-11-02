@@ -2,13 +2,13 @@
 title: Jon Pill
 description: Jon Pill trabalha como redator freelancer e jornalista sobre jogo desde 2015. Os seus temas incluem estratégia,
   póquer e jogos de casino; a Casino Guru…
-seo_title: Jon Pill – Analista de jogos e jornalista sobre jogo | Instant Casino
+seo_title: Jon Pill – Analista de jogos e jornalista sobre jogo | Beef Casino
 type: author
 slug: jon-pill
 aliases:
 - /pt/authors/author-7/
 date: '2026-09-27'
-lastmod: '2026-10-17'
+lastmod: '2026-11-02'
 author_id: author-7
 role: Analista de jogos e jornalista sobre jogo
 photo: images/Jon_Pill.webp
@@ -20,13 +20,14 @@ social:
   website: https://medium.com/@JonPill
   instagram: ''
   x: ''
-verified: true
-contributor: true
-contributor_confirmed: true
+verified: false
+contributor: false
+contributor_confirmed: false
 name: Jon Pill
-noindex: false
+noindex: true
+article_review_status: editorial-review-pending
 build:
-  render: always
+  render: never
   list: always
 medium: https://medium.com/@JonPill
 ---
@@ -39,18 +40,18 @@ Jon Pill trabalha como redator freelancer e jornalista sobre jogo desde 2015. Os
 
 Estratégia de jogo, regras de póquer, jogos de casino e análise de mecânicas
 
-### Contributo editorial na Instant Casino
+### Contexto do perfil
+Este perfil resume informações profissionais disponíveis publicamente. As áreas indicadas descrevem a experiência profissional; não comprovam testes pessoais, resultados de jogo nem uma recomendação de qualquer operador.
 
-Na Instant Casino, este perfil integra o trabalho editorial sobre informação de casinos, explicações de jogos e comparação das condições das ofertas. A área de especialidade orienta a abordagem: as mecânicas são explicadas com base nos dados disponíveis, os bónus são organizados pelas respetivas condições e os métodos de pagamento são comparados por limites e tempos indicados.
-
+Este perfil é incluído apenas como referência profissional pública. A relação atual desta pessoa com a Beef Casino e a autorização para publicar esta biografia não foram confirmadas de forma independente. A inclusão não implica que contribua para este site, o recomende ou tenha revisto qualquer página.
 ### Como interpretar este perfil
 
 Ao comparar jogos e ofertas de casino, são importantes os termos completos, a versão concreta do jogo e as regras apresentadas para cada conta. As comparações editoriais devem separar os dados registados da interpretação e ligar às páginas de detalhe e a fontes primárias. Este perfil descreve a área profissional, mas não substitui a consulta das condições de uma oferta específica.
 
 ### Perfis profissionais públicos
 
-[Medium](https://medium.com/@JonPill)
+[Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/)
 
 | Função | Foco | Perfil público | Especialidade |
 | --- | --- | --- | --- |
-| Analista de jogos e jornalista sobre jogo | Estratégia de jogo, regras de póquer, jogos de casino e análise de mecânicas | [Medium](https://medium.com/@JonPill) | Estratégia de jogo, regras de póquer, jogos de casino e análise de mecânicas |
+| Analista de jogos e jornalista sobre jogo | Estratégia de jogo, regras de póquer, jogos de casino e análise de mecânicas | [Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/) | Estratégia de jogo, regras de póquer, jogos de casino e análise de mecânicas |

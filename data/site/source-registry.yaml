@@ -1,11 +1,59 @@
 status: pending_verification
 records:
 - key: operator_identity
-  description: Operator identity, licence/jurisdiction and official domain
-  source_url: ''
-  source_type: primary
-  last_verified: ''
-  verification_note: 'Operator identity, licensing and official-domain claims remain unpublished until current primary sources are verified.'
+  description: Operator identity, registration, licence reference and official domain as stated by the casino operator
+  source_url: 'https://beef.casino/terms-and-conditions'
+  source_type: operator_primary
+  last_verified: '2026-11-02'
+  verification_note: 'The operator terms identify GALAKTIKA N.V., Curaçao registration 140803, and publish licence reference OGL/2024/169/0146. This is an operator-published statement, not an independent live extract from the Curaçao Gaming Authority register and not evidence of authorization in Germany or any other specific market.'
+- key: publisher_identity_and_mga_licence_reference
+  description: Publisher name and MGA group-licence reference confirmed by the site owner for the independent Beef Casino information website
+  source_url: 'https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN'
+  source_type: regulator_primary_with_owner_confirmed_publisher_claim
+  last_verified: '2026-11-02'
+  verification_note: 'The site owner confirms Beef Gaming plc as the publisher and confirms use of MGA/CRP/237/2013 for the publisher/legal information on this site. The MGA Dynamic Seal displays this reference with status Licensed, but identifies LeoVegas Gaming plc as the licensee and lists domains including leovegas.com, expekt.com, royalpanda.com and gogocasino.com; it does not list Beef Gaming plc or beef.casino. Treat the publisher identity and its asserted relationship to the licence as site-owner-confirmed. Do not state that the MGA register independently names Beef Gaming plc or beef.casino.'
+- key: operator_contact
+  description: Official player-support channels for the BEEF Casino operator; not contact details for the independent Beef Casino editorial website
+  source_url: 'https://beef.casino/contacts'
+  source_type: operator_primary
+  last_verified: '2026-11-02'
+  verification_note: 'The official contact page lists live chat available 24/7, an email link and Telegram @BEEF_ENsupport_bot. The operator-support email used in the localized legal pages is help-beef@support.win; the Cloudflare-protected email link is not exposed as plain text in the fetched page, while the same mailbox is independently listed by Casino City at https://online.casinocity.com/casinos/beef-casino/. The official contact page does not publish a telephone number. The site owner confirms +49 10 111 0278 as the telephone number to publish in localized Legal and Account Help pages. Record this as owner-confirmed; the absence of the number from the operator contact page should not be described as independent first-party publication. The operator Terms identify GALAKTIKA N.V. (company no. 140803) at Scharlooweg 39, Willemstad, Curaçao. Keep live chat, email and Telegram as separate published support channels.'
+- key: regulator_license_register
+  description: Current Curaçao Gaming Authority online gaming licence register and exact-domain certificate
+  source_url: 'https://www.cga.cw/en/133i348441001'
+  source_type: regulator_primary
+  last_verified: '2026-11-02'
+  verification_note: 'The CGA public register is the regulator primary source, but the current register entry and a certificate explicitly linking beef.casino to GALAKTIKA N.V. have not yet been confirmed. A historical 2024 register PDF surfaced with an expiry date in 2025 and must not be used as proof of current validity.'
+- key: germany_regulatory_status
+  description: German official whitelist and guidance for exact-domain gambling authorisation
+  source_url: 'https://www.gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist'
+  source_type: regulator_primary
+  last_verified: '2026-11-02'
+  verification_note: 'GGL states that the official whitelist identifies providers with German permission/concession. The exact beef.casino domain and relevant product category have not been verified as authorised; do not claim German availability or legality.'
+- key: poland_market_rules
+  description: Polish Ministry of Finance information on legal online gambling and the official domain register
+  source_url: 'https://www.gov.pl/web/finanse/legalny-hazard'
+  source_type: regulator_primary
+  last_verified: '2026-11-02'
+  verification_note: 'The Ministry states that online casino games are subject to the state monopoly and identifies Totalizator Sportowy / totalcasino.pl as the legal online casino. A foreign licence does not authorize online casino operations in Poland. Do not present Beef Casino as legally available in Poland.'
+- key: spain_market_rules
+  description: Spanish DGOJ official register of licensed gambling operators and domains
+  source_url: 'https://www.ordenacionjuego.es/en/operadores-juego/operadores-licencia/operadores'
+  source_type: regulator_primary
+  last_verified: '2026-11-02'
+  verification_note: 'The DGOJ publishes licensed operators and their authorized domains. The casino operator terms list Spain as a restricted territory. Do not imply Beef Casino is available or authorized for players in Spain.'
+- key: portugal_market_rules
+  description: Portuguese SRIJ official list of licensed online gambling operators, domains and licences
+  source_url: 'https://www.srij.turismodeportugal.pt/pt/jogos-e-apostas-online/entidades-licenciadas'
+  source_type: regulator_primary
+  last_verified: '2026-11-02'
+  verification_note: 'SRIJ states that only licensed entities may operate online gambling in Portugal and publishes the licensed operators and domains. Beef Casino was not identified in the published list reviewed for this audit. Do not claim Portuguese authorization.'
+- key: japan_online_gambling_warning
+  description: Japanese National Police Agency and Consumer Affairs Agency official warning on online casino gambling from Japan
+  source_url: 'https://www.npa.go.jp/bureau/safetylife/hoan/onlinecasino/onlinecasino.html'
+  source_type: regulator_primary
+  last_verified: '2026-11-02'
+  verification_note: 'Japanese authorities state that gambling via online casinos from within Japan is a crime even where the operator is legally operated overseas. Japanese-language content must not invite or facilitate use from Japan; retain a clear warning and official source links.'
 - key: welcome_offer
   description: Current welcome offer, wagering, minimum deposit and expiry
   source_url: ''
@@ -26,3 +74,90 @@ records:
   source_url: ''
   source_type: primary
   last_verified: ''
+- key: poland_gambling_support
+  description: KCPU official national addiction support contacts, including behavioural addiction helpline
+  source_url: 'https://kcpu.gov.pl/'
+  source_type: public_health_primary
+  last_verified: '2026-11-02'
+  verification_note: 'KCPU lists the behavioural addictions helpline 801 889 880 daily 17:00-22:00 (carrier charges may apply), and the general addiction helpline 800 199 990 daily 16:00-21:00 (free). Do not describe the general helpline as gambling-specific.'
+- key: spain_gambling_support
+  description: Official Spanish state lottery help-centre directory listing FEJAR and DGOJ RGIAJ self-exclusion information
+  source_url: 'https://www.loteriasyapuestas.es/es/juegoresponsable/centros-de-ayuda'
+  source_type: public_authority_primary
+  last_verified: '2026-11-02'
+  verification_note: 'SELAE lists FEJAR and its 900 200 225 helpline among help centres. RGIAJ information is maintained by DGOJ. Explain that the Spanish register covers operators subject to the Spanish system and does not imply coverage of foreign unlicensed sites.'
+- key: portugal_gambling_support
+  description: SRIJ official player support and self-exclusion information
+  source_url: 'https://www.srij.turismodeportugal.pt/pt/sos-jogadores/servicos-de-apoio-ao-jogador'
+  source_type: regulator_primary
+  last_verified: '2026-11-02'
+  verification_note: 'SRIJ lists ICAD Linha 1414 as free, anonymous and confidential, weekdays 10:00-18:00. SRIJ self-exclusion through its platform covers online gambling sites licensed in Portugal. Do not imply it blocks foreign unlicensed sites.'
+- key: japan_gambling_support
+  description: Ministry of Health, Labour and Welfare addiction support and local consultation centres
+  source_url: 'https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000070789.html'
+  source_type: public_authority_primary
+  last_verified: '2026-11-02'
+  verification_note: 'The Ministry directs people affected by gambling and families to local public health centres and mental health and welfare centres. Contact details and hours vary by locality; do not invent a nationwide gambling helpline number.'
+- key: germany_gambling_support
+  description: BIÖG official nationwide telephone counselling for gambling addiction
+  source_url: 'https://www.bioeg.de/service/beratungsangebote/gluecksspielsucht/'
+  source_type: public_health_primary
+  last_verified: '2026-11-02'
+  verification_note: 'BIÖG confirms free phone counselling at 0800 1 37 27 00, Monday-Thursday 10:00-22:00 and Friday-Sunday 10:00-18:00. Recheck opening hours before launch.'
+- key: international_gambling_support
+  description: Gambling Therapy global online support service
+  source_url: 'https://gamblingtherapy.org/where-can-i-get-help/'
+  source_type: specialist_support_service
+  last_verified: '2026-11-02'
+  verification_note: 'Gambling Therapy describes a free global service with multilingual support and country-level referral information. Do not describe it as a government helpline or substitute it for local emergency services.'
+
+- key: cga_certificate_beefcasino_com
+  description: Curaçao Gaming Authority Certificate of Operation naming beefcasino.com and GALAKTIKA N.V.
+  source_url: 'https://cert.cga.cw/certificate?id=ZXlKcGRpSTZJbU4zUlN0RVpHRmpPSFJhZGsxaUszTTJSRlJaVVZFOVBTSXNJblpoYkhWbElqb2lhR1l6UkZKa05rSjFkbWxuY3k5c01sbGFTVmxoWnowOUlpd2liV0ZqSWpvaVlUZGpOakprTURsa1pUTTFaREpoTkRWak5qQTJabVJqTm1ZeE1HSTFNMkV6WkdOa01UUXlZVFF4WldOa01UTTNPRFJtWmpCbE5HTTFZVEUxTXpRMk5DSXNJblJoWnlJNklpSjk%3D'
+  source_type: regulator_primary
+  last_verified: '2026-11-02'
+  verification_note: 'The certificate states that beefcasino.com is operated by GALAKTIKA N.V. (company no. 140803) under OGL/2024/169/0146 and displays status Active. It names beefcasino.com, not beef.casino; do not extend this domain-specific evidence to another domain or infer local market permission. CGA register overviews do not guarantee ongoing validity.'
+
+- key: jon_pill_public_professional_profile
+  description: Casino Guru public team profile for Jon Pill
+  source_url: 'https://www.casino.guru/team/jon-pill'
+  source_type: secondary_profile
+  last_verified: '2026-11-02'
+  verification_note: 'Casino Guru lists Jon Pill as a Game Analyst and describes his freelance writing/journalism background. This does not establish any Beef Casino affiliation or permission to publish. The site owner confirms https://medium.com/@JonPill as Jon Pill Medium profile and https://lcb.org/ as a relevant LCB publication link. The LCB URL is the publication homepage rather than a Jon-specific author page.'
+
+- key: corey_levitan_medium_profile
+  description: Medium profile supplied and confirmed by the site owner for Corey Levitan
+  source_url: 'https://corey-levitan-merklin.medium.com/'
+  source_type: owner_confirmed_public_profile
+  last_verified: '2026-11-02'
+  verification_note: 'The site owner confirms this URL as Corey Levitan public Medium profile. The profile page resolves and identifies Corey Levitan; the URL is used as an external professional-profile reference, not evidence of a Beef Casino affiliation or endorsement.'
+- key: jon_pill_lcb_publication
+  description: LCB publication homepage supplied and confirmed by the site owner as a relevant Jon Pill publication link
+  source_url: 'https://lcb.org/'
+  source_type: owner_confirmed_publication_link
+  last_verified: '2026-11-02'
+  verification_note: 'The site owner confirms this LCB link as relevant to Jon Pill. The URL opens the LCB publication homepage, not a Jon-specific author page; label it as LCB/publication rather than a direct Jon Pill profile.'
+- key: jon_pill_medium_profile
+  description: Medium profile supplied and confirmed by the site owner for Jon Pill
+  source_url: 'https://medium.com/@JonPill'
+  source_type: owner_confirmed_public_profile
+  last_verified: '2026-11-02'
+  verification_note: 'The site owner confirms this as Jon Pill Medium profile and the profile handle to use consistently in all six locales.'
+- key: dominic_field_medium_profile
+  description: Medium profile supplied and confirmed by the site owner for Dominic Field
+  source_url: 'https://medium.com/@glowingwolf3930'
+  source_type: owner_confirmed_public_profile
+  last_verified: '2026-11-02'
+  verification_note: 'The site owner confirms this URL as a public profile link for Dominic Field.'
+- key: dominic_field_substack_profile
+  description: Substack profile supplied and confirmed by the site owner for Dominic Field
+  source_url: 'https://substack.com/@dominicfield1'
+  source_type: owner_confirmed_public_profile
+  last_verified: '2026-11-02'
+  verification_note: 'The site owner confirms this URL as a public profile link for Dominic Field.'
+- key: dominic_field_wordpress_site
+  description: WordPress site supplied and confirmed by the site owner for Dominic Field
+  source_url: 'https://cleobetraslots.wordpress.com/'
+  source_type: owner_confirmed_public_site
+  last_verified: '2026-11-02'
+  verification_note: 'The site owner confirms this URL as a public site link for Dominic Field.'

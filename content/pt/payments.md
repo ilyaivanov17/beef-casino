@@ -3,7 +3,7 @@ title: Depósitos, levantamentos e métodos de pagamento
 description: 'Compare depósitos e levantamentos, possíveis taxas, tempos de processamento e verificações.'
 type: page
 seo_title: Depósitos, levantamentos e métodos de pagamento | Beef Casino
-lastmod: '2026-10-28'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -80,18 +80,18 @@ Utilize apenas meios de pagamento que lhe pertençam ou que esteja autorizado a 
 
 ## Comparação direta dos métodos de pagamento
 
-A tabela reúne os valores mínimos, máximos e tempos de processamento guardados no projeto. O tempo indicado não é uma garantia de pagamento: dias bancários, congestionamento da rede, moeda da conta, verificação e limites internos podem afetar o processamento.
+Os montantes mínimos e máximos e os tempos anteriormente indicados não foram confirmados numa fonte pública atual do operador. Confirma todos os detalhes na caixa para o teu país e conta.
 
 | Método de pagamento | Tipo | Mínimo | Máximo | Tempo indicado |
 | --- | --- | --- | --- | --- |
-| [Visa]({{< relref "payments" >}}) | Cartão bancário | 10 EUR | 5000 EUR | Imediato |
-| [Mastercard]({{< relref "payments" >}}) | Cartão bancário | 10 EUR | 5000 EUR | Imediato |
-| [Skrill]({{< relref "payments" >}}) | Carteira eletrónica | 10 EUR | 10000 EUR | Imediato |
-| [Neteller]({{< relref "payments" >}}) | Carteira eletrónica | 10 EUR | 10000 EUR | Imediato |
-| [Paysafecard]({{< relref "payments" >}}) | Cartão pré-pago | 10 EUR | 1000 EUR | Imediato |
-| [Bitcoin]({{< relref "payments" >}}) | Criptomoeda | 20 EUR | 50000 EUR | 10 minutos |
-| [Ethereum]({{< relref "payments" >}}) | Criptomoeda | 20 EUR | 50000 EUR | 5 minutos |
-| [Transferência bancária]({{< relref "payments" >}}) | Transferência bancária | 50 EUR | 100000 EUR | 1–3 dias úteis |
+| [Visa]({{< relref "payments" >}}) | Cartão bancário | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| [Mastercard]({{< relref "payments" >}}) | Cartão bancário | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| [Skrill]({{< relref "payments" >}}) | Carteira eletrónica | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| [Neteller]({{< relref "payments" >}}) | Carteira eletrónica | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| [Paysafecard]({{< relref "payments" >}}) | Cartão pré-pago | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| [Bitcoin]({{< relref "payments" >}}) | Criptomoeda | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| [Ethereum]({{< relref "payments" >}}) | Criptomoeda | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| [Transferência bancária]({{< relref "payments" >}}) | Transferência bancária | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
 
 ### Que dados deve comparar?
 
@@ -114,18 +114,18 @@ Esta página reúne os dados de pagamento guardados para Transferência bancári
 | Dado | Valor registado | O que verificar |
 |---|---|---|
 | Tipo de pagamento | Transferência bancária | Confirme se o método é permitido para depósitos, levantamentos ou ambos. |
-| Montante mínimo | 50 EUR | A conversão de moeda e as taxas podem alterar o montante efetivo. |
-| Montante máximo | 100000 EUR | Podem existir limites diários, semanais ou por conta adicionais. |
-| Prazo indicado | 1–3 dias úteis | Não é uma garantia; dias bancários e verificações podem causar atrasos. |
+| Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Prazo indicado | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Nota de bónus | — | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | 10 EUR | 10000 EUR | Imediato |
-| Paysafecard | Cartão pré-pago | 10 EUR | 1000 EUR | Imediato |
-| Ethereum | Criptomoeda | 20 EUR | 50000 EUR | 5 minutos |
+| Neteller | Carteira eletrónica | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Paysafecard | Cartão pré-pago | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Ethereum | Criptomoeda | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
 
 ### Depósitos e levantamentos
 
@@ -154,18 +154,18 @@ Esta página reúne os dados de pagamento guardados para Bitcoin. Os valores per
 | Dado | Valor registado | O que verificar |
 |---|---|---|
 | Tipo de pagamento | Criptomoeda | Confirme se o método é permitido para depósitos, levantamentos ou ambos. |
-| Montante mínimo | 20 EUR | A conversão de moeda e as taxas podem alterar o montante efetivo. |
-| Montante máximo | 50000 EUR | Podem existir limites diários, semanais ou por conta adicionais. |
-| Prazo indicado | 10 minutos | Não é uma garantia; dias bancários e verificações podem causar atrasos. |
-| Nota de bónus | +150% auf 1. depósito | Um método pode estar excluído de determinadas promoções. |
+| Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Prazo indicado | Consultar a caixa atual | Não confirmado de forma independente |
+| Nota de bónus | Não confirmado; consulte as condições atuais da promoção | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | 10 EUR | 10000 EUR | Imediato |
-| Transferência bancária | Transferência bancária | 50 EUR | 100000 EUR | 1–3 dias úteis |
-| Paysafecard | Cartão pré-pago | 10 EUR | 1000 EUR | Imediato |
+| Neteller | Carteira eletrónica | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Transferência bancária | Transferência bancária | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Paysafecard | Cartão pré-pago | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
 
 ### Depósitos e levantamentos
 
@@ -194,18 +194,18 @@ Esta página reúne os dados de pagamento guardados para Ethereum. Os valores pe
 | Dado | Valor registado | O que verificar |
 |---|---|---|
 | Tipo de pagamento | Criptomoeda | Confirme se o método é permitido para depósitos, levantamentos ou ambos. |
-| Montante mínimo | 20 EUR | A conversão de moeda e as taxas podem alterar o montante efetivo. |
-| Montante máximo | 50000 EUR | Podem existir limites diários, semanais ou por conta adicionais. |
-| Prazo indicado | 5 minutos | Não é uma garantia; dias bancários e verificações podem causar atrasos. |
-| Nota de bónus | +150% auf 1. depósito | Um método pode estar excluído de determinadas promoções. |
+| Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Prazo indicado | Consultar a caixa atual | Não confirmado de forma independente |
+| Nota de bónus | Não confirmado; consulte as condições atuais da promoção | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | 10 EUR | 10000 EUR | Imediato |
-| Transferência bancária | Transferência bancária | 50 EUR | 100000 EUR | 1–3 dias úteis |
-| Paysafecard | Cartão pré-pago | 10 EUR | 1000 EUR | Imediato |
+| Neteller | Carteira eletrónica | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Transferência bancária | Transferência bancária | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Paysafecard | Cartão pré-pago | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
 
 ### Depósitos e levantamentos
 
@@ -234,18 +234,18 @@ Esta página reúne os dados de pagamento guardados para Mastercard. Os valores 
 | Dado | Valor registado | O que verificar |
 |---|---|---|
 | Tipo de pagamento | Cartão bancário | Confirme se o método é permitido para depósitos, levantamentos ou ambos. |
-| Montante mínimo | 10 EUR | A conversão de moeda e as taxas podem alterar o montante efetivo. |
-| Montante máximo | 5000 EUR | Podem existir limites diários, semanais ou por conta adicionais. |
-| Prazo indicado | Imediato | Não é uma garantia; dias bancários e verificações podem causar atrasos. |
-| Nota de bónus | +100% no primeiro depósito | Um método pode estar excluído de determinadas promoções. |
+| Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Prazo indicado | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Nota de bónus | Não confirmado; consulte as condições atuais da promoção | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | 10 EUR | 10000 EUR | Imediato |
-| Transferência bancária | Transferência bancária | 50 EUR | 100000 EUR | 1–3 dias úteis |
-| Paysafecard | Cartão pré-pago | 10 EUR | 1000 EUR | Imediato |
+| Neteller | Carteira eletrónica | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Transferência bancária | Transferência bancária | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Paysafecard | Cartão pré-pago | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
 
 ### Depósitos e levantamentos
 
@@ -274,18 +274,18 @@ Esta página reúne os dados de pagamento guardados para Neteller. Os valores pe
 | Dado | Valor registado | O que verificar |
 |---|---|---|
 | Tipo de pagamento | Carteira eletrónica | Confirme se o método é permitido para depósitos, levantamentos ou ambos. |
-| Montante mínimo | 10 EUR | A conversão de moeda e as taxas podem alterar o montante efetivo. |
-| Montante máximo | 10000 EUR | Podem existir limites diários, semanais ou por conta adicionais. |
-| Prazo indicado | Imediato | Não é uma garantia; dias bancários e verificações podem causar atrasos. |
-| Nota de bónus | +100% no primeiro depósito | Um método pode estar excluído de determinadas promoções. |
+| Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Prazo indicado | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Nota de bónus | Não confirmado; consulte as condições atuais da promoção | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Transferência bancária | Transferência bancária | 50 EUR | 100000 EUR | 1–3 dias úteis |
-| Paysafecard | Cartão pré-pago | 10 EUR | 1000 EUR | Imediato |
-| Ethereum | Criptomoeda | 20 EUR | 50000 EUR | 5 minutos |
+| Transferência bancária | Transferência bancária | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Paysafecard | Cartão pré-pago | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Ethereum | Criptomoeda | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
 
 ### Depósitos e levantamentos
 
@@ -314,18 +314,18 @@ Esta página reúne os dados de pagamento guardados para Paysafecard. Os valores
 | Dado | Valor registado | O que verificar |
 |---|---|---|
 | Tipo de pagamento | Cartão pré-pago | Confirme se o método é permitido para depósitos, levantamentos ou ambos. |
-| Montante mínimo | 10 EUR | A conversão de moeda e as taxas podem alterar o montante efetivo. |
-| Montante máximo | 1000 EUR | Podem existir limites diários, semanais ou por conta adicionais. |
-| Prazo indicado | Imediato | Não é uma garantia; dias bancários e verificações podem causar atrasos. |
+| Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Prazo indicado | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Nota de bónus | — | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | 10 EUR | 10000 EUR | Imediato |
-| Transferência bancária | Transferência bancária | 50 EUR | 100000 EUR | 1–3 dias úteis |
-| Ethereum | Criptomoeda | 20 EUR | 50000 EUR | 5 minutos |
+| Neteller | Carteira eletrónica | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Transferência bancária | Transferência bancária | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Ethereum | Criptomoeda | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
 
 ### Depósitos e levantamentos
 
@@ -354,18 +354,18 @@ Esta página reúne os dados de pagamento guardados para Skrill. Os valores perm
 | Dado | Valor registado | O que verificar |
 |---|---|---|
 | Tipo de pagamento | Carteira eletrónica | Confirme se o método é permitido para depósitos, levantamentos ou ambos. |
-| Montante mínimo | 10 EUR | A conversão de moeda e as taxas podem alterar o montante efetivo. |
-| Montante máximo | 10000 EUR | Podem existir limites diários, semanais ou por conta adicionais. |
-| Prazo indicado | Imediato | Não é uma garantia; dias bancários e verificações podem causar atrasos. |
-| Nota de bónus | +100% no primeiro depósito | Um método pode estar excluído de determinadas promoções. |
+| Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Prazo indicado | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Nota de bónus | Não confirmado; consulte as condições atuais da promoção | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | 10 EUR | 10000 EUR | Imediato |
-| Transferência bancária | Transferência bancária | 50 EUR | 100000 EUR | 1–3 dias úteis |
-| Paysafecard | Cartão pré-pago | 10 EUR | 1000 EUR | Imediato |
+| Neteller | Carteira eletrónica | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Transferência bancária | Transferência bancária | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Paysafecard | Cartão pré-pago | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
 
 ### Depósitos e levantamentos
 
@@ -394,18 +394,18 @@ Esta página reúne os dados de pagamento guardados para Visa. Os valores permit
 | Dado | Valor registado | O que verificar |
 |---|---|---|
 | Tipo de pagamento | Cartão bancário | Confirme se o método é permitido para depósitos, levantamentos ou ambos. |
-| Montante mínimo | 10 EUR | A conversão de moeda e as taxas podem alterar o montante efetivo. |
-| Montante máximo | 5000 EUR | Podem existir limites diários, semanais ou por conta adicionais. |
-| Prazo indicado | Imediato | Não é uma garantia; dias bancários e verificações podem causar atrasos. |
-| Nota de bónus | +100% no primeiro depósito | Um método pode estar excluído de determinadas promoções. |
+| Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Prazo indicado | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
+| Nota de bónus | Não confirmado; consulte as condições atuais da promoção | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | 10 EUR | 10000 EUR | Imediato |
-| Transferência bancária | Transferência bancária | 50 EUR | 100000 EUR | 1–3 dias úteis |
-| Paysafecard | Cartão pré-pago | 10 EUR | 1000 EUR | Imediato |
+| Neteller | Carteira eletrónica | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Transferência bancária | Transferência bancária | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Paysafecard | Cartão pré-pago | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
 
 ### Depósitos e levantamentos
 

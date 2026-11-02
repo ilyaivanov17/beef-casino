@@ -2,13 +2,13 @@
 title: Dominic Field
 description: Dominic Field es un redactor freelance de iGaming con amplia experiencia en contenidos sobre juego.
   Sus temas incluyen casinos online, slots, póquer,…
-seo_title: Dominic Field – Redactor freelance de iGaming | Instant Casino
+seo_title: Dominic Field – Redactor freelance de iGaming | Beef Casino
 type: author
 slug: dominic-field
 aliases:
 - /es/authors/author-6/
 date: '2026-09-27'
-lastmod: '2026-10-17'
+lastmod: '2026-11-02'
 author_id: author-6
 role: Redactor freelance de iGaming
 photo: images/Dominic_Field.jpg
@@ -16,18 +16,21 @@ bio: Dominic Field es un redactor freelance de iGaming con amplia experiencia en
   temas incluyen casinos online, slots, póquer, apuestas deportivas y la evolución del sector.
 label: Casinos online, slots, póquer, apuestas deportivas e industria de iGaming
 social:
-  linkedin: https://ph.linkedin.com/in/dominic-field-5aa70a1b
-  website: https://www.dominicfield.com/
+  linkedin: ''
+  website: https://cleobetraslots.wordpress.com/
   instagram: ''
   x: ''
-verified: true
-contributor: true
-contributor_confirmed: true
+verified: false
+contributor: false
+contributor_confirmed: false
 name: Dominic Field
-noindex: false
+noindex: true
+article_review_status: editorial-review-pending
 build:
-  render: always
+  render: never
   list: always
+medium: https://medium.com/@glowingwolf3930
+substack: https://substack.com/@dominicfield1
 ---
 
 ## Sobre Dominic Field
@@ -38,18 +41,18 @@ Dominic Field es un redactor freelance de iGaming con amplia experiencia en cont
 
 Casinos online, slots, póquer, apuestas deportivas e industria de iGaming
 
-### Contribución editorial en Instant Casino
+### Contexto del perfil
+Este perfil resume información profesional disponible públicamente. Las áreas indicadas describen la trayectoria profesional; no acreditan pruebas personales, resultados de juego ni una recomendación de ningún operador.
 
-En Instant Casino, este perfil forma parte del trabajo editorial sobre información de casinos, explicaciones de juegos y comparación de condiciones. El área de especialidad determina el enfoque: las mecánicas se explican a partir de los datos disponibles, los bonos se organizan por sus condiciones y los métodos de pago se comparan según límites y tiempos indicados.
-
+Este perfil se incluye únicamente como referencia profesional pública. No se han confirmado de forma independiente la relación actual de esta persona con Beef Casino ni el permiso para publicar esta biografía. Su inclusión no implica que contribuya a este sitio, lo respalde o haya revisado alguna página.
 ### Cómo interpretar este perfil
 
 Al comparar juegos y ofertas de casino importan las condiciones completas, la versión concreta del juego y las reglas que aparecen para cada cuenta. Las comparativas editoriales deben distinguir los datos registrados de la interpretación y enlazar a páginas de detalle y fuentes primarias. Este perfil describe el ámbito profesional, pero no sustituye la lectura de las condiciones de una oferta concreta.
 
 ### Perfiles profesionales públicos
 
-[LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Website](https://www.dominicfield.com/)
+[Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/)
 
 | Puesto | Enfoque | Perfil público | Especialidad |
 | --- | --- | --- | --- |
-| Redactor freelance de iGaming | Casinos online, slots, póquer, apuestas deportivas e industria de iGaming | [LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Website](https://www.dominicfield.com/) | Casinos online, slots, póquer, apuestas deportivas e industria de iGaming |
+| Redactor freelance de iGaming | Casinos online, slots, póquer, apuestas deportivas e industria de iGaming | [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/) | Casinos online, slots, póquer, apuestas deportivas e industria de iGaming |

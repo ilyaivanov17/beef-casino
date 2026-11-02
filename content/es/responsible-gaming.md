@@ -3,7 +3,7 @@ title: 'Juego responsable: riesgos, límites y protección'
 description: 'Identifica riesgos, establece límites y encuentra recursos para jugar de forma más segura.'
 type: page
 seo_title: 'Juego responsable: riesgos, límites y protección | Beef Casino'
-lastmod: '2026-10-28'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -51,3 +51,13 @@ El juego no es una fuente de ingresos. No juegues bajo presión ni con dinero de
 ### El presupuesto es un límite, no un objetivo
 
 No uses dinero destinado al alquiler, comida, facturas o deudas. No pidas préstamos para jugar ni trates un bono como ingreso. Si no consigues respetar tus límites, deja de jugar y busca ayuda independiente en tu país. Las herramientas de autoexclusión, los bloqueadores y el apoyo de alguien de confianza pueden ayudar a tomar distancia. Esta web es informativa y no presta atención médica. El juego es solo para adultos e implica riesgo de pérdida económica.
+
+## Ayuda y autoexclusión en España
+
+Si el juego deja de estar bajo control, deja de jugar y busca apoyo independiente.
+
+- **FEJAR — Federación Española de Jugadores de Azar Rehabilitados:** teléfono gratuito **900 200 225**. La página oficial de Loterías y Apuestas del Estado incluye FEJAR entre los centros de ayuda: [centros de ayuda](https://www.loteriasyapuestas.es/es/juegoresponsable/centros-de-ayuda).
+- **RGIAJ — Registro General de Interdicciones de Acceso al Juego:** permite solicitar la prohibición voluntaria de acceso a las actividades de juego incluidas en el sistema español. Consulta la [información oficial de la DGOJ sobre el RGIAJ](https://www.ordenacionjuego.es/participantes-juego/juego-seguro/rgiaj).
+
+**Importante:** las condiciones del operador incluyen España entre los territorios restringidos. La inscripción en el RGIAJ se refiere a operadores sujetos al sistema español; no presupongas que controla o bloquea una cuenta en Beef Casino. Esta página no presenta el casino como autorizado para jugar desde España.
+

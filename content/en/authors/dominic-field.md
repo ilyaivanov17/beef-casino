@@ -2,13 +2,13 @@
 title: Dominic Field
 description: Dominic Field is a freelance iGaming writer with long-standing experience in gambling content.
   His subject areas include online casinos, slots, poker,…
-seo_title: Dominic Field – Freelance iGaming writer | Instant Casino
+seo_title: Dominic Field – Freelance iGaming writer | Beef Casino
 type: author
 slug: dominic-field
 aliases:
 - /en/authors/author-6/
 date: '2026-09-27'
-lastmod: '2026-10-17'
+lastmod: '2026-11-02'
 author_id: author-6
 role: Freelance iGaming writer
 photo: images/Dominic_Field.jpg
@@ -16,18 +16,21 @@ bio: Dominic Field is a freelance iGaming writer with long-standing experience i
   areas include online casinos, slots, poker, sports betting and developments across the iGaming industry.
 label: Online casinos, slots, poker, sports betting and the iGaming industry
 social:
-  linkedin: https://ph.linkedin.com/in/dominic-field-5aa70a1b
-  website: https://www.dominicfield.com/
+  linkedin: ''
+  website: https://cleobetraslots.wordpress.com/
   instagram: ''
   x: ''
-verified: true
-contributor: true
-contributor_confirmed: true
+verified: false
+contributor: false
+contributor_confirmed: false
 name: Dominic Field
-noindex: false
+noindex: true
+article_review_status: editorial-review-pending
 build:
-  render: always
+  render: never
   list: always
+medium: https://medium.com/@glowingwolf3930
+substack: https://substack.com/@dominicfield1
 ---
 
 ## About Dominic Field
@@ -38,18 +41,18 @@ Dominic Field is a freelance iGaming writer with long-standing experience in gam
 
 Online casinos, slots, poker, sports betting and the iGaming industry
 
-### Editorial contribution at Instant Casino
+### Profile context
+This profile summarises publicly available professional information. The listed subject areas describe professional background; they do not verify personal testing, game outcomes or an endorsement of any operator.
 
-At Instant Casino, this profile belongs to the editorial work covering casino information, game explainers and comparisons of offer terms. The subject area shapes the approach: game mechanics are explained through available game data, bonus details are structured by their conditions, and payment methods are compared using the listed limits and processing times.
-
+This profile is included as a public professional reference only. The person's current relationship with Beef Casino and permission to publish this biography have not been independently verified. Listing does not imply that the person contributes to, endorses or reviewed this website or any page.
 ### How to use this profile
 
 When comparing casino games and offers, the full terms, the specific game version and the rules shown for the relevant account matter. Editorial comparisons should separate recorded figures from interpretation and link to relevant detail pages and primary information. This profile describes professional subject areas; it does not replace checking the terms of an individual offer.
 
 ### Public professional profiles
 
-[LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Website](https://www.dominicfield.com/)
+[Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/)
 
 | Role | Focus | Public profile | Specialty |
 | --- | --- | --- | --- |
-| Freelance iGaming writer | Online casinos, slots, poker, sports betting and the iGaming industry | [LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Website](https://www.dominicfield.com/) | Online casinos, slots, poker, sports betting and the iGaming industry |
+| Freelance iGaming writer | Online casinos, slots, poker, sports betting and the iGaming industry | [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/) | Online casinos, slots, poker, sports betting and the iGaming industry |

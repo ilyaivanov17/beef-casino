@@ -4,10 +4,8 @@ description: Guía práctica sobre requisitos de apuesta, plazos, contribución 
 type: page
 author: cristina-tudose
 seo_title: Condiciones de los bonos de casino explicadas | Beef Casino
-lastmod: '2026-10-30'
-article_review_status: editorial-approved
-reviewed_by: Cristina Tudose
-review_date: '2026-10-30'
+lastmod: '2026-11-02'
+article_review_status: editorial-review-pending
 build:
   render: always
   list: always
@@ -31,6 +29,12 @@ screenshots_note: 'Ilustración editorial, no es una captura de una interfaz rea
 Un bono de 500 € puede parecer más atractivo que 50 giros gratis. Pero la cifra anunciada no explica qué tienes que hacer para utilizarlo o retirar las ganancias. Comprueba el requisito de apuesta, los juegos válidos, la fecha de caducidad y las reglas de retirada antes de aceptar la promoción.
 
 Los detalles importantes no siempre aparecen junto al importe anunciado. Lee las condiciones completas antes de registrarte en la oferta o ingresar dinero. Esta guía explica términos habituales; no describe una promoción actual de Beef Casino. Siempre prevalecen las condiciones de la oferta concreta y las normas del país correspondiente.
+
+## Importante: disponibilidad y normativa en España
+
+Esta página en español no significa que Beef Casino esté disponible o autorizado para ofrecer juego en España. Las condiciones del operador identifican España entre los territorios restringidos. La DGOJ publica un buscador oficial de operadores con licencia y sus dominios autorizados. No interpretes esta guía como una invitación a jugar desde España ni como confirmación de autorización local.
+
+- [DGOJ: buscador oficial de operadores con licencia](https://www.ordenacionjuego.es/en/operadores-juego/operadores-licencia/operadores)
 
 ## Qué debes comprobar primero
 
@@ -85,7 +89,6 @@ Según la promoción, el código debe introducirse durante el registro, antes de
 
 Las condiciones pueden fijar una apuesta máxima por ronda mientras el bono esté activo. El límite puede ser inferior al permitido técnicamente por el juego. Comprueba si también se aplica a los giros gratis o a las funciones especiales.
 
-En el mercado regulado alemán, la apuesta máxima general en las tragamonedas virtuales es de 1 € por ronda. Desde el 1 de julio de 2026 puede aumentarse por etapas: primero hasta 3 € y, en una segunda fase, hasta 5 €. El operador debe contar con la autorización correspondiente de la GGL. La apuesta de hasta 3 € solo puede concederse a personas de 21 años o más. La segunda fase, de 3 € a 5 €, exige además al menos 90 días previos sin indicadores de comportamiento de juego problemático y un seguimiento especial por parte del operador. El jugador no tiene derecho automático a un límite superior: el operador decide si lo ofrece y lo concede. La excepción está limitada, por ahora, hasta el 31 de diciembre de 2027. Una promoción puede fijar un límite de apuesta menor. Consulta la información de la GGL y las condiciones del operador autorizado.
 
 Algunos juegos no contribuyen al requisito de apuesta. Si se incumple una regla de la promoción, las posibles consecuencias —según la cláusula y las circunstancias— pueden incluir la cancelación del bono o de las ganancias vinculadas. Una sospecha de manipulación puede dar lugar a comprobaciones adicionales o medidas sobre la cuenta. No son consecuencias automáticas de cualquier error.
 
@@ -101,25 +104,18 @@ Solicitar una retirada antes de completar el requisito puede provocar la cancela
 
 Una promoción puede exigir un depósito mínimo y excluir determinados métodos de pago. Que un método esté disponible para depósitos normales no significa que sea válido para recibir un bono. Comprueba ambos puntos antes de ingresar dinero.
 
-En el mercado regulado alemán, los depósitos y las retiradas deben realizarse mediante una cuenta de pago a nombre de la persona que juega; no se permiten medios de pago anónimos. Además, se aplica con carácter general un límite de depósito conjunto de 1.000 € por mes natural entre operadores de juego online. En determinados casos puede autorizarse un límite superior si se cumplen requisitos adicionales. Este límite legal no debe confundirse con el depósito mínimo de una promoción.
 
 ## Varios bonos y verificación de identidad
 
 No todos los operadores permiten tener varios bonos activos. Aceptar una nueva promoción puede impedir participar en otra o poner fin a un bono existente. Lee las reglas de compatibilidad antes de aceptar otra oferta.
 
-KYC significa «Know Your Customer». En el mercado alemán regulado, la identidad se comprueba antes de jugar. En determinados casos pueden solicitarse documentos adicionales sobre la identidad o los datos de pago. Envía documentos únicamente por los canales oficiales y seguros del operador y resuelve las comprobaciones pendientes con antelación.
+KYC significa «Know Your Customer» y se refiere a la verificación del cliente. El operador puede solicitar documentos para comprobar la identidad, la edad o el origen de los fondos, de acuerdo con la normativa aplicable y sus condiciones. Envía documentos únicamente por los canales oficiales y seguros y comprueba qué verificaciones pueden exigirse antes de depositar.
 
-## Publicidad de bonos y juego seguro en Alemania
 
-La publicidad del juego autorizado en Alemania está sujeta al Tratado Estatal sobre el Juego de 2021. La GGL explica que los anuncios de bonos deben identificar claramente, entre otros aspectos, a quién va dirigida la oferta, el motivo y la duración de la promoción y el valor del beneficio. La publicidad no debe crear una presión de tiempo inadecuada ni minimizar los riesgos. Las preguntas frecuentes de la GGL son orientativas y no constituyen una resolución vinculante para cada caso.
 
 Fija un presupuesto antes de valorar una promoción. No lo aumentes para cumplir un requisito de apuesta ni intentes recuperar pérdidas jugando más.
 
-El **Instituto Federal de Salud Pública de Alemania (BIÖG, anteriormente BZgA)** ofrece una línea telefónica gratuita y anónima para problemas relacionados con el juego en el **0800 1 37 27 00**. Atiende de lunes a jueves de 10:00 a 22:00 y de viernes a domingo de 10:00 a 18:00, 363 días al año (excepto el 24 y el 31 de diciembre). Quien quiera excluirse puede solicitar una autoexclusión mediante **OASIS**, el sistema nacional alemán de bloqueo del juego. La duración habitual es de un año; puede solicitarse un plazo individual más corto, pero nunca inferior a tres meses. La exclusión no termina automáticamente: hay que solicitar que se levante una vez cumplido el plazo mínimo. OASIS es un sistema de bloqueo, no un servicio de asesoramiento.
 
-- [BIÖG: servicios de asesoramiento](https://www.check-dein-spiel.de/hilfe-fuer-spieler/telefon-beratung/)
-- [OASIS: información para jugadores](https://rp-darmstadt.hessen.de/sicherheit-und-kommunales/gluecksspiel/spielersperrsystem-oasis/spieler-faqs)
-- [GGL: ayuda y asesoramiento](https://gluecksspiel-behoerde.de/de/fuer-spielende/gluecksspielsucht-beratungs-und-hilfsangebote)
 
 ## Lista de comprobación antes de activar un bono
 
@@ -155,15 +151,9 @@ Eso puede cancelar el bono y las ganancias relacionadas. Comprueba las reglas an
 No siempre. Algunas promociones no se pueden combinar o permiten un solo bono activo.
 
 ### ¿Dónde puedo pedir ayuda por problemas con el juego?
-BIÖG ofrece información y asesoramiento; OASIS permite solicitar la autoexclusión en el mercado alemán regulado.
 
 ## Fuentes y actualización
 
-- [BIÖG: línea de ayuda sobre ludopatía](https://www.bioeg.de/service/beratungsangebote/gluecksspielsucht/)
-- [Gobierno regional de Darmstadt: preguntas frecuentes de OASIS](https://rp-darmstadt.hessen.de/sicherheit-und-kommunales/gluecksspiel/spielersperrsystem-oasis/spieler-faqs)
-- [GGL: preguntas frecuentes sobre publicidad del juego](https://gluecksspiel-behoerde.de/de/fuer-spielende/informationen-fuer-spielende-faqs/faq-gluecksspielwerbung)
-- [GGL: medidas de protección del jugador](https://www.gluecksspiel-behoerde.de/de/fuer-spielende/die-spielerschutzmassnahmen-des-gluestv21-im-ueberblick)
-- [GGL: límites de depósito y apuesta máxima](https://gluecksspiel-behoerde.de/de/fuer-spielende/informationen-fuer-spielende-faqs/faq-einzahlungslimit-und-hoechsteinsatz)
 
 *Fuentes oficiales comprobadas el 30/10/2026. Antes de aprobar el texto, vuelve a comprobar enlaces, teléfonos, horarios e información legal.*
 

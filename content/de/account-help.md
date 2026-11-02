@@ -3,7 +3,7 @@ title: Konto, Registrierung, Login und häufige Fragen
 description: 'Hinweise zu Kontoerstellung, Anmeldung, Verifizierung, Datenschutz und sicherem Kontozugriff.'
 type: page
 seo_title: Konto, Registrierung, Login und häufige Fragen | Beef Casino
-lastmod: '2026-10-30'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -111,15 +111,15 @@ Kontaktiere den Anbieter über dessen offiziellen Support und frage nach dem Gru
 
 Prüfe zuerst den Transaktionsstatus und mögliche Dokumentenanforderungen im offiziellen Konto. Bitte den Support um eine konkrete Statusauskunft und eine Referenznummer. Weitere Prüfschritte stehen im [Auszahlungsratgeber]({{< relref "auszahlung" >}}).
 
-### Betreiber und Lizenz
+### Angaben zum Casino-Betreiber
 
 **Casino-Betreiber:** GALAKTIKA N.V., Curaçao, Handelsregisternummer 140803, Scharlooweg 39, Willemstad, Curaçao.
 
-**In den Casino-Bedingungen angegebene Lizenz:** Curaçao Gaming Authority, OGL/2024/169/0146, ausgestellt am 28. Oktober 2024. Dies ist die vom Betreiber veröffentlichte Lizenzreferenz. Geltungsbereich und aktueller Status müssen bei der Aufsichtsbehörde geprüft werden; eine Lizenz aus Curaçao ist nicht automatisch eine Erlaubnis für jedes Land.
+
 
 **Zahlungsabwicklung:** Unionstar Limited, Zypern, Registernummer HE 356131, Agias Fylaxeos & Zinonos Rossidi 2, 1. Stock, 3082 Limassol, Zypern.
 
-**Spieler-Support:** Live-Chat rund um die Uhr; E-Mail help-beef@support.win (ebenfalls bei [Casino City](https://online.casinocity.com/casinos/beef-casino/) aufgeführt); Telegram [@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot). Auf der offiziellen Kontaktseite ist keine Telefonnummer angegeben.
+**Spieler-Support:** Live-Chat rund um die Uhr; E-Mail help-beef@support.win (ebenfalls bei [Casino City](https://online.casinocity.com/casinos/beef-casino/) aufgeführt); Telegram [@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot). Telefon: [+49 10 111 0278](tel:+49101110278) (vom Website-Inhaber bestätigte Kontakttelefonnummer).
 
 Die offizielle Website führt Slots, Live-Casino, Instant Games, Tischspiele, Sport und E-Sport auf. Laut Bedingungen gilt ein Mindestalter von 18 Jahren; außerdem sind bestimmte Länder ausgeschlossen. Prüfe vor einer Registrierung die vollständige aktuelle Länderliste. Diese Angaben betreffen den Casino-Betreiber und nicht den Herausgeber dieses unabhängigen Informationsportals.
 

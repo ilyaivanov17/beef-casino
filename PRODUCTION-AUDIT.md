@@ -1,72 +1,55 @@
-# Instant Casino — Production Audit and Visual QA
+# Beef Casino — production audit and launch readiness
 
-Audit date: 2026-10-29
-Scope: Hugo source tree, configured language variants, local static references, image paths, primary layouts, responsive styles, metadata templates, and client-side interactions.
+Last reconciled: 2026-11-02  
+Scope: repository configuration, Hugo templates, generated production build, six configured locales, SEO metadata, mobile smoke tests, and release controls.
 
-## Summary
+## Current release status
 
-- Static site checks: PASS, with caveats below.
-- Logical content coverage: 18 page groups across 6 locales (German, English, Spanish, Portuguese, Polish, Japanese).
-- Local static paths found in the layout/config scan: 13; missing paths: 0.
-- Author profiles: seven named profiles per locale have a configured photo path; all referenced image files exist. Visual identity matching was not verified.
-- Russian/Cyrillic text scan in user-facing source (`content`, `layouts`, `static/css`, `static/js`): no matches.
-- Hugo production build: not run during this historical audit; the current release build is tracked in GitHub Actions.
+**Pre-launch; not approved for indexing or public launch.**
 
-## Changes in this release
+The repository configuration is authoritative for the current state:
+- `productionReady = false`
+- `indexingEnabled = false`
+- `authorProfilesIndexable = false`
+- Operator name, contact email, phone and address are blank in localized editorial settings.
+- Editorial settings use `verification_status: pending_verification` and `contact_verification_required: true`.
+- Affiliate URLs are blank; partner CTAs must remain hidden when no destination is configured.
+- The approved production canonical domain is `https://beef.slot-reviews.com/`.
 
-1. Added a keyboard-accessible “Skip to main content” link.
-2. Refined the visual system: sticky translucent navigation, stronger type hierarchy, more consistent rounded cards, improved focus indicators, responsive cookie controls, and reduced-motion support.
-3. Added more consistent hover and focus treatments for guide and game cards.
-4. Preserved the existing six-language site. Russian is not a configured site language.
-5. Kept the existing author profile images; no fictional author portraits were generated.
+Older statements in this file claiming owner approval of legal/operator details, promotional codes or source records are **superseded and must not be relied on**. No approval is inferred from historical notes, prior build flags, placeholder content, or the existence of a page.
 
-## Findings and release gates
+## Verified technical work
 
-### Production approval
+- Six configured locales: German, English, Polish, Spanish, Portuguese and Japanese.
+- Hugo production build and generated SEO checks passed in GitHub Actions run [41393612961](https://github.com/ilyaivanov17/beef-casino/actions/runs/41393612961) for commit `5ecc57abb06c5d2807e02318572f8f24e54410bf`.
+- Mobile Playwright smoke tests passed in that run.
+- Generated content pages use the approved canonical host and remain `noindex,follow,noarchive`.
+- Cloudflare preview HTML-head checks passed on all six locale homepages and `/en/bonuses/`: canonical, robots meta and absolute hreflang values matched the expected production domain.
+- The production homepage returned the expected canonical and noindex meta directive during the latest spot check.
+- A live preview check did not independently establish the exact Cloudflare deployment commit SHA.
 
-The site owner confirms that operator identity, licensing, contact details, affiliate relationships, promotional offers and source records have been reviewed and approved. The previous pending-verification note is superseded by this approval.
+## Outstanding release gates
 
-The remaining release checks are technical: run the pinned Hugo production build, inspect generated metadata and sitemap, and complete the responsive browser tests.
+### Operator, legal and contact verification
+- Confirm the legal entity responsible for the website and its jurisdiction.
+- Verify operator identity and licence claims only against authoritative registers and current official records.
+- Confirm legal notice, privacy policy, responsible-gambling information and contact channels with the responsible entity.
+- Verify affiliate relationships and disclosures; do not publish partner links until destination and commercial relationship are confirmed.
+- Remove or correct any placeholder, unsupported or contradictory statements.
 
-### P1 — Content, UX, and SEO
+### Editorial and factual verification
+- Verify bonus values, wagering rules, expiry, game contribution, payment methods, limits and processing times against dated primary sources.
+- Check jurisdiction and account-specific limitations.
+- Verify game metadata and RTP against the correct game version/provider documentation.
+- Complete native-language editorial review for all six locales. Existing editorial checklists are not proof of source verification or professional translation.
+- Confirm author identity, profile accuracy, permissions and approval before presenting contributors as authors or reviewers of specific work. A profile or byline is not proof of personal testing or approval.
 
-- Check every page at mobile, tablet, and desktop widths; inspect `/about/`, `/account-help/`, and `/payments/` in every configured locale.
-- Verify all visible copy, image text, image alt attributes, metadata, social previews, and form messages are in the appropriate page language. Prefer text-free artwork where localization is unnecessary.
-- Preserve clear affiliate disclosures and the distinction between this editorial site and the casino operator.
-- Keep structured data consistent with the published page content.
-- Keep the approved legal pages and contact information intact.
+### Technical release checks
+- Complete route-level desktop, tablet and mobile visual review in all locales.
+- Check response headers, redirects, 404 behavior, canonical/hreflang consistency and sitemap output on the deployed build.
+- Measure Core Web Vitals and verify caching, compression, image sizing and security headers.
+- Configure monitoring, backups and a tested rollback procedure.
 
-### P2 — Performance and observability
+## Release rule
 
-- Measure Core Web Vitals on a deployed staging environment and optimize the largest-contentful image, font loading, and any layout shifts.
-- Verify caching, compression, image sizing, CDN behavior, and security headers.
-- Configure Search Console, uptime checks, server error monitoring, backups, and a tested rollback procedure.
-
-## Commands run
-
-- `python scripts/check-site.py` — PASS; owner-confirmed approval status is accepted.
-- `python scripts/seo-audit.py` — PASS; static-only audit.
-- `python scripts/language-coverage.py` — PASS; 18 logical page groups, no missing locale files.
-- `python scripts/check-sitemap.py` — expected failure because `public/sitemap.xml` is generated by Hugo and the build was not run.
-- Local static asset path scan — 13 references, zero missing files.
-
-## Homepage layout hotfix (2026-10-29)
-
-- Removed the fixed maximum height that could clip the hero text and CTA row on longer localized titles and descriptions.
-- Rebuilt the hero stacking order so the image, contrast overlay, copy, and action links occupy predictable layers.
-- Made hero CTAs explicitly visible, keyboard-focusable, and able to wrap on narrow screens.
-- Added a version query to the main stylesheet URL to avoid stale browser CSS caches after deployment.
-- Added `scripts/dev-preview.sh` to run Hugo without its LiveReload WebSocket in forwarded IDE environments.
-- CSS syntax parsing: PASS (no top-level parse errors). Browser screenshot QA and Hugo rendering were outside the scope of this historical audit.
-
-## Important limitation
-
-This is a source-level audit and visual QA record. Production approval for factual and legal records has been provided by the site owner. Complete the Hugo build, rendered-page checks and browser QA before release.
-
-## Promo-code UI update
-
-A reusable promo-code section is rendered on the homepage and on the relevant Bonuses, Account Help, and Payments pages for every configured language. It displays the supplied codes `WELCOME`, `WELCOME777`, and `START` as clearly labelled promotional codes, with a copy-to-clipboard control and a manual-copy fallback.
-
-The site owner confirms that the displayed codes and offer values have been reviewed and approved. The website remains an independent information resource and does not claim to issue the codes. The website remains an independent information resource and does not claim to issue the codes.
-
-Validation completed: JavaScript syntax check passes with Node.js; added/modified template, CSS, and JavaScript files contain no Cyrillic characters. Hugo is not installed in the current environment, so the final Hugo production build and rendered-browser check remain outstanding.
+Keep the production branch unchanged, keep indexing disabled, and do not merge the pre-launch PR or change author indexability until the outstanding factual/legal checks are complete and the site owner explicitly approves the launch. A successful build is a technical result, not legal or editorial approval.

@@ -16,7 +16,7 @@ Beef Casino ist eine unabhängige Informationsseite zu Online-Casinospielen, Spi
 
 ### Erfahrung, Fachwissen und redaktionelle Verantwortung
 
-Unsere Mitwirkenden bringen unterschiedliche berufliche Hintergründe aus Casino-Journalismus, iGaming-Textarbeit, Spielanalyse und redaktioneller Arbeit mit. Im [Autorenverzeichnis]({{< relref "authors" >}}) finden Sie Einzelprofile und Links zu öffentlichen beruflichen Profilen. Ein Autorenprofil beschreibt den angegebenen beruflichen Hintergrund; es beweist nicht, dass die betreffende Person jedes erwähnte Spiel, jeden Zahlungsweg oder jeden Anbieter persönlich getestet hat. Nicht dokumentierte Praxistests werden von uns nicht behauptet.
+Die aufgeführten öffentlichen Berufsprofile dienen ausschließlich als Hintergrundinformationen. Es wurde nicht unabhängig bestätigt, dass die genannten Personen derzeit für Beef Casino arbeiten oder Inhalte beisteuern; eine Freigabe zur Veröffentlichung ihrer Biografien ist ebenfalls nicht dokumentiert. Die Aufnahme bedeutet weder Zugehörigkeit noch Empfehlung oder Prüfung einzelner Seiten. Die Profile bleiben nicht indexierbar, bis diese Punkte geklärt sind.
 
 ### Was wir bei unseren Leitfäden prüfen
 
@@ -30,7 +30,7 @@ Bei Zahlungen unterscheiden wir veröffentlichte Bearbeitungszeiten von der tats
 
 Für aktuelle Regeln, Verfügbarkeit, Gebühren und technische Angaben bevorzugen wir Primärquellen wie Anbieterbedingungen, Informationen der Spielehersteller, Zahlungsdokumentation und zuständige Aufsichtsbehörden. Unabhängige Berichte können zusätzlichen Kontext liefern, ersetzen aber keine offiziellen Bedingungen oder gesetzlichen Vorgaben. Nicht ausreichend belegte Angaben sollten eingeschränkt oder weggelassen werden.
 
-Angebote, Spielkonfigurationen, Zahlungsbedingungen und lokale Vorschriften können sich ändern. Wir pflegen Inhalte redaktionell und zeigen Aktualisierungsangaben, sofern verfügbar. Ein Datum bedeutet jedoch nicht automatisch, dass an diesem Tag jedes Detail Dritter erneut geprüft wurde. Melden Sie Fehler bitte über die Kontaktangaben auf der [Über-uns-Seite]({{< relref "about" >}}) und nennen Sie die betroffene Seite sowie die konkrete Aussage. Korrekturen sollen bestätigte Fakten, Einschätzungen und ungeklärte Angaben klar voneinander trennen.
+Angebote, Spielkonfigurationen, Zahlungsbedingungen und lokale Vorschriften können sich ändern. Wir pflegen Inhalte redaktionell und zeigen Aktualisierungsangaben, sofern verfügbar. Ein Datum bedeutet jedoch nicht automatisch, dass an diesem Tag jedes Detail Dritter erneut geprüft wurde. Wenn Sie einen Fehler oder eine fehlerhafte Quelle finden, lesen Sie auf der [Über-uns-Seite]({{< relref "about" >}}) die redaktionellen Hinweise und den aktuellen Kontaktstatus. Ein verifizierter Kontakt für Redaktion oder Datenschutz steht noch nicht zur Verfügung; senden Sie keine personenbezogenen oder vertraulichen Informationen. Korrekturen sollen bestätigte Fakten, Einschätzungen und ungeklärte Angaben klar voneinander trennen.
 
 ### Kommerzielle Beziehungen und Unabhängigkeit
 
@@ -42,4 +42,4 @@ Glücksspiel kann zu finanziellen Verlusten führen und ist keine verlässliche 
 
 ### Weitere Informationen
 
-Lesen Sie unsere [Über-uns-Seite]({{< relref "about" >}}), sehen Sie sich die [Autorenprofile]({{< relref "authors" >}}) an und nutzen Sie unsere Leitfäden zu [Bonusbedingungen]({{< relref "bonuses" >}}), [Zahlungen]({{< relref "payments" >}}), [Spielmechaniken]({{< relref "slot-features" >}}) und [verantwortungsvollem Spielen]({{< relref "responsible-gaming" >}}). Diese Informationen sollen eine fundierte Orientierung bieten und ersetzen weder die offiziellen Anbieterbedingungen noch Rechtsberatung oder eigenes Urteilsvermögen.
+Lesen Sie unsere [Über-uns-Seite]({{< relref "about" >}}) zur redaktionellen Methodik und zum Kontaktstatus, sehen Sie sich das [Verzeichnis öffentlicher Berufsprofile]({{< relref "authors" >}}) als Hintergrundinformation an und nutzen Sie unsere Leitfäden zu [Bonusbedingungen]({{< relref "bonuses" >}}), [Zahlungen]({{< relref "payments" >}}), [Spielmechaniken]({{< relref "slot-features" >}}) und [verantwortungsvollem Spielen]({{< relref "responsible-gaming" >}}). Diese Informationen sollen eine fundierte Orientierung bieten und ersetzen weder die offiziellen Anbieterbedingungen noch Rechtsberatung oder eigenes Urteilsvermögen.

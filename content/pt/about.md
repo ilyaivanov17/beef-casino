@@ -3,23 +3,11 @@ title: 'Sobre o Beef Casino: equipa editorial e metodologia'
 description: 'Conheça o método editorial, a verificação de fontes e as responsabilidades da equipa.'
 type: page
 seo_title: 'Sobre o Beef Casino: equipa editorial e metodologia | Beef Casino'
-lastmod: '2026-10-28'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
   list: always
-aliases:
-- /pt/authors/
-- /pt/editorial-policy/
-- /pt/contacts/
-- /pt/editorial/
-- /pt/authors/arthur-mustoe/
-- /pt/authors/corey-levitan/
-- /pt/authors/cristina-tudose/
-- /pt/authors/dan-michalski/
-- /pt/authors/dominic-field/
-- /pt/authors/jon-pill/
-- /pt/authors/marco-ibarra/
 slug: about
 screenshots:
 - /images/guides/casino-editorial.webp
@@ -33,16 +21,11 @@ Este guia reúne informações por tema para facilitar a comparação de regras 
 
 O conteúdo é informação editorial. Antes da publicação, os dados de RTP, bónus, pagamentos e disponibilidade legal devem ser confirmados em fontes primárias atuais. Os perfis preservam os dados registados no projeto e não significam que cada autor tenha revisto ou aprovado todos os textos reunidos.
 
-## Contacto com a redação da Beef Casino
-
 ## Contacto com a redação
 
-**Equipa editorial da Beef Casino**
+**Estado do contacto:** a entidade responsável e um canal funcional de contacto editorial ainda não foram verificados, pelo que não são publicados dados de contacto.
 
-- E-mail: Os dados de contacto serão publicados após verificação.
-- Telefone: Os dados de contacto serão publicados após verificação.
-
-Utilize estes contactos para comunicar correções, esclarecer fontes, indicar ligações quebradas, reportar problemas de acessibilidade ou propor parcerias. Sempre que possível, inclua o URL da página e o excerto exato.
+Esta página não pode receber pedidos neste momento. Não envie dados pessoais ou informações confidenciais. Antes da publicação, devem ser confirmadas e acrescentadas a identidade da entidade responsável e os dados de contacto válidos.
 
 Este site é um portal informativo e comparativo, não é um operador de jogo. Para questões de conta, depósitos, levantamentos ou bónus, contacte o apoio oficial do operador correspondente.
 
@@ -64,8 +47,6 @@ Nunca envie palavras-passe, códigos de recuperação, dados completos de cartõ
 
 ---
 
-## Política editorial e método de comparação | Beef Casino
-
 # Política editorial e método de comparação
 
 Esta página explica como a Beef Casino organiza informações sobre jogos, bónus, métodos de pagamento e perguntas frequentes. O objetivo é permitir uma comparação clara: os títulos promocionais são analisados em conjunto com as condições que realmente influenciam uma decisão.
@@ -83,11 +64,11 @@ Esta página explica como a Beef Casino organiza informações sobre jogos, bón
 
 Os dados que podem mudar — em especial condições de bónus, métodos de pagamento, limites e disponibilidade — devem ser confirmados nas informações atuais do fornecedor antes de serem utilizados. Se uma ficha do catálogo não tiver um valor, indicamo-lo como não especificado. Isso não significa que o valor seja zero nem que não exista uma restrição.
 
-Para informações sobre o operador e a licença, ligamos à política de privacidade oficial do fornecedor. Os dados empresariais desse documento referem-se ao operador do casino e não identificam automaticamente o editor deste site informativo. As fontes devem ser interpretadas conforme a sua função: fontes primárias são relevantes para as condições atuais do fornecedor; um site comparativo oferece uma perspetiva externa, mas não substitui os termos do próprio fornecedor.
+Para consultar a identidade do operador e as condições atuais, ligamos aos termos oficiais e à página de contactos do fornecedor. Esses dados referem-se ao operador do casino e não identificam automaticamente o editor deste site informativo. O estado da licença e os domínios autorizados devem ser confirmados no registo do regulador competente. As fontes devem ser interpretadas conforme a sua função: fontes primárias são relevantes para as condições atuais do fornecedor; um site comparativo oferece uma perspetiva externa, mas não substitui os termos do próprio fornecedor.
 
 ## Autores e contribuição editorial
 
-Os perfis dos autores descrevem as áreas temáticas de cada colaborador e remetem para perfis profissionais públicos. Ajudam a compreender os assuntos cobertos por cada autor, mas não substituem as provas apresentadas numa página concreta. Não afirmamos ter realizado um teste com dinheiro real quando não existe um resultado documentado. Dados técnicos, avaliação editorial e opiniões de jogadores devem ser identificáveis como tipos de informação distintos.
+Os perfis profissionais públicos aqui indicados descrevem áreas temáticas e remetem para fontes profissionais públicas. A sua inclusão não confirma uma relação atual com a Beef Casino, uma colaboração ou a revisão de uma página específica. Não afirmamos ter realizado um teste com dinheiro real quando não existe um resultado documentado. Dados técnicos, avaliação editorial e opiniões de jogadores devem ser identificáveis como tipos de informação distintos.
 
 ## Divulgação de afiliação
 
@@ -101,6 +82,10 @@ Páginas relacionadas: [perfis dos autores]({{< relref "about" >}}), [FAQ]({{< r
 
 ---
 
+## Nota sobre os perfis públicos
+
+Os perfis seguintes são incluídos apenas como referências profissionais públicas. Não foi confirmada de forma independente a relação atual destas pessoas com a Beef Casino nem a autorização para publicar estas biografias. A inclusão não implica autoria, recomendação ou revisão de qualquer página da Beef Casino.
+
 ## Arthur Mustoe
 
 ## Sobre Arthur Mustoe
@@ -111,9 +96,9 @@ Arthur Mustoe é um redator freelancer do Reino Unido especializado em iGaming e
 
 Análises de casinos e slots, regras dos jogos, informação sobre fornecedores e conteúdos orientados para a conformidade
 
-### Contributo editorial na Beef Casino
+### Contexto do perfil público
 
-Na Beef Casino, este perfil integra o trabalho editorial sobre informação de casinos, explicações de jogos e comparação das condições das ofertas. A área de especialidade orienta a abordagem: as mecânicas são explicadas com base nos dados disponíveis, os bónus são organizados pelas respetivas condições e os métodos de pagamento são comparados por limites e tempos indicados.
+Este perfil descreve apenas informação profissional publicamente disponível. A relação atual desta pessoa com a Beef Casino e a autorização para publicar esta biografia não foram confirmadas de forma independente. A inclusão não implica autoria, recomendação ou revisão de qualquer página da Beef Casino.
 
 ### Como interpretar este perfil
 
@@ -139,9 +124,9 @@ Corey Levitan cobre entretenimento, restauração e jogo em Las Vegas. O seu per
 
 Las Vegas, notícias sobre jogo, entretenimento e jornalismo de casinos
 
-### Contributo editorial na Beef Casino
+### Contexto do perfil público
 
-Na Beef Casino, este perfil integra o trabalho editorial sobre informação de casinos, explicações de jogos e comparação das condições das ofertas. A área de especialidade orienta a abordagem: as mecânicas são explicadas com base nos dados disponíveis, os bónus são organizados pelas respetivas condições e os métodos de pagamento são comparados por limites e tempos indicados.
+Este perfil descreve apenas informação profissional publicamente disponível. A relação atual desta pessoa com a Beef Casino e a autorização para publicar esta biografia não foram confirmadas de forma independente. A inclusão não implica autoria, recomendação ou revisão de qualquer página da Beef Casino.
 
 ### Como interpretar este perfil
 
@@ -167,9 +152,9 @@ Cristina Tudose é redatora e copywriter em inglês e romeno, especializada em i
 
 Conteúdos multilingues de iGaming, análises de casinos, bónus, descrições de jogos e SEO
 
-### Contributo editorial na Beef Casino
+### Contexto do perfil público
 
-Na Beef Casino, este perfil integra o trabalho editorial sobre informação de casinos, explicações de jogos e comparação das condições das ofertas. A área de especialidade orienta a abordagem: as mecânicas são explicadas com base nos dados disponíveis, os bónus são organizados pelas respetivas condições e os métodos de pagamento são comparados por limites e tempos indicados.
+Este perfil descreve apenas informação profissional publicamente disponível. A relação atual desta pessoa com a Beef Casino e a autorização para publicar esta biografia não foram confirmadas de forma independente. A inclusão não implica autoria, recomendação ou revisão de qualquer página da Beef Casino.
 
 ### Como interpretar este perfil
 
@@ -195,9 +180,9 @@ Dan Michalski é um jornalista e editor experiente nas áreas de jogo, casinos, 
 
 Setor do jogo, media de casinos, análise editorial e tecnologia
 
-### Contributo editorial na Beef Casino
+### Contexto do perfil público
 
-Na Beef Casino, este perfil integra o trabalho editorial sobre informação de casinos, explicações de jogos e comparação das condições das ofertas. A área de especialidade orienta a abordagem: as mecânicas são explicadas com base nos dados disponíveis, os bónus são organizados pelas respetivas condições e os métodos de pagamento são comparados por limites e tempos indicados.
+Este perfil descreve apenas informação profissional publicamente disponível. A relação atual desta pessoa com a Beef Casino e a autorização para publicar esta biografia não foram confirmadas de forma independente. A inclusão não implica autoria, recomendação ou revisão de qualquer página da Beef Casino.
 
 ### Como interpretar este perfil
 
@@ -219,13 +204,15 @@ Ao comparar jogos e ofertas de casino, são importantes os termos completos, a v
 
 Dominic Field é um redator freelancer de iGaming com experiência prolongada em conteúdos sobre jogo. Os seus temas incluem casinos online, slots, póquer, apostas desportivas e a evolução do setor.
 
+**Perfis públicos:** [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/)
+
 ### Áreas de especialidade
 
 Casinos online, slots, póquer, apostas desportivas e setor de iGaming
 
-### Contributo editorial na Beef Casino
+### Contexto do perfil público
 
-Na Beef Casino, este perfil integra o trabalho editorial sobre informação de casinos, explicações de jogos e comparação das condições das ofertas. A área de especialidade orienta a abordagem: as mecânicas são explicadas com base nos dados disponíveis, os bónus são organizados pelas respetivas condições e os métodos de pagamento são comparados por limites e tempos indicados.
+Este perfil descreve apenas informação profissional publicamente disponível. A relação atual desta pessoa com a Beef Casino e a autorização para publicar esta biografia não foram confirmadas de forma independente. A inclusão não implica autoria, recomendação ou revisão de qualquer página da Beef Casino.
 
 ### Como interpretar este perfil
 
@@ -251,9 +238,9 @@ Jon Pill trabalha como redator freelancer e jornalista sobre jogo desde 2015. Os
 
 Estratégia de jogo, regras de póquer, jogos de casino e análise de mecânicas
 
-### Contributo editorial na Beef Casino
+### Contexto do perfil público
 
-Na Beef Casino, este perfil integra o trabalho editorial sobre informação de casinos, explicações de jogos e comparação das condições das ofertas. A área de especialidade orienta a abordagem: as mecânicas são explicadas com base nos dados disponíveis, os bónus são organizados pelas respetivas condições e os métodos de pagamento são comparados por limites e tempos indicados.
+Este perfil descreve apenas informação profissional publicamente disponível. A relação atual desta pessoa com a Beef Casino e a autorização para publicar esta biografia não foram confirmadas de forma independente. A inclusão não implica autoria, recomendação ou revisão de qualquer página da Beef Casino.
 
 ### Como interpretar este perfil
 
@@ -261,11 +248,11 @@ Ao comparar jogos e ofertas de casino, são importantes os termos completos, a v
 
 ### Perfis profissionais públicos
 
-[Medium](https://medium.com/@JonPill)
+[Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/)
 
 | Função | Foco | Perfil público | Especialidade |
 | --- | --- | --- | --- |
-| Analista de jogos e jornalista sobre jogo | Estratégia de jogo, regras de póquer, jogos de casino e análise de mecânicas | [Medium](https://medium.com/@JonPill) | Estratégia de jogo, regras de póquer, jogos de casino e análise de mecânicas |
+| Analista de jogos e jornalista sobre jogo | Estratégia de jogo, regras de póquer, jogos de casino e análise de mecânicas | [Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/) | Estratégia de jogo, regras de póquer, jogos de casino e análise de mecânicas |
 
 ---
 
@@ -279,9 +266,9 @@ Marco Ibarra é um autor, editor e gestor bilingue de iGaming. As suas áreas de
 
 Casinos online, análises de slots, análise de bónus e edição orientada para SEO
 
-### Contributo editorial na Beef Casino
+### Contexto do perfil público
 
-Na Beef Casino, este perfil integra o trabalho editorial sobre informação de casinos, explicações de jogos e comparação das condições das ofertas. A área de especialidade orienta a abordagem: as mecânicas são explicadas com base nos dados disponíveis, os bónus são organizados pelas respetivas condições e os métodos de pagamento são comparados por limites e tempos indicados.
+Este perfil descreve apenas informação profissional publicamente disponível. A relação atual desta pessoa com a Beef Casino e a autorização para publicar esta biografia não foram confirmadas de forma independente. A inclusão não implica autoria, recomendação ou revisão de qualquer página da Beef Casino.
 
 ### Como interpretar este perfil
 
