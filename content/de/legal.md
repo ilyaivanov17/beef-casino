@@ -3,7 +3,7 @@ title: Rechtliche Hinweise und Datenschutz
 description: 'Rechtliche Hinweise, Datenschutz, Cookies und wichtige Informationen zum Informationsangebot.'
 type: page
 seo_title: Rechtliche Hinweise und Datenschutz | Beef Casino
-lastmod: '2026-11-01'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -29,7 +29,7 @@ Dieser Leitfaden bündelt vorhandene Informationen nach Themen, damit wichtige R
 
 Beef Casino ist ein Informations- und Vergleichsportal zu Online-Casino-Themen. Diese Datenschutzhinweise beschreiben die typischen Datenverarbeitungen, die bei einem Besuch dieser Website und bei einer Nachricht an die Redaktion entstehen können. Die tatsächlichen technischen Abläufe hängen auch von der eingesetzten Hosting- und E-Mail-Infrastruktur ab.
 
-Für Datenschutzanfragen erreichst du die Beef Casino Redaktion unter contact details pending verification oder telefonisch unter contact details pending verification. Bitte übermittle nur die Informationen, die zur Bearbeitung deiner Anfrage erforderlich sind.
+Die verantwortliche Stelle und ein verifizierter Kontaktweg für Datenschutzanfragen sind derzeit noch nicht bestätigt. Bitte übermittle keine personenbezogenen oder vertraulichen Informationen über einen nicht verifizierten Kanal. Vor dem Start müssen die verantwortliche Stelle und ein erreichbarer Kontaktweg in diesem Hinweis ergänzt werden.
 
 ## 2. Technische Zugriffsdaten
 
@@ -67,7 +67,7 @@ Je nach anwendbarem Recht kannst du Rechte auf Auskunft, Berichtigung, Löschung
 
 Diese Hinweise können aktualisiert werden, wenn sich die Website, ihre Funktionen oder die rechtlichen Anforderungen ändern. Die jeweils aktuelle Fassung wird auf dieser Seite veröffentlicht.
 
-**Stand: 17. Oktober 2026**
+**Stand: 2. November 2026**
 
 ---
 
@@ -114,10 +114,9 @@ Du kannst Cookies meist im Browser löschen oder blockieren; dadurch funktionier
 
 **Beef Casino Redaktion**
 
-- E-Mail: contact details pending verification
-- Telefon: contact details pending verification
+- Kontaktstatus: Die verantwortliche Stelle und ein erreichbarer redaktioneller Kontaktweg sind noch nicht verifiziert.
 
-Diese Seite gehört zu einem Informations- und Vergleichsportal über Online-Casino-Themen. Die genannten Kontaktdaten dienen redaktionellen Anliegen, Korrekturen, Quellenhinweisen und allgemeinen Anfragen.
+Diese rechtlichen Angaben sind unvollständig und kein vollständiges Impressum. Die verantwortliche Stelle sowie gültige Kontaktangaben müssen vor dem Start anhand offizieller Unterlagen ergänzt werden.
 
 ## Art des Angebots
 
