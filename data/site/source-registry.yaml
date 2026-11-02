@@ -12,6 +12,18 @@ records:
   source_type: operator_primary
   last_verified: '2026-11-02'
   verification_note: 'The official contact page advertises 24/7 live chat, email and Telegram support. These channels belong to the casino operator and must not be presented as editorial or privacy contacts for this website.'
+- key: regulator_license_register
+  description: Current Curaçao Gaming Authority online gaming licence register and exact-domain certificate
+  source_url: 'https://www.cga.cw/en/133i348441001'
+  source_type: regulator_primary
+  last_verified: '2026-11-02'
+  verification_note: 'The CGA public register is the regulator primary source, but the current register entry and a certificate explicitly linking beef.casino to GALAKTIKA N.V. have not yet been confirmed. A historical 2024 register PDF surfaced with an expiry date in 2025 and must not be used as proof of current validity.'
+- key: germany_regulatory_status
+  description: German official whitelist and guidance for exact-domain gambling authorisation
+  source_url: 'https://www.gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist'
+  source_type: regulator_primary
+  last_verified: '2026-11-02'
+  verification_note: 'GGL states that the official whitelist identifies providers with German permission/concession. The exact beef.casino domain and relevant product category have not been verified as authorised; do not claim German availability or legality.'
 - key: welcome_offer
   description: Current welcome offer, wagering, minimum deposit and expiry
   source_url: ''
