@@ -111,3 +111,10 @@ records:
   source_type: regulator_primary
   last_verified: '2026-11-02'
   verification_note: 'The certificate states that beefcasino.com is operated by GALAKTIKA N.V. (company no. 140803) under OGL/2024/169/0146 and displays status Active. It names beefcasino.com, not beef.casino; do not extend this domain-specific evidence to another domain or infer local market permission. CGA register overviews do not guarantee ongoing validity.'
+
+- key: jon_pill_public_professional_profile
+  description: Casino Guru public team profile for Jon Pill
+  source_url: 'https://www.casino.guru/team/jon-pill'
+  source_type: secondary_profile
+  last_verified: '2026-11-02'
+  verification_note: 'Casino Guru lists Jon Pill as a Game Analyst and describes his freelance writing/journalism background. This does not establish any Beef Casino affiliation or permission to publish. Conflicting Medium profile handles are present in the project and remain unverified; do not treat either as confirmed.'
