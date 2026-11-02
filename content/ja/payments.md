@@ -84,14 +84,14 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 | 決済方法 | 種類 | 最低額 | 上限額 | 記載された処理時間 |
 | --- | --- | --- | --- | --- |
-| [Visa]({{< relref "payments" >}}) | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
-| [Mastercard]({{< relref "payments" >}}) | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
-| [Skrill]({{< relref "payments" >}}) | 電子ウォレット | Check current cashier | Check current cashier | Not independently verified |
-| [Neteller]({{< relref "payments" >}}) | 電子ウォレット | Check current cashier | Check current cashier | Not independently verified |
-| [Paysafecard]({{< relref "payments" >}}) | プリペイドカード | Check current cashier | Check current cashier | Not independently verified |
-| [Bitcoin]({{< relref "payments" >}}) | 暗号資産 | Check current cashier | Check current cashier | Not independently verified |
-| [Ethereum]({{< relref "payments" >}}) | 暗号資産 | Check current cashier | Check current cashier | Not independently verified |
-| [銀行振込]({{< relref "payments" >}}) | 銀行振込 | Check current cashier | Check current cashier | Not independently verified |
+| [Visa]({{< relref "payments" >}}) | 銀行カード | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| [Mastercard]({{< relref "payments" >}}) | 銀行カード | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| [Skrill]({{< relref "payments" >}}) | 電子ウォレット | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| [Neteller]({{< relref "payments" >}}) | 電子ウォレット | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| [Paysafecard]({{< relref "payments" >}}) | プリペイドカード | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| [Bitcoin]({{< relref "payments" >}}) | 暗号資産 | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| [Ethereum]({{< relref "payments" >}}) | 暗号資産 | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| [銀行振込]({{< relref "payments" >}}) | 銀行振込 | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
 
 ### 比較すべきポイント
 
@@ -123,9 +123,9 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 | 方法 | 種類 | 最低額 | 最高額 | 掲載時間 |
 |---|---|---:|---:|---|
-| Ethereum | 暗号資産 | Check current cashier | Check current cashier | Not independently verified |
-| Mastercard | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
-| Visa | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
+| Ethereum | 暗号資産 | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| Mastercard | 銀行カード | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| Visa | 銀行カード | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
 
 ### 入金と出金について
 
@@ -163,9 +163,9 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 | 方法 | 種類 | 最低額 | 最高額 | 掲載時間 |
 |---|---|---:|---:|---|
-| Ethereum | 暗号資産 | Check current cashier | Check current cashier | Not independently verified |
-| Mastercard | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
-| Visa | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
+| Ethereum | 暗号資産 | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| Mastercard | 銀行カード | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| Visa | 銀行カード | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
 
 ### 入金と出金について
 
@@ -203,9 +203,9 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 | 方法 | 種類 | 最低額 | 最高額 | 掲載時間 |
 |---|---|---:|---:|---|
-| Mastercard | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
-| Visa | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
-| Paysafecard | プリペイドカード | Check current cashier | Check current cashier | Not independently verified |
+| Mastercard | 銀行カード | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| Visa | 銀行カード | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| Paysafecard | プリペイドカード | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
 
 ### 入金と出金について
 
@@ -243,9 +243,9 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 | 方法 | 種類 | 最低額 | 最高額 | 掲載時間 |
 |---|---|---:|---:|---|
-| Ethereum | 暗号資産 | Check current cashier | Check current cashier | Not independently verified |
-| Visa | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
-| Paysafecard | プリペイドカード | Check current cashier | Check current cashier | Not independently verified |
+| Ethereum | 暗号資産 | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| Visa | 銀行カード | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| Paysafecard | プリペイドカード | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
 
 ### 入金と出金について
 
@@ -283,9 +283,9 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 | 方法 | 種類 | 最低額 | 最高額 | 掲載時間 |
 |---|---|---:|---:|---|
-| Ethereum | 暗号資産 | Check current cashier | Check current cashier | Not independently verified |
-| Mastercard | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
-| Visa | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
+| Ethereum | 暗号資産 | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| Mastercard | 銀行カード | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| Visa | 銀行カード | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
 
 ### 入金と出金について
 
@@ -323,9 +323,9 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 | 方法 | 種類 | 最低額 | 最高額 | 掲載時間 |
 |---|---|---:|---:|---|
-| Ethereum | 暗号資産 | Check current cashier | Check current cashier | Not independently verified |
-| Mastercard | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
-| Visa | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
+| Ethereum | 暗号資産 | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| Mastercard | 銀行カード | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| Visa | 銀行カード | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
 
 ### 入金と出金について
 
@@ -363,9 +363,9 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 | 方法 | 種類 | 最低額 | 最高額 | 掲載時間 |
 |---|---|---:|---:|---|
-| Ethereum | 暗号資産 | Check current cashier | Check current cashier | Not independently verified |
-| Mastercard | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
-| Visa | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
+| Ethereum | 暗号資産 | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| Mastercard | 銀行カード | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| Visa | 銀行カード | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
 
 ### 入金と出金について
 
@@ -403,9 +403,9 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 | 方法 | 種類 | 最低額 | 最高額 | 掲載時間 |
 |---|---|---:|---:|---|
-| Ethereum | 暗号資産 | Check current cashier | Check current cashier | Not independently verified |
-| Mastercard | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
-| Paysafecard | プリペイドカード | Check current cashier | Check current cashier | Not independently verified |
+| Ethereum | 暗号資産 | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| Mastercard | 銀行カード | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
+| Paysafecard | プリペイドカード | 現在のキャッシャーで確認 | 現在のキャッシャーで確認 | 独立した確認は未実施 |
 
 ### 入金と出金について
 
