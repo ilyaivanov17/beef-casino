@@ -142,6 +142,16 @@ Beef Casinoは、ゲーム、ボーナス、決済方法などに関する編集
 
 文章、画像、その他の資料は適用される知的財産法により保護されます。法律上認められた範囲を超えて再利用する場合は、権利者の許可が必要です。
 
+## 発行者名と以前掲載されていたライセンス
+
+このサイトの発行者名として提供された名称は **Beef Gaming plc** です。
+
+以前の法的情報には、**Malta Gaming Authority（MGA）、MGA/CRP/237/2013** のライセンスが記載され、B2C Gaming Service Licence、当初の発行日は2018年8月1日と説明されていました。
+
+**重要:** MGAの現在の[認可ダイナミックシール](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN)では、ライセンス保有者は **LeoVegas Gaming plc** とされ、leovegas.com、expekt.com、royalpanda.com、gogocasino.com などのドメインが掲載されています。Beef Gaming plc と beef.casino は掲載されていません。そのため、以前のライセンス番号は履歴情報としてのみ残しています。Beef Gaming plc または Beef Casino がMGAライセンスを保有している証拠ではなく、このサイトやカジノの現在有効なライセンスとして表示してはいけません。
+
+発行者の法人登記情報、および確認済みの編集部・プライバシー連絡先は、公開前に引き続き確認が必要です。
+
 ## カジノ運営会社情報 — BEEF Casino
 
 以下は、このガイドで取り上げるカジノブランドの情報です。この情報は、独立した情報サイトの**発行者**を特定したり、発行者にライセンスを与えたりするものではありません。
@@ -164,4 +174,4 @@ Beef Casinoは、ゲーム、ボーナス、決済方法などに関する編集
 
 **一次情報:** [BEEF Casino公式利用規約](https://beef.casino/terms-and-conditions)、[公式お問い合わせページ](https://beef.casino/contacts)、[公式プライバシーポリシー](https://beef.casino/privacy-policy)。サポートメールの独立した掲載元: [Casino City](https://online.casinocity.com/casinos/beef-casino/)。
 
-**最終更新日: 2026年11月1日**
+**最終更新日: 2026年11月2日**
