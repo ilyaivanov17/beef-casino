@@ -204,6 +204,8 @@ When comparing casino games and offers, the full terms, the specific game versio
 
 Dominic Field is a freelance iGaming writer with long-standing experience in gambling content. His subject areas include online casinos, slots, poker, sports betting and developments across the iGaming industry.
 
+**Public profiles:** [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/)
+
 ### Areas of expertise
 
 Online casinos, slots, poker, sports betting and the iGaming industry
@@ -246,11 +248,11 @@ When comparing casino games and offers, the full terms, the specific game versio
 
 ### Public professional profiles
 
-[Medium](https://medium.com/@JonPill)
+[Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/)
 
 | Role | Focus | Public profile | Specialty |
 | --- | --- | --- | --- |
-| Game analyst and gambling journalist | Game strategy, poker rules, casino games and analysis of game mechanics | [Medium](https://medium.com/@JonPill) | Game strategy, poker rules, casino games and analysis of game mechanics |
+| Game analyst and gambling journalist | Game strategy, poker rules, casino games and analysis of game mechanics | [Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/) | Game strategy, poker rules, casino games and analysis of game mechanics |
 
 ---
 
