@@ -415,3 +415,21 @@ The corrected head '26bb66cbcad1da6c249dace538a272da13459b9b' passed the complet
 - All steps succeeded: static content/SEO validation, Hugo production build, sitemap validation, canonical/hreflang/noindex validation, public-output leak check, Playwright mobile smoke tests and artifact upload.
 
 This verifies the PR branch's build and checks at that commit. The PR remains Draft and unmerged; production is unchanged and the pre-launch noindex / disabled partner-CTA controls remain in place.
+
+
+## 29. Public indexing enabled — 2026-11-02
+
+The site owner requested that public pages should not carry a site-wide noindex policy.
+
+Changes on the PR branch:
+- Set `params.indexingEnabled = true` in `hugo.toml`.
+- The shared HTML head now emits `index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1` for normal public pages.
+- Removed all `X-Robots-Tag: noindex` response headers from `static/_headers`.
+- Updated the generated-SEO audit to require indexable robots directives on public HTML and to fail if a noindex response header is reintroduced.
+- Updated the CI workflow step name to reflect public indexing rather than a noindex policy.
+
+Scope:
+- This changes the PR branch only; production changes only after the PR is reviewed, merged and deployed.
+- Utility redirect routes remain excluded from indexing.
+- Individual author profile source files remain excluded from generated output until identity, contribution and publication permission are confirmed. The public author directory remains indexable.
+- Enabling indexing is not a legal or regulatory certification and does not change any licensing, operator or market-availability claims.
