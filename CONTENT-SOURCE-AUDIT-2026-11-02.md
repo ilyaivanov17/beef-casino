@@ -199,3 +199,18 @@ Remediation:
 - DE was checked and did not contain these specific stale figures or the Instant Casino FAQ link.
 
 A follow-up text scan across all six account-help files found no remaining `instantcasino.com` FAQ link, €20 minimum-deposit statement or instant-to-three-business-day processing promise.
+
+
+## 15. Updated Curaçao evidence check — 2026-11-02
+
+A fresh check found a regulator-issued Certificate of Operation on the Curaçao Gaming Authority certificate portal. The certificate names **beefcasino.com**, GALAKTIKA N.V. (company no. 140803), licence OGL/2024/169/0146, and states that the licence status is Active. This is stronger than relying only on the operator's own terms for the **beefcasino.com** domain.
+
+Important scope limit: the certificate inspected names **beefcasino.com**, not **beef.casino**. A current secondary register aggregator reports that beef.casino appears among domains associated with the same licence, but that is not a regulator-issued certificate and must not be represented as one. The CGA register landing page itself warns that its overviews do not guarantee continuing licence validity.
+
+**Editorial decision:** continue to attribute the licence details to the regulator certificate only for beefcasino.com. Do not claim that this certificate independently verifies beef.casino, beef.slot-reviews.com, or permission in Germany, Spain, Portugal, Poland, Japan or any other market. Keep the source registry and all market-permission gates pending until exact-domain and market-specific evidence is captured from the regulator.
+
+## 16. Six-locale payment-table language QA
+
+A diff review found English fallback labels left in localized payment tables in ES, PL, PT and JA ("Check current cashier" and "Not independently verified"). These labels have now been translated in all four affected payment guides. DE had no such English fallback labels. The payment amounts, limits and timing claims remain deliberately unverified and are still directed to the current cashier; no numerical payment claim has been reintroduced.
+
+A full human translation review is still required before launch.
