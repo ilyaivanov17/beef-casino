@@ -73,7 +73,6 @@ This notice may be updated if the website, its features or legal requirements ch
 
 ## Cookie notice
 
-## Cookie notice
 
 Cookies and similar technologies can keep essential features working, remember preferences or measure site usage. The exact notice must reflect the technologies actually active on this website.
 
