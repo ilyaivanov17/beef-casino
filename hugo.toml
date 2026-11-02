@@ -47,9 +47,9 @@ disableKinds = ['taxonomy', 'term']
     locale = 'ja-JP'
     weight = 6
 [params]
-  # Pre-launch safety defaults: keep indexing, partner links and operator claims disabled until verified.
+  # Public editorial pages are indexable; unpublished author source files remain excluded from output.
   productionReady = false
-  indexingEnabled = false  # Keep every public page noindex until the Beef Casino launch review is complete.
+  indexingEnabled = true
   authorProfilesIndexable = false  # Re-enable only after author permissions and profiles are confirmed.
   showExternalRatings = false
   affiliatePolicy = '' # Explicitly choose affiliate-links or no-affiliate-links before production readiness.
