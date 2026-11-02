@@ -84,11 +84,11 @@ La tabla reúne los mínimos, máximos y tiempos de procesamiento almacenados en
 
 | Método de pago | Tipo | Mínimo | Máximo | Tiempo indicado |
 | --- | --- | --- | --- | --- |
-| [Visa]({{< relref "payments" >}}) | Tarjeta bancaria | 10 EUR | 5000 EUR | Instantáneo |
-| [Mastercard]({{< relref "payments" >}}) | Tarjeta bancaria | 10 EUR | 5000 EUR | Instantáneo |
-| [Skrill]({{< relref "payments" >}}) | Monedero electrónico | 10 EUR | 10000 EUR | Instantáneo |
-| [Neteller]({{< relref "payments" >}}) | Monedero electrónico | 10 EUR | 10000 EUR | Instantáneo |
-| [Paysafecard]({{< relref "payments" >}}) | Tarjeta prepago | 10 EUR | 1000 EUR | Instantáneo |
+| [Visa]({{< relref "payments" >}}) | Tarjeta bancaria | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
+| [Mastercard]({{< relref "payments" >}}) | Tarjeta bancaria | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
+| [Skrill]({{< relref "payments" >}}) | Monedero electrónico | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
+| [Neteller]({{< relref "payments" >}}) | Monedero electrónico | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
+| [Paysafecard]({{< relref "payments" >}}) | Tarjeta prepago | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 | [Bitcoin]({{< relref "payments" >}}) | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
 | [Ethereum]({{< relref "payments" >}}) | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
 | [Transferencia bancaria]({{< relref "payments" >}}) | Transferencia bancaria | Check current cashier | Check current cashier | Not independently verified |
@@ -114,9 +114,9 @@ Esta página reúne los datos de pago guardados para Transferencia bancaria. Los
 | Dato | Valor guardado | Qué comprobar |
 |---|---|---|
 | Tipo de pago | Transferencia bancaria | Comprueba si se permite para depósitos, retiradas o ambas operaciones. |
-| Importe mínimo | 50 EUR | La conversión de moneda y las comisiones pueden cambiar el importe efectivo. |
-| Importe máximo | 100000 EUR | Pueden existir límites diarios, semanales o por cuenta adicionales. |
-| Plazo indicado | 1–3 días laborables | No es una garantía; los días bancarios y la verificación pueden causar demoras. |
+| Importe mínimo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
+| Importe máximo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
+| Plazo indicado | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Nota de bono | — | Un método puede quedar excluido de determinadas promociones. |
 
 ### Comparación con otros métodos
@@ -124,7 +124,7 @@ Esta página reúne los datos de pago guardados para Transferencia bancaria. Los
 | Método | Tipo | Mínimo | Máximo | Plazo indicado |
 |---|---|---:|---:|---|
 | Bitcoin | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
-| Neteller | Monedero electrónico | 10 EUR | 10000 EUR | Instantáneo |
+| Neteller | Monedero electrónico | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 | Ethereum | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
 
 ### Depósitos y retiradas
@@ -154,8 +154,8 @@ Esta página reúne los datos de pago guardados para Bitcoin. Los valores permit
 | Dato | Valor guardado | Qué comprobar |
 |---|---|---|
 | Tipo de pago | Criptomoneda | Comprueba si se permite para depósitos, retiradas o ambas operaciones. |
-| Importe mínimo | 20 EUR | La conversión de moneda y las comisiones pueden cambiar el importe efectivo. |
-| Importe máximo | 50000 EUR | Pueden existir límites diarios, semanales o por cuenta adicionales. |
+| Importe mínimo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
+| Importe máximo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Plazo indicado | 10 minutos | No es una garantía; los días bancarios y la verificación pueden causar demoras. |
 | Nota de bono | +150% auf 1. depósito | Un método puede quedar excluido de determinadas promociones. |
 
@@ -163,7 +163,7 @@ Esta página reúne los datos de pago guardados para Bitcoin. Los valores permit
 
 | Método | Tipo | Mínimo | Máximo | Plazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Monedero electrónico | 10 EUR | 10000 EUR | Instantáneo |
+| Neteller | Monedero electrónico | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 | Transferencia bancaria | Transferencia bancaria | Check current cashier | Check current cashier | Not independently verified |
 | Ethereum | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
 
@@ -194,8 +194,8 @@ Esta página reúne los datos de pago guardados para Ethereum. Los valores permi
 | Dato | Valor guardado | Qué comprobar |
 |---|---|---|
 | Tipo de pago | Criptomoneda | Comprueba si se permite para depósitos, retiradas o ambas operaciones. |
-| Importe mínimo | 20 EUR | La conversión de moneda y las comisiones pueden cambiar el importe efectivo. |
-| Importe máximo | 50000 EUR | Pueden existir límites diarios, semanales o por cuenta adicionales. |
+| Importe mínimo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
+| Importe máximo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Plazo indicado | 5 minutos | No es una garantía; los días bancarios y la verificación pueden causar demoras. |
 | Nota de bono | +150% auf 1. depósito | Un método puede quedar excluido de determinadas promociones. |
 
@@ -204,7 +204,7 @@ Esta página reúne los datos de pago guardados para Ethereum. Los valores permi
 | Método | Tipo | Mínimo | Máximo | Plazo indicado |
 |---|---|---:|---:|---|
 | Bitcoin | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
-| Neteller | Monedero electrónico | 10 EUR | 10000 EUR | Instantáneo |
+| Neteller | Monedero electrónico | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 | Transferencia bancaria | Transferencia bancaria | Check current cashier | Check current cashier | Not independently verified |
 
 ### Depósitos y retiradas
@@ -234,9 +234,9 @@ Esta página reúne los datos de pago guardados para Mastercard. Los valores per
 | Dato | Valor guardado | Qué comprobar |
 |---|---|---|
 | Tipo de pago | Tarjeta bancaria | Comprueba si se permite para depósitos, retiradas o ambas operaciones. |
-| Importe mínimo | 10 EUR | La conversión de moneda y las comisiones pueden cambiar el importe efectivo. |
-| Importe máximo | 5000 EUR | Pueden existir límites diarios, semanales o por cuenta adicionales. |
-| Plazo indicado | Instantáneo | No es una garantía; los días bancarios y la verificación pueden causar demoras. |
+| Importe mínimo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
+| Importe máximo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
+| Plazo indicado | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Nota de bono | +100% en el primer depósito | Un método puede quedar excluido de determinadas promociones. |
 
 ### Comparación con otros métodos
@@ -244,7 +244,7 @@ Esta página reúne los datos de pago guardados para Mastercard. Los valores per
 | Método | Tipo | Mínimo | Máximo | Plazo indicado |
 |---|---|---:|---:|---|
 | Bitcoin | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
-| Neteller | Monedero electrónico | 10 EUR | 10000 EUR | Instantáneo |
+| Neteller | Monedero electrónico | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 | Transferencia bancaria | Transferencia bancaria | Check current cashier | Check current cashier | Not independently verified |
 
 ### Depósitos y retiradas
@@ -274,9 +274,9 @@ Esta página reúne los datos de pago guardados para Neteller. Los valores permi
 | Dato | Valor guardado | Qué comprobar |
 |---|---|---|
 | Tipo de pago | Monedero electrónico | Comprueba si se permite para depósitos, retiradas o ambas operaciones. |
-| Importe mínimo | 10 EUR | La conversión de moneda y las comisiones pueden cambiar el importe efectivo. |
-| Importe máximo | 10000 EUR | Pueden existir límites diarios, semanales o por cuenta adicionales. |
-| Plazo indicado | Instantáneo | No es una garantía; los días bancarios y la verificación pueden causar demoras. |
+| Importe mínimo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
+| Importe máximo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
+| Plazo indicado | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Nota de bono | +100% en el primer depósito | Un método puede quedar excluido de determinadas promociones. |
 
 ### Comparación con otros métodos
@@ -314,9 +314,9 @@ Esta página reúne los datos de pago guardados para Paysafecard. Los valores pe
 | Dato | Valor guardado | Qué comprobar |
 |---|---|---|
 | Tipo de pago | Tarjeta prepago | Comprueba si se permite para depósitos, retiradas o ambas operaciones. |
-| Importe mínimo | 10 EUR | La conversión de moneda y las comisiones pueden cambiar el importe efectivo. |
-| Importe máximo | 1000 EUR | Pueden existir límites diarios, semanales o por cuenta adicionales. |
-| Plazo indicado | Instantáneo | No es una garantía; los días bancarios y la verificación pueden causar demoras. |
+| Importe mínimo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
+| Importe máximo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
+| Plazo indicado | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Nota de bono | — | Un método puede quedar excluido de determinadas promociones. |
 
 ### Comparación con otros métodos
@@ -324,7 +324,7 @@ Esta página reúne los datos de pago guardados para Paysafecard. Los valores pe
 | Método | Tipo | Mínimo | Máximo | Plazo indicado |
 |---|---|---:|---:|---|
 | Bitcoin | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
-| Neteller | Monedero electrónico | 10 EUR | 10000 EUR | Instantáneo |
+| Neteller | Monedero electrónico | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 | Transferencia bancaria | Transferencia bancaria | Check current cashier | Check current cashier | Not independently verified |
 
 ### Depósitos y retiradas
@@ -354,9 +354,9 @@ Esta página reúne los datos de pago guardados para Skrill. Los valores permite
 | Dato | Valor guardado | Qué comprobar |
 |---|---|---|
 | Tipo de pago | Monedero electrónico | Comprueba si se permite para depósitos, retiradas o ambas operaciones. |
-| Importe mínimo | 10 EUR | La conversión de moneda y las comisiones pueden cambiar el importe efectivo. |
-| Importe máximo | 10000 EUR | Pueden existir límites diarios, semanales o por cuenta adicionales. |
-| Plazo indicado | Instantáneo | No es una garantía; los días bancarios y la verificación pueden causar demoras. |
+| Importe mínimo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
+| Importe máximo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
+| Plazo indicado | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Nota de bono | +100% en el primer depósito | Un método puede quedar excluido de determinadas promociones. |
 
 ### Comparación con otros métodos
@@ -364,7 +364,7 @@ Esta página reúne los datos de pago guardados para Skrill. Los valores permite
 | Método | Tipo | Mínimo | Máximo | Plazo indicado |
 |---|---|---:|---:|---|
 | Bitcoin | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
-| Neteller | Monedero electrónico | 10 EUR | 10000 EUR | Instantáneo |
+| Neteller | Monedero electrónico | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 | Transferencia bancaria | Transferencia bancaria | Check current cashier | Check current cashier | Not independently verified |
 
 ### Depósitos y retiradas
@@ -394,9 +394,9 @@ Esta página reúne los datos de pago guardados para Visa. Los valores permiten 
 | Dato | Valor guardado | Qué comprobar |
 |---|---|---|
 | Tipo de pago | Tarjeta bancaria | Comprueba si se permite para depósitos, retiradas o ambas operaciones. |
-| Importe mínimo | 10 EUR | La conversión de moneda y las comisiones pueden cambiar el importe efectivo. |
-| Importe máximo | 5000 EUR | Pueden existir límites diarios, semanales o por cuenta adicionales. |
-| Plazo indicado | Instantáneo | No es una garantía; los días bancarios y la verificación pueden causar demoras. |
+| Importe mínimo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
+| Importe máximo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
+| Plazo indicado | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Nota de bono | +100% en el primer depósito | Un método puede quedar excluido de determinadas promociones. |
 
 ### Comparación con otros métodos
@@ -404,7 +404,7 @@ Esta página reúne los datos de pago guardados para Visa. Los valores permiten 
 | Método | Tipo | Mínimo | Máximo | Plazo indicado |
 |---|---|---:|---:|---|
 | Bitcoin | Criptomoneda | Check current cashier | Check current cashier | Not independently verified |
-| Neteller | Monedero electrónico | 10 EUR | 10000 EUR | Instantáneo |
+| Neteller | Monedero electrónico | Consultar la caja actual | Consultar la caja actual | No verificado de forma independiente |
 | Transferencia bancaria | Transferencia bancaria | Check current cashier | Check current cashier | Not independently verified |
 
 ### Depósitos y retiradas
