@@ -18,7 +18,7 @@ Beef Casino to niezależny serwis informacyjny poświęcony grom kasynowym onlin
 
 ### Doświadczenie, wiedza i odpowiedzialność redakcyjna
 
-Współpracownicy mają różne doświadczenia związane z dziennikarstwem kasynowym, tworzeniem treści iGaming, analizą gier i redakcją. W [katalogu autorów]({{< relref "authors" >}}) znajdują się biografie oraz odnośniki do publicznych profili zawodowych. Biografia opisuje deklarowane doświadczenie, ale sama w sobie nie dowodzi, że dana osoba osobiście przetestowała każdą omawianą grę, metodę płatności lub kasyno. Nie deklarujemy testów praktycznych, jeśli nie ma dokumentacji potwierdzającej ich przeprowadzenie.
+Publiczne profile zawodowe są zamieszczone wyłącznie jako informacje uzupełniające. Nie potwierdziliśmy niezależnie, że wymienione osoby obecnie współpracują z Beef Casino lub tworzą dla niego treści; nie udokumentowano też zgody na publikację ich biografii. Umieszczenie profilu nie oznacza współpracy, poparcia ani sprawdzenia którejkolwiek strony. Profile pozostają poza indeksowaniem do czasu wyjaśnienia tych kwestii.
 
 ### Co sprawdzamy w poradnikach
 
@@ -32,7 +32,7 @@ W kwestii płatności odróżniamy deklarowane czasy przetwarzania od rzeczywist
 
 W sprawach aktualnych zasad, dostępności, opłat i szczegółów technicznych preferujemy źródła pierwotne: regulaminy operatorów, informacje dostawców gier, dokumentację płatności i materiały właściwych organów nadzoru. Niezależne publikacje mogą zapewnić kontekst, ale nie zastępują oficjalnych warunków ani przepisów. Informacje bez wystarczającego potwierdzenia należy odpowiednio zastrzec lub pominąć.
 
-Oferty, konfiguracje gier, warunki płatności i lokalne przepisy mogą się zmieniać. Aktualizujemy strony w ramach pracy redakcyjnej i pokazujemy daty aktualizacji, jeśli są dostępne. Data nie oznacza jednak, że wszystkie dane stron trzecich ponownie sprawdzono tego samego dnia. Błędy można zgłaszać przez dane kontaktowe na stronie [O nas]({{< relref "about" >}}); prosimy wskazać stronę i konkretną informację. Poprawki powinny odróżniać potwierdzone fakty, interpretacje i informacje nadal niezweryfikowane.
+Oferty, konfiguracje gier, warunki płatności i lokalne przepisy mogą się zmieniać. Aktualizujemy strony w ramach pracy redakcyjnej i pokazujemy daty aktualizacji, jeśli są dostępne. Data nie oznacza jednak, że wszystkie dane stron trzecich ponownie sprawdzono tego samego dnia. W razie znalezienia błędu lub niedziałającego źródła sprawdź na stronie [O nas]({{< relref "about" >}}) zasady redakcyjne i aktualny status kontaktu. Zweryfikowany kontakt redakcyjny ani kontakt w sprawach prywatności nie jest jeszcze dostępny; nie przesyłaj danych osobowych ani poufnych informacji. Poprawki powinny odróżniać potwierdzone fakty, interpretacje i informacje nadal niezweryfikowane.
 
 ### Relacje komercyjne i niezależność
 
@@ -44,4 +44,4 @@ Hazard online wiąże się z ryzykiem utraty pieniędzy i nie jest pewnym źród
 
 ### Poznaj zasady redakcyjne
 
-Przeczytaj stronę [O nas]({{< relref "about" >}}), odwiedź [profile autorów]({{< relref "authors" >}}) i skorzystaj z poradników o [bonusach]({{< relref "bonuses" >}}), [płatnościach]({{< relref "payments" >}}), [mechanice gier]({{< relref "slot-features" >}}) i [odpowiedzialnej grze]({{< relref "responsible-gaming" >}}). Materiały pomagają zrozumieć temat, ale nie zastępują oficjalnych regulaminów, porady prawnej ani samodzielnej oceny.
+Przeczytaj stronę [O nas]({{< relref "about" >}}), aby poznać zasady redakcyjne i status kontaktu, sprawdź [katalog publicznych profili zawodowych]({{< relref "authors" >}}) jako informacje uzupełniające i skorzystaj z poradników o [bonusach]({{< relref "bonuses" >}}), [płatnościach]({{< relref "payments" >}}), [mechanice gier]({{< relref "slot-features" >}}) i [odpowiedzialnej grze]({{< relref "responsible-gaming" >}}). Materiały pomagają zrozumieć temat, ale nie zastępują oficjalnych regulaminów, porady prawnej ani samodzielnej oceny.
