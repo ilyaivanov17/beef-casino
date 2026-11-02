@@ -84,14 +84,14 @@ Os montantes mínimos e máximos e os tempos anteriormente indicados não foram 
 
 | Método de pagamento | Tipo | Mínimo | Máximo | Tempo indicado |
 | --- | --- | --- | --- | --- |
-| [Visa]({{< relref "payments" >}}) | Cartão bancário | Check current cashier | Check current cashier | Not independently verified |
-| [Mastercard]({{< relref "payments" >}}) | Cartão bancário | Check current cashier | Check current cashier | Not independently verified |
-| [Skrill]({{< relref "payments" >}}) | Carteira eletrónica | Check current cashier | Check current cashier | Not independently verified |
-| [Neteller]({{< relref "payments" >}}) | Carteira eletrónica | Check current cashier | Check current cashier | Not independently verified |
-| [Paysafecard]({{< relref "payments" >}}) | Cartão pré-pago | Check current cashier | Check current cashier | Not independently verified |
-| [Bitcoin]({{< relref "payments" >}}) | Criptomoeda | Check current cashier | Check current cashier | Not independently verified |
-| [Ethereum]({{< relref "payments" >}}) | Criptomoeda | Check current cashier | Check current cashier | Not independently verified |
-| [Transferência bancária]({{< relref "payments" >}}) | Transferência bancária | Check current cashier | Check current cashier | Not independently verified |
+| [Visa]({{< relref "payments" >}}) | Cartão bancário | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| [Mastercard]({{< relref "payments" >}}) | Cartão bancário | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| [Skrill]({{< relref "payments" >}}) | Carteira eletrónica | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| [Neteller]({{< relref "payments" >}}) | Carteira eletrónica | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| [Paysafecard]({{< relref "payments" >}}) | Cartão pré-pago | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| [Bitcoin]({{< relref "payments" >}}) | Criptomoeda | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| [Ethereum]({{< relref "payments" >}}) | Criptomoeda | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| [Transferência bancária]({{< relref "payments" >}}) | Transferência bancária | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
 
 ### Que dados deve comparar?
 
@@ -123,9 +123,9 @@ Esta página reúne os dados de pagamento guardados para Transferência bancári
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | Check current cashier | Check current cashier | Not independently verified |
-| Paysafecard | Cartão pré-pago | Check current cashier | Check current cashier | Not independently verified |
-| Ethereum | Criptomoeda | Check current cashier | Check current cashier | Not independently verified |
+| Neteller | Carteira eletrónica | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Paysafecard | Cartão pré-pago | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Ethereum | Criptomoeda | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
 
 ### Depósitos e levantamentos
 
@@ -163,9 +163,9 @@ Esta página reúne os dados de pagamento guardados para Bitcoin. Os valores per
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | Check current cashier | Check current cashier | Not independently verified |
-| Transferência bancária | Transferência bancária | Check current cashier | Check current cashier | Not independently verified |
-| Paysafecard | Cartão pré-pago | Check current cashier | Check current cashier | Not independently verified |
+| Neteller | Carteira eletrónica | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Transferência bancária | Transferência bancária | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Paysafecard | Cartão pré-pago | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
 
 ### Depósitos e levantamentos
 
@@ -203,9 +203,9 @@ Esta página reúne os dados de pagamento guardados para Ethereum. Os valores pe
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | Check current cashier | Check current cashier | Not independently verified |
-| Transferência bancária | Transferência bancária | Check current cashier | Check current cashier | Not independently verified |
-| Paysafecard | Cartão pré-pago | Check current cashier | Check current cashier | Not independently verified |
+| Neteller | Carteira eletrónica | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Transferência bancária | Transferência bancária | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Paysafecard | Cartão pré-pago | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
 
 ### Depósitos e levantamentos
 
@@ -243,9 +243,9 @@ Esta página reúne os dados de pagamento guardados para Mastercard. Os valores 
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | Check current cashier | Check current cashier | Not independently verified |
-| Transferência bancária | Transferência bancária | Check current cashier | Check current cashier | Not independently verified |
-| Paysafecard | Cartão pré-pago | Check current cashier | Check current cashier | Not independently verified |
+| Neteller | Carteira eletrónica | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Transferência bancária | Transferência bancária | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Paysafecard | Cartão pré-pago | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
 
 ### Depósitos e levantamentos
 
@@ -283,9 +283,9 @@ Esta página reúne os dados de pagamento guardados para Neteller. Os valores pe
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Transferência bancária | Transferência bancária | Check current cashier | Check current cashier | Not independently verified |
-| Paysafecard | Cartão pré-pago | Check current cashier | Check current cashier | Not independently verified |
-| Ethereum | Criptomoeda | Check current cashier | Check current cashier | Not independently verified |
+| Transferência bancária | Transferência bancária | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Paysafecard | Cartão pré-pago | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Ethereum | Criptomoeda | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
 
 ### Depósitos e levantamentos
 
@@ -323,9 +323,9 @@ Esta página reúne os dados de pagamento guardados para Paysafecard. Os valores
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | Check current cashier | Check current cashier | Not independently verified |
-| Transferência bancária | Transferência bancária | Check current cashier | Check current cashier | Not independently verified |
-| Ethereum | Criptomoeda | Check current cashier | Check current cashier | Not independently verified |
+| Neteller | Carteira eletrónica | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Transferência bancária | Transferência bancária | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Ethereum | Criptomoeda | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
 
 ### Depósitos e levantamentos
 
@@ -363,9 +363,9 @@ Esta página reúne os dados de pagamento guardados para Skrill. Os valores perm
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | Check current cashier | Check current cashier | Not independently verified |
-| Transferência bancária | Transferência bancária | Check current cashier | Check current cashier | Not independently verified |
-| Paysafecard | Cartão pré-pago | Check current cashier | Check current cashier | Not independently verified |
+| Neteller | Carteira eletrónica | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Transferência bancária | Transferência bancária | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Paysafecard | Cartão pré-pago | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
 
 ### Depósitos e levantamentos
 
@@ -403,9 +403,9 @@ Esta página reúne os dados de pagamento guardados para Visa. Os valores permit
 
 | Método | Tipo | Mínimo | Máximo | Prazo indicado |
 |---|---|---:|---:|---|
-| Neteller | Carteira eletrónica | Check current cashier | Check current cashier | Not independently verified |
-| Transferência bancária | Transferência bancária | Check current cashier | Check current cashier | Not independently verified |
-| Paysafecard | Cartão pré-pago | Check current cashier | Check current cashier | Not independently verified |
+| Neteller | Carteira eletrónica | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Transferência bancária | Transferência bancária | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
+| Paysafecard | Cartão pré-pago | Consultar a caixa atual | Consultar a caixa atual | Não verificado de forma independente |
 
 ### Depósitos e levantamentos
 
