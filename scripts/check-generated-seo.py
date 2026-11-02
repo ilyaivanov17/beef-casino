@@ -25,6 +25,18 @@ errors = []
 for page in pages:
     html = page.read_text(encoding="utf-8", errors="replace")
     rel = page.relative_to(root)
+    rel_parts = rel.parts
+    if "authors" in rel_parts:
+        authors_index = rel_parts.index("authors")
+        is_author_directory = (
+            authors_index == len(rel_parts) - 2
+            and rel_parts[-1] == "index.html"
+        )
+        if not is_author_directory:
+            errors.append(
+                f"{rel}: individual author profile output is disabled until identity, "
+                "affiliation and publication permission are verified"
+            )
     links = [attrs(t) for t in tags(html, "link")]
     metas = [attrs(t) for t in tags(html, "meta")]
     canonicals = [a.get("href", "") for a in links if a.get("rel", "").lower() == "canonical"]
