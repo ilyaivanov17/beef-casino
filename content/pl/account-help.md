@@ -146,11 +146,11 @@ Najczęstsze tematy to rejestracja konta, weryfikacja, warunki bonusów, płatno
 | [Czy ten projekt sam jest kasynem?]({{< relref "account-help" >}}) | Nie. Ta witryna publikuje materiały redakcyjne o Beef Casino; jest portalem informacyjnym i porównawczym, a nie operatorem gier ani kont graczy. Sprawy kont, wpłat, wypłat i bonusów obsługuje oficjalny operator. | [Szczegóły]({{< relref "account-help" >}}) |
 | [Jak działa model afiliacyjny?]({{< relref "account-help" >}}) | Jeśli skorzystasz z oznaczonego linku partnerskiego, portal może otrzymać prowizję. Oznaczenie ma pomóc czytelnikowi zrozumieć relację handlową. | [Szczegóły]({{< relref "account-help" >}}) |
 
-### Operator i licencja
+### Dane operatora
 
 **Operator kasyna:** GALAKTIKA N.V., Curaçao, numer rejestrowy 140803, Scharlooweg 39, Willemstad, Curaçao.
 
-**Licencja podana w regulaminie kasyna:** Curaçao Gaming Authority, OGL/2024/169/0146, wydana 28 października 2024 r. Jest to numer licencji opublikowany przez operatora. Aktualny status i zakres należy sprawdzić u regulatora; licencja Curaçao nie oznacza automatycznie zezwolenia na działalność w każdym kraju.
+
 
 **Obsługa płatności:** Unionstar Limited, Cypr, numer rejestrowy HE 356131, Agias Fylaxeos & Zinonos Rossidi 2, 1st Floor, 3082 Limassol, Cypr.
 
