@@ -73,7 +73,6 @@ Informacja może zostać zaktualizowana w razie zmian strony, jej funkcji lub wy
 
 ## Informacja o plikach cookie
 
-## Informacja o plikach cookie
 
 Pliki cookie i podobne technologie mogą obsługiwać podstawowe funkcje, zapamiętywać preferencje lub mierzyć ruch. Informacja musi odpowiadać technologiom faktycznie używanym w serwisie.
 
