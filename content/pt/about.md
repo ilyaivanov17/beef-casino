@@ -9,17 +9,17 @@ build:
   render: always
   list: always
 aliases:
-- /pt/authors/
-- /pt/editorial-policy/
-- /pt/contacts/
-- /pt/editorial/
-- /pt/authors/arthur-mustoe/
-- /pt/authors/corey-levitan/
-- /pt/authors/cristina-tudose/
-- /pt/authors/dan-michalski/
-- /pt/authors/dominic-field/
-- /pt/authors/jon-pill/
-- /pt/authors/marco-ibarra/
+- /authors/
+- /editorial-policy/
+- /contacts/
+- /editorial/
+- /authors/arthur-mustoe/
+- /authors/corey-levitan/
+- /authors/cristina-tudose/
+- /authors/dan-michalski/
+- /authors/dominic-field/
+- /authors/jon-pill/
+- /authors/marco-ibarra/
 slug: about
 screenshots:
 - /images/guides/casino-editorial.webp

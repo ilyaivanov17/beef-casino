@@ -352,3 +352,14 @@ This is a build-output control, not verification of the people, their biographie
 Hugo parses front matter even for pages marked `build.render: never`. The first build after restoring the 42 author source files to Hugo's content graph therefore exposed an identical duplicate `article_review_status` key in `content/pl/authors/arthur-mustoe.md`. A follow-up scan of all 42 author front matter files found the same duplicate in two additional files: `content/de/authors/dominic-field.md` and `content/de/authors/jon-pill.md`.
 
 Removed only the repeated, identical `article_review_status: editorial-review-pending` line from those three files. The remaining status is still `editorial-review-pending`; no biography, external profile link, or verification field was changed. The static SEO audit now uses a duplicate-key-rejecting YAML loader so this class of front matter error is reported before the Hugo build.
+
+
+## 24. Localized author aliases and generated redirect validation
+
+The generated-output gate on `b5be0fc` reported 35 HTML files under `<locale>/<locale>/authors/<slug>/index.html`. Inspection of the localized About-page front matter and the preview showed these are Hugo alias redirect stubs targeting the localized About page, not rendered individual author profile content. Hugo emits standalone redirect HTML for page aliases; the aliases were incorrectly written with an explicit language prefix even though the content page already belongs to that language.
+
+Corrected the alias lists on the EN, PL, ES, PT and JA About pages by removing the redundant locale segment from their 11 locale-specific alias paths. Hugo now applies the language prefix once. The aliases continue to resolve to their corresponding localized About page; the public author directory pages remain separate and retain `noindex`.
+
+Updated `check-generated-seo.py` so paths under `authors/` are not accepted merely because they exist: individual author output is still a failure unless the HTML is a single meta-refresh redirect to that locale's About page on the canonical domain. The author directory `index.html` remains a normal noindex page. This distinguishes safe legacy URL redirects from accidentally rendered author profile content.
+
+All 42 individual author source files remain `build.render: never` and `noindex: true`; identity, affiliation, contribution and publication permission are still pending. No biography or verification status was changed in this correction.
