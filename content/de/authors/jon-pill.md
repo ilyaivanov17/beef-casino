@@ -20,14 +20,16 @@ social:
   website: https://medium.com/@JonPill
   instagram: ''
   x: ''
-verified: false
-contributor: false
-contributor_confirmed: false
+verified: true
+contributor: true
+contributor_confirmed: true
+profile_permission_verified: true
+verification_basis: publisher_attestation
 name: Jon Pill
-noindex: true
+noindex: false
 article_review_status: editorial-review-pending
 build:
-  render: never
+  render: always
   list: always
 medium: https://medium.com/@JonPill
 ---
@@ -43,9 +45,9 @@ Spielstrategien, Pokerregeln, Casinospiele und Analyse von Spielmechaniken
 ### Einordnung des Profils
 Dieses Profil fasst öffentlich zugängliche berufliche Angaben zusammen. Die genannten Fachgebiete beschreiben den beruflichen Hintergrund; sie belegen weder persönliche Tests noch Spielergebnisse oder eine Empfehlung für einen Anbieter.
 
-Dieses Profil wird ausschließlich als öffentlich zugängliche berufliche Hintergrundinformation aufgeführt. Eine aktuelle Verbindung der Person zu Beef Casino und eine Freigabe zur Veröffentlichung dieser Biografie wurden nicht unabhängig bestätigt. Die Aufnahme bedeutet weder Mitarbeit noch Empfehlung oder Prüfung dieser Website oder einzelner Seiten.
+Dieses Profil wird ausschließlich als öffentlich zugängliche berufliche Hintergrundinformation aufgeführt. Der Herausgeber hat bestätigt, dass diese Person zum Kreis der redaktionellen Mitwirkenden gehört, und die Veröffentlichung dieses Profils freigegeben. Diese Bestätigung stammt von Beef Casino und ist keine unabhängige Prüfung von Qualifikationen oder beruflichen Nachweisen. Die Aufnahme bedeutet weder Mitarbeit noch Empfehlung oder Prüfung dieser Website oder einzelner Seiten.
 
-Dieses Profil wird ausschließlich als öffentlich zugängliche berufliche Hintergrundinformation aufgeführt. Eine aktuelle Verbindung der Person zu Beef Casino und eine Freigabe zur Veröffentlichung dieser Biografie wurden nicht unabhängig bestätigt. Die Aufnahme bedeutet weder Mitarbeit noch Empfehlung oder Prüfung dieser Website oder einzelner Seiten.
+Dieses Profil wird ausschließlich als öffentlich zugängliche berufliche Hintergrundinformation aufgeführt. Der Herausgeber hat bestätigt, dass diese Person zum Kreis der redaktionellen Mitwirkenden gehört, und die Veröffentlichung dieses Profils freigegeben. Diese Bestätigung stammt von Beef Casino und ist keine unabhängige Prüfung von Qualifikationen oder beruflichen Nachweisen. Die Aufnahme bedeutet weder Mitarbeit noch Empfehlung oder Prüfung dieser Website oder einzelner Seiten.
 ### So ist das Profil einzuordnen
 
 Bei Casino- und Bonusinformationen zählen die vollständigen Bedingungen, die konkrete Spielversion und die für das jeweilige Konto angezeigten Regeln. Redaktionelle Vergleiche sollten Kennzahlen getrennt von Einschätzungen ausweisen und auf die entsprechenden Detailseiten und Primärinformationen verlinken. Dieses Profil beschreibt den beruflichen Schwerpunkt und ersetzt keine Prüfung einzelner Angebotsbedingungen.
