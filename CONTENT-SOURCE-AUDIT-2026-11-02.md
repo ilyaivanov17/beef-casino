@@ -176,3 +176,9 @@ Added country-specific, official or public-authority support information to the 
 - The four edited PL/ES/PT/JA responsible-gambling guides are marked `editorial-review-pending`.
 - Source registry entries added for each country's public support resource.
 - All contact details and service hours should be rechecked during final editorial QA before launch; this is not legal or clinical advice.
+
+### 13. EN and DE support-resource coverage
+
+- EN: added Gambling Therapy as a free global multilingual online support service. The page directs readers to local official services for country-specific exclusion and does not imply that one country's self-exclusion register applies globally.
+- DE: rechecked BIÖG's official gambling-addiction counselling page. It confirms 0800 1 37 27 00 is free, with current published hours Monday-Thursday 10:00-22:00 and Friday-Sunday 10:00-18:00. Added GGL's official directory of counselling and support services and explicitly distinguish GGL's regulatory role from direct counselling.
+- All six responsible-gambling pages are now marked `editorial-review-pending`; country-specific phone numbers, hours, eligibility and links require a final human recheck before launch.
