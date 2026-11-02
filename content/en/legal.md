@@ -129,6 +129,16 @@ External websites are linked as additional sources or offers. Their operators ar
 
 Texts, images and other materials are protected by applicable intellectual-property laws. Reuse beyond legally permitted exceptions requires permission from the relevant rights holder.
 
+## Publisher name and previously stated licence
+
+The publisher name supplied for this website is **Beef Gaming plc**.
+
+Earlier legal information stated the licence **Malta Gaming Authority (MGA), MGA/CRP/237/2013**, described as a B2C Gaming Service Licence originally issued on 1 August 2018.
+
+**Important:** The MGA's current [Dynamic Seal of Authorisation](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN) identifies **LeoVegas Gaming plc** as the licensee and lists domains including leovegas.com, expekt.com, royalpanda.com and gogocasino.com. It does not list Beef Gaming plc or beef.casino. The previous licence reference is therefore retained only as a historical record. It is not evidence that Beef Gaming plc or Beef Casino holds an MGA licence and must not be presented as a current licence for this website or casino.
+
+The publisher's corporate registration details and a verified editorial/privacy contact still need to be confirmed before launch.
+
 ## Casino operator details — BEEF Casino
 
 The following details describe the casino brand covered by this guide. They do **not** identify or license the publisher of this independent information website.
@@ -151,4 +161,4 @@ This independent website is an informational and comparison portal. It does not 
 
 **Primary sources:** [BEEF Casino terms](https://beef.casino/terms-and-conditions), [official contact page](https://beef.casino/contacts), [official privacy policy](https://beef.casino/privacy-policy). Independent listing for the support email: [Casino City](https://online.casinocity.com/casinos/beef-casino/).
 
-**Last updated: 1 November 2026**
+**Last updated: 2 November 2026**
