@@ -196,7 +196,7 @@ ui:
   editorial_by: Redakcja
   last_updated: Ostatnia aktualizacja
   public_profile: Profil publiczny
-  author_profiles_pending: Poznaj osoby współtworzące Beef Casino i sprawdź ich publiczne profile zawodowe.
+  author_profiles_pending: Publiczne profile zawodowe jako informacje uzupełniające; współpraca i zgoda na publikację nie zostały potwierdzone.
   related_content: Powiązane treści
   related_content_title: Powiązane strony
   related_bonuses: Bonusy i warunki
