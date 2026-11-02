@@ -246,11 +246,11 @@ Only gamble where it is legal for you, and set a firm budget. Never stake money 
 
 ## Is this project itself a casino?
 
-Operator and licence details are listed in the legal information above. They refer to GALAKTIKA N.V., the casino operator, not to the publisher of this independent information site.
+Casino operator details are listed in the legal information above. They refer to GALAKTIKA N.V., the casino operator, not to the publisher of this independent information site.
 
 ### Operator details
 
-Operator and licence details are listed in the legal information above. They refer to GALAKTIKA N.V., the casino operator, not to the publisher of this independent information site.
+Casino operator details are listed in the legal information above. They refer to GALAKTIKA N.V., the casino operator, not to the publisher of this independent information site.
 
 Source: [official Beef Casino privacy policy]({{< relref "legal" >}}).
 
