@@ -129,15 +129,13 @@ External websites are linked as additional sources or offers. Their operators ar
 
 Texts, images and other materials are protected by applicable intellectual-property laws. Reuse beyond legally permitted exceptions requires permission from the relevant rights holder.
 
-## Publisher name and previously stated licence
+## Publisher name and MGA licence reference
 
 The publisher name supplied for this website is **Beef Gaming plc**.
 
-Earlier legal information stated the licence **Malta Gaming Authority (MGA), MGA/CRP/237/2013**, described as a B2C Gaming Service Licence originally issued on 1 August 2018.
+The licence reference **MGA/CRP/237/2013** is currently shown with status **Licensed** in the [MGA Dynamic Seal of Authorisation](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN). However, the register identifies **LeoVegas Gaming plc** as the licensee and lists domains including leovegas.com, expekt.com, royalpanda.com and gogocasino.com. **Beef Gaming plc and beef.casino are not listed as the licensee or as authorised domains.**
 
-**Important:** The MGA's current [Dynamic Seal of Authorisation](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN) identifies **LeoVegas Gaming plc** as the licensee and lists domains including leovegas.com, expekt.com, royalpanda.com and gogocasino.com. It does not list Beef Gaming plc or beef.casino. The previous licence reference is therefore retained only as a historical record. It is not evidence that Beef Gaming plc or Beef Casino holds an MGA licence and must not be presented as a current licence for this website or casino.
-
-The publisher's corporate registration details and a verified editorial/privacy contact still need to be confirmed before launch.
+The licence is therefore active in the MGA register, but that register entry does not establish MGA authorisation for Beef Gaming plc, GALAKTIKA N.V. or beef.casino. The publisher name **Beef Gaming plc** is reproduced as supplied by the website owner; it is not an independently verified legal identity or licence holder. Corporate registration and verified editorial/privacy contact details must still be confirmed from official records before launch.
 
 ## Casino operator details — BEEF Casino
 
