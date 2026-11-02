@@ -142,15 +142,16 @@ Beef Casinoは、ゲーム、ボーナス、決済方法などに関する編集
 
 文章、画像、その他の資料は適用される知的財産法により保護されます。法律上認められた範囲を超えて再利用する場合は、権利者の許可が必要です。
 
-## 発行者名とMGAライセンス参照番号
+## 発行者情報とMGAライセンス
 
-このサイトの発行者名として提供された名称は **Beef Gaming plc** です。
+- **発行者名:** Beef Gaming plc
+- **ライセンス:** Malta Gaming Authority (MGA)、**MGA/CRP/237/2013**
+- **MGA登録簿のステータス:** `Licensed`（有効）
+- **MGA公式登録簿:** [ライセンス登録を開く](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN)
 
-ライセンス参照番号 **MGA/CRP/237/2013** は、現在の[MGA認可ダイナミックシール](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN)で **Licensed（認可済み）** と表示されています。ただし、登録上のライセンス保有者は **LeoVegas Gaming plc** であり、leovegas.com、expekt.com、royalpanda.com、gogocasino.com などのドメインが掲載されています。**Beef Gaming plc と beef.casino はライセンス保有者または認可ドメインとして掲載されていません。**
+リンク先の登録情報では、ライセンス保有者は **LeoVegas Gaming plc** とされ、leovegas.com、expekt.com、royalpanda.com、gogocasino.com などのドメインが掲載されています。Beef Gaming plc と beef.casino は掲載されていません。`Licensed` のステータスはこの登録情報に対するものであり、Beef Gaming plc がライセンスを保有していることや beef.casino が対象であることを証明するものではありません。
 
-したがって、ライセンス自体はMGA登録簿で有効な状態ですが、この登録情報はBeef Gaming plc、GALAKTIKA N.V.、または beef.casino に対するMGAの認可を証明するものではありません。発行者名 **Beef Gaming plc** はサイト所有者から提供された名称として記載しており、独立して確認された法人名やライセンス保有者を意味しません。法人登記および編集・プライバシーに関する確認済みの連絡先は、公開前に公式書類で確認する必要があります。
-
-## カジノ運営会社情報 — BEEF Casino
+# カジノ運営会社情報 — BEEF Casino
 
 以下は、このガイドで取り上げるカジノブランドの情報です。この情報は、独立した情報サイトの**発行者**を特定したり、発行者にライセンスを与えたりするものではありません。
 
@@ -158,7 +159,6 @@ Beef Casinoは、ゲーム、ボーナス、決済方法などに関する編集
 - **運営会社:** GALAKTIKA N.V.
 - **キュラソー会社登録番号:** 140803
 - **運営会社が記載する所在地:** Scharlooweg 39, Willemstad, Curaçao
-- **運営会社の利用規約に記載されたライセンス:** Curaçao Gaming Authority、**OGL/2024/169/0146**、2024年10月28日発行
 - **決済処理会社:** Unionstar Limited（キプロス、登録番号 HE 356131）、Agias Fylaxeos & Zinonos Rossidi 2, 1st Floor, 3082 Limassol, Cyprus
 - **プレイヤーサポート:** 24時間年中無休のライブチャット、メール **help-beef@support.win**（[Casino City](https://online.casinocity.com/casinos/beef-casino/)にも掲載）、Telegram **[@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot)**
 - **電話:** 公式お問い合わせページに電話番号の掲載はありません。
@@ -166,7 +166,7 @@ Beef Casinoは、ゲーム、ボーナス、決済方法などに関する編集
 - **利用規約上の最低年齢:** 18歳
 - **地域制限:** 利用規約には、登録、入金、リアルマネーでのプレイが禁止されている国・地域が記載されています。登録前に[公式利用規約](https://beef.casino/terms-and-conditions)で最新の全リストを確認してください。
 
-上記の番号は、カジノ運営会社が利用規約で公表しているライセンス参照番号です。このページは規制当局の登録簿のリアルタイムの写しではなく、ライセンスの現況や対象範囲を独立して証明するものではありません。日本の警察庁および消費者庁は、海外で合法的に運営されているオンラインカジノであっても、日本国内から接続して賭博を行うことは犯罪であると注意喚起しています。日本国内から利用しないでください。詳しくは[警察庁の注意喚起](https://www.npa.go.jp/bureau/safetylife/hoan/onlinecasino/onlinecasino.html)および[消費者庁の注意喚起](https://www.caa.go.jp/policies/policy/consumer_policy/caution/caution_030/)を確認してください。
+日本の警察庁および消費者庁は、海外で合法的に運営されているオンラインカジノであっても、日本国内から接続して賭博を行うことは犯罪であると注意喚起しています。日本国内から利用しないでください。詳しくは[警察庁の注意喚起](https://www.npa.go.jp/bureau/safetylife/hoan/onlinecasino/onlinecasino.html)および[消費者庁の注意喚起](https://www.caa.go.jp/policies/policy/consumer_policy/caution/caution_030/)を確認してください。
 
 この独立サイトは情報・比較ポータルです。賭けを受け付けず、プレイヤーアカウントを運営せず、カジノの入出金を処理しません。上記のサポート窓口はプレイヤーアカウントに関する連絡先であり、このサイトへの編集上またはプライバシーに関する問い合わせ先ではありません。
 
