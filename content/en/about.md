@@ -3,7 +3,7 @@ title: 'About Beef Casino: editorial team and methodology'
 description: 'Learn how our editorial process works, how sources are checked and who is responsible for the content.'
 type: page
 seo_title: 'About Beef Casino: editorial team and methodology | Beef Casino'
-lastmod: '2026-10-28'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -37,12 +37,9 @@ The material is editorial information. RTP figures, bonus terms, payment details
 
 ## Contact the editorial team
 
-**Beef Casino Editorial Team**
+**Contact status:** The responsible entity and a working editorial contact channel have not yet been verified, so no contact details are published.
 
-- Email: Contact details will be published after verification.
-- Phone: Contact details will be published after verification.
-
-Use these contact details for editorial corrections, source questions, broken links, accessibility issues and business enquiries. Include the page URL and the exact passage whenever possible.
+This page cannot currently receive enquiries. Do not send personal or confidential information. The responsible entity and valid contact details must be confirmed and added before publication.
 
 This is an information and comparison website, not a gambling operator. For casino account, deposit, withdrawal or bonus issues, contact the operator through its official support channel.
 
