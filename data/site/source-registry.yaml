@@ -1,11 +1,17 @@
 status: pending_verification
 records:
 - key: operator_identity
-  description: Operator identity, licence/jurisdiction and official domain
-  source_url: ''
-  source_type: primary
-  last_verified: ''
-  verification_note: 'Operator identity, licensing and official-domain claims remain unpublished until current primary sources are verified.'
+  description: Operator identity, registration, licence reference and official domain as stated by the casino operator
+  source_url: 'https://beef.casino/terms-and-conditions'
+  source_type: operator_primary
+  last_verified: '2026-11-02'
+  verification_note: 'The operator terms identify GALAKTIKA N.V., Curaçao registration 140803, and publish licence reference OGL/2024/169/0146. This is an operator-published statement, not an independent live extract from the Curaçao Gaming Authority register and not evidence of authorization in Germany or any other specific market.'
+- key: operator_contact
+  description: Official support channels for casino player-account issues; not contact details for the independent Beef Casino editorial website
+  source_url: 'https://beef.casino/contacts'
+  source_type: operator_primary
+  last_verified: '2026-11-02'
+  verification_note: 'The official contact page advertises 24/7 live chat, email and Telegram support. These channels belong to the casino operator and must not be presented as editorial or privacy contacts for this website.'
 - key: welcome_offer
   description: Current welcome offer, wagering, minimum deposit and expiry
   source_url: ''
