@@ -31,13 +31,7 @@ for page in pages:
     canonicals = [a.get("href", "") for a in links if a.get("rel", "").lower() == "canonical"]
     alternates = [a.get("href", "") for a in links if a.get("rel", "").lower() == "alternate" and a.get("hreflang")]
     robots = [a.get("content", "").replace(" ", "").lower() for a in metas if a.get("name", "").lower() == "robots"]
-    refresh_contents = [a.get("content", "") for a in metas if a.get("http-equiv", "").lower() == "refresh"]
-    redirect_targets = []
-    for refresh in refresh_contents:
-        match = re.search(r"(?i)url\s*=\s*(.*)$", refresh)
-        if match:
-            redirect_targets.append(match.group(1).strip().strip("'").strip('"'))
-    is_redirect = bool(refresh_contents)
+    is_redirect = any(a.get("http-equiv", "").lower() == "refresh" for a in metas)
 
     rel_parts = rel.parts
     if "authors" in rel_parts:
@@ -47,21 +41,10 @@ for page in pages:
             and rel_parts[-1] == "index.html"
         )
         if not is_author_directory:
-            lang = rel_parts[0] if rel_parts[0] in {"en", "pl", "es", "pt", "ja"} else "de"
-            expected_about_path = f"/{lang}/about" if lang != "de" else "/about"
-            target = urlsplit(redirect_targets[0]) if len(redirect_targets) == 1 else None
-            safe_about_redirect = (
-                is_redirect
-                and len(redirect_targets) == len(refresh_contents) == 1
-                and target is not None
-                and target.path.rstrip("/") == expected_about_path
-                and target.hostname in (None, "beef.slot-reviews.com")
+            errors.append(
+                f"{rel}: individual author HTML output is forbidden while "
+                "identity, affiliation and publication permission are unverified"
             )
-            if not safe_about_redirect:
-                errors.append(
-                    f"{rel}: unverified individual author profile content was generated; "
-                    f"only a redirect to {expected_about_path}/ is allowed"
-                )
 
     if rel.as_posix() == "404.html" or is_redirect:
         continue
@@ -72,6 +55,32 @@ for page in pages:
     for href in alternates:
         if not href.startswith(BASE):
             errors.append(f"{rel}: hreflang points outside canonical domain: {href}")
+
+
+redirects_path = Path("static/_redirects")
+if not redirects_path.exists():
+    errors.append("static/_redirects: missing Cloudflare Pages redirect rules")
+else:
+    redirect_rules = set()
+    for line in redirects_path.read_text(encoding="utf-8").splitlines():
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#"):
+            continue
+        fields = stripped.split()
+        if len(fields) >= 3:
+            redirect_rules.add((fields[0], fields[1], fields[2]))
+    for lang in ("de", "en", "pl", "es", "pt", "ja"):
+        prefix = "" if lang == "de" else f"/{lang}"
+        source = f"{prefix}/authors/:slug/"
+        target = f"{prefix}/authors/"
+        if (source, target, "301") not in redirect_rules:
+            errors.append(f"static/_redirects: missing legacy author redirect {source} -> {target}")
+    for lang in ("en", "pl", "es", "pt", "ja"):
+        for legacy in ("editorial-policy", "contacts", "editorial"):
+            source = f"/{lang}/{legacy}/"
+            target = f"/{lang}/about/"
+            if (source, target, "301") not in redirect_rules:
+                errors.append(f"static/_redirects: missing localized legacy redirect {source} -> {target}")
 
 headers = Path("static/_headers").read_text(encoding="utf-8")
 if "X-Robots-Tag: noindex, follow" not in headers:

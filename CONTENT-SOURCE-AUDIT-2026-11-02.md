@@ -363,3 +363,17 @@ Corrected the alias lists on the EN, PL, ES, PT and JA About pages by removing t
 Updated `check-generated-seo.py` so paths under `authors/` are not accepted merely because they exist: individual author output is still a failure unless the HTML is a single meta-refresh redirect to that locale's About page on the canonical domain. The author directory `index.html` remains a normal noindex page. This distinguishes safe legacy URL redirects from accidentally rendered author profile content.
 
 All 42 individual author source files remain `build.render: never` and `noindex: true`; identity, affiliation, contribution and publication permission are still pending. No biography or verification status was changed in this correction.
+
+
+## 25. Replace multilingual Hugo aliases with Cloudflare redirect rules
+
+The first alias-prefix normalization in `af7a58d` was not retained as the final solution. A live check of the Cloudflare Preview showed localized About-page aliases sharing root-level paths and resolving to the last-built locale (Japanese), while the intended `/en/authors/<slug>/` route was not reliably available. This made Hugo's generated HTML aliases unsuitable for these legacy localized paths.
+
+Final correction:
+- Removed the localized alias arrays from EN, PL, ES, PT and JA About pages instead of generating locale-colliding HTML alias files.
+- Added Cloudflare Pages `_redirects` rules for `/<locale>/authors/:slug/` (and the unprefixed German route) to the corresponding locale's `/authors/` directory. This includes old author-id URLs and current profile slugs; it does not expose a biography.
+- Added explicit localized redirects for old `editorial-policy`, `contacts` and `editorial` paths to that locale's About page.
+- Made the generated-output audit strict again: any individual HTML file under `authors/` fails. The checker also verifies that all six author redirect rules and the localized legacy editorial rules are present.
+- The author directory index pages remain generated with `noindex`; all 42 individual author source files remain `build.render: never` and `noindex: true`.
+
+Cloudflare Pages applies `_redirects` rules at request time and supports path placeholders such as `:slug`; these rules avoid emitting client-side alias HTML pages. Identity, affiliation and publication permission remain unverified.

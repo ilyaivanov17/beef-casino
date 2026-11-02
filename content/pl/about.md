@@ -8,18 +8,6 @@ article_review_status: editorial-review-pending
 build:
   render: always
   list: always
-aliases:
-- /authors/
-- /editorial-policy/
-- /contacts/
-- /editorial/
-- /authors/arthur-mustoe/
-- /authors/corey-levitan/
-- /authors/cristina-tudose/
-- /authors/dan-michalski/
-- /authors/dominic-field/
-- /authors/jon-pill/
-- /authors/marco-ibarra/
 slug: about
 screenshots:
 - /images/guides/casino-editorial.webp
