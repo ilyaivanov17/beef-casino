@@ -21,8 +21,6 @@ Esta guía reúne la información por temas para facilitar la comparación de re
 
 El contenido es información editorial. Antes de publicar, los datos de RTP, bonos, pagos y disponibilidad legal deben verificarse con fuentes primarias actuales. Los perfiles conservan los datos registrados en el proyecto y no implican que cada autor haya revisado o aprobado todos los textos reunidos.
 
-## Contacto con la redacción de Beef Casino
-
 ## Contacto con la redacción
 
 **Estado del contacto:** la entidad responsable y un canal operativo de contacto editorial aún no se han verificado, por lo que no se publican datos de contacto.
@@ -48,8 +46,6 @@ Explica el tema, cuándo ocurrió el problema y qué debe revisarse. Envía solo
 Nunca envíes contraseñas, códigos de recuperación, datos completos de tarjetas ni información de la cuenta de otra persona. Comparte datos personales solo cuando sean necesarios para atender tu consulta.
 
 ---
-
-## Política editorial y método de comparación | Beef Casino
 
 # Política editorial y método de comparación
 
