@@ -287,3 +287,26 @@ Rendered-copy checks confirmed:
 Direct fetch checks succeeded for the official CGA register landing page, GGL whitelist, Polish Ministry of Finance, KCPU, Spanish DGOJ/SELAE resources, Portuguese SRIJ licence/support/self-exclusion pages, Japanese NPA/CAA/MHLW resources, BIÖG and Gambling Therapy. The CGA certificate endpoint itself returned an automated-fetch bot block during this final link pass; the certificate details remain recorded with the strict beefcasino.com-only domain scope described above.
 
 The current GitHub Actions run for the latest audit commit is still in progress; report its final result separately after mobile Playwright smoke tests and artifact upload complete.
+
+
+## 17. Publisher legal and privacy notice review — six locales
+
+Reviewed the DE / EN / PL / ES / PT / JA legal pages and the shared consent implementation.
+
+- All six legal pages explicitly state that the publisher/responsible entity and a verified editorial/privacy contact channel have not been confirmed. They also state that the current notice is incomplete and must be completed from official records before launch. No casino player-support address or Telegram account is presented as the publisher's privacy contact.
+- The pages remain `editorial-review-pending`. These statements are deliberate release blockers, not a substitute for a complete legal notice or legal review.
+- The cookie banner is present in `layouts/partials/cookie-banner.html`; `static/js/main.js` reads and writes the `cookie_preferences` local-storage key. The GA loader is gated by a valid configured measurement ID; `hugo.toml` currently has an empty `googleAnalyticsID`. This confirms the source configuration, not the exact production network behavior; recheck the deployed site and any third-party scripts before launch.
+- Found repeated identical cookie-section headings in EN, PL, ES, PT and JA legal pages; removed the duplicate headings. DE had no duplicate cookie heading.
+
+## 18. Author directory and profile consistency review
+
+- The six localized author directories contradicted their own permission/affiliation disclaimer by describing the seven people as current project contributors. Rewrote those passages to describe public professional profiles only and state that current affiliation and permission to publish are unconfirmed.
+- Updated all six About pages to avoid implying that listed people are current Beef Casino contributors or have reviewed specific pages.
+- Explicitly set `noindex: true` on all six author directory pages. The 42 individual author profiles remain `noindex: true`; `verified`, `contributor` and `contributor_confirmed` are not approved for launch. `authorProfilesIndexable` remains false.
+- A link discrepancy remains for Jon Pill: author directory copies use `medium.com/@zuza76hgtf`, while individual/About profile copies use `medium.com/@JonPill`. Neither Medium handle has been verified against a reliable public source. Casino Guru's public team profile lists Jon Pill as a Game Analyst and describes his freelance writing/journalism background, but this does not establish Beef Casino affiliation or permission to publish. Keep author pages non-indexable and verify, replace with a confirmed source, or remove the inconsistent Medium link before any author-profile release.
+
+## 19. SEO audit behavior and CI follow-up
+
+- The static SEO audit now distinguishes individual author profiles from ordinary pages and enforces the configured pre-launch author noindex policy.
+- The first rerun exposed that author-directory `_index.md` pages also need an explicit `noindex: true` marker while `authorProfilesIndexable=false`; added that marker to all six locale directories.
+- Full validation is running again on the updated branch. Do not describe the build as passing until the latest GitHub Actions run completes successfully.
