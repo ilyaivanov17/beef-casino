@@ -34,7 +34,7 @@ for page in pages:
     refresh_contents = [a.get("content", "") for a in metas if a.get("http-equiv", "").lower() == "refresh"]
     redirect_targets = []
     for refresh in refresh_contents:
-        match = re.search(r"(?i)url\\s*=\\s*(.*)$", refresh)
+        match = re.search(r"(?i)url\s*=\s*(.*)$", refresh)
         if match:
             redirect_targets.append(match.group(1).strip().strip("'").strip('"'))
     is_redirect = bool(refresh_contents)
