@@ -26,8 +26,6 @@ contributor_confirmed: false
 name: Corey Levitan
 noindex: true
 article_review_status: editorial-review-pending
-article_review_status: editorial-review-pending
-article_review_status: editorial-review-pending
 build:
   render: always
   list: always
