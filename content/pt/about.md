@@ -84,7 +84,7 @@ Para informações sobre o operador e a licença, ligamos à política de privac
 
 ## Autores e contribuição editorial
 
-Os perfis dos autores descrevem as áreas temáticas de cada colaborador e remetem para perfis profissionais públicos. Ajudam a compreender os assuntos cobertos por cada autor, mas não substituem as provas apresentadas numa página concreta. Não afirmamos ter realizado um teste com dinheiro real quando não existe um resultado documentado. Dados técnicos, avaliação editorial e opiniões de jogadores devem ser identificáveis como tipos de informação distintos.
+Os perfis profissionais públicos aqui indicados descrevem áreas temáticas e remetem para fontes profissionais públicas. A sua inclusão não confirma uma relação atual com a Beef Casino, uma colaboração ou a revisão de uma página específica. Não afirmamos ter realizado um teste com dinheiro real quando não existe um resultado documentado. Dados técnicos, avaliação editorial e opiniões de jogadores devem ser identificáveis como tipos de informação distintos.
 
 ## Divulgação de afiliação
 
