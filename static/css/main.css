@@ -3443,3 +3443,46 @@ svg.slot-search-icon{
     max-width: 100%;
   }
 }
+
+
+
+/* Beef Casino: Field Notes design system — editorial, high-contrast and deliberately unlike a generic casino skin. */
+:root {
+  --bc-paper: #f1efe8;
+  --bc-ink: #171b16;
+  --bc-muted: #62665d;
+  --bc-acid: #d7f36a;
+  --bc-line: rgba(23,27,22,.18);
+  --bc-card: #fffdf6;
+  --bc-radius: 4px;
+}
+html, body { background:var(--bc-paper); color:var(--bc-ink); }
+body { font-family: Inter, "Helvetica Neue", Arial, sans-serif; }
+.site-header, header.site-header { background:var(--bc-paper); border-bottom:1px solid var(--bc-line); box-shadow:none; }
+.site-header a, header.site-header a { color:var(--bc-ink); }
+main { background:transparent; }
+h1,h2,h3,h4,.display-title { letter-spacing:-.045em; font-weight:850; line-height:.98; }
+h1 { font-size:clamp(2.8rem,7vw,6.8rem); max-width:12ch; }
+h2 { font-size:clamp(1.8rem,4vw,3.5rem); }
+p,li { color:var(--bc-muted); }
+a { text-decoration-thickness:1px; text-underline-offset:4px; }
+a:hover { color:#4a5c12; }
+button,.button,.btn,[class*="button"] { border-radius:var(--bc-radius)!important; font-weight:800; }
+.btn-primary,.button-primary,[class*="button--primary"] { background:var(--bc-acid)!important; color:var(--bc-ink)!important; border:1px solid var(--bc-ink)!important; box-shadow:4px 4px 0 var(--bc-ink); }
+.card,.game-card,.bonus-card,.article-card,.author-card,.payment-card { background:var(--bc-card); border:1px solid var(--bc-line); border-radius:var(--bc-radius)!important; box-shadow:none!important; }
+.card:hover,.game-card:hover,.bonus-card:hover,.article-card:hover { transform:translateY(-3px); box-shadow:5px 5px 0 var(--bc-ink)!important; }
+.hero,.home-hero,.hero-section { background:var(--bc-ink)!important; color:var(--bc-paper)!important; border-radius:0!important; position:relative; overflow:hidden; }
+.hero :is(h1,h2,p),.home-hero :is(h1,h2,p),.hero-section :is(h1,h2,p) { color:inherit; }
+.hero:after,.home-hero:after,.hero-section:after { content:""; position:absolute; width:34vw; height:34vw; min-width:260px; min-height:260px; right:-8vw; bottom:-18vw; border:1px solid rgba(215,243,106,.5); border-radius:50%; box-shadow:0 0 0 35px rgba(215,243,106,.035),0 0 0 70px rgba(215,243,106,.025); pointer-events:none; }
+section { scroll-margin-top:5rem; }
+.prose { color:var(--bc-ink); }
+.prose :is(h1,h2,h3,h4) { color:var(--bc-ink); }
+.prose p { color:#454a41; }
+footer,.site-footer { background:var(--bc-ink)!important; color:var(--bc-paper)!important; border-top:6px solid var(--bc-acid); }
+footer a,.site-footer a { color:var(--bc-paper)!important; }
+.badge,.tag,.eyebrow,.kicker { text-transform:uppercase; letter-spacing:.14em; font-size:.68rem; font-weight:900; }
+input,select,textarea { border-radius:var(--bc-radius)!important; border:1px solid var(--bc-line)!important; background:var(--bc-card)!important; }
+@media(max-width:640px) {
+ h1 { font-size:clamp(2.55rem,13vw,4.4rem); }
+ .hero,.home-hero,.hero-section { padding-block:3rem!important; }
+}

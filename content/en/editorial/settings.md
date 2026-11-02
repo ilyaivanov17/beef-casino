@@ -16,7 +16,7 @@ affiliate_link: ''
 affiliate_cta: View information
 affiliate_cta_bonus: Read the terms
 affiliate_cta_register: See details
-email: ''
+email: info@beef-casino.com
 phone: ''
 address: ''
 year: 2026

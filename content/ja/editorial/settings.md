@@ -15,7 +15,7 @@ affiliate_link: ''
 affiliate_cta: 情報を見る
 affiliate_cta_bonus: 条件を読む
 affiliate_cta_register: 詳細を見る
-email: ''
+email: info@beef-casino.com
 phone: ''
 address: ''
 year: 2026
