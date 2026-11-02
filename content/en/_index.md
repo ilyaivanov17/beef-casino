@@ -16,7 +16,7 @@ Beef Casino is an independent informational website about online casino games, s
 
 ### Experience, expertise and editorial responsibility
 
-Our contributors bring different professional backgrounds in casino journalism, iGaming writing, game analysis, editorial work and related coverage. The author directory links to individual biographies and public professional profiles so readers can inspect the background for themselves. A contributor profile describes a person's stated experience; it is not, by itself, proof that they personally tested every game, payment route or casino discussed on this site. Where a hands-on test has not been documented, we do not claim one took place.
+Public professional profiles are listed as background references only. We have not independently confirmed that the named people currently work with or contribute to Beef Casino, or documented permission to publish their biographies. A listing does not imply affiliation, endorsement or review of any page. Profiles remain non-indexable until these checks are complete.
 
 ### What we check when preparing a guide
 
@@ -30,7 +30,7 @@ For deposits, withdrawals and account access, we distinguish between published p
 
 Primary sources—such as the operator's terms, game-provider information, payment documentation and applicable regulator resources—are the preferred basis for claims about current rules, availability, fees and technical details. Independent reporting can provide context, but it does not override official terms or legal requirements. When a figure cannot be adequately supported, it should be qualified or omitted rather than presented as certain.
 
-Casino offers, game configurations, payment conditions and local rules can change. We review pages as part of the editorial maintenance process and show update information where available, but a displayed date should not be interpreted as a guarantee that every third-party detail has been rechecked that day. If you find an error or a broken source, please use the contact details on our About page and identify the page and claim so it can be assessed. Corrections should preserve a clear distinction between confirmed facts, interpretation and information that remains unverified.
+Casino offers, game configurations, payment conditions and local rules can change. We review pages as part of the editorial maintenance process and show update information where available, but a displayed date should not be interpreted as a guarantee that every third-party detail has been rechecked that day. If you find an error or a broken source, consult the About page for the editorial policy and current contact status. A verified editorial or privacy contact is not yet available; do not send personal or confidential information. Corrections should preserve a clear distinction between confirmed facts, interpretation and information that remains unverified.
 
 ### Commercial relationships and independence
 
@@ -42,4 +42,4 @@ Online gambling involves a risk of losing money. It is not a source of reliable 
 
 ### Learn more about our editorial process
 
-Read our [About page]({{< relref "about" >}}) for the editorial approach, browse the [author directory]({{< relref "authors" >}}) to review contributor profiles, and consult our guides to [bonus terms]({{< relref "bonuses" >}}), [payments]({{< relref "payments" >}}), [game mechanics]({{< relref "slot-features" >}}) and [responsible gambling]({{< relref "responsible-gaming" >}}). These resources are designed to support informed reading—not to replace official operator terms, legal advice or independent judgement.
+Read our [About page]({{< relref "about" >}}) for the editorial approach and contact status, browse the [public-profile directory]({{< relref "authors" >}}) for background references, and consult our guides to [bonus terms]({{< relref "bonuses" >}}), [payments]({{< relref "payments" >}}), [game mechanics]({{< relref "slot-features" >}}) and [responsible gambling]({{< relref "responsible-gaming" >}}). These resources are designed to support informed reading—not to replace official operator terms, legal advice or independent judgement.
