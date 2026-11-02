@@ -20,11 +20,12 @@ social:
   website: https://www.dominicfield.com/
   instagram: ''
   x: ''
-verified: true
-contributor: true
-contributor_confirmed: true
+verified: false
+contributor: false
+contributor_confirmed: false
 name: Dominic Field
-noindex: false
+noindex: true
+article_review_status: editorial-review-pending
 build:
   render: always
   list: always
@@ -40,6 +41,8 @@ Casinos online, slots, póquer, apuestas deportivas e industria de iGaming
 
 ### Contexto del perfil
 Este perfil resume información profesional disponible públicamente. Las áreas indicadas describen la trayectoria profesional; no acreditan pruebas personales, resultados de juego ni una recomendación de ningún operador.
+
+Este perfil se incluye únicamente como referencia profesional pública. No se han confirmado de forma independiente la relación actual de esta persona con Beef Casino ni el permiso para publicar esta biografía. Su inclusión no implica que contribuya a este sitio, lo respalde o haya revisado alguna página.
 ### Cómo interpretar este perfil
 
 Al comparar juegos y ofertas de casino importan las condiciones completas, la versión concreta del juego y las reglas que aparecen para cada cuenta. Las comparativas editoriales deben distinguir los datos registrados de la interpretación y enlazar a páginas de detalle y fuentes primarias. Este perfil describe el ámbito profesional, pero no sustituye la lectura de las condiciones de una oferta concreta.
