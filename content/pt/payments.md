@@ -156,7 +156,7 @@ Esta página reúne os dados de pagamento guardados para Bitcoin. Os valores per
 | Tipo de pagamento | Criptomoeda | Confirme se o método é permitido para depósitos, levantamentos ou ambos. |
 | Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
-| Prazo indicado | 10 minutos | Não é uma garantia; dias bancários e verificações podem causar atrasos. |
+| Prazo indicado | Consultar a caixa atual | Não confirmado de forma independente |
 | Nota de bónus | +150% auf 1. depósito | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
@@ -196,7 +196,7 @@ Esta página reúne os dados de pagamento guardados para Ethereum. Os valores pe
 | Tipo de pagamento | Criptomoeda | Confirme se o método é permitido para depósitos, levantamentos ou ambos. |
 | Montante mínimo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
 | Montante máximo | Consultar a caixa atual | Os dados atuais dependem do país e da conta. |
-| Prazo indicado | 5 minutos | Não é uma garantia; dias bancários e verificações podem causar atrasos. |
+| Prazo indicado | Consultar a caixa atual | Não confirmado de forma independente |
 | Nota de bónus | +150% auf 1. depósito | Um método pode estar excluído de determinadas promoções. |
 
 ### Comparação com outros métodos
