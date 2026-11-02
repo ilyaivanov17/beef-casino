@@ -317,3 +317,18 @@ Reviewed the DE / EN / PL / ES / PT / JA legal pages and the shared consent impl
 The full Hugo build exposed duplicate YAML `article_review_status` keys in several individual author source files (DE Arthur, Corey, Cristina, Dan, Dominic and Jon; PL Arthur was also affected). Some repeated keys were removed, but additional affected files could not be safely normalized in this pass. Because all 42 individual author profiles remain unverified for current affiliation and publication permission, the build now excludes all seven individual profile files across six locales using Hugo `ignoreFiles`. The six author-directory pages remain available only as non-indexable pending notices; `authorProfilesIndexable` remains false.
 
 This is a containment measure, not a final content repair. Before author pages are re-enabled, normalize all front matter, verify every public profile URL, confirm identity/permission and actual editorial contribution, and obtain an independent human review. The About pages still carry public professional-reference text with explicit disclaimers and remain subject to the site's global pre-launch noindex.
+
+
+## 21. Final CI and preview deployment check — 2026-11-02
+
+The latest full GitHub Actions validation on commit `ba8ea96f8450b9dd399a555a59792f67aeefe557` completed successfully (run `41420356919`). Successful steps included:
+
+- `check-site.py`, slot-profile checks, bonus checks, static SEO audit, language coverage and locale checks;
+- Hugo Extended production build (`hugo --cleanDestinationDir --minify --environment production --printPathWarnings`);
+- generated sitemap validation;
+- generated canonical, hreflang and noindex validation;
+- public-output leak checks;
+- Playwright mobile layout smoke tests;
+- upload of the `beef-casino-public` artifact (17,807,339 bytes).
+
+The Cloudflare Pages status check for the same commit also completed successfully. This confirms the branch preview deployment pipeline, not production publication. Production remains unchanged and noindex remains enabled.
