@@ -133,7 +133,7 @@
   "url":{{ $canonicalURL | jsonify | safeJS }},
   "description":{{ $description | jsonify | safeJS }},
   "inLanguage":{{ .Site.Language.Lang | jsonify | safeJS }},
-  "isPartOf":{"@type":"WebSite","name":{{ $settings.brand | jsonify | safeJS }},"url":{{ .Site.BaseURL | jsonify | safeJS }}},
+  "isPartOf":{"@type":"WebSite","name":{{ $settings.brand | jsonify | safeJS }},"url":{{ printf "%s/" $canonicalBase | jsonify | safeJS }}},
   "author":{{ if .Params.author }}{"@type":"Person","@id":{{ printf "%sauthors/%s/#person" (printf "%s/" $canonicalBase) .Params.author | jsonify | safeJS }},"name":{{ .Params.author_name | default "Marco Ibarra" | jsonify | safeJS }},"jobTitle":{{ .Params.author_role | default "iGaming-Autor und Redakteur" | jsonify | safeJS }},"url":{{ printf "%sauthors/%s/" (printf "%s/" $canonicalBase) .Params.author | jsonify | safeJS }}}{{ else }}{"@type":"Organization","name":{{ $settings.author | jsonify | safeJS }}}{{ end }}
 }
 {{ end }}
