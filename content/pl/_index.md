@@ -3,7 +3,7 @@ title: 'Beef Casino: wyjaśniamy gry, bonusy i płatności'
 description: 'Przejrzyste informacje o mechanice gier, warunkach bonusów, płatnościach i bezpieczeństwie konta.'
 type: page
 seo_title: Beef Casino — niezależny przewodnik informacyjny | Beef Casino
-lastmod: '2026-10-28'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -11,6 +11,9 @@ build:
 ---
 
 ## Jak Beef Casino opracowuje informacje o kasynach
+
+**Informacja dla czytelników w Polsce:** polskojęzyczna wersja serwisu nie oznacza, że Beef Casino jest dostępne lub uprawnione do oferowania gier w Polsce. Ministerstwo Finansów wskazuje, że kasyno online podlega monopolowi państwa, a legalne kasyno online prowadzi Totalizator Sportowy pod domeną [totalcasino.pl](https://totalcasino.pl/). Zagraniczna licencja nie zastępuje polskiego uprawnienia. Sprawdź [oficjalne informacje Ministerstwa Finansów](https://www.gov.pl/web/finanse/legalny-hazard).
+
 
 Beef Casino to niezależny serwis informacyjny poświęcony grom kasynowym online, mechanice slotów, promocjom, metodom płatności i bezpieczeństwu kont. Wyjaśniamy istotne warunki — nie obiecujemy wygranych, nie nakłaniamy do wpłat i nie przedstawiamy hazardu jako źródła dochodu. Nie prowadzimy kasyna, nie przyjmujemy zakładów, nie przechowujemy sald graczy ani nie obsługujemy wpłat i wypłat.
 
