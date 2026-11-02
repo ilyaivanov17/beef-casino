@@ -3,7 +3,7 @@ title: 'Über Beef Casino: Redaktion, Autoren und Methodik'
 description: 'Redaktionelle Methodik, Quellenprüfung, Affiliate-Transparenz und Kontakt des Beef Casino-Informationsportals.'
 type: page
 seo_title: 'Über Beef Casino: Redaktion, Autoren und Methodik | Beef Casino'
-lastmod: '2026-11-01'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -55,12 +55,9 @@ Beef Casino ist nicht der Betreiber der auf externen Websites angebotenen Glück
 
 ## Kontakt und Korrekturen
 
-**Beef Casino Redaktion**
+**Kontaktstatus:** Die verantwortliche Stelle und ein erreichbarer redaktioneller Kontaktweg sind noch nicht verifiziert und werden deshalb nicht veröffentlicht.
 
-- E-Mail: Kontaktdaten werden nach Prüfung veröffentlicht.
-- Telefon: Kontaktdaten werden nach Prüfung veröffentlicht.
-
-Nutze diese Kontaktwege für redaktionelle Korrekturen, Hinweise auf fehlerhafte Links, Fragen zu Quellen und geschäftliche Anfragen. Nenne möglichst die betroffene URL, die konkrete Textstelle und – wenn vorhanden – eine belastbare Quelle.
+Diese Seite kann derzeit keine Anfragen entgegennehmen. Bitte sende keine personenbezogenen oder vertraulichen Informationen. Vor Veröffentlichung müssen die Identität der verantwortlichen Stelle und gültige Kontaktangaben ergänzt werden.
 
 Bei einer Korrekturanfrage helfen insbesondere:
 
