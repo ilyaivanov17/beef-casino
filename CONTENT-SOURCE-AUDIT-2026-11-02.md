@@ -433,3 +433,8 @@ Scope:
 - Utility redirect routes remain excluded from indexing.
 - Individual author profile source files remain excluded from generated output until identity, contribution and publication permission are confirmed. The public author directory remains indexable.
 - Enabling indexing is not a legal or regulatory certification and does not change any licensing, operator or market-availability claims.
+
+
+## 30. Author directory indexing scope clarified — 2026-11-02
+
+The six public author-directory pages are normal public reference pages and are indexable under the site-wide public indexing policy. Removed stale front-matter `noindex: true` markers and wording that said the directories were excluded from search. The directories now state clearly that individual biographies are not published because current affiliation and permission to publish biographies have not been confirmed. The 42 individual `type: author` source files remain `build.render: never` and `noindex: true`; `authorProfilesIndexable` remains false. This keeps the directory indexable without publishing unverified individual biographies or implying that the listed people contribute to Beef Casino.
