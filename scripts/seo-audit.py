@@ -130,6 +130,29 @@ def main():
         if 'TODO' in body or 'TBD' in body or '[Kontaktadresse vor Veröffentlichung ergänzen]' in body or '[Ladungsfähige Anschrift vor Veröffentlichung ergänzen]' in body:
             warnings.append(f'Possible release placeholder: {p.relative_to(root)}')
         if re.search(r'(?i)lorem ipsum|dummy data|fake review|demo data', body): warnings.append(f'Suspicious placeholder phrase: {p.relative_to(root)}')
+    # Keep the publisher licence reference and supplied contact phone consistent
+    # across all six localized legal pages; prevent the superseded Curaçao licence
+    # from reappearing in public legal/account-help copy.
+    for lang in LANGS:
+        legal_path = content / lang / 'legal.md'
+        account_help_path = content / lang / 'account-help.md'
+        if not legal_path.exists():
+            errors.append(f'Missing localized legal page: {legal_path.relative_to(root)}')
+            continue
+        legal_text = legal_path.read_text(encoding='utf-8')
+        for required in ('Beef Gaming plc', 'MGA/CRP/237/2013', 'Licensed',
+                         'authorisation.mga.org.mt', 'tel:+49101110278'):
+            if required not in legal_text:
+                errors.append(f'Legal page missing required publisher/licence/contact detail {required!r}: {legal_path.relative_to(root)}')
+        if 'OGL/2024/169/0146' in legal_text:
+            errors.append(f'Superseded Curaçao licence reference remains in public legal page: {legal_path.relative_to(root)}')
+        if account_help_path.exists():
+            account_text = account_help_path.read_text(encoding='utf-8')
+            if 'tel:+49101110278' not in account_text:
+                errors.append(f'Account-help page missing supplied contact telephone link: {account_help_path.relative_to(root)}')
+            if 'OGL/2024/169/0146' in account_text:
+                errors.append(f'Superseded Curaçao licence reference remains in public account-help page: {account_help_path.relative_to(root)}')
+
     print(f'Public Markdown files by language: { {l:len(by_lang[l]) for l in LANGS} }')
     print(f'Logical page groups: {len(groups)}')
     for key, variants in groups.items():
