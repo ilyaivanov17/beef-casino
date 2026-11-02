@@ -12,10 +12,9 @@ build:
 
 ## Como a Beef Casino pesquisa e explica informação sobre casinos
 
-**Aviso para leitores em Portugal:** esta versão em português não significa que o Beef Casino esteja autorizado em Portugal. O SRIJ informa que apenas entidades licenciadas podem explorar jogos e apostas online e publica a [lista oficial de operadores, domínios e licenças](https://www.srij.turismodeportugal.pt/pt/jogos-e-apostas-online/entidades-licenciadas). O Beef Casino não foi identificado na lista consultada para esta revisão e não é apresentado aqui como operador autorizado em Portugal.
-
-
 A Beef Casino é um site informativo independente sobre jogos de casino online, mecânicas de slots, promoções, métodos de pagamento e segurança das contas. O nosso objetivo é esclarecer os detalhes importantes — não prometer ganhos, pressionar os leitores a depositar ou apresentar o jogo como fonte de rendimento. Não operamos um casino, não aceitamos apostas, não guardamos saldos de jogadores e não processamos depósitos ou levantamentos.
+
+**Aviso para leitores em Portugal:** esta versão em português não significa que o Beef Casino esteja autorizado em Portugal. O SRIJ informa que apenas entidades licenciadas podem explorar jogos e apostas online e publica a [lista oficial de operadores, domínios e licenças](https://www.srij.turismodeportugal.pt/pt/jogos-e-apostas-online/entidades-licenciadas). O Beef Casino não foi identificado na lista consultada para esta revisão e não é apresentado aqui como operador autorizado em Portugal.
 
 ### Experiência, conhecimento e responsabilidade editorial
 
