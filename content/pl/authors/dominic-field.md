@@ -16,8 +16,8 @@ bio: Dominic Field jest niezależnym autorem treści z wieloletnim doświadczeni
   o kasynach online, slotach, pokerze, zakładach sportowych i rozwoju branży iGaming.
 label: Kasyna online, sloty, poker, zakłady sportowe i branża iGaming
 social:
-  linkedin: https://ph.linkedin.com/in/dominic-field-5aa70a1b
-  website: https://www.dominicfield.com/
+  linkedin: ''
+  website: https://cleobetraslots.wordpress.com/
   instagram: ''
   x: ''
 verified: false
@@ -29,6 +29,8 @@ article_review_status: editorial-review-pending
 build:
   render: never
   list: always
+medium: https://medium.com/@glowingwolf3930
+substack: https://substack.com/@dominicfield1
 ---
 
 ## O Dominic Field
@@ -49,8 +51,8 @@ Przy porównywaniu gier i ofert kasynowych znaczenie mają pełny regulamin, kon
 
 ### Publiczne profile zawodowe
 
-[LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Website](https://www.dominicfield.com/)
+[Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/)
 
 | Rola | Zakres | Profil publiczny | Specjalizacja |
 | --- | --- | --- | --- |
-| Niezależny autor treści iGaming | Kasyna online, sloty, poker, zakłady sportowe i branża iGaming | [LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Website](https://www.dominicfield.com/) | Kasyna online, sloty, poker, zakłady sportowe i branża iGaming |
+| Niezależny autor treści iGaming | Kasyna online, sloty, poker, zakłady sportowe i branża iGaming | [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/) | Kasyna online, sloty, poker, zakłady sportowe i branża iGaming |
