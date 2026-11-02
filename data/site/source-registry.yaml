@@ -68,3 +68,27 @@ records:
   source_url: ''
   source_type: primary
   last_verified: ''
+- key: poland_gambling_support
+  description: KCPU official national addiction support contacts, including behavioural addiction helpline
+  source_url: 'https://kcpu.gov.pl/'
+  source_type: public_health_primary
+  last_verified: '2026-11-02'
+  verification_note: 'KCPU lists the behavioural addictions helpline 801 889 880 daily 17:00-22:00 (carrier charges may apply), and the general addiction helpline 800 199 990 daily 16:00-21:00 (free). Do not describe the general helpline as gambling-specific.'
+- key: spain_gambling_support
+  description: Official Spanish state lottery help-centre directory listing FEJAR and DGOJ RGIAJ self-exclusion information
+  source_url: 'https://www.loteriasyapuestas.es/es/juegoresponsable/centros-de-ayuda'
+  source_type: public_authority_primary
+  last_verified: '2026-11-02'
+  verification_note: 'SELAE lists FEJAR and its 900 200 225 helpline among help centres. RGIAJ information is maintained by DGOJ. Explain that the Spanish register covers operators subject to the Spanish system and does not imply coverage of foreign unlicensed sites.'
+- key: portugal_gambling_support
+  description: SRIJ official player support and self-exclusion information
+  source_url: 'https://www.srij.turismodeportugal.pt/pt/sos-jogadores/servicos-de-apoio-ao-jogador'
+  source_type: regulator_primary
+  last_verified: '2026-11-02'
+  verification_note: 'SRIJ lists ICAD Linha 1414 as free, anonymous and confidential, weekdays 10:00-18:00. SRIJ self-exclusion through its platform covers online gambling sites licensed in Portugal. Do not imply it blocks foreign unlicensed sites.'
+- key: japan_gambling_support
+  description: Ministry of Health, Labour and Welfare addiction support and local consultation centres
+  source_url: 'https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000070789.html'
+  source_type: public_authority_primary
+  last_verified: '2026-11-02'
+  verification_note: 'The Ministry directs people affected by gambling and families to local public health centres and mental health and welfare centres. Contact details and hours vary by locality; do not invent a nationwide gambling helpline number.'
