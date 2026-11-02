@@ -51,6 +51,7 @@ disableKinds = ['taxonomy', 'term']
   indexingEnabled = false  # Keep every public page noindex until the Beef Casino launch review is complete.
   authorProfilesIndexable = false  # Re-enable only after author permissions and profiles are confirmed.
   showExternalRatings = false
+  affiliatePolicy = '' # Explicitly choose affiliate-links or no-affiliate-links before production readiness.
   googleAnalyticsID = ''
 
 
