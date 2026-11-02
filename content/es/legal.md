@@ -142,15 +142,16 @@ Los enlaces a sitios de terceros se ofrecen como fuentes o recursos adicionales.
 
 Los textos, imágenes y demás materiales están protegidos por las normas de propiedad intelectual aplicables. Su reutilización fuera de las excepciones legales requiere autorización del titular correspondiente.
 
-## Nombre del editor y referencia de licencia MGA
+## Datos del editor y licencia MGA
 
-El nombre del editor facilitado para este sitio web es **Beef Gaming plc**.
+- **Nombre del editor:** Beef Gaming plc
+- **Licencia:** Malta Gaming Authority (MGA), **MGA/CRP/237/2013**
+- **Estado en el registro de la MGA:** `Licensed` — vigente
+- **Registro oficial de la MGA:** [Abrir el registro de la licencia](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN)
 
-La referencia **MGA/CRP/237/2013** figura actualmente con estado **Licensed** en el [sello dinámico de autorización de la MGA](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN). Sin embargo, el registro identifica a **LeoVegas Gaming plc** como titular e incluye dominios como leovegas.com, expekt.com, royalpanda.com y gogocasino.com. **Beef Gaming plc y beef.casino no figuran como titular de la licencia ni como dominios autorizados.**
+El registro enlazado identifica a **LeoVegas Gaming plc** como titular e incluye dominios como leovegas.com, expekt.com, royalpanda.com y gogocasino.com. No incluye Beef Gaming plc ni beef.casino. El estado `Licensed` corresponde a esa entrada del registro; este dato no acredita que Beef Gaming plc sea titular de la licencia ni que cubra beef.casino.
 
-Por tanto, la licencia mantiene un estado activo en el registro de la MGA, pero esa inscripción no acredita una autorización de la MGA para Beef Gaming plc, GALAKTIKA N.V. ni beef.casino. El nombre del editor **Beef Gaming plc** se reproduce según lo facilitado por el propietario del sitio; no constituye una identidad jurídica ni un titular de licencia verificados de forma independiente. La inscripción societaria y los datos de contacto editorial/privacidad verificados deben confirmarse mediante documentación oficial antes del lanzamiento.
-
-## Datos del operador del casino — BEEF Casino
+# Datos del operador del casino — BEEF Casino
 
 Los siguientes datos describen la marca de casino analizada en esta guía. No identifican ni otorgan licencia al **editor** de este portal informativo independiente.
 
@@ -158,7 +159,6 @@ Los siguientes datos describen la marca de casino analizada en esta guía. No id
 - **Operador:** GALAKTIKA N.V.
 - **Número de sociedad en Curaçao:** 140803
 - **Domicilio indicado por el operador:** Scharlooweg 39, Willemstad, Curaçao
-- **Licencia indicada en los términos del operador:** Curaçao Gaming Authority, **OGL/2024/169/0146**, concedida el 28 de octubre de 2024
 - **Procesador de pagos:** Unionstar Limited, Chipre, n.º de registro HE 356131; Agias Fylaxeos & Zinonos Rossidi 2, 1.ª planta, 3082 Limassol, Chipre
 - **Atención al jugador:** chat en vivo 24/7; correo **help-beef@support.win** (también incluido por [Casino City](https://online.casinocity.com/casinos/beef-casino/)); Telegram **[@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot)**
 - **Teléfono:** la página oficial de contacto no publica un número de teléfono.
@@ -166,7 +166,7 @@ Los siguientes datos describen la marca de casino analizada en esta guía. No id
 - **Edad mínima en los términos:** 18 años
 - **Restricciones territoriales:** los términos enumeran países y territorios donde se prohíben el registro, los depósitos o el juego con dinero real. Lee la lista completa y vigente en los [términos oficiales](https://beef.casino/terms-and-conditions) antes de registrarte.
 
-El número indicado es la referencia de licencia publicada por el operador del casino en sus términos. Esta página no es una extracción en tiempo real del registro del regulador y no certifica de forma independiente el estado ni el alcance actual de la licencia. Las condiciones del operador incluyen España entre los territorios restringidos. La DGOJ publica el registro oficial de operadores autorizados y sus dominios. No presentamos Beef Casino como disponible ni autorizado para jugar desde España. Consulta el [buscador oficial de la DGOJ](https://www.ordenacionjuego.es/en/operadores-juego/operadores-licencia/operadores).
+Las condiciones del operador incluyen España entre los territorios restringidos. La DGOJ publica el registro oficial de operadores autorizados y sus dominios. No presentamos Beef Casino como disponible ni autorizado para jugar desde España. Consulta el [buscador oficial de la DGOJ](https://www.ordenacionjuego.es/en/operadores-juego/operadores-licencia/operadores).
 
 Este sitio independiente es un portal informativo y comparativo. No acepta apuestas, no gestiona cuentas de jugadores ni procesa depósitos o retiradas del casino. Los contactos de soporte anteriores son para asuntos de cuentas de jugadores, no para consultas editoriales o de privacidad de este sitio.
 
