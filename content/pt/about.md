@@ -204,6 +204,8 @@ Ao comparar jogos e ofertas de casino, são importantes os termos completos, a v
 
 Dominic Field é um redator freelancer de iGaming com experiência prolongada em conteúdos sobre jogo. Os seus temas incluem casinos online, slots, póquer, apostas desportivas e a evolução do setor.
 
+**Perfis públicos:** [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/)
+
 ### Áreas de especialidade
 
 Casinos online, slots, póquer, apostas desportivas e setor de iGaming
@@ -246,11 +248,11 @@ Ao comparar jogos e ofertas de casino, são importantes os termos completos, a v
 
 ### Perfis profissionais públicos
 
-[Medium](https://medium.com/@JonPill)
+[Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/)
 
 | Função | Foco | Perfil público | Especialidade |
 | --- | --- | --- | --- |
-| Analista de jogos e jornalista sobre jogo | Estratégia de jogo, regras de póquer, jogos de casino e análise de mecânicas | [Medium](https://medium.com/@JonPill) | Estratégia de jogo, regras de póquer, jogos de casino e análise de mecânicas |
+| Analista de jogos e jornalista sobre jogo | Estratégia de jogo, regras de póquer, jogos de casino e análise de mecânicas | [Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/) | Estratégia de jogo, regras de póquer, jogos de casino e análise de mecânicas |
 
 ---
 
