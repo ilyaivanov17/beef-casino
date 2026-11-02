@@ -52,8 +52,8 @@ Bei Casino- und Bonusinformationen zählen die vollständigen Bedingungen, die k
 
 ### Öffentliche Berufsprofile
 
-[Medium](https://medium.com/@JonPill)
+[Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/)
 
 | Rolle | Schwerpunkt | Öffentliches Profil | Fachgebiet |
 | --- | --- | --- | --- |
-| Game Analyst und Glücksspieljournalist | Spielstrategien, Pokerregeln, Casinospiele und Analyse von Spielmechaniken | [Medium](https://medium.com/@JonPill) | Spielstrategien, Pokerregeln, Casinospiele und Analyse von Spielmechaniken |
+| Game Analyst und Glücksspieljournalist | Spielstrategien, Pokerregeln, Casinospiele und Analyse von Spielmechaniken | [Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/) | Spielstrategien, Pokerregeln, Casinospiele und Analyse von Spielmechaniken |
