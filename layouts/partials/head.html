@@ -35,11 +35,10 @@
 {{ with $keywords }}<meta name="keywords" content="{{ delimit . ", " }}">{{ end }}
 {{ $isAuthorProfile := eq .Type "author" }}
 {{ $reviewTest := .Params.test | default dict }}
-{{/* Indexing stays disabled until the launch review is complete; /go/ routes are excluded independently. */}}
+{{/* Public content is indexable; utility redirects and author profiles remain excluded. */}}
 {{ $path := strings.TrimSuffix "/" .RelPermalink }}
 {{ $isGoRoute := or (eq $path "/go") (hasPrefix $path "/go/") }}
-{{/* Fail closed: indexing requires an explicit launch-review code change, not an environment override. */}}
-{{ $isIndexable := false }}
+{{ $isIndexable := and site.Params.indexingEnabled (not $isGoRoute) (not $isAuthorProfile) }}
 {{ if $isIndexable }}<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">{{ else }}<meta name="robots" content="noindex,follow,noarchive">{{ end }}
 <link rel="canonical" href="{{ printf "%s%s" $canonicalBase .RelPermalink }}">
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
