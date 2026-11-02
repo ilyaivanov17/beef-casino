@@ -64,7 +64,7 @@ This page explains how Beef Casino organises information about games, bonus offe
 
 Details that may change—especially bonus terms, payment methods, limits and availability—should be checked against the provider’s current information before use. If a catalogue entry does not contain a value, we label it as not listed. That does not mean the value is zero or that no restriction exists.
 
-For operator and licence information, we link to the provider’s official privacy notice. Company details in that notice refer to the casino operator and do not automatically identify the publisher of this information website. Sources need to be read according to their role: primary sources are relevant for current provider terms; a comparison website offers an external perspective but does not replace the provider’s own terms.
+For operator identity and current conditions, we link to the provider’s official terms and contact pages. Those details refer to the casino operator and do not automatically identify the publisher of this information website. Licence status and authorised domains should be checked against the relevant regulator’s register. Sources need to be read according to their role: primary sources are relevant for current provider terms; a comparison website offers an external perspective but does not replace the provider’s own terms.
 
 ## Authors and editorial contribution
 
