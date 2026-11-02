@@ -142,3 +142,7 @@ The first localization remediation pass is now applied to the four non-German la
 - The PL, ES, PT and JA bonus guides are now marked `editorial-review-pending`; previously stored reviewer/date metadata was removed because substantive edits require a fresh human review.
 - The local legal pages received the same jurisdiction-specific caveats but are not certified as legal advice or final legal notices.
 - These edits are risk-control notices, not a determination of every country's full gambling law. Market-specific product permissions and the operator's complete current restricted-territory list still require legal/editorial verification.
+
+### 11. Market notices added to the four localized landing pages
+
+The PL, ES, PT and JA locale landing pages now carry a concise jurisdiction-specific notice immediately after the introductory paragraph. Each notice links to the relevant official regulator or authority and states that language availability does not establish market authorization. The Japanese notice explicitly warns against online casino gambling from within Japan. These landing-page notices complement the more detailed bonus and legal-page warnings; they do not constitute legal clearance.
