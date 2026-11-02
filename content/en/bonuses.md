@@ -4,7 +4,7 @@ description: A practical guide to wagering requirements, expiry dates, game cont
 type: page
 author: cristina-tudose
 seo_title: Casino bonus terms explained | Beef Casino
-lastmod: '2026-10-30'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -144,7 +144,7 @@ A specified amount must be wagered 30 times. The terms must say whether that amo
 No. Contribution depends on the promotion and the games listed in its terms.
 
 ### What is Max Cashout?
-It is a cap on the amount payable from a promotion. If the cap is €100, no more than €100 of a €500 bonus-related win may be paid where the clause applies to that win.
+30x is a wagering multiplier: a specified amount must be wagered 30 times. For a €100 bonus with 30x applied to the bonus only, that means €3,000 in eligible stakes. If the requirement applies to the deposit plus bonus, the calculation base is higher. Check the promotion terms to see which amount counts and which games contribute.
 
 ### Can I withdraw before completing wagering?
 That may cancel the bonus and related winnings. Check the withdrawal rules first.
