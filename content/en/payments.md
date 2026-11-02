@@ -80,7 +80,7 @@ Use only payment methods you own or are authorised to use. Never share passwords
 
 ## Compare payment methods directly
 
-The previously listed minimums, maximums and processing times could not be substantiated from a current public operator source. Confirm all details in the cashier for the specific country and account.
+The payment-method names below are catalogue references, not confirmation that the operator currently offers them to every account. Previously listed minimums, maximums, processing times and promotion notes could not be substantiated from a current public operator source. Confirm method availability and all terms in the cashier for the specific country and account.
 
 | Payment method | Type | Minimum | Maximum | Listed timing |
 | --- | --- | --- | --- | --- |
@@ -116,7 +116,7 @@ This detail page consolidates the payment information stored for Bank transfer. 
 | Payment type | Bank transfer | Check whether the method is enabled for deposits, withdrawals or both. |
 | Minimum amount | Check current cashier | Current details depend on country and account. |
 | Maximum amount | Check current cashier | Current details depend on country and account. |
-| Listed timing | 1–3 business days | This is not a guarantee; bank days and verification may cause delays. |
+| Listed timing | Check current cashier | No current processing estimate has been independently verified. |
 | Bonus note | — | A payment method may be excluded from particular promotions. |
 
 ### Compare other payment methods
@@ -157,7 +157,7 @@ This detail page consolidates the payment information stored for Bitcoin. These 
 | Minimum amount | Check current cashier | Current details depend on country and account. |
 | Maximum amount | Check current cashier | Current details depend on country and account. |
 | Listed timing | Check current cashier | Current details depend on country and account. |
-| Bonus note | +150% auf 1. deposit | A payment method may be excluded from particular promotions. |
+| Bonus note | Not verified; check current offer terms | A payment method may be excluded from particular promotions. |
 
 ### Compare other payment methods
 
@@ -197,7 +197,7 @@ This detail page consolidates the payment information stored for Ethereum. These
 | Minimum amount | Check current cashier | Current details depend on country and account. |
 | Maximum amount | Check current cashier | Current details depend on country and account. |
 | Listed timing | Check current cashier | Current details depend on country and account. |
-| Bonus note | +150% auf 1. deposit | A payment method may be excluded from particular promotions. |
+| Bonus note | Not verified; check current offer terms | A payment method may be excluded from particular promotions. |
 
 ### Compare other payment methods
 
@@ -237,7 +237,7 @@ This detail page consolidates the payment information stored for Mastercard. The
 | Minimum amount | Check current cashier | Current details depend on country and account. |
 | Maximum amount | Check current cashier | Current details depend on country and account. |
 | Listed timing | Check current cashier | Current details depend on country and account. |
-| Bonus note | +100% on first deposit | A payment method may be excluded from particular promotions. |
+| Bonus note | Not verified; check current offer terms | A payment method may be excluded from particular promotions. |
 
 ### Compare other payment methods
 
@@ -277,7 +277,7 @@ This detail page consolidates the payment information stored for Neteller. These
 | Minimum amount | Check current cashier | Current details depend on country and account. |
 | Maximum amount | Check current cashier | Current details depend on country and account. |
 | Listed timing | Check current cashier | Current details depend on country and account. |
-| Bonus note | +100% on first deposit | A payment method may be excluded from particular promotions. |
+| Bonus note | Not verified; check current offer terms | A payment method may be excluded from particular promotions. |
 
 ### Compare other payment methods
 
@@ -357,7 +357,7 @@ This detail page consolidates the payment information stored for Skrill. These v
 | Minimum amount | Check current cashier | Current details depend on country and account. |
 | Maximum amount | Check current cashier | Current details depend on country and account. |
 | Listed timing | Check current cashier | Current details depend on country and account. |
-| Bonus note | +100% on first deposit | A payment method may be excluded from particular promotions. |
+| Bonus note | Not verified; check current offer terms | A payment method may be excluded from particular promotions. |
 
 ### Compare other payment methods
 
@@ -397,7 +397,7 @@ This detail page consolidates the payment information stored for Visa. These val
 | Minimum amount | Check current cashier | Current details depend on country and account. |
 | Maximum amount | Check current cashier | Current details depend on country and account. |
 | Listed timing | Check current cashier | Current details depend on country and account. |
-| Bonus note | +100% on first deposit | A payment method may be excluded from particular promotions. |
+| Bonus note | Not verified; check current offer terms | A payment method may be excluded from particular promotions. |
 
 ### Compare other payment methods
 
