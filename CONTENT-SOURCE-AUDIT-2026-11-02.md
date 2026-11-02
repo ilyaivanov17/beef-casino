@@ -377,3 +377,8 @@ Final correction:
 - The author directory index pages remain generated with `noindex`; all 42 individual author source files remain `build.render: never` and `noindex: true`.
 
 Cloudflare Pages applies `_redirects` rules at request time and supports path placeholders such as `:slug`; these rules avoid emitting client-side alias HTML pages. Identity, affiliation and publication permission remain unverified.
+
+
+## 26. Remove a page alias that shadowed a real static image
+
+The German About page retained an alias for `/images/guides/casino-editorial.webp`, but the repository contains the actual static asset at that exact path. Removed the conflicting page alias so the real image is served. The other German legacy editorial aliases remain unchanged; localized EN / PL / ES / PT / JA routes are handled by the explicit Cloudflare Pages redirect rules in `static/_redirects`.

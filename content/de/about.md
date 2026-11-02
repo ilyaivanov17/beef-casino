@@ -14,7 +14,6 @@ aliases:
 - /editorial/
 slug: about
 screenshots:
-- /images/guides/casino-editorial.webp
 screenshots_note: 'Illustrative redaktionelle Grafik, kein echter Screenshot einer Betreiberoberfläche.'
 ---
 
