@@ -6,7 +6,6 @@ type: authors
 date: 2026-09-27
 lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
-noindex: true
 build:
   render: always
   list: always
@@ -16,11 +15,11 @@ build:
 
 ## Perfis profissionais públicos
 
-Os nomes e links abaixo são apresentados apenas como referências profissionais públicas. Não confirmámos de forma independente que estas pessoas trabalhem atualmente com a Beef Casino ou contribuam para os seus conteúdos, e não está documentada autorização para publicar estes perfis. A inclusão não implica colaboração, recomendação ou revisão de qualquer página. Este diretório continuará fora dos motores de busca até serem confirmadas a relação, a autorização de publicação e a exatidão dos links.
+Os nomes e links abaixo são apresentados apenas como referências profissionais públicas. Não confirmámos de forma independente que estas pessoas trabalhem atualmente com a Beef Casino ou contribuam para os seus conteúdos, e não está documentada autorização para publicar estes perfis. A inclusão não implica colaboração, recomendação ou revisão de qualquer página. Os perfis individuais não são publicados porque a relação profissional e a autorização para publicar biografias não foram confirmadas. Este diretório contém apenas as referências profissionais públicas ligadas abaixo e não implica que estas pessoas colaborem com a Beef Casino.
 
 Esta página reúne sete perfis profissionais públicos apenas como referências contextuais. A relação atual destas pessoas com a Beef Casino e a autorização para publicar os perfis não foram confirmadas de forma independente.
 
-O diretório também ajuda a explorar os conteúdos editoriais. As áreas profissionais declaradas contextualizam os materiais sobre jogos, promoções e pagamentos. Uma biografia profissional não é usada como prova de um resultado de jogo específico nem de ganhos pessoais.
+O diretório também ajuda a explorar os conteúdos editoriais. As áreas profissionais declaradas pelas pessoas listadas contextualizam os materiais sobre jogos, promoções e pagamentos. Uma biografia profissional não é usada como prova de um resultado de jogo específico nem de ganhos pessoais.
 
 | Autor | Especialidade | Perfil público |
 |---|---|---|
