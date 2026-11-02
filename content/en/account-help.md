@@ -128,7 +128,7 @@ Common topics include account registration, verification, bonus terms, payments,
 
 **Payment processor:** Unionstar Limited, Cyprus company no. HE 356131, Agias Fylaxeos & Zinonos Rossidi 2, 1st Floor, 3082 Limassol, Cyprus.
 
-**Player support:** 24/7 live chat; email help-beef@support.win (also listed by [Casino City](https://online.casinocity.com/casinos/beef-casino/)); Telegram [@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot). Telephone: [+49 10 111 0278](tel:+49101110278) (contact number supplied for this site).
+**Player support:** 24/7 live chat; email help-beef@support.win (also listed by [Casino City](https://online.casinocity.com/casinos/beef-casino/)); Telegram [@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot). Telephone: [+49 10 111 0278](tel:+49101110278) (telephone number confirmed by the site owner).
 
 The official site lists slots, live casino, instant games, table games, sports and esports. The terms set a minimum age of 18 and name restricted territories; check the full current list before registering. These are details of the casino brand, not the publisher of this independent guide.
 
