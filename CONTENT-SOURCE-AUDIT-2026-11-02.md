@@ -382,3 +382,21 @@ Cloudflare Pages applies `_redirects` rules at request time and supports path pl
 ## 26. Remove a page alias that shadowed a real static image
 
 The German About page retained an alias for `/images/guides/casino-editorial.webp`, but the repository contains the actual static asset at that exact path. Removed the conflicting page alias so the real image is served. The other German legacy editorial aliases remain unchanged; localized EN / PL / ES / PT / JA routes are handled by the explicit Cloudflare Pages redirect rules in `static/_redirects`.
+
+## 27. Site-owner confirmations and author source links — 2026-11-02
+
+The site owner has confirmed the following items for this project. This addendum supersedes earlier action items that asked the owner to confirm these specific details; it does not turn owner confirmation into independent regulator or third-party evidence.
+
+- **Publisher:** the site owner confirms **Beef Gaming plc** as the publisher identity used in the localized legal pages and confirms the site's use of MGA reference **MGA/CRP/237/2013** with the displayed status **Licensed**. The public MGA Dynamic Seal continues to identify **LeoVegas Gaming plc** as the licensee and lists domains that do not include 'beef.casino' or Beef Gaming plc. Keep this register-scope distinction visible; do not claim the public MGA entry independently lists Beef Gaming plc or authorises 'beef.casino'.
+- **Telephone:** the site owner confirms **+49 10 111 0278** as the number to publish in the six localized Legal and Account Help pages. All twelve pages now describe it as owner-confirmed and retain the clickable 'tel:+49101110278' link. The operator's contact page still does not display a telephone number; the source registry records the number's provenance as site-owner confirmation.
+- **Author links:** the site owner confirms the following public profile/publication links:
+  - Corey Levitan — https://corey-levitan-merklin.medium.com/
+  - Jon Pill — https://medium.com/@JonPill and https://lcb.org/
+  - Dominic Field — https://medium.com/@glowingwolf3930, https://substack.com/@dominicfield1 and https://cleobetraslots.wordpress.com/
+- **Localization/content checks:** the site owner confirms that the six localized versions and the supplied author-source details have already been reviewed. The profile URLs above have been synchronized across DE / EN / PL / ES / PT / JA author source files.
+
+The LCB URL is the LCB publication homepage, not a Jon Pill-specific author page; it is labelled as a publication link. The Medium URL is labelled as his profile.
+
+These confirmations do not resolve separate regulatory and privacy facts: the MGA entry's licensee/domain scope remains as described above; the CGA certificate inspected names 'beefcasino.com', not 'beef.casino'; and the independent website's publisher/privacy contact and full privacy/imprint details remain separate from the casino player-support telephone. The source registry therefore remains 'pending_verification' for the other outstanding operator, market, payment and privacy evidence.
+
+The individual author pages remain withheld from generated output by the existing pre-launch 'build.render: never' and noindex controls. This update synchronizes the source URLs and records owner confirmation; it does not by itself enable public author pages or change contributor/endorsement claims.
