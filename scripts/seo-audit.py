@@ -63,7 +63,11 @@ def is_settings(path: Path):
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[1]); args=ap.parse_args()
     root=args.root.resolve(); content=root/'content'; errors=[]; warnings=[]
-    # Configuration was parsed before page checks so author indexing policy can be enforced consistently.
+    cfg_path = root/'hugo.toml'
+    cfg = cfg_path.read_text(encoding='utf-8') if cfg_path.exists() else ''
+    cfg_data = tomllib.loads(cfg) if cfg else {}
+    params = cfg_data.get('params', {})
+    # Author pages stay noindex until the project explicitly verifies identities and publication permission.
     author_profiles_indexable = bool(params.get('authorProfilesIndexable', False))
     files=list(content.rglob('*.md'))
     by_lang={l:[] for l in LANGS}; groups=collections.defaultdict(dict)
@@ -148,10 +152,6 @@ def main():
             allow={'FAQ','Cookies','Cashback','LinkedIn','Website','Code','Minimum','Maximum','Beef Casino','RTP','SEO','VIP','Live','OK','EUR','USD','BTC','ETH','KYC','URL','JSON-LD'}
             same=[k for k,v in dui.items() if isinstance(v,str) and len(v)>10 and v==ui.get(k) and v not in allow and not re.search(r'^[0-9 ./+→–-]+$',v)]
             if same: warnings.append(f'{lang}: {len(same)} UI strings unchanged from German: {same[:12]}')
-    cfg_path = root/'hugo.toml'
-    cfg = cfg_path.read_text(encoding='utf-8') if cfg_path.exists() else ''
-    cfg_data = tomllib.loads(cfg) if cfg else {}
-    params = cfg_data.get('params', {})
     if "defaultContentLanguage = 'de'" not in cfg:
         errors.append("Missing expected Hugo config: defaultContentLanguage = 'de'")
     if params.get('productionReady', False):
