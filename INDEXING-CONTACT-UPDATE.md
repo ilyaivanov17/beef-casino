@@ -1,11 +1,25 @@
-# Indexing and contact update
+# Indexing and contact status — current
 
-- `params.indexingEnabled` is enabled in `hugo.toml`.
-- The shared head template emits `index,follow` directives for public pages. The `/go/` route and its descendants are excluded from indexing.
-- Hugo robots.txt output and sitemap generation remain enabled.
-- The contact details in the localized settings and legal pages must be checked against the operating entity's official records before launch.
-- The production configuration flag is enabled, but this is a technical configuration value, not independent verification of the operator, licence, payment details, bonus terms, or legal claims.
+Last reconciled: 2026-11-02
 
-## Indexing limitations
+The older notes in this file describing indexing as enabled are superseded.
 
-The configuration permits crawling and indexing; it cannot guarantee that Google or another search engine will include every URL. The deployed pages must be reachable, return the expected HTTP status, and remain accessible to crawlers. Submit the production sitemap in Search Console after deployment.
+## Current configuration
+
+- Production domain: `https://beef.slot-reviews.com/`
+- `params.productionReady = false`
+- `params.indexingEnabled = false`
+- `params.authorProfilesIndexable = false`
+- HTML robots metadata remains `noindex,follow,noarchive`.
+- Static hosting headers include a site-wide `X-Robots-Tag: noindex, follow`.
+- The production site is not approved for search indexing.
+
+## Contact and operator verification
+
+Localized editorial settings currently leave operator name, email, phone and address blank and retain `verification_status: pending_verification` plus `contact_verification_required: true`.
+
+These values must be verified against authoritative records before publication. Do not populate them from guesses, historical audit notes or generic templates.
+
+## Release rule
+
+Do not enable indexing, submit the sitemap for indexing, or describe the site as launch-approved until operator/legal/contact verification and editorial review are complete and the site owner explicitly approves launch. A technical configuration flag or successful build is not evidence of factual or legal verification.
