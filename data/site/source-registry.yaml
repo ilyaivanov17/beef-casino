@@ -92,3 +92,15 @@ records:
   source_type: public_authority_primary
   last_verified: '2026-11-02'
   verification_note: 'The Ministry directs people affected by gambling and families to local public health centres and mental health and welfare centres. Contact details and hours vary by locality; do not invent a nationwide gambling helpline number.'
+- key: germany_gambling_support
+  description: BIÖG official nationwide telephone counselling for gambling addiction
+  source_url: 'https://www.bioeg.de/service/beratungsangebote/gluecksspielsucht/'
+  source_type: public_health_primary
+  last_verified: '2026-11-02'
+  verification_note: 'BIÖG confirms free phone counselling at 0800 1 37 27 00, Monday-Thursday 10:00-22:00 and Friday-Sunday 10:00-18:00. Recheck opening hours before launch.'
+- key: international_gambling_support
+  description: Gambling Therapy global online support service
+  source_url: 'https://gamblingtherapy.org/where-can-i-get-help/'
+  source_type: specialist_support_service
+  last_verified: '2026-11-02'
+  verification_note: 'Gambling Therapy describes a free global service with multilingual support and country-level referral information. Do not describe it as a government helpline or substitute it for local emergency services.'
