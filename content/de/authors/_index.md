@@ -6,7 +6,6 @@ type: authors
 date: 2026-09-27
 lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
-noindex: true
 build:
   render: always
   list: always
@@ -16,11 +15,11 @@ build:
 
 ## Öffentliche Berufsprofile
 
-Die folgenden Namen und Links dienen ausschließlich als öffentliche berufliche Hintergrundinformationen. Es wurde nicht unabhängig bestätigt, dass diese Personen derzeit für Beef Casino arbeiten oder Inhalte beisteuern; eine Freigabe zur Veröffentlichung der Profile ist nicht dokumentiert. Die Aufnahme bedeutet weder eine Zugehörigkeit noch eine Empfehlung oder Prüfung einzelner Seiten. Dieses Verzeichnis bleibt nicht indexierbar, bis Zugehörigkeit, Veröffentlichungsfreigabe und Linkziele geprüft sind.
+Die folgenden Namen und Links dienen ausschließlich als öffentliche berufliche Hintergrundinformationen. Es wurde nicht unabhängig bestätigt, dass diese Personen derzeit für Beef Casino arbeiten oder Inhalte beisteuern; eine Freigabe zur Veröffentlichung der Profile ist nicht dokumentiert. Die Aufnahme bedeutet weder eine Zugehörigkeit noch eine Empfehlung oder Prüfung einzelner Seiten. Einzelne Profilseiten werden nicht veröffentlicht, solange Zugehörigkeit und die Erlaubnis zur Veröffentlichung von Biografien nicht bestätigt sind. Dieses Verzeichnis enthält ausschließlich die unten verlinkten öffentlichen beruflichen Quellen.
 
 Diese Seite führt sieben öffentliche Berufsprofile ausschließlich als Hintergrundinformationen auf. Eine aktuelle Zusammenarbeit mit Beef Casino und die Erlaubnis zur Veröffentlichung sind nicht unabhängig bestätigt. Die Profile nennen ihre Fachgebiete, ordnen ihren beruflichen Hintergrund ein und verlinken auf öffentliche Profile. Dadurch können Leser nachvollziehen, welche Erfahrung die jeweilige Person in den Themen iGaming, Casino-Journalismus, Spielanalysen, Boni oder redaktioneller Arbeit mitbringt.
 
-Die Autorenseite ist zugleich ein Einstieg in die Redaktion: Die jeweiligen beruflichen Schwerpunkte helfen dabei, Casino-Informationen und Fragen rund um Spiele, Aktionen und Zahlungen fachlich einzuordnen. Angaben zu konkreten Spielrunden oder persönlichen Gewinnen werden nicht aus einer Biografie abgeleitet.
+Das Verzeichnis bietet zugleich einen Einstieg in die redaktionellen Inhalte: Die angegebenen beruflichen Schwerpunkte helfen dabei, Informationen zu Casinospielen, Aktionen und Zahlungen einzuordnen. Angaben zu konkreten Spielrunden oder persönlichen Gewinnen werden nicht aus einer Biografie abgeleitet.
 
 | Autor | Schwerpunkt | Öffentliches Profil |
 |---|---|---|
