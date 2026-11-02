@@ -2,13 +2,13 @@
 title: Corey Levitan
 description: Corey Levitan covers entertainment, dining and gambling in Las Vegas. His career includes six years reporting
   for the Las Vegas Review-Journal; he…
-seo_title: Corey Levitan – Journalist and casino writer | Instant Casino
+seo_title: Corey Levitan – Journalist and casino writer | Beef Casino
 type: author
 slug: corey-levitan
 aliases:
 - /en/authors/author-1/
 date: '2026-09-27'
-lastmod: '2026-10-17'
+lastmod: '2026-11-02'
 author_id: author-1
 role: Journalist and casino writer
 photo: images/Corey_Levitan.jpg
@@ -39,10 +39,8 @@ Corey Levitan covers entertainment, dining and gambling in Las Vegas. His career
 
 Las Vegas, gambling news, entertainment and casino journalism
 
-### Editorial contribution at Instant Casino
-
-At Instant Casino, this profile belongs to the editorial work covering casino information, game explainers and comparisons of offer terms. The subject area shapes the approach: game mechanics are explained through available game data, bonus details are structured by their conditions, and payment methods are compared using the listed limits and processing times.
-
+### Profile context
+This profile summarises publicly available professional information. The listed subject areas describe professional background; they do not verify personal testing, game outcomes or an endorsement of any operator.
 ### How to use this profile
 
 When comparing casino games and offers, the full terms, the specific game version and the rules shown for the relevant account matter. Editorial comparisons should separate recorded figures from interpretation and link to relevant detail pages and primary information. This profile describes professional subject areas; it does not replace checking the terms of an individual offer.
