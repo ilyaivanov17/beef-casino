@@ -196,7 +196,7 @@ ui:
   editorial_by: Editorial team
   last_updated: Last updated
   public_profile: Public profile
-  author_profiles_pending: Meet the Beef Casino contributors and explore their public professional profiles.
+  author_profiles_pending: Public professional profiles are background references only; affiliation and publication permission have not been verified.
   related_content: Related content
   related_content_title: Related pages
   related_bonuses: Bonuses and terms
