@@ -1,7 +1,6 @@
 # Production canonical domain supplied for this project.
 baseURL = 'https://beef.slot-reviews.com/'
-# Keep individual author pages out of generated output until identity, affiliation and publication permission are confirmed.
-ignoreFiles = ['authors/(arthur-mustoe|corey-levitan|cristina-tudose|dan-michalski|dominic-field|jon-pill|marco-ibarra)\.md$']
+# Individual author source files must set build.render: never until identity, affiliation and publication permission are confirmed.
 title = "Beef Casino"
 defaultContentLanguage = 'de'
 defaultContentLanguageInSubdir = false

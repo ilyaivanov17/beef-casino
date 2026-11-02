@@ -27,7 +27,7 @@ name: Corey Levitan
 noindex: true
 article_review_status: editorial-review-pending
 build:
-  render: always
+  render: never
   list: always
 medium: https://corey-levitan-merklin.medium.com/
 ---

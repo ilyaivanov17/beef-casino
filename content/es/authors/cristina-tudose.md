@@ -28,7 +28,7 @@ name: Cristina Tudose
 noindex: true
 article_review_status: editorial-review-pending
 build:
-  render: always
+  render: never
   list: always
 ---
 

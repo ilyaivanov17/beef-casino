@@ -170,9 +170,14 @@ def main():
                 if not os.path.isfile(asset_path):
                     errors.append(f"{path}: screenshot asset is missing: {image_ref}")
 
-        # Files marked build.render=never are source/configuration records, not public pages.
+        # Non-rendered author profiles remain source content and must still pass locale/content checks.
+        # Other build.render=never files are configuration records, not public pages.
         build_settings = fm.get("build", {})
-        if isinstance(build_settings, dict) and str(build_settings.get("render", "")).strip("'\"") == "never":
+        if (
+            isinstance(build_settings, dict)
+            and str(build_settings.get("render", "")).strip("'\"") == "never"
+            and fm.get("type") != "author"
+        ):
             continue
         key, lang = page_key(path, os.path.join(root, "content"))
         pages[key][lang] = path

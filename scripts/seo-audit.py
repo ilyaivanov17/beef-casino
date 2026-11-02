@@ -76,7 +76,14 @@ def main():
         lang=page_lang(p)
         fm,body,whole=parse(p)
         render=fm.get('build',{}).get('render') if isinstance(fm.get('build'),dict) else None
-        if render=='never':
+        is_author_profile_source = fm.get('type') == 'author'
+        # Keep unverified author sources in the six-locale content audit, but never render them.
+        if is_author_profile_source:
+            if author_profiles_indexable and render == 'never':
+                errors.append(f'Author profile must be renderable while authorProfilesIndexable=true: {p.relative_to(root)}')
+            elif not author_profiles_indexable and render != 'never':
+                errors.append(f'Unverified author profile must use build.render: never: {p.relative_to(root)}')
+        if render == 'never' and not is_author_profile_source:
             if p.parent.name!='editorial': errors.append(f'Public content unexpectedly render: never: {p.relative_to(root)}')
             continue
         rel=p.relative_to(content).as_posix()

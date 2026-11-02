@@ -332,3 +332,16 @@ The latest full GitHub Actions validation on commit `ba8ea96f8450b9dd399a555a597
 - upload of the `beef-casino-public` artifact (17,807,339 bytes).
 
 The Cloudflare Pages status check for the same commit also completed successfully. This confirms the branch preview deployment pipeline, not production publication. Production remains unchanged and noindex remains enabled.
+
+
+## 22. Generated-output regression test and corrected author-page exclusion
+
+A new generated-output regression check on commit `ddeae47` found that the previous `ignoreFiles` setting did not prevent individual author pages from being emitted by this multilingual Hugo build: 35 individual author HTML files appeared across five locale output trees. The earlier statement in section 20 that all 42 individual profiles were already excluded from generated output is superseded by this observed build result.
+
+Corrective change:
+- Set `build.render: never` on all 42 individual author source files (seven profiles in each of DE / EN / PL / ES / PT / JA), while `authorProfilesIndexable=false`.
+- Keep these source files in the six-locale static content audit so their required metadata and translation coverage continue to be checked.
+- Make `seo-audit.py` require `build.render: never` for each individual author profile while profiles are unverified, and reject that setting if author profiles are later marked indexable.
+- Make the generated SEO check fail if an individual author HTML page appears in `public/`; the author-directory index pages remain separately rendered with `noindex`.
+
+This is a build-output control, not verification of the people, their biographies, their affiliation or permission to publish. All author identity and publication-permission gates remain pending.
