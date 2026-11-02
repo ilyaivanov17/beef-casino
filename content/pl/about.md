@@ -98,6 +98,10 @@ Powiązane strony: [profile autorów]({{< relref "about" >}}), [FAQ]({{< relref 
 
 ---
 
+## Informacja o profilach publicznych
+
+Poniższe profile zamieszczono wyłącznie jako publiczne informacje zawodowe. Nie potwierdziliśmy niezależnie aktualnej współpracy wymienionych osób z Beef Casino ani zgody na publikację tych biografii. Umieszczenie profilu nie oznacza autorstwa, poparcia ani sprawdzenia jakiejkolwiek strony Beef Casino.
+
 ## Arthur Mustoe
 
 ## O Arthur Mustoe
@@ -108,9 +112,9 @@ Arthur Mustoe jest niezależnym autorem treści z Wielkiej Brytanii, specjalizuj
 
 Recenzje kasyn i slotów, zasady gier, informacje o dostawcach i treści uwzględniające zgodność
 
-### Wkład redakcyjny w Beef Casino
+### Kontekst profilu publicznego
 
-W Beef Casino profil należy do pracy redakcyjnej dotyczącej informacji o kasynach, objaśnień gier i porównywania warunków ofert. Specjalizacja wyznacza sposób prezentacji: mechanika gier jest opisywana na podstawie dostępnych danych, bonusy porządkuje się według warunków, a metody płatności zestawia według limitów i podanego czasu realizacji.
+Ten profil opisuje wyłącznie publicznie dostępne informacje zawodowe. Aktualna współpraca tej osoby z Beef Casino ani zgoda na publikację biografii nie zostały niezależnie potwierdzone. Umieszczenie profilu nie oznacza autorstwa, poparcia ani sprawdzenia jakiejkolwiek strony Beef Casino.
 
 ### Jak korzystać z tego profilu
 
@@ -136,9 +140,9 @@ Corey Levitan opisuje rozrywkę, gastronomię i hazard w Las Vegas. Jego kariera
 
 Las Vegas, wiadomości o hazardzie, rozrywka i dziennikarstwo kasynowe
 
-### Wkład redakcyjny w Beef Casino
+### Kontekst profilu publicznego
 
-W Beef Casino profil należy do pracy redakcyjnej dotyczącej informacji o kasynach, objaśnień gier i porównywania warunków ofert. Specjalizacja wyznacza sposób prezentacji: mechanika gier jest opisywana na podstawie dostępnych danych, bonusy porządkuje się według warunków, a metody płatności zestawia według limitów i podanego czasu realizacji.
+Ten profil opisuje wyłącznie publicznie dostępne informacje zawodowe. Aktualna współpraca tej osoby z Beef Casino ani zgoda na publikację biografii nie zostały niezależnie potwierdzone. Umieszczenie profilu nie oznacza autorstwa, poparcia ani sprawdzenia jakiejkolwiek strony Beef Casino.
 
 ### Jak korzystać z tego profilu
 
@@ -164,9 +168,9 @@ Cristina Tudose tworzy treści i teksty marketingowe w języku angielskim i rumu
 
 Wielojęzyczne treści iGaming, recenzje kasyn, bonusy, opisy gier i SEO
 
-### Wkład redakcyjny w Beef Casino
+### Kontekst profilu publicznego
 
-W Beef Casino profil należy do pracy redakcyjnej dotyczącej informacji o kasynach, objaśnień gier i porównywania warunków ofert. Specjalizacja wyznacza sposób prezentacji: mechanika gier jest opisywana na podstawie dostępnych danych, bonusy porządkuje się według warunków, a metody płatności zestawia według limitów i podanego czasu realizacji.
+Ten profil opisuje wyłącznie publicznie dostępne informacje zawodowe. Aktualna współpraca tej osoby z Beef Casino ani zgoda na publikację biografii nie zostały niezależnie potwierdzone. Umieszczenie profilu nie oznacza autorstwa, poparcia ani sprawdzenia jakiejkolwiek strony Beef Casino.
 
 ### Jak korzystać z tego profilu
 
@@ -192,9 +196,9 @@ Dan Michalski jest doświadczonym dziennikarzem i redaktorem zajmującym się ha
 
 Branża hazardowa, media kasynowe, analiza redakcyjna i technologia
 
-### Wkład redakcyjny w Beef Casino
+### Kontekst profilu publicznego
 
-W Beef Casino profil należy do pracy redakcyjnej dotyczącej informacji o kasynach, objaśnień gier i porównywania warunków ofert. Specjalizacja wyznacza sposób prezentacji: mechanika gier jest opisywana na podstawie dostępnych danych, bonusy porządkuje się według warunków, a metody płatności zestawia według limitów i podanego czasu realizacji.
+Ten profil opisuje wyłącznie publicznie dostępne informacje zawodowe. Aktualna współpraca tej osoby z Beef Casino ani zgoda na publikację biografii nie zostały niezależnie potwierdzone. Umieszczenie profilu nie oznacza autorstwa, poparcia ani sprawdzenia jakiejkolwiek strony Beef Casino.
 
 ### Jak korzystać z tego profilu
 
@@ -220,9 +224,9 @@ Dominic Field jest niezależnym autorem treści z wieloletnim doświadczeniem w 
 
 Kasyna online, sloty, poker, zakłady sportowe i branża iGaming
 
-### Wkład redakcyjny w Beef Casino
+### Kontekst profilu publicznego
 
-W Beef Casino profil należy do pracy redakcyjnej dotyczącej informacji o kasynach, objaśnień gier i porównywania warunków ofert. Specjalizacja wyznacza sposób prezentacji: mechanika gier jest opisywana na podstawie dostępnych danych, bonusy porządkuje się według warunków, a metody płatności zestawia według limitów i podanego czasu realizacji.
+Ten profil opisuje wyłącznie publicznie dostępne informacje zawodowe. Aktualna współpraca tej osoby z Beef Casino ani zgoda na publikację biografii nie zostały niezależnie potwierdzone. Umieszczenie profilu nie oznacza autorstwa, poparcia ani sprawdzenia jakiejkolwiek strony Beef Casino.
 
 ### Jak korzystać z tego profilu
 
@@ -248,9 +252,9 @@ Jon Pill pracuje jako niezależny autor i dziennikarz zajmujący się hazardem o
 
 Strategie gry, zasady pokera, gry kasynowe i analiza mechaniki
 
-### Wkład redakcyjny w Beef Casino
+### Kontekst profilu publicznego
 
-W Beef Casino profil należy do pracy redakcyjnej dotyczącej informacji o kasynach, objaśnień gier i porównywania warunków ofert. Specjalizacja wyznacza sposób prezentacji: mechanika gier jest opisywana na podstawie dostępnych danych, bonusy porządkuje się według warunków, a metody płatności zestawia według limitów i podanego czasu realizacji.
+Ten profil opisuje wyłącznie publicznie dostępne informacje zawodowe. Aktualna współpraca tej osoby z Beef Casino ani zgoda na publikację biografii nie zostały niezależnie potwierdzone. Umieszczenie profilu nie oznacza autorstwa, poparcia ani sprawdzenia jakiejkolwiek strony Beef Casino.
 
 ### Jak korzystać z tego profilu
 
@@ -276,9 +280,9 @@ Marco Ibarra jest dwujęzycznym autorem, redaktorem i menedżerem w branży iGam
 
 Kasyna online, recenzje slotów, analiza bonusów i redakcja SEO
 
-### Wkład redakcyjny w Beef Casino
+### Kontekst profilu publicznego
 
-W Beef Casino profil należy do pracy redakcyjnej dotyczącej informacji o kasynach, objaśnień gier i porównywania warunków ofert. Specjalizacja wyznacza sposób prezentacji: mechanika gier jest opisywana na podstawie dostępnych danych, bonusy porządkuje się według warunków, a metody płatności zestawia według limitów i podanego czasu realizacji.
+Ten profil opisuje wyłącznie publicznie dostępne informacje zawodowe. Aktualna współpraca tej osoby z Beef Casino ani zgoda na publikację biografii nie zostały niezależnie potwierdzone. Umieszczenie profilu nie oznacza autorstwa, poparcia ani sprawdzenia jakiejkolwiek strony Beef Casino.
 
 ### Jak korzystać z tego profilu
 
