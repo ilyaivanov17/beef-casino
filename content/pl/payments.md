@@ -80,7 +80,7 @@ Używaj wyłącznie metod płatności, których jesteś właścicielem lub do kt
 
 ## Porównanie metod płatności
 
-Tabela zestawia zapisane w projekcie kwoty minimalne i maksymalne oraz podane czasy przetwarzania. Podany czas nie jest gwarancją płatności: wpływ mają dni bankowe, obciążenie sieci, waluta konta, weryfikacja i wewnętrzne limity.
+Tabela zawiera nazwy metod z katalogu projektu; nie potwierdza to, że operator udostępnia je obecnie każdemu kontu. Wcześniejsze kwoty, limity, czasy realizacji i informacje o promocjach nie zostały potwierdzone w aktualnym publicznym źródle operatora. Dostępność i warunki sprawdź w kasie dla danego kraju i konta.
 
 | Metoda płatności | Typ | Minimum | Maksimum | Podany czas |
 | --- | --- | --- | --- | --- |
