@@ -17,7 +17,7 @@ build:
 
 Poniższe nazwiska i linki są wyłącznie publicznymi informacjami zawodowymi. Nie potwierdziliśmy niezależnie, że te osoby obecnie współpracują z Beef Casino lub tworzą dla niego treści; nie udokumentowano też zgody na publikację profili. Umieszczenie na liście nie oznacza współpracy, poparcia ani sprawdzenia którejkolwiek strony. Katalog pozostaje poza indeksowaniem do czasu potwierdzenia współpracy, zgody na publikację i poprawności linków.
 
-Ta strona przedstawia siedem osób współpracujących przy projekcie. Każdy profil opisuje specjalizację i odsyła do publicznych źródeł, aby czytelnicy mogli zapoznać się z doświadczeniem w iGamingu, dziennikarstwie kasynowym, analizie gier, bonusach i pracy redakcyjnej.
+Ta strona zawiera siedem publicznych profili zawodowych wyłącznie jako materiały kontekstowe. Aktualna współpraca wymienionych osób z Beef Casino ani zgoda na publikację tych profili nie zostały niezależnie potwierdzone.
 
 Katalog autorów pomaga również dotrzeć do treści redakcyjnych. Deklarowane obszary pracy wyjaśniają kontekst artykułów o grach, promocjach i płatnościach. Biografia zawodowa nie jest dowodem na konkretny wynik gry ani osobiste wygrane.
 
