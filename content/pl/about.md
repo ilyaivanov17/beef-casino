@@ -64,7 +64,7 @@ Ta strona wyjaśnia, jak Beef Casino porządkuje informacje o grach, bonusach, m
 
 Informacje, które mogą się zmieniać — zwłaszcza warunki bonusów, metody płatności, limity i dostępność — należy przed użyciem sprawdzić w aktualnych materiałach dostawcy. Jeśli w karcie katalogowej nie ma wartości, oznaczamy ją jako niepodaną. Nie oznacza to zera ani braku ograniczeń.
 
-W sprawach operatora i licencji odsyłamy do oficjalnej polityki prywatności dostawcy. Dane firmy wskazane w tym dokumencie dotyczą operatora kasyna i nie muszą oznaczać wydawcy tej strony informacyjnej. Źródła należy czytać zgodnie z ich funkcją: źródła pierwotne są istotne dla aktualnych warunków operatora, a serwis porównawczy daje zewnętrzny punkt widzenia, lecz nie zastępuje regulaminu dostawcy.
+W sprawach tożsamości operatora i aktualnych warunków odsyłamy do oficjalnego regulaminu oraz strony kontaktowej dostawcy. Podane tam dane dotyczą operatora kasyna i nie identyfikują automatycznie wydawcy tego portalu informacyjnego. Status licencji i autoryzowane domeny należy sprawdzać w rejestrze właściwego regulatora. Źródła należy czytać zgodnie z ich funkcją: źródła pierwotne są istotne dla aktualnych warunków operatora, a serwis porównawczy daje zewnętrzny punkt widzenia, lecz nie zastępuje regulaminu dostawcy.
 
 ## Autorzy i wkład redakcyjny
 
