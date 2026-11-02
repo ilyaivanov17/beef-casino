@@ -50,8 +50,8 @@ Przy porównywaniu gier i ofert kasynowych znaczenie mają pełny regulamin, kon
 
 ### Publiczne profile zawodowe
 
-[Medium](https://medium.com/@JonPill)
+[Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/)
 
 | Rola | Zakres | Profil publiczny | Specjalizacja |
 | --- | --- | --- | --- |
-| Analityk gier i dziennikarz hazardowy | Strategie gry, zasady pokera, gry kasynowe i analiza mechaniki | [Medium](https://medium.com/@JonPill) | Strategie gry, zasady pokera, gry kasynowe i analiza mechaniki |
+| Analityk gier i dziennikarz hazardowy | Strategie gry, zasady pokera, gry kasynowe i analiza mechaniki | [Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/) | Strategie gry, zasady pokera, gry kasynowe i analiza mechaniki |
