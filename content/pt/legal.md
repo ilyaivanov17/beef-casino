@@ -3,7 +3,7 @@ title: Informações legais e privacidade
 description: 'Informação legal, privacidade, cookies e detalhes importantes deste site informativo.'
 type: page
 seo_title: Informações legais e privacidade | Beef Casino
-lastmod: '2026-11-01'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -29,7 +29,7 @@ Este guia reúne informações por tema para facilitar a comparação de regras 
 
 A Beef Casino é um site informativo e comparativo sobre casinos online. Este aviso descreve os tipos de tratamento que podem ocorrer quando visita o site ou contacta a redação. Os detalhes técnicos também dependem dos serviços de alojamento e correio eletrónico efetivamente utilizados.
 
-Para questões de privacidade, contacte a equipa editorial da Beef Casino através de Os dados de contacto serão publicados após verificação. ou pelo telefone Os dados de contacto serão publicados após verificação.. Forneça apenas os dados necessários para tratar do pedido.
+A entidade responsável e um canal de contacto verificado para questões de privacidade ainda não foram confirmados. Não envie dados pessoais ou informações confidenciais através de um canal não verificado. Antes do lançamento, este aviso deve identificar a entidade responsável e indicar um meio de contacto funcional.
 
 ## 2. Dados técnicos de acesso
 
@@ -61,13 +61,13 @@ Os dados devem ser conservados apenas durante o tempo necessário para a finalid
 
 ## 9. Direitos de privacidade
 
-Consoante a legislação aplicável, pode ter direito de acesso, retificação ou eliminação, limitação ou oposição ao tratamento e portabilidade dos dados. Quando o consentimento for a base, pode retirá-lo para o futuro. Utilize os contactos acima para apresentar um pedido de privacidade. Também pode reclamar junto de uma autoridade competente de proteção de dados.
+Consoante a legislação aplicável, pode ter direito de acesso, retificação ou eliminação, limitação ou oposição ao tratamento e portabilidade dos dados. Quando o consentimento for a base, pode retirá-lo para o futuro. Atualmente não está publicado um canal de contacto verificado para pedidos de privacidade; antes do lançamento, devem ser indicados a entidade responsável e os respetivos contactos. Também pode reclamar junto de uma autoridade competente de proteção de dados.
 
 ## 10. Atualizações
 
 Este aviso pode ser atualizado quando o site, as suas funcionalidades ou os requisitos legais mudarem. A versão atual será publicada nesta página.
 
-**Atualizado em: 17 de outubro de 2026**
+**Atualizado em: 2 de novembro de 2026**
 
 ---
 
@@ -119,10 +119,9 @@ Utilize os controlos de consentimento disponibilizados no site. Limpar o armazen
 
 **Equipa editorial da Beef Casino**
 
-- E-mail: Os dados de contacto serão publicados após verificação.
-- Telefone: Os dados de contacto serão publicados após verificação.
+- Estado do contacto: A entidade responsável e um canal funcional de contacto editorial ainda não foram verificados.
 
-Esta página diz respeito a um site informativo e comparativo sobre casinos online. Os contactos acima destinam-se a assuntos editoriais, correções, referências a fontes e questões gerais.
+Esta informação legal está incompleta e não constitui um aviso legal completo. Antes do lançamento, devem ser acrescentados a identidade da entidade responsável e os contactos válidos, com base em documentação oficial.
 
 ## Natureza do site
 
