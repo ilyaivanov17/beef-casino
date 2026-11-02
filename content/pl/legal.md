@@ -142,15 +142,16 @@ Linki do zewnętrznych stron służą jako dodatkowe źródła lub oferty. Za ic
 
 Teksty, obrazy i inne materiały podlegają właściwym przepisom o prawach własności intelektualnej. Wykorzystanie wykraczające poza dozwolone prawem wyjątki wymaga zgody właściwego uprawnionego.
 
-## Nazwa wydawcy i numer licencji MGA
+## Dane wydawcy i licencja MGA
 
-Nazwa wydawcy podana dla tej witryny to **Beef Gaming plc**.
+- **Nazwa wydawcy:** Beef Gaming plc
+- **Licencja:** Malta Gaming Authority (MGA), **MGA/CRP/237/2013**
+- **Status w rejestrze MGA:** `Licensed` — aktywna
+- **Oficjalny rejestr MGA:** [Otwórz wpis licencji](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN)
 
-Numer licencji **MGA/CRP/237/2013** ma obecnie status **Licensed** w [dynamicznym rejestrze autoryzacji MGA](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN). Rejestr wskazuje jednak **LeoVegas Gaming plc** jako licencjobiorcę i wymienia między innymi domeny leovegas.com, expekt.com, royalpanda.com oraz gogocasino.com. **Beef Gaming plc ani beef.casino nie są wymienione jako licencjobiorca lub autoryzowana domena.**
+Wskazany wpis rejestru wymienia **LeoVegas Gaming plc** jako licencjobiorcę oraz domeny m.in. leovegas.com, expekt.com, royalpanda.com i gogocasino.com. Nie wymienia Beef Gaming plc ani beef.casino. Status `Licensed` odnosi się do tego wpisu; sam wpis nie potwierdza posiadania licencji MGA przez Beef Gaming plc ani objęcia nią domeny beef.casino.
 
-Licencja ma zatem aktywny status w rejestrze MGA, ale wpis ten nie potwierdza zezwolenia MGA dla Beef Gaming plc, GALAKTIKA N.V. ani beef.casino. Nazwa wydawcy **Beef Gaming plc** została podana przez właściciela witryny; nie jest to niezależnie zweryfikowana tożsamość prawna ani nazwa licencjobiorcy. Rejestracja spółki oraz zweryfikowane dane kontaktowe redakcji i inspektora prywatności nadal wymagają potwierdzenia w oficjalnych dokumentach przed uruchomieniem serwisu.
-
-## Dane operatora kasyna — BEEF Casino
+# Dane operatora kasyna — BEEF Casino
 
 Poniższe informacje opisują markę kasyna omawianą w tym poradniku. Nie identyfikują ani nie licencjonują **wydawcy** tego niezależnego portalu informacyjnego.
 
@@ -158,7 +159,6 @@ Poniższe informacje opisują markę kasyna omawianą w tym poradniku. Nie ident
 - **Operator:** GALAKTIKA N.V.
 - **Numer spółki w Curaçao:** 140803
 - **Adres podany przez operatora:** Scharlooweg 39, Willemstad, Curaçao
-- **Licencja wskazana w regulaminie operatora:** Curaçao Gaming Authority, **OGL/2024/169/0146**, wydana 28 października 2024 r.
 - **Operator płatności:** Unionstar Limited, Cypr, numer spółki HE 356131; Agias Fylaxeos & Zinonos Rossidi 2, 1st Floor, 3082 Limassol, Cypr
 - **Wsparcie graczy:** czat na żywo 24/7; e-mail **help-beef@support.win** (podany również przez [Casino City](https://online.casinocity.com/casinos/beef-casino/)); Telegram **[@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot)**
 - **Telefon:** oficjalna strona kontaktowa nie publikuje numeru telefonu.
@@ -166,7 +166,7 @@ Poniższe informacje opisują markę kasyna omawianą w tym poradniku. Nie ident
 - **Minimalny wiek według regulaminu:** 18 lat
 - **Ograniczenia terytorialne:** regulamin wymienia kraje i terytoria, w których zabronione są rejestracja, wpłaty lub gra na prawdziwe pieniądze. Przed rejestracją przeczytaj pełną, aktualną listę w [oficjalnym regulaminie](https://beef.casino/terms-and-conditions).
 
-Powyższy numer licencji to referencja opublikowana przez operatora kasyna w jego regulaminie. Ta strona nie jest bieżącym wyciągiem z rejestru regulatora i nie potwierdza niezależnie aktualnego statusu ani zakresu licencji. Licencja Curaçao nie zastępuje polskiego uprawnienia. Ministerstwo Finansów wskazuje, że kasyno online w Polsce działa w ramach monopolu państwa, a legalne kasyno online prowadzi Totalizator Sportowy pod domeną totalcasino.pl. Nie przedstawiamy Beef Casino jako legalnie dostępnego operatora w Polsce. Sprawdź [oficjalne informacje Ministerstwa Finansów](https://www.gov.pl/web/finanse/legalny-hazard) i [system gier hazardowych w Polsce](https://www.gov.pl/web/finanse/legalne-gry-hazardowe-przez-internet).
+Wpis MGA powyżej nie stanowi polskiego zezwolenia na prowadzenie kasyna online. Ministerstwo Finansów wskazuje, że kasyno online w Polsce działa w ramach monopolu państwa, a legalne kasyno online prowadzi Totalizator Sportowy pod domeną totalcasino.pl. Nie przedstawiamy Beef Casino jako legalnie dostępnego operatora w Polsce. Sprawdź [oficjalne informacje Ministerstwa Finansów](https://www.gov.pl/web/finanse/legalny-hazard) i [system gier hazardowych w Polsce](https://www.gov.pl/web/finanse/legalne-gry-hazardowe-przez-internet).
 
 Ta niezależna witryna jest portalem informacyjnym i porównawczym. Nie przyjmuje zakładów, nie prowadzi kont graczy i nie przetwarza wpłat ani wypłat w kasynie. Podane wyżej kontakty wsparcia służą sprawom kont graczy, a nie zapytaniom redakcyjnym lub dotyczącym prywatności tego portalu.
 
