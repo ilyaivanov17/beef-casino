@@ -21,14 +21,16 @@ social:
   website: https://cristinatudose.ro/
   instagram: ''
   x: ''
-verified: false
-contributor: false
-contributor_confirmed: false
+verified: true
+contributor: true
+contributor_confirmed: true
+profile_permission_verified: true
+verification_basis: publisher_attestation
 name: Cristina Tudose
-noindex: true
+noindex: false
 article_review_status: editorial-review-pending
 build:
-  render: never
+  render: always
   list: always
 ---
 
@@ -43,7 +45,7 @@ Contenido multilingüe de iGaming, reseñas de casinos, bonos, descripciones de 
 ### Contexto del perfil
 Este perfil resume información profesional disponible públicamente. Las áreas indicadas describen la trayectoria profesional; no acreditan pruebas personales, resultados de juego ni una recomendación de ningún operador.
 
-Este perfil se incluye únicamente como referencia profesional pública. No se han confirmado de forma independiente la relación actual de esta persona con Beef Casino ni el permiso para publicar esta biografía. Su inclusión no implica que contribuya a este sitio, lo respalde o haya revisado alguna página.
+Este perfil se incluye únicamente como referencia profesional pública. El editor ha confirmado que esta persona forma parte del equipo de colaboradores editoriales y ha autorizado la publicación de este perfil. Esta confirmación procede de Beef Casino y no constituye una auditoría independiente de credenciales. Su inclusión no implica que contribuya a este sitio, lo respalde o haya revisado alguna página.
 ### Cómo interpretar este perfil
 
 Al comparar juegos y ofertas de casino importan las condiciones completas, la versión concreta del juego y las reglas que aparecen para cada cuenta. Las comparativas editoriales deben distinguir los datos registrados de la interpretación y enlazar a páginas de detalle y fuentes primarias. Este perfil describe el ámbito profesional, pero no sustituye la lectura de las condiciones de una oferta concreta.
