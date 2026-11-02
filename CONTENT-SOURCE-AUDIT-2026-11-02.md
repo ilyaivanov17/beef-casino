@@ -146,3 +146,33 @@ The first localization remediation pass is now applied to the four non-German la
 ### 11. Market notices added to the four localized landing pages
 
 The PL, ES, PT and JA locale landing pages now carry a concise jurisdiction-specific notice immediately after the introductory paragraph. Each notice links to the relevant official regulator or authority and states that language availability does not establish market authorization. The Japanese notice explicitly warns against online casino gambling from within Japan. These landing-page notices complement the more detailed bonus and legal-page warnings; they do not constitute legal clearance.
+
+## 12. Localized safer-gambling support resources — PL / ES / PT / JA
+
+Added country-specific, official or public-authority support information to the four localized responsible-gambling guides. The wording distinguishes support services from regulator self-exclusion mechanisms and does not imply that those mechanisms cover Beef Casino.
+
+### Poland (PL)
+- Added KCPU's behavioural-addictions helpline, which explicitly includes gambling: 801 889 880, daily 17:00–22:00; call charges depend on the carrier tariff.
+- Added the general addiction helpline 800 199 990, daily 16:00–21:00, free; explicitly labelled as general addiction support, not gambling-only.
+- Linked the KCPU official site and service directory.
+- Clarified that Polish-language content does not make Beef Casino eligible for Polish market access and that Polish exclusion registers should not be assumed to cover this foreign site.
+
+### Spain (ES)
+- Added FEJAR's 900 200 225 help line, linked via the official SELAE help-centre directory.
+- Added DGOJ's RGIAJ self-exclusion information.
+- Clarified that the operator's own terms list Spain as restricted and that RGIAJ scope should not be assumed to extend to a foreign site outside the Spanish licensed system.
+
+### Portugal (PT)
+- Added ICAD Linha 1414: free, anonymous and confidential; weekdays 10:00–18:00.
+- Added SRIJ's official self-exclusion information and explained that regulator-level exclusion covers online operators licensed in Portugal.
+- Clarified that Beef Casino was not identified in the official Portuguese licensee list reviewed for this audit; do not assume SRIJ exclusion blocks a foreign unlicensed site.
+
+### Japan (JA)
+- Added the Ministry of Health, Labour and Welfare's guidance to local public health centres and mental health and welfare centres for gambling-related problems.
+- Deliberately did not invent a nationwide gambling hotline: contact details and opening hours vary by locality.
+- Repeated the clear warning that online casino gambling from within Japan is criminal according to Japanese authorities.
+
+### Review control
+- The four edited PL/ES/PT/JA responsible-gambling guides are marked `editorial-review-pending`.
+- Source registry entries added for each country's public support resource.
+- All contact details and service hours should be rechecked during final editorial QA before launch; this is not legal or clinical advice.
