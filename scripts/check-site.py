@@ -127,8 +127,6 @@ def main():
         for key in ("brand", "description", "author", "affiliate_cta", "affiliate_cta_bonus", "locale", "ui", "verification_status"):
             if not settings[lang].get(key):
                 errors.append(f"{settings_path}: missing {key}")
-        if cfg.get("params", {}).get("productionReady", False) and not settings[lang].get("affiliate_link"):
-            errors.append(f"{settings_path}: productionReady=true requires a verified affiliate_link")
         if settings[lang].get("layout_variant") not in {"proof-first", "editorial", "compact"}:
             errors.append(f"{settings_path}: invalid layout_variant")
 
@@ -224,8 +222,17 @@ def main():
         de_settings = settings.get("de", {})
         if not de_settings.get("operator_name"):
             errors.append("productionReady=true requires the responsible legal entity in content/de/editorial/settings.md")
-        if not de_settings.get("affiliate_link"):
-            errors.append("productionReady=true requires a verified affiliate destination or an explicit no-affiliate release policy")
+        affiliate_policy = cfg.get("params", {}).get("affiliatePolicy", "")
+        if affiliate_policy not in {"affiliate-links", "no-affiliate-links"}:
+            errors.append("productionReady=true requires params.affiliatePolicy to be explicitly set to affiliate-links or no-affiliate-links")
+        elif affiliate_policy == "affiliate-links":
+            for lang, locale_settings in settings.items():
+                if not str(locale_settings.get("affiliate_link", "")).startswith("https://"):
+                    errors.append(f"affiliatePolicy=affiliate-links requires an HTTPS affiliate_link for locale {lang}")
+        elif affiliate_policy == "no-affiliate-links":
+            for lang, locale_settings in settings.items():
+                if locale_settings.get("affiliate_link"):
+                    errors.append(f"affiliatePolicy=no-affiliate-links requires affiliate_link to remain empty for locale {lang}")
         registry_path = os.path.join(root, "data", "site", "source-registry.yaml")
         registry = load_yaml(registry_path) if os.path.exists(registry_path) else {}
         if registry.get("status") != "verified":
