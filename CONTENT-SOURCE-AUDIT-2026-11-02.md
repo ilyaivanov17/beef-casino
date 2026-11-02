@@ -106,3 +106,39 @@ Those figures were removed/replaced with instructions to check the current cashi
 - Kept the source registry pending and all production/indexing gates closed.
 
 This localized content pass is an editorial risk reduction, not proof of local legal compliance, translation quality, or launch readiness.
+
+## Localized legal and market notices — PL / ES / PT / JA
+
+The first localization remediation pass is now applied to the four non-German language editions.
+
+### Poland (PL)
+- Added a clear notice that a Polish-language page is not evidence of Polish authorization.
+- Linked the Polish Ministry of Finance's official information.
+- Explained that online casino games are under the state monopoly and that the Ministry identifies Totalizator Sportowy / totalcasino.pl as the legal online casino.
+- Removed German GGL/OASIS/BIÖG rules and replaced the Germany-specific KYC paragraph with general, non-jurisdictional wording.
+- Updated the legal page so a Curaçao licence reference is not confused with Polish authorization.
+
+### Spain (ES)
+- Added a clear notice that Spanish-language content does not establish availability or authorization in Spain.
+- Recorded that the operator's own terms list Spain as a restricted territory.
+- Linked the DGOJ official register of licensed operators and domains.
+- Removed Germany-specific slot stake, deposit cap, bonus-advertising and BIÖG/OASIS material; generalized KYC wording.
+- Updated the legal page to make the operator's Spain restriction explicit.
+
+### Portugal (PT)
+- Added a clear notice that Portuguese-language content does not establish local authorization.
+- Linked SRIJ's official list and stated that only SRIJ-licensed entities may offer online gambling in Portugal.
+- Beef Casino was not identified in the official list reviewed; the page does not present it as an authorized Portuguese operator.
+- Removed German-specific regulatory and player-support material; generalized KYC wording.
+- Updated the legal page with the SRIJ authorization requirement.
+
+### Japan (JA)
+- Added a prominent notice that Japanese-language content does not mean the casino is available or authorized in Japan.
+- Linked the National Police Agency and Consumer Affairs Agency warnings: online casino gambling from within Japan is a crime even if the overseas operator is legal where based.
+- Removed German-specific regulatory, payment-cap and support-system material; generalized KYC wording.
+- Updated the legal page with the same clear Japan-specific warning.
+
+### Review control
+- The PL, ES, PT and JA bonus guides are now marked `editorial-review-pending`; previously stored reviewer/date metadata was removed because substantive edits require a fresh human review.
+- The local legal pages received the same jurisdiction-specific caveats but are not certified as legal advice or final legal notices.
+- These edits are risk-control notices, not a determination of every country's full gambling law. Market-specific product permissions and the operator's complete current restricted-territory list still require legal/editorial verification.
