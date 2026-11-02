@@ -17,7 +17,7 @@ build:
 
 Los nombres y enlaces siguientes se incluyen únicamente como referencias profesionales públicas. No hemos confirmado de forma independiente que estas personas trabajen actualmente con Beef Casino o contribuyan a sus contenidos, y no consta el permiso para publicar estos perfiles. Su inclusión no implica afiliación, respaldo ni revisión de ninguna página. Este directorio seguirá fuera del índice hasta verificar la relación, el permiso de publicación y la exactitud de los enlaces.
 
-Esta página presenta a las siete personas que colaboran en el proyecto. Cada perfil resume su especialidad y enlaza con fuentes públicas para que los lectores puedan consultar su experiencia en iGaming, periodismo de casinos, análisis de juegos, bonos y trabajo editorial.
+Esta página reúne siete perfiles profesionales públicos únicamente como referencias contextuales. No se han confirmado de forma independiente la relación actual de estas personas con Beef Casino ni el permiso para publicar sus perfiles.
 
 El directorio también permite explorar el contenido de la redacción. Las áreas profesionales declaradas ayudan a entender el contexto de los materiales sobre juegos, promociones y pagos. Una biografía profesional no se utiliza como prueba de un resultado de juego concreto ni de ganancias personales.
 
