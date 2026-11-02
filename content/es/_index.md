@@ -12,10 +12,9 @@ build:
 
 ## Cómo investiga y explica Beef Casino la información sobre casinos
 
-**Aviso para lectores en España:** esta versión en español no significa que Beef Casino esté disponible o autorizado en España. Las condiciones del operador incluyen España entre los territorios restringidos. La DGOJ mantiene un [buscador oficial de operadores con licencia y dominios](https://www.ordenacionjuego.es/en/operadores-juego/operadores-licencia/operadores). Este sitio no presenta Beef Casino como una opción autorizada para jugar desde España.
-
-
 Beef Casino es un sitio informativo independiente sobre juegos de casino en línea, mecánicas de tragamonedas, promociones, métodos de pago y seguridad de las cuentas. Nuestro objetivo es explicar los detalles que importan, no prometer ganancias, presionar para depositar ni presentar el juego como una forma de obtener ingresos. No operamos un casino, aceptamos apuestas, custodiamos saldos ni procesamos depósitos o retiradas.
+
+**Aviso para lectores en España:** esta versión en español no significa que Beef Casino esté disponible o autorizado en España. Las condiciones del operador incluyen España entre los territorios restringidos. La DGOJ mantiene un [buscador oficial de operadores con licencia y dominios](https://www.ordenacionjuego.es/en/operadores-juego/operadores-licencia/operadores). Este sitio no presenta Beef Casino como una opción autorizada para jugar desde España.
 
 ### Experiencia, conocimientos y responsabilidad editorial
 
