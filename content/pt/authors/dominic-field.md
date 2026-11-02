@@ -20,14 +20,16 @@ social:
   website: https://cleobetraslots.wordpress.com/
   instagram: ''
   x: ''
-verified: false
-contributor: false
-contributor_confirmed: false
+verified: true
+contributor: true
+contributor_confirmed: true
+profile_permission_verified: true
+verification_basis: publisher_attestation
 name: Dominic Field
-noindex: true
+noindex: false
 article_review_status: editorial-review-pending
 build:
-  render: never
+  render: always
   list: always
 medium: https://medium.com/@glowingwolf3930
 substack: https://substack.com/@dominicfield1
@@ -44,7 +46,7 @@ Casinos online, slots, póquer, apostas desportivas e setor de iGaming
 ### Contexto do perfil
 Este perfil resume informações profissionais disponíveis publicamente. As áreas indicadas descrevem a experiência profissional; não comprovam testes pessoais, resultados de jogo nem uma recomendação de qualquer operador.
 
-Este perfil é incluído apenas como referência profissional pública. A relação atual desta pessoa com a Beef Casino e a autorização para publicar esta biografia não foram confirmadas de forma independente. A inclusão não implica que contribua para este site, o recomende ou tenha revisto qualquer página.
+Este perfil é incluído apenas como referência profissional pública. O editor confirmou que esta pessoa integra o grupo de colaboradores editoriais e aprovou a publicação deste perfil. Esta confirmação é fornecida pela Beef Casino e não constitui uma verificação independente de credenciais. A inclusão não implica que contribua para este site, o recomende ou tenha revisto qualquer página.
 ### Como interpretar este perfil
 
 Ao comparar jogos e ofertas de casino, são importantes os termos completos, a versão concreta do jogo e as regras apresentadas para cada conta. As comparações editoriais devem separar os dados registados da interpretação e ligar às páginas de detalhe e a fontes primárias. Este perfil descreve a área profissional, mas não substitui a consulta das condições de uma oferta específica.
