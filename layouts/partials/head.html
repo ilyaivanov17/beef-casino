@@ -41,7 +41,7 @@
 {{/* Fail closed: indexing requires an explicit launch-review code change, not an environment override. */}}
 {{ $isIndexable := false }}
 {{ if $isIndexable }}<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">{{ else }}<meta name="robots" content="noindex,follow,noarchive">{{ end }}
-<link rel="canonical" href="{{ $canonicalURL }}">
+<link rel="canonical" href="{{ printf "%s%s" $canonicalBase .RelPermalink }}">
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
 <meta property="og:title" content="{{ $title }}">
 <meta property="og:description" content="{{ $description }}">
@@ -62,7 +62,7 @@
 {{ $hasGerman := false }}
 {{ range .AllTranslations }}
   <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ $canonicalURL }}">
-  {{ if eq .Language.Lang "de" }}{{ $default = .Permalink }}{{ $hasGerman = true }}{{ end }}
+  {{ if eq .Language.Lang "de" }}{{ $default = printf "%s%s" $canonicalBase .RelPermalink }}{{ $hasGerman = true }}{{ end }}
 {{ end }}
 {{ if not $hasGerman }}{{ $default = printf "%s%s" $canonicalBase .Site.Home.RelPermalink }}{{ end }}
 <link rel="alternate" hreflang="x-default" href="{{ $default }}">
