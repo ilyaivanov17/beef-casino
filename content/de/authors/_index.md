@@ -17,7 +17,7 @@ build:
 
 Die folgenden Namen und Links dienen ausschließlich als öffentliche berufliche Hintergrundinformationen. Es wurde nicht unabhängig bestätigt, dass diese Personen derzeit für Beef Casino arbeiten oder Inhalte beisteuern; eine Freigabe zur Veröffentlichung der Profile ist nicht dokumentiert. Die Aufnahme bedeutet weder eine Zugehörigkeit noch eine Empfehlung oder Prüfung einzelner Seiten. Dieses Verzeichnis bleibt nicht indexierbar, bis Zugehörigkeit, Veröffentlichungsfreigabe und Linkziele geprüft sind.
 
-Diese Seite stellt die sieben Autoren vor, die an diesem Projekt mitarbeiten. Die Profile nennen ihre Fachgebiete, ordnen ihren beruflichen Hintergrund ein und verlinken auf öffentliche Profile. Dadurch können Leser nachvollziehen, welche Erfahrung die jeweilige Person in den Themen iGaming, Casino-Journalismus, Spielanalysen, Boni oder redaktioneller Arbeit mitbringt.
+Diese Seite führt sieben öffentliche Berufsprofile ausschließlich als Hintergrundinformationen auf. Eine aktuelle Zusammenarbeit mit Beef Casino und die Erlaubnis zur Veröffentlichung sind nicht unabhängig bestätigt. Die Profile nennen ihre Fachgebiete, ordnen ihren beruflichen Hintergrund ein und verlinken auf öffentliche Profile. Dadurch können Leser nachvollziehen, welche Erfahrung die jeweilige Person in den Themen iGaming, Casino-Journalismus, Spielanalysen, Boni oder redaktioneller Arbeit mitbringt.
 
 Die Autorenseite ist zugleich ein Einstieg in die Redaktion: Die jeweiligen beruflichen Schwerpunkte helfen dabei, Casino-Informationen und Fragen rund um Spiele, Aktionen und Zahlungen fachlich einzuordnen. Angaben zu konkreten Spielrunden oder persönlichen Gewinnen werden nicht aus einer Biografie abgeleitet.
 
