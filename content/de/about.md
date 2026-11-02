@@ -43,7 +43,7 @@ Wir behaupten keine persönlichen Tests, Spielrunden, Auszahlungen oder eigenen 
 
 ## Autoren und redaktionelle Verantwortung
 
-Die Beiträge werden unter den im Projekt veröffentlichten Autorenprofilen geführt. Die Profile beschreiben berufliche Schwerpunkte und verlinken auf öffentliche Berufsprofile oder veröffentlichte Arbeiten. Ein Autorenprofil allein beweist nicht, dass die betreffende Person jede einzelne Seite persönlich getestet, geprüft oder freigegeben hat.
+Die im Projekt aufgeführten öffentlichen Berufsprofile beschreiben berufliche Schwerpunkte und verlinken auf öffentlich zugängliche berufliche Informationen. Ihre Aufnahme bestätigt weder eine aktuelle Zusammenarbeit mit Beef Casino noch die Urheberschaft oder Prüfung einer bestimmten Seite. Ein Profil allein belegt nicht, dass die betreffende Person Inhalte getestet, geprüft oder freigegeben hat.
 
 Die Namen, Fachgebiete und Links sind im [Autorenverzeichnis]({{< relref "authors" >}}) zusammengefasst. Bei Spiel- und Bonusinformationen unterscheiden wir zwischen dokumentierten Fakten, Angaben des Anbieters und redaktioneller Einordnung.
 
