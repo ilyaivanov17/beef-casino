@@ -6,6 +6,7 @@ type: authors
 date: 2026-09-27
 lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
+noindex: true
 build:
   render: always
   list: always
