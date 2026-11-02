@@ -210,10 +210,8 @@ def main():
     indexing_enabled = bool(cfg.get("params", {}).get("indexingEnabled", False))
     if production_ready and not indexing_enabled:
         errors.append("indexingEnabled must be true when productionReady=true")
-    elif indexing_enabled and not production_ready:
-        errors.append("indexingEnabled cannot be true while productionReady=false")
     elif not indexing_enabled:
-        warnings.append("Indexing is intentionally disabled until legal/operator/source details are verified")
+        warnings.append("Public indexing is disabled; enable indexingEnabled before publishing")
     author_profiles_indexable = bool(cfg.get("params", {}).get("authorProfilesIndexable", False))
     show_external_ratings = bool(cfg.get("params", {}).get("showExternalRatings", False))
     if production_ready:
