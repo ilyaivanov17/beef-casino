@@ -84,7 +84,7 @@ Para los datos del operador y la licencia enlazamos la política de privacidad o
 
 ## Autores y aportación editorial
 
-Los perfiles de autor describen el ámbito temático de cada colaborador y enlazan a perfiles profesionales públicos. Ayudan a entender qué temas cubre cada autor, pero no sustituyen las pruebas de una página concreta. No afirmamos haber realizado una prueba con dinero real si no existe un resultado documentado. Los datos técnicos, las valoraciones editoriales y las opiniones de jugadores deben distinguirse.
+Los perfiles profesionales públicos incluidos describen áreas temáticas y enlazan a fuentes profesionales públicas. Su inclusión no acredita una relación actual con Beef Casino, una colaboración ni la revisión de una página concreta. No afirmamos haber realizado una prueba con dinero real si no existe un resultado documentado. Los datos técnicos, las valoraciones editoriales y las opiniones de jugadores deben distinguirse.
 
 ## Divulgación de afiliación
 
