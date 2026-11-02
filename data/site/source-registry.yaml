@@ -6,12 +6,12 @@ records:
   source_type: operator_primary
   last_verified: '2026-11-02'
   verification_note: 'The operator terms identify GALAKTIKA N.V., Curaçao registration 140803, and publish licence reference OGL/2024/169/0146. This is an operator-published statement, not an independent live extract from the Curaçao Gaming Authority register and not evidence of authorization in Germany or any other specific market.'
-- key: publisher_identity_and_historical_mga_reference
-  description: Publisher name supplied for the independent Beef Casino information website and the previously published MGA licence reference
+- key: publisher_identity_and_mga_licence_reference
+  description: Publisher name supplied for the independent Beef Casino information website and active MGA group-licence reference
   source_url: 'https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN'
   source_type: regulator_primary_with_unverified_publisher_claim
   last_verified: '2026-11-02'
-  verification_note: 'The publisher name supplied for the website is Beef Gaming plc; its corporate registration and relationship to the site have not been independently verified. The historical reference MGA/CRP/237/2013 was previously displayed in project legal copy. The current MGA Dynamic Seal identifies LeoVegas Gaming plc as the licensee, displays status Licensed, and lists expekt.com, royalpanda.com, leovegas.com and gogocasino.com. It does not list Beef Gaming plc or beef.casino. Retain the former reference only as historical context; do not attribute this MGA licence to Beef Gaming plc, Beef Casino or beef.casino, and do not present it as authorisation for this website or casino.'
+  verification_note: 'The publisher name supplied for the website is Beef Gaming plc; its corporate registration and relationship to the site have not been independently verified. The MGA Dynamic Seal currently displays licence reference MGA/CRP/237/2013 with status Licensed, but identifies LeoVegas Gaming plc as the licensee and lists domains including leovegas.com, expekt.com, royalpanda.com and gogocasino.com. It does not list Beef Gaming plc or beef.casino. State the regulator status as Licensed while making clear that this does not establish MGA authorisation for Beef Gaming plc or beef.casino.'
 - key: operator_contact
   description: Official player-support channels for the BEEF Casino operator; not contact details for the independent Beef Casino editorial website
   source_url: 'https://beef.casino/contacts'
