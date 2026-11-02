@@ -16,8 +16,8 @@ bio: Dominic Field ist ein freiberuflicher Autor im iGaming-Bereich mit langjäh
   Seine Themen umfassen Online-Casinos, Slots, Poker, Sportwetten und Entwicklungen der iGaming-Branche.
 label: Online-Casinos, Slots, Poker, Sportwetten und iGaming-Branche
 social:
-  linkedin: https://ph.linkedin.com/in/dominic-field-5aa70a1b
-  website: https://www.dominicfield.com/
+  linkedin: ''
+  website: https://cleobetraslots.wordpress.com/
   instagram: ''
   x: ''
 verified: false
@@ -29,6 +29,8 @@ article_review_status: editorial-review-pending
 build:
   render: never
   list: always
+medium: https://medium.com/@glowingwolf3930
+substack: https://substack.com/@dominicfield1
 ---
 
 ## Über Dominic Field
@@ -51,8 +53,8 @@ Bei Casino- und Bonusinformationen zählen die vollständigen Bedingungen, die k
 
 ### Öffentliche Berufsprofile
 
-[LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Website](https://www.dominicfield.com/)
+[Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/)
 
 | Rolle | Schwerpunkt | Öffentliches Profil | Fachgebiet |
 | --- | --- | --- | --- |
-| Freiberuflicher iGaming-Autor | Online-Casinos, Slots, Poker, Sportwetten und iGaming-Branche | [LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Website](https://www.dominicfield.com/) | Online-Casinos, Slots, Poker, Sportwetten und iGaming-Branche |
+| Freiberuflicher iGaming-Autor | Online-Casinos, Slots, Poker, Sportwetten und iGaming-Branche | [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/) | Online-Casinos, Slots, Poker, Sportwetten und iGaming-Branche |
