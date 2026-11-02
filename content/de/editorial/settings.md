@@ -197,7 +197,7 @@ ui:
   editorial_by: Redaktion
   last_updated: Aktualisiert
   public_profile: Öffentliches Profil
-  author_profiles_pending: Lerne die Mitwirkenden von Beef Casino und ihre öffentlichen beruflichen Profile
+  author_profiles_pending: Öffentliche Berufsprofile als Hintergrund; Zugehörigkeit und Veröffentlichungsfreigabe sind noch nicht bestätigt.
     kennen.
   related_content: Weiterführende Inhalte
   related_content_title: Passende Seiten
