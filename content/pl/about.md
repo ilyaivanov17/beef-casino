@@ -84,7 +84,7 @@ W sprawach operatora i licencji odsyłamy do oficjalnej polityki prywatności do
 
 ## Autorzy i wkład redakcyjny
 
-Profile autorów przedstawiają obszary tematyczne i odsyłają do publicznych profili zawodowych. Pomagają zrozumieć, jakimi zagadnieniami zajmuje się autor, ale nie zastępują dowodów na konkretnej stronie. Nie deklarujemy przeprowadzenia testu za prawdziwe pieniądze, jeśli nie istnieje udokumentowany wynik takiego testu. Dane techniczne, oceny redakcyjne i opinie graczy powinny być rozróżniane.
+Wymienione publiczne profile zawodowe opisują obszary tematyczne i odsyłają do publicznych źródeł. Ich publikacja nie potwierdza aktualnej współpracy z Beef Casino, autorstwa ani sprawdzenia konkretnej strony. Nie deklarujemy przeprowadzenia testu za prawdziwe pieniądze, jeśli nie istnieje udokumentowany wynik takiego testu. Dane techniczne, oceny redakcyjne i opinie graczy powinny być rozróżniane.
 
 ## Informacja o afiliacji
 
