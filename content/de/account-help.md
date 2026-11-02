@@ -111,11 +111,11 @@ Kontaktiere den Anbieter über dessen offiziellen Support und frage nach dem Gru
 
 Prüfe zuerst den Transaktionsstatus und mögliche Dokumentenanforderungen im offiziellen Konto. Bitte den Support um eine konkrete Statusauskunft und eine Referenznummer. Weitere Prüfschritte stehen im [Auszahlungsratgeber]({{< relref "auszahlung" >}}).
 
-### Betreiber und Lizenz
+### Angaben zum Casino-Betreiber
 
 **Casino-Betreiber:** GALAKTIKA N.V., Curaçao, Handelsregisternummer 140803, Scharlooweg 39, Willemstad, Curaçao.
 
-**In den Casino-Bedingungen angegebene Lizenz:** Curaçao Gaming Authority, OGL/2024/169/0146, ausgestellt am 28. Oktober 2024. Dies ist die vom Betreiber veröffentlichte Lizenzreferenz. Geltungsbereich und aktueller Status müssen bei der Aufsichtsbehörde geprüft werden; eine Lizenz aus Curaçao ist nicht automatisch eine Erlaubnis für jedes Land.
+
 
 **Zahlungsabwicklung:** Unionstar Limited, Zypern, Registernummer HE 356131, Agias Fylaxeos & Zinonos Rossidi 2, 1. Stock, 3082 Limassol, Zypern.
 
