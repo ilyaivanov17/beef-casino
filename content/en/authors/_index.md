@@ -1,17 +1,21 @@
 ---
-title: Beef Casino authors
-description: Meet the seven Beef Casino contributors, their specialist areas and links to public professional
-  profiles.
+title: 'Public author profiles | Beef Casino'
+description: 'Public professional profiles listed for editorial background; affiliation and publication permission are pending.'
 seo_title: Authors and editorial team | Beef Casino
 type: authors
 date: 2026-09-27
-lastmod: '2026-10-17'
+lastmod: '2026-11-02'
+article_review_status: editorial-review-pending
 build:
   render: always
   list: always
 ---
 
 ## Beef Casino editorial team
+
+## Public professional profiles
+
+The names and links below are public professional references included for background only. We have not independently confirmed that these people currently work with or contribute to Beef Casino, and publication permission has not been documented. Listing a person does not imply affiliation, endorsement or that they reviewed any page. Keep this directory non-indexable until each person's affiliation, permission to publish the profile and link accuracy have been verified.
 
 This page introduces the seven contributors working on this project. Each profile outlines a professional focus and links to public sources, so readers can explore experience related to iGaming, casino journalism, game analysis, bonuses and editorial work.
 
