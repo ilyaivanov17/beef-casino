@@ -61,7 +61,7 @@ Daten sollten nur so lange aufbewahrt werden, wie sie für den jeweiligen Zweck 
 
 ## 9. Datenschutzrechte
 
-Je nach anwendbarem Recht kannst du Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch haben. Eine Einwilligung kann – soweit sie die Grundlage der Verarbeitung ist – mit Wirkung für die Zukunft widerrufen werden. Für eine Anfrage nutze die oben genannten Kontaktwege. Du kannst dich außerdem bei einer zuständigen Datenschutzaufsichtsbehörde beschweren.
+Je nach anwendbarem Recht kannst du Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch haben. Eine Einwilligung kann – soweit sie die Grundlage der Verarbeitung ist – mit Wirkung für die Zukunft widerrufen werden. Ein verifizierter Kontaktweg für Datenschutzanfragen ist derzeit nicht veröffentlicht; die verantwortliche Stelle und die Kontaktangaben müssen vor dem Start ergänzt werden. Du kannst dich außerdem bei einer zuständigen Datenschutzaufsichtsbehörde beschweren.
 
 ## 10. Änderungen
 
