@@ -17,7 +17,7 @@ build:
 
 The names and links below are public professional references included for background only. We have not independently confirmed that these people currently work with or contribute to Beef Casino, and publication permission has not been documented. Listing a person does not imply affiliation, endorsement or that they reviewed any page. Keep this directory non-indexable until each person's affiliation, permission to publish the profile and link accuracy have been verified.
 
-This page introduces the seven contributors working on this project. Each profile outlines a professional focus and links to public sources, so readers can explore experience related to iGaming, casino journalism, game analysis, bonuses and editorial work.
+This page lists seven public professional profiles for background only. The individuals’ current relationship with Beef Casino and permission to publish these profiles have not been independently confirmed.
 
 The author directory is also a useful route into the editorial content. The contributors’ stated areas help readers understand the background behind material about casino games, promotions and payments. A professional biography is not used as evidence for a particular game result or personal winnings.
 
