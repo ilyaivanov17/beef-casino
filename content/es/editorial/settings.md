@@ -197,7 +197,7 @@ ui:
   editorial_by: Equipo editorial
   last_updated: Última actualización
   public_profile: Perfil público
-  author_profiles_pending: Conoce a los colaboradores de Beef Casino y consulta sus perfiles profesionales
+  author_profiles_pending: Perfiles profesionales públicos como referencias; la vinculación y el permiso de publicación no están verificados.
     públicos.
   related_content: Contenido relacionado
   related_content_title: Páginas relacionadas
