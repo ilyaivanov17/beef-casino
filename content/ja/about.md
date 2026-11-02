@@ -204,6 +204,8 @@ Dan Michalskiは、ギャンブル、カジノ、メディア、テクノロジ�
 
 Dominic Fieldは、ギャンブル関連コンテンツに長年携わるフリーランスのiGamingライターです。オンラインカジノ、スロット、ポーカー、スポーツベッティング、iGaming業界の動向を扱っています。
 
+**公開プロフィール:** [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/)
+
 ### 専門分野
 
 オンラインカジノ、スロット、ポーカー、スポーツベッティング、iGaming業界
@@ -246,11 +248,11 @@ Jon Pillは2015年からフリーランスのライター兼ギャンブルジ�
 
 ### 公開されている職業プロフィール
 
-[Medium](https://medium.com/@JonPill)
+[Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/)
 
 | 役割 | 専門分野 | 公開プロフィール | 担当領域 |
 | --- | --- | --- | --- |
-| ゲームアナリスト・ギャンブルジャーナリスト | ゲーム戦略、ポーカーのルール、カジノゲーム、ゲームメカニクスの分析 | [Medium](https://medium.com/@JonPill) | ゲーム戦略、ポーカーのルール、カジノゲーム、ゲームメカニクスの分析 |
+| ゲームアナリスト・ギャンブルジャーナリスト | ゲーム戦略、ポーカーのルール、カジノゲーム、ゲームメカニクスの分析 | [Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/) | ゲーム戦略、ポーカーのルール、カジノゲーム、ゲームメカニクスの分析 |
 
 ---
 
