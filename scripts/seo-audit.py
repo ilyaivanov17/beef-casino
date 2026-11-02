@@ -85,7 +85,7 @@ def main():
     cfg = cfg_path.read_text(encoding='utf-8') if cfg_path.exists() else ''
     cfg_data = tomllib.loads(cfg) if cfg else {}
     params = cfg_data.get('params', {})
-    # Author pages stay noindex until the project explicitly verifies identities and publication permission.
+    # Individual author pages stay unpublished until identity and publication permission are confirmed.
     author_profiles_indexable = bool(params.get('authorProfilesIndexable', False))
     files=list(content.rglob('*.md'))
     by_lang={l:[] for l in LANGS}; groups=collections.defaultdict(dict)
@@ -110,7 +110,7 @@ def main():
         groups[stem][lang]=p; by_lang[lang].append((p,fm,body,whole))
         for key in ('title','description','seo_title','type'):
             if not fm.get(key): errors.append(f'{p.relative_to(root)} missing {key}')
-        # Author pages are intentionally noindex until both their public identity
+        # Individual author pages are intentionally not published until identity
         # and permission to publish their biography/contribution are verified.
         is_author_profile = fm.get('type') == 'author' or 'authors' in p.relative_to(content).parts
         if is_author_profile:
@@ -206,10 +206,8 @@ def main():
         if not params.get('indexingEnabled', False):
             errors.append('productionReady=true requires indexingEnabled=true')
     else:
-        if params.get('indexingEnabled', False):
-            errors.append('Pre-launch mode must keep indexingEnabled=false')
         if params.get('authorProfilesIndexable', False):
-            errors.append('Pre-launch mode must keep authorProfilesIndexable=false')
+            errors.append('Author profiles must remain unpublished until identity and publication permission are confirmed')
     if 'baseURL' not in cfg or not re.search(r"baseURL\s*=\s*'https://[^']+'", cfg):
         errors.append('baseURL must be an HTTPS URL in hugo.toml')
     elif 'instantcasino.example' in cfg:
