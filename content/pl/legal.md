@@ -3,7 +3,7 @@ title: Informacje prawne i prywatność
 description: 'Informacje prawne, prywatność, pliki cookie i ważne dane dotyczące serwisu informacyjnego.'
 type: page
 seo_title: Informacje prawne i prywatność | Beef Casino
-lastmod: '2026-11-01'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -29,7 +29,7 @@ Ten przewodnik porządkuje istniejące informacje według tematów, aby łatwiej
 
 Beef Casino to serwis informacyjny i porównawczy poświęcony tematyce kasyn internetowych. Niniejsza informacja opisuje rodzaje przetwarzania, które mogą wystąpić podczas odwiedzania strony lub kontaktu z redakcją. Szczegóły techniczne zależą również od faktycznie wykorzystywanego hostingu i poczty elektronicznej.
 
-W sprawach prywatności skontaktuj się z redakcją Beef Casino: contact details pending verification lub telefonicznie pod numerem contact details pending verification. Przekazuj tylko dane potrzebne do rozpatrzenia zgłoszenia.
+Podmiot odpowiedzialny i zweryfikowany kanał kontaktu w sprawach prywatności nie zostały jeszcze potwierdzone. Nie przesyłaj danych osobowych ani poufnych informacji przez niezweryfikowany kanał. Przed uruchomieniem serwisu należy uzupełnić tę informację o dane podmiotu odpowiedzialnego i działający sposób kontaktu.
 
 ## 2. Techniczne dane dostępu
 
@@ -61,13 +61,13 @@ Dane należy przechowywać tylko tak długo, jak wymaga tego cel lub prawo. Okre
 
 ## 9. Prawa dotyczące danych
 
-Zależnie od właściwych przepisów możesz mieć prawo dostępu do danych, ich sprostowania lub usunięcia, ograniczenia albo sprzeciwu wobec przetwarzania oraz przenoszenia danych. Zgodę można wycofać na przyszłość, jeśli stanowi podstawę przetwarzania. Wnioski wysyłaj na dane kontaktowe podane powyżej. Możesz też złożyć skargę do właściwego organu ochrony danych.
+Zależnie od właściwych przepisów możesz mieć prawo dostępu do danych, ich sprostowania lub usunięcia, ograniczenia albo sprzeciwu wobec przetwarzania oraz przenoszenia danych. Zgodę można wycofać na przyszłość, jeśli stanowi podstawę przetwarzania. Zweryfikowany kanał kontaktu w sprawach prywatności nie jest obecnie opublikowany; przed uruchomieniem serwisu należy podać dane podmiotu odpowiedzialnego i dane kontaktowe. Możesz też złożyć skargę do właściwego organu ochrony danych.
 
 ## 10. Aktualizacje
 
 Informacja może zostać zaktualizowana w razie zmian strony, jej funkcji lub wymogów prawnych. Aktualna wersja będzie publikowana na tej stronie.
 
-**Aktualizacja: 17 października 2026 r.**
+**Aktualizacja: 2 listopada 2026 r.**
 
 ---
 
@@ -119,10 +119,9 @@ Korzystaj z ustawień zgody dostępnych na stronie. Usunięcie danych przegląda
 
 **Redakcja Beef Casino**
 
-- E-mail: contact details pending verification
-- Telefon: contact details pending verification
+- Status kontaktu: podmiot odpowiedzialny i działający kanał kontaktu z redakcją nie zostały jeszcze zweryfikowane.
 
-Ta strona dotyczy portalu informacyjnego i porównawczego o tematyce kasyn online. Podane kontakty służą sprawom redakcyjnym, korektom, uwagom o źródłach i ogólnym zapytaniom.
+Te informacje prawne są niekompletne i nie stanowią pełnej informacji prawnej. Przed uruchomieniem serwisu należy uzupełnić dane podmiotu odpowiedzialnego i prawidłowe dane kontaktowe na podstawie oficjalnych dokumentów.
 
 ## Charakter serwisu
 
