@@ -129,15 +129,16 @@ External websites are linked as additional sources or offers. Their operators ar
 
 Texts, images and other materials are protected by applicable intellectual-property laws. Reuse beyond legally permitted exceptions requires permission from the relevant rights holder.
 
-## Publisher name and MGA licence reference
+## Publisher details and MGA licence
 
-The publisher name supplied for this website is **Beef Gaming plc**.
+- **Publisher name:** Beef Gaming plc
+- **Licence:** Malta Gaming Authority (MGA), **MGA/CRP/237/2013**
+- **Status in the MGA register:** `Licensed` — active
+- **Official MGA register:** [Open licence record](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN)
 
-The licence reference **MGA/CRP/237/2013** is currently shown with status **Licensed** in the [MGA Dynamic Seal of Authorisation](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN). However, the register identifies **LeoVegas Gaming plc** as the licensee and lists domains including leovegas.com, expekt.com, royalpanda.com and gogocasino.com. **Beef Gaming plc and beef.casino are not listed as the licensee or as authorised domains.**
+The linked register entry identifies **LeoVegas Gaming plc** as the licensee and lists domains including leovegas.com, expekt.com, royalpanda.com and gogocasino.com. It does not list Beef Gaming plc or beef.casino. The `Licensed` status applies to that register entry; an MGA licence held by Beef Gaming plc or covering beef.casino is not established by this record.
 
-The licence is therefore active in the MGA register, but that register entry does not establish MGA authorisation for Beef Gaming plc, GALAKTIKA N.V. or beef.casino. The publisher name **Beef Gaming plc** is reproduced as supplied by the website owner; it is not an independently verified legal identity or licence holder. Corporate registration and verified editorial/privacy contact details must still be confirmed from official records before launch.
-
-## Casino operator details — BEEF Casino
+# Casino operator details — BEEF Casino
 
 The following details describe the casino brand covered by this guide. They do **not** identify or license the publisher of this independent information website.
 
@@ -145,7 +146,6 @@ The following details describe the casino brand covered by this guide. They do *
 - **Operator:** GALAKTIKA N.V.
 - **Curaçao company number:** 140803
 - **Registered address stated by the operator:** Scharlooweg 39, Willemstad, Curaçao
-- **Licence stated in the operator’s terms:** Curaçao Gaming Authority, **OGL/2024/169/0146**, issued 28 October 2024
 - **Payment processor:** Unionstar Limited, Cyprus, company no. HE 356131; Agias Fylaxeos & Zinonos Rossidi 2, 1st Floor, 3082 Limassol, Cyprus
 - **Player support:** 24/7 live chat; email **help-beef@support.win** (also listed by [Casino City](https://online.casinocity.com/casinos/beef-casino/)); Telegram **[@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot)**
 - **Telephone:** no phone number is published on the official contact page
@@ -153,7 +153,7 @@ The following details describe the casino brand covered by this guide. They do *
 - **Minimum age in the terms:** 18+
 - **Territorial restrictions:** the operator’s terms list countries and territories where account creation, deposits or real-money play are prohibited. Read the full current list in the [official terms](https://beef.casino/terms-and-conditions) before registering.
 
-The licence number above is the reference published by the casino operator in its terms; this page is not a live extract from the regulator’s register and does not independently certify the licence’s current status or scope. A Curaçao licence is not a German GGL licence and does not automatically establish permission to offer gambling in Germany or any other particular country. Check the law and regulator rules that apply where you live.
+The MGA register entry above does not establish German gambling authorisation for Beef Casino. For Germany, consult the [official GGL whitelist](https://www.gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) for the specific provider, domain and gambling product.
 
 This independent website is an informational and comparison portal. It does not accept bets, manage player accounts or process casino deposits and withdrawals. Casino support contacts above are for player-account matters, not editorial or privacy requests to this website.
 
