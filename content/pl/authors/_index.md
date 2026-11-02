@@ -6,7 +6,6 @@ type: authors
 date: 2026-09-27
 lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
-noindex: true
 build:
   render: always
   list: always
@@ -16,11 +15,11 @@ build:
 
 ## Publiczne profile zawodowe
 
-Poniższe nazwiska i linki są wyłącznie publicznymi informacjami zawodowymi. Nie potwierdziliśmy niezależnie, że te osoby obecnie współpracują z Beef Casino lub tworzą dla niego treści; nie udokumentowano też zgody na publikację profili. Umieszczenie na liście nie oznacza współpracy, poparcia ani sprawdzenia którejkolwiek strony. Katalog pozostaje poza indeksowaniem do czasu potwierdzenia współpracy, zgody na publikację i poprawności linków.
+Poniższe nazwiska i linki są wyłącznie publicznymi informacjami zawodowymi. Nie potwierdziliśmy niezależnie, że te osoby obecnie współpracują z Beef Casino lub tworzą dla niego treści; nie udokumentowano też zgody na publikację profili. Umieszczenie na liście nie oznacza współpracy, poparcia ani sprawdzenia którejkolwiek strony. Indywidualne profile nie są publikowane, ponieważ współpraca i zgoda na publikację biografii nie zostały potwierdzone. Ten katalog zawiera wyłącznie publiczne informacje zawodowe i linki wymienione poniżej; nie oznacza to, że wymienione osoby współpracują z Beef Casino.
 
 Ta strona zawiera siedem publicznych profili zawodowych wyłącznie jako materiały kontekstowe. Aktualna współpraca wymienionych osób z Beef Casino ani zgoda na publikację tych profili nie zostały niezależnie potwierdzone.
 
-Katalog autorów pomaga również dotrzeć do treści redakcyjnych. Deklarowane obszary pracy wyjaśniają kontekst artykułów o grach, promocjach i płatnościach. Biografia zawodowa nie jest dowodem na konkretny wynik gry ani osobiste wygrane.
+Katalog pomaga również dotrzeć do treści redakcyjnych. Deklarowane obszary zawodowe wymienionych osób wyjaśniają kontekst artykułów o grach, promocjach i płatnościach. Biografia zawodowa nie jest dowodem na konkretny wynik gry ani osobiste wygrane.
 
 | Autor | Specjalizacja | Profil publiczny |
 |---|---|---|
