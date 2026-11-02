@@ -85,8 +85,19 @@ else:
                 errors.append(f"static/_redirects: missing localized legacy redirect {source} -> {target}")
 
 headers = Path("static/_headers").read_text(encoding="utf-8")
-if re.search(r"(?im)^\s*X-Robots-Tag\s*:\s*noindex", headers):
-    errors.append("static/_headers: site-wide X-Robots-Tag noindex must not block public indexing")
+header_lines = headers.splitlines()
+root_block = []
+in_root_block = False
+for line in header_lines:
+    if line.strip() == "/*":
+        in_root_block = True
+        continue
+    if in_root_block and line and not line[0].isspace() and not line.lstrip().startswith("#"):
+        break
+    if in_root_block:
+        root_block.append(line)
+if re.search(r"(?im)^\s*X-Robots-Tag\s*:\s*noindex", "\n".join(root_block)):
+    errors.append("static/_headers: root /* block must not set X-Robots-Tag noindex")
 
 if errors:
     print("SEO OUTPUT AUDIT: FAIL")
