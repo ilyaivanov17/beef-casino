@@ -3,7 +3,7 @@ title: 入金・出金・決済方法
 description: '入出金方法、手数料、処理時間、本人確認について確認できるガイドです。'
 type: page
 seo_title: 入金・出金・決済方法 | Beef Casino
-lastmod: '2026-10-28'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -52,7 +52,7 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 ## Beef Casinoで入金する前に確認したいこと
 
-**Beef Casinoの入金方法**を比較するときは、決済ブランドの一覧だけで判断しないことが大切です。アカウントに表示される最低額と上限額、通貨、決済事業者の手数料、同じ方法で出金できるかを確認してください。下の表はプロジェクト内に保存されている数値であり、すべての国やアカウントで利用できることを保証するものではありません。
+**Beef Casinoの入金方法**を比較するときは、決済ブランドの一覧だけで判断しないことが大切です。アカウントに表示される最低額と上限額、通貨、決済事業者の手数料、同じ方法で出金できるかを確認してください。以前掲載していた金額と処理時間は、運営会社の現在の公開情報で確認できていません。利用国とアカウントに表示される入金画面で、方法、限度額、手数料、所要時間を確認してください。
 
 ### 入金前の確認手順
 
@@ -84,14 +84,14 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 | 決済方法 | 種類 | 最低額 | 上限額 | 記載された処理時間 |
 | --- | --- | --- | --- | --- |
-| [Visa]({{< relref "payments" >}}) | 銀行カード | 10 EUR | 5000 EUR | 即時 |
-| [Mastercard]({{< relref "payments" >}}) | 銀行カード | 10 EUR | 5000 EUR | 即時 |
-| [Skrill]({{< relref "payments" >}}) | 電子ウォレット | 10 EUR | 10000 EUR | 即時 |
-| [Neteller]({{< relref "payments" >}}) | 電子ウォレット | 10 EUR | 10000 EUR | 即時 |
-| [Paysafecard]({{< relref "payments" >}}) | プリペイドカード | 10 EUR | 1000 EUR | 即時 |
-| [Bitcoin]({{< relref "payments" >}}) | 暗号資産 | 20 EUR | 50000 EUR | 10分 |
-| [Ethereum]({{< relref "payments" >}}) | 暗号資産 | 20 EUR | 50000 EUR | 5分 |
-| [銀行振込]({{< relref "payments" >}}) | 銀行振込 | 50 EUR | 100000 EUR | 1〜3営業日 |
+| [Visa]({{< relref "payments" >}}) | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
+| [Mastercard]({{< relref "payments" >}}) | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
+| [Skrill]({{< relref "payments" >}}) | 電子ウォレット | Check current cashier | Check current cashier | Not independently verified |
+| [Neteller]({{< relref "payments" >}}) | 電子ウォレット | Check current cashier | Check current cashier | Not independently verified |
+| [Paysafecard]({{< relref "payments" >}}) | プリペイドカード | Check current cashier | Check current cashier | Not independently verified |
+| [Bitcoin]({{< relref "payments" >}}) | 暗号資産 | Check current cashier | Check current cashier | Not independently verified |
+| [Ethereum]({{< relref "payments" >}}) | 暗号資産 | Check current cashier | Check current cashier | Not independently verified |
+| [銀行振込]({{< relref "payments" >}}) | 銀行振込 | Check current cashier | Check current cashier | Not independently verified |
 
 ### 比較すべきポイント
 
@@ -123,9 +123,9 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 | 方法 | 種類 | 最低額 | 最高額 | 掲載時間 |
 |---|---|---:|---:|---|
-| Ethereum | 暗号資産 | 20 EUR | 50000 EUR | 5分 |
-| Mastercard | 銀行カード | 10 EUR | 5000 EUR | 即時 |
-| Visa | 銀行カード | 10 EUR | 5000 EUR | 即時 |
+| Ethereum | 暗号資産 | Check current cashier | Check current cashier | Not independently verified |
+| Mastercard | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
+| Visa | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
 
 ### 入金と出金について
 
@@ -163,9 +163,9 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 | 方法 | 種類 | 最低額 | 最高額 | 掲載時間 |
 |---|---|---:|---:|---|
-| Ethereum | 暗号資産 | 20 EUR | 50000 EUR | 5分 |
-| Mastercard | 銀行カード | 10 EUR | 5000 EUR | 即時 |
-| Visa | 銀行カード | 10 EUR | 5000 EUR | 即時 |
+| Ethereum | 暗号資産 | Check current cashier | Check current cashier | Not independently verified |
+| Mastercard | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
+| Visa | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
 
 ### 入金と出金について
 
@@ -203,9 +203,9 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 | 方法 | 種類 | 最低額 | 最高額 | 掲載時間 |
 |---|---|---:|---:|---|
-| Mastercard | 銀行カード | 10 EUR | 5000 EUR | 即時 |
-| Visa | 銀行カード | 10 EUR | 5000 EUR | 即時 |
-| Paysafecard | プリペイドカード | 10 EUR | 1000 EUR | 即時 |
+| Mastercard | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
+| Visa | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
+| Paysafecard | プリペイドカード | Check current cashier | Check current cashier | Not independently verified |
 
 ### 入金と出金について
 
@@ -243,9 +243,9 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 | 方法 | 種類 | 最低額 | 最高額 | 掲載時間 |
 |---|---|---:|---:|---|
-| Ethereum | 暗号資産 | 20 EUR | 50000 EUR | 5分 |
-| Visa | 銀行カード | 10 EUR | 5000 EUR | 即時 |
-| Paysafecard | プリペイドカード | 10 EUR | 1000 EUR | 即時 |
+| Ethereum | 暗号資産 | Check current cashier | Check current cashier | Not independently verified |
+| Visa | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
+| Paysafecard | プリペイドカード | Check current cashier | Check current cashier | Not independently verified |
 
 ### 入金と出金について
 
@@ -283,9 +283,9 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 | 方法 | 種類 | 最低額 | 最高額 | 掲載時間 |
 |---|---|---:|---:|---|
-| Ethereum | 暗号資産 | 20 EUR | 50000 EUR | 5分 |
-| Mastercard | 銀行カード | 10 EUR | 5000 EUR | 即時 |
-| Visa | 銀行カード | 10 EUR | 5000 EUR | 即時 |
+| Ethereum | 暗号資産 | Check current cashier | Check current cashier | Not independently verified |
+| Mastercard | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
+| Visa | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
 
 ### 入金と出金について
 
@@ -323,9 +323,9 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 | 方法 | 種類 | 最低額 | 最高額 | 掲載時間 |
 |---|---|---:|---:|---|
-| Ethereum | 暗号資産 | 20 EUR | 50000 EUR | 5分 |
-| Mastercard | 銀行カード | 10 EUR | 5000 EUR | 即時 |
-| Visa | 銀行カード | 10 EUR | 5000 EUR | 即時 |
+| Ethereum | 暗号資産 | Check current cashier | Check current cashier | Not independently verified |
+| Mastercard | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
+| Visa | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
 
 ### 入金と出金について
 
@@ -363,9 +363,9 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 | 方法 | 種類 | 最低額 | 最高額 | 掲載時間 |
 |---|---|---:|---:|---|
-| Ethereum | 暗号資産 | 20 EUR | 50000 EUR | 5分 |
-| Mastercard | 銀行カード | 10 EUR | 5000 EUR | 即時 |
-| Visa | 銀行カード | 10 EUR | 5000 EUR | 即時 |
+| Ethereum | 暗号資産 | Check current cashier | Check current cashier | Not independently verified |
+| Mastercard | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
+| Visa | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
 
 ### 入金と出金について
 
@@ -403,9 +403,9 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 | 方法 | 種類 | 最低額 | 最高額 | 掲載時間 |
 |---|---|---:|---:|---|
-| Ethereum | 暗号資産 | 20 EUR | 50000 EUR | 5分 |
-| Mastercard | 銀行カード | 10 EUR | 5000 EUR | 即時 |
-| Paysafecard | プリペイドカード | 10 EUR | 1000 EUR | 即時 |
+| Ethereum | 暗号資産 | Check current cashier | Check current cashier | Not independently verified |
+| Mastercard | 銀行カード | Check current cashier | Check current cashier | Not independently verified |
+| Paysafecard | プリペイドカード | Check current cashier | Check current cashier | Not independently verified |
 
 ### 入金と出金について
 
