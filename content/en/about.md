@@ -84,7 +84,7 @@ For operator and licence information, we link to the provider’s official priva
 
 ## Authors and editorial contribution
 
-Author profiles describe each contributor’s subject focus and link to public professional profiles. A profile helps readers understand the topics an author covers; it is not a substitute for evidence on an individual page. We do not claim to have completed a real-money test unless a documented test result exists. Technical data, editorial assessment and player opinions should remain distinguishable.
+The listed public professional profiles describe subject areas and link to public professional sources. Their inclusion does not establish any current relationship with Beef Casino, contribution to this website or review of a specific page. We do not claim to have completed a real-money test unless a documented test result exists. Technical data, editorial assessment and player opinions should remain distinguishable.
 
 ## Affiliate disclosure
 
