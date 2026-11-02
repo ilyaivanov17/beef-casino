@@ -154,7 +154,7 @@ Os temas mais comuns incluem registo, verificação, condições dos bónus, pag
 
 **Processamento de pagamentos:** Unionstar Limited, Chipre, número de registo HE 356131, Agias Fylaxeos & Zinonos Rossidi 2, 1.º piso, 3082 Limassol, Chipre.
 
-**Apoio ao jogador:** chat ao vivo 24/7; e-mail help-beef@support.win (também indicado pela [Casino City](https://online.casinocity.com/casinos/beef-casino/)); Telegram [@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot). Telefone: +49 10 111 0278 (número de contacto indicado).
+**Apoio ao jogador:** chat ao vivo 24/7; e-mail help-beef@support.win (também indicado pela [Casino City](https://online.casinocity.com/casinos/beef-casino/)); Telegram [@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot). Telefone: [+49 10 111 0278](tel:+49101110278) (número de contacto indicado).
 
 O site oficial apresenta slots, casino ao vivo, jogos instantâneos, jogos de mesa, apostas desportivas e eSports. Os termos estabelecem uma idade mínima de 18 anos e identificam territórios restritos. Consulte a lista completa e atual antes de se registar. Estes dados dizem respeito ao operador do casino, não ao editor deste portal informativo independente.
 
