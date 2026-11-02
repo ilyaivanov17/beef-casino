@@ -30,7 +30,7 @@
               {{ with $author.social.linkedin }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="social-button"><span>in</span> {{ partial "t.html" "social_linkedin" }}</a>{{ end }}
               {{ with $author.social.website }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="social-button"><span>↗</span> {{ partial "t.html" "social_website" }}</a>{{ end }}
             </div>
-            {{ $settings := (site.GetPage "/editorial/settings").Params }}<a href="{{ $settings.affiliate_link }}" target="_blank" rel="nofollow sponsored noopener" class="author-cta">{{ $settings.affiliate_cta }} <span>→</span></a>
+            {{ $settings := (site.GetPage "/editorial/settings").Params }}{{ with $settings.affiliate_link }}<a href="{{ . }}" target="_blank" rel="nofollow sponsored noopener" class="author-cta">{{ $settings.affiliate_cta }} <span>→</span></a>{{ end }}
           </aside>
         </div>
       </div>
