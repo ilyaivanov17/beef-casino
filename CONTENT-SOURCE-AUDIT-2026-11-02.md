@@ -68,3 +68,41 @@ The operator's contact page lists 24/7 live chat, `[email protected]` and a Tel
 4. Independent sources only for context; never use them to overrule primary legal or operator terms.
 
 This report records source gaps and editorial controls. It does not certify legality, factual completeness, translation quality, or launch readiness.
+
+## Six-locale editorial comparison (DE / EN / PL / ES / PT / JA)
+
+A source and consistency pass was completed across the six localized bonus and payments guides.
+
+### 7. Confirmed operator territory restrictions must be reflected in locale decisions
+
+The current operator terms page lists a number of prohibited territories, including Spain, France, Slovakia, Sweden, the Netherlands and others. The Spanish-language locale therefore cannot be treated as evidence that the operator accepts players in Spain; the operator's own terms say the opposite. A language folder is not a jurisdictional approval. Portuguese, Polish, German, English and Japanese language availability likewise does not establish local authorization or availability.
+
+**Required editorial treatment:** maintain a per-country/per-product permission matrix. Do not present a language version as a local market review. Before any country-targeted landing page or CTA is enabled, compare the exact domain and gambling product with that country's regulator and the operator's current restricted-territory list. In particular, do not imply that the Spanish locale is intended for Spanish players.
+
+### 8. German regulatory content is repeated in non-German language editions
+
+The PL, ES, PT and JA bonus guides include material about German slot stake limits, the German €1,000 cross-operator deposit limit, GGL bonus-advertising guidance and OASIS/BIÖG support. This may be useful as a clearly labelled Germany-specific explainer, but it is not a substitute for local regulatory guidance in Poland, Spain, Portugal or Japan. The current operator terms prohibit play from Spain and do not establish that the site is authorised in the other translated markets.
+
+**Required editorial treatment:** decide whether these are German-law explainers translated for accessibility or genuinely localized guides. If they are intended as local guides, remove or clearly segregate German-only rules and research the relevant local regulator, legal framework, player-protection and self-exclusion resources before adding country-specific statements. Do not silently reuse German rules as if they applied to the reader's country.
+
+### 9. Defect found in the German and English bonus FAQs
+
+The DE and EN bonus guides correctly explain 30x as a wagering multiplier in the main article, but their FAQ incorrectly described 30x as a maximum cashout cap. This was a substantive factual contradiction. The FAQ wording has been corrected in both locales to explain the multiplier and distinguish bonus-only from deposit-plus-bonus calculation bases.
+
+PL, ES, PT and JA FAQs correctly describe 30x as a wagering multiplier.
+
+### 10. Payment tables contained unsupported static limits and processing times in five locales
+
+EN, PL, ES, PT and JA payments guides contained repeated method-level amounts and purported processing times (for example, card and e-wallet limits, crypto limits and "instant"/minute estimates). The current public operator terms do not substantiate a universal country- and account-independent table; instead they say that payment methods vary by country and should be confirmed with support/cashier.
+
+Those figures were removed/replaced with instructions to check the current cashier. German payments copy was already written in a more generic, caveat-led form. The six locale files were updated so readers are not given stale project-stored values as if they were current operator facts.
+
+### Changes made on the audit branch
+
+- Corrected the DE and EN 30x FAQ error.
+- Replaced unsupported payment method limits and processing-time claims in all six locale payment guides with cashier-verification language.
+- Updated the six payments guides' last-modified dates where applicable.
+- Kept every article's editorial-review-pending status unchanged.
+- Kept the source registry pending and all production/indexing gates closed.
+
+This localized content pass is an editorial risk reduction, not proof of local legal compliance, translation quality, or launch readiness.
