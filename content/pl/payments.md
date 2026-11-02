@@ -156,8 +156,8 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Bitcoin. Wartości sł
 | Rodzaj płatności | Kryptowaluta | Sprawdź, czy metoda służy do wpłat, wypłat czy obu operacji. |
 | Minimalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
 | Maksymalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
-| Podany czas | 10 minut | To nie gwarancja; dni bankowe i weryfikacja mogą powodować opóźnienia. |
-| Informacja o bonusie | +150% auf 1. wpłata | Nie każda metoda musi kwalifikować się do każdej promocji. |
+| Podany czas | Sprawdź w aktualnej kasie | Nie potwierdzono niezależnie aktualnego czasu realizacji. |
+| Informacja o bonusie | Niezweryfikowane; sprawdź aktualne warunki promocji | Nie każda metoda musi kwalifikować się do każdej promocji. |
 
 ### Porównaj inne metody płatności
 
@@ -196,8 +196,8 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Ethereum. Wartości s�
 | Rodzaj płatności | Kryptowaluta | Sprawdź, czy metoda służy do wpłat, wypłat czy obu operacji. |
 | Minimalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
 | Maksymalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
-| Podany czas | 5 minut | To nie gwarancja; dni bankowe i weryfikacja mogą powodować opóźnienia. |
-| Informacja o bonusie | +150% auf 1. wpłata | Nie każda metoda musi kwalifikować się do każdej promocji. |
+| Podany czas | Sprawdź w aktualnej kasie | Nie potwierdzono niezależnie aktualnego czasu realizacji. |
+| Informacja o bonusie | Niezweryfikowane; sprawdź aktualne warunki promocji | Nie każda metoda musi kwalifikować się do każdej promocji. |
 
 ### Porównaj inne metody płatności
 
@@ -237,7 +237,7 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Mastercard. Wartości 
 | Minimalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
 | Maksymalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
 | Podany czas | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
-| Informacja o bonusie | +100% do pierwszej wpłaty | Nie każda metoda musi kwalifikować się do każdej promocji. |
+| Informacja o bonusie | Niezweryfikowane; sprawdź aktualne warunki promocji | Nie każda metoda musi kwalifikować się do każdej promocji. |
 
 ### Porównaj inne metody płatności
 
@@ -277,7 +277,7 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Neteller. Wartości s�
 | Minimalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
 | Maksymalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
 | Podany czas | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
-| Informacja o bonusie | +100% do pierwszej wpłaty | Nie każda metoda musi kwalifikować się do każdej promocji. |
+| Informacja o bonusie | Niezweryfikowane; sprawdź aktualne warunki promocji | Nie każda metoda musi kwalifikować się do każdej promocji. |
 
 ### Porównaj inne metody płatności
 
@@ -357,7 +357,7 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Skrill. Wartości słu
 | Minimalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
 | Maksymalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
 | Podany czas | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
-| Informacja o bonusie | +100% do pierwszej wpłaty | Nie każda metoda musi kwalifikować się do każdej promocji. |
+| Informacja o bonusie | Niezweryfikowane; sprawdź aktualne warunki promocji | Nie każda metoda musi kwalifikować się do każdej promocji. |
 
 ### Porównaj inne metody płatności
 
@@ -397,7 +397,7 @@ Ta strona porządkuje dane płatnicze zapisane dla metody Visa. Wartości służ
 | Minimalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
 | Maksymalna kwota | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
 | Podany czas | Sprawdź w aktualnej kasie | Aktualne dane zależą od kraju i konta. |
-| Informacja o bonusie | +100% do pierwszej wpłaty | Nie każda metoda musi kwalifikować się do każdej promocji. |
+| Informacja o bonusie | Niezweryfikowane; sprawdź aktualne warunki promocji | Nie każda metoda musi kwalifikować się do każdej promocji. |
 
 ### Porównaj inne metody płatności
 
