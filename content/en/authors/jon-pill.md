@@ -2,13 +2,13 @@
 title: Jon Pill
 description: Jon Pill has worked as a freelance writer and gambling journalist since 2015. His subject areas include game
   strategy, poker and casino games; Casino…
-seo_title: Jon Pill – Game analyst and gambling journalist | Instant Casino
+seo_title: Jon Pill – Game analyst and gambling journalist | Beef Casino
 type: author
 slug: jon-pill
 aliases:
 - /en/authors/author-7/
 date: '2026-09-27'
-lastmod: '2026-10-17'
+lastmod: '2026-11-02'
 author_id: author-7
 role: Game analyst and gambling journalist
 photo: images/Jon_Pill.webp
@@ -39,10 +39,8 @@ Jon Pill has worked as a freelance writer and gambling journalist since 2015. Hi
 
 Game strategy, poker rules, casino games and analysis of game mechanics
 
-### Editorial contribution at Instant Casino
-
-At Instant Casino, this profile belongs to the editorial work covering casino information, game explainers and comparisons of offer terms. The subject area shapes the approach: game mechanics are explained through available game data, bonus details are structured by their conditions, and payment methods are compared using the listed limits and processing times.
-
+### Profile context
+This profile summarises publicly available professional information. The listed subject areas describe professional background; they do not verify personal testing, game outcomes or an endorsement of any operator.
 ### How to use this profile
 
 When comparing casino games and offers, the full terms, the specific game version and the rules shown for the relevant account matter. Editorial comparisons should separate recorded figures from interpretation and link to relevant detail pages and primary information. This profile describes professional subject areas; it does not replace checking the terms of an individual offer.
