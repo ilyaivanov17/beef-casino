@@ -138,6 +138,16 @@ Links zu externen Websites werden als weiterführende Quellen oder Angebote bere
 
 Texte, Bilder und sonstige Inhalte unterliegen den jeweils anwendbaren Schutzrechten. Eine Nutzung außerhalb der gesetzlich erlaubten Grenzen bedarf der Zustimmung der zuständigen Rechteinhaber.
 
+## Herausgebername und zuvor angegebene Lizenz
+
+Als Herausgebername für diese Website wurde **Beef Gaming plc** angegeben.
+
+In früheren rechtlichen Angaben wurde die Lizenz **Malta Gaming Authority (MGA), MGA/CRP/237/2013** genannt, beschrieben als B2C Gaming Service Licence mit ursprünglichem Ausstellungsdatum 1. August 2018.
+
+**Wichtiger Hinweis:** Das aktuelle [dynamische Autorisierungssiegel der MGA](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN) nennt **LeoVegas Gaming plc** als Lizenznehmer und führt unter anderem die Domains leovegas.com, expekt.com, royalpanda.com und gogocasino.com auf. Beef Gaming plc und beef.casino sind dort nicht aufgeführt. Die frühere Lizenzreferenz bleibt daher ausschließlich als historische Angabe erhalten. Sie ist kein Nachweis dafür, dass Beef Gaming plc oder Beef Casino eine MGA-Lizenz besitzt. Sie darf nicht als aktuelle Lizenz für diese Website oder das Casino verstanden werden.
+
+Die Registerdaten des Herausgebers sowie ein verifizierter redaktioneller Kontakt und Datenschutzkontakt müssen vor dem Start weiterhin bestätigt werden.
+
 ## Angaben zum Casino-Betreiber — BEEF Casino
 
 Die folgenden Angaben beschreiben die in diesem Leitfaden behandelte Casinomarke. Sie identifizieren oder lizenzieren **nicht** den Herausgeber dieses unabhängigen Informationsportals.
@@ -160,4 +170,4 @@ Diese unabhängige Website ist ein Informations- und Vergleichsportal. Sie nimmt
 
 **Primärquellen:** [BEEF-Casino-Bedingungen](https://beef.casino/terms-and-conditions), [offizielle Kontaktseite](https://beef.casino/contacts), [offizielle Datenschutzerklärung](https://beef.casino/privacy-policy). Unabhängiger Nachweis der Support-E-Mail: [Casino City](https://online.casinocity.com/casinos/beef-casino/).
 
-**Stand: 1. November 2026**
+**Stand: 2. November 2026**
