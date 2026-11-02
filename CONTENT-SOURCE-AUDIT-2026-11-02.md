@@ -310,3 +310,10 @@ Reviewed the DE / EN / PL / ES / PT / JA legal pages and the shared consent impl
 - The static SEO audit now distinguishes individual author profiles from ordinary pages and enforces the configured pre-launch author noindex policy.
 - The first rerun exposed that author-directory `_index.md` pages also need an explicit `noindex: true` marker while `authorProfilesIndexable=false`; added that marker to all six locale directories.
 - Full validation is running again on the updated branch. Do not describe the build as passing until the latest GitHub Actions run completes successfully.
+
+
+## 20. Withhold individual author pages from generated output
+
+The full Hugo build exposed duplicate YAML `article_review_status` keys in several individual author source files (DE Arthur, Corey, Cristina, Dan, Dominic and Jon; PL Arthur was also affected). Some repeated keys were removed, but additional affected files could not be safely normalized in this pass. Because all 42 individual author profiles remain unverified for current affiliation and publication permission, the build now excludes all seven individual profile files across six locales using Hugo `ignoreFiles`. The six author-directory pages remain available only as non-indexable pending notices; `authorProfilesIndexable` remains false.
+
+This is a containment measure, not a final content repair. Before author pages are re-enabled, normalize all front matter, verify every public profile URL, confirm identity/permission and actual editorial contribution, and obtain an independent human review. The About pages still carry public professional-reference text with explicit disclaimers and remain subject to the site's global pre-launch noindex.
