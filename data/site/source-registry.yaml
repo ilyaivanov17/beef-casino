@@ -24,6 +24,30 @@ records:
   source_type: regulator_primary
   last_verified: '2026-11-02'
   verification_note: 'GGL states that the official whitelist identifies providers with German permission/concession. The exact beef.casino domain and relevant product category have not been verified as authorised; do not claim German availability or legality.'
+- key: poland_market_rules
+  description: Polish Ministry of Finance information on legal online gambling and the official domain register
+  source_url: 'https://www.gov.pl/web/finanse/legalny-hazard'
+  source_type: regulator_primary
+  last_verified: '2026-11-02'
+  verification_note: 'The Ministry states that online casino games are subject to the state monopoly and identifies Totalizator Sportowy / totalcasino.pl as the legal online casino. A foreign licence does not authorize online casino operations in Poland. Do not present Beef Casino as legally available in Poland.'
+- key: spain_market_rules
+  description: Spanish DGOJ official register of licensed gambling operators and domains
+  source_url: 'https://www.ordenacionjuego.es/en/operadores-juego/operadores-licencia/operadores'
+  source_type: regulator_primary
+  last_verified: '2026-11-02'
+  verification_note: 'The DGOJ publishes licensed operators and their authorized domains. The casino operator terms list Spain as a restricted territory. Do not imply Beef Casino is available or authorized for players in Spain.'
+- key: portugal_market_rules
+  description: Portuguese SRIJ official list of licensed online gambling operators, domains and licences
+  source_url: 'https://www.srij.turismodeportugal.pt/pt/jogos-e-apostas-online/entidades-licenciadas'
+  source_type: regulator_primary
+  last_verified: '2026-11-02'
+  verification_note: 'SRIJ states that only licensed entities may operate online gambling in Portugal and publishes the licensed operators and domains. Beef Casino was not identified in the published list reviewed for this audit. Do not claim Portuguese authorization.'
+- key: japan_online_gambling_warning
+  description: Japanese National Police Agency and Consumer Affairs Agency official warning on online casino gambling from Japan
+  source_url: 'https://www.npa.go.jp/bureau/safetylife/hoan/onlinecasino/onlinecasino.html'
+  source_type: regulator_primary
+  last_verified: '2026-11-02'
+  verification_note: 'Japanese authorities state that gambling via online casinos from within Japan is a crime even where the operator is legally operated overseas. Japanese-language content must not invite or facilitate use from Japan; retain a clear warning and official source links.'
 - key: welcome_offer
   description: Current welcome offer, wagering, minimum deposit and expiry
   source_url: ''
