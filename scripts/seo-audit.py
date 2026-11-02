@@ -5,6 +5,24 @@ from pathlib import Path
 import argparse, re, sys, collections, tomllib
 try:
     import yaml
+
+    class UniqueKeyLoader(yaml.SafeLoader):
+        """Reject duplicate YAML mapping keys instead of silently accepting the last value."""
+
+    def _construct_unique_mapping(loader, node, deep=False):
+        mapping = {}
+        for key_node, value_node in node.value:
+            key = loader.construct_object(key_node, deep=deep)
+            if key in mapping:
+                raise yaml.constructor.ConstructorError(
+                    None, None, f"duplicate YAML key {key!r}", key_node.start_mark
+                )
+            mapping[key] = loader.construct_object(value_node, deep=deep)
+        return mapping
+
+    UniqueKeyLoader.add_constructor(
+        yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, _construct_unique_mapping
+    )
 except ImportError:
     yaml = None
 LANGS = ('de','en','pl','es','pt','ja')
@@ -16,7 +34,7 @@ def parse(path: Path):
     if not m: return {}, text, text
     raw, body = m.group(1), m.group(2)
     if yaml:
-        try: data = yaml.safe_load(raw) or {}
+        try: data = yaml.load(raw, Loader=UniqueKeyLoader) or {}
         except Exception as e: raise ValueError(f'{path}: YAML front matter: {e}')
     else:
         # Dependency-free fallback for environments without PyYAML. Parse top-level

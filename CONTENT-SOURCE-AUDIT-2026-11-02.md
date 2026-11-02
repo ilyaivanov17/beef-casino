@@ -345,3 +345,10 @@ Corrective change:
 - Make the generated SEO check fail if an individual author HTML page appears in `public/`; the author-directory index pages remain separately rendered with `noindex`.
 
 This is a build-output control, not verification of the people, their biographies, their affiliation or permission to publish. All author identity and publication-permission gates remain pending.
+
+
+## 23. Duplicate author front matter keys found after restoring Hugo parsing
+
+Hugo parses front matter even for pages marked `build.render: never`. The first build after restoring the 42 author source files to Hugo's content graph therefore exposed an identical duplicate `article_review_status` key in `content/pl/authors/arthur-mustoe.md`. A follow-up scan of all 42 author front matter files found the same duplicate in two additional files: `content/de/authors/dominic-field.md` and `content/de/authors/jon-pill.md`.
+
+Removed only the repeated, identical `article_review_status: editorial-review-pending` line from those three files. The remaining status is still `editorial-review-pending`; no biography, external profile link, or verification field was changed. The static SEO audit now uses a duplicate-key-rejecting YAML loader so this class of front matter error is reported before the Hugo build.

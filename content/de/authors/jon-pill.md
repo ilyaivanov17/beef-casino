@@ -26,7 +26,6 @@ contributor_confirmed: false
 name: Jon Pill
 noindex: true
 article_review_status: editorial-review-pending
-article_review_status: editorial-review-pending
 build:
   render: never
   list: always
