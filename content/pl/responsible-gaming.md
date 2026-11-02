@@ -3,7 +3,7 @@ title: 'Odpowiedzialna gra: ryzyko, limity i ochrona'
 description: 'Poznaj ryzyko, ustal limity i znajdź pomoc dotyczącą bezpieczniejszej gry.'
 type: page
 seo_title: 'Odpowiedzialna gra: ryzyko, limity i ochrona | Beef Casino'
-lastmod: '2026-10-28'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -51,3 +51,14 @@ Hazard nie jest źródłem dochodu. Nie graj pod presją ani pieniędzmi przezna
 ### Budżet to granica, a nie cel
 
 Nie używaj pieniędzy na czynsz, jedzenie, rachunki lub spłatę długów. Nie pożyczaj, aby grać, i nie traktuj bonusu jak dochodu. Jeśli nie potrafisz utrzymać ustalonych limitów, przerwij grę i skorzystaj z niezależnej pomocy w swoim kraju. Samowykluczenie, oprogramowanie blokujące i wsparcie bliskiej osoby mogą pomóc nabrać dystansu. Ta strona ma charakter informacyjny i nie zapewnia opieki medycznej. Hazard jest przeznaczony tylko dla dorosłych i wiąże się z ryzykiem straty.
+
+## Gdzie szukać pomocy w Polsce
+
+Jeśli hazard przestaje być pod kontrolą, przerwij grę i skontaktuj się z niezależną placówką. Krajowe Centrum Przeciwdziałania Uzależnieniom (KCPU) publikuje następujące numery wsparcia:
+
+- **Telefon zaufania — uzależnienia behawioralne, w tym hazard:** 801 889 880, codziennie w godz. 17:00–22:00. Koszt połączenia zależy od taryfy operatora.
+- **Ogólnopolski Telefon Zaufania Uzależnienia:** 800 199 990, codziennie w godz. 16:00–21:00, bezpłatnie. To ogólna linia wsparcia w sprawach uzależnień, nie wyłącznie hazardu.
+- **Informacje i placówki pomocy:** [KCPU](https://kcpu.gov.pl/) — oficjalne informacje i mapa placówek.
+
+**Ważne:** polska wersja językowa tej strony nie oznacza, że Beef Casino jest uprawnione do oferowania gier w Polsce. Polskie mechanizmy samowykluczenia i rejestry dotyczą podmiotów objętych polskim systemem; nie zakładaj, że obejmują zagraniczny serwis. Nie traktuj ich jako sposobu na uzyskanie dostępu do Beef Casino.
+
