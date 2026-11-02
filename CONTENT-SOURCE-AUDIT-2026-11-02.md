@@ -254,3 +254,16 @@ The six locale author directories previously described seven named people as con
 The seven repeated profile sections in each localized About page also contained generic statements asserting editorial contribution at Beef Casino. Those statements have been replaced with explicit neutral profile-context notices in all six About pages. Author-profile indexing must remain disabled until the publisher has documented each person's identity, current relationship (if any), accurate biography, public-link accuracy and written permission to publish the profile. Remove any profile for which those checks cannot be completed.
 
 All six About pages and all six author directories remain subject to independent editorial and translation review. No contributor is represented as having tested, reviewed or approved a page solely because a public professional profile is listed.
+
+
+## 19. Homepage consistency pass — public profiles and contact claims
+
+A live preview review found that the six locale homepages still described the listed people as project contributors and directed readers to contact details on the About page, even though the About/legal pages state that affiliation and a working editorial/privacy contact are not verified.
+
+Remediation on this branch:
+- Rewrote the author-background paragraphs in all six homepages to describe the entries as public professional references only; current affiliation and publication permission remain unverified, and listing does not imply endorsement or page review.
+- Rewrote homepage correction/contact instructions in all six locales so they do not promise an available contact channel and explicitly warn readers not to send personal or confidential information through an unverified route.
+- Updated the homepage links to describe the author directory as a public-profile reference directory rather than a list of confirmed contributors.
+- Corrected a malformed Spanish About-page relref discovered during the edit.
+
+The homepage and author directories remain editorial-review-pending and non-indexable under the pre-launch controls. The actual publisher/contact identity is still a launch blocker.
