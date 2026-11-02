@@ -3,7 +3,7 @@ title: 'O Beef Casino: redakcja i metodologia'
 description: 'Poznaj zasady pracy redakcji, sposób weryfikacji źródeł i odpowiedzialność za treści.'
 type: page
 seo_title: 'O Beef Casino: redakcja i metodologia | Beef Casino'
-lastmod: '2026-10-28'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -37,12 +37,9 @@ Treści mają charakter redakcyjny. Dane dotyczące RTP, bonusów, płatności i
 
 ## Kontakt z redakcją
 
-**Redakcja Beef Casino**
+**Status kontaktu:** podmiot odpowiedzialny i działający kanał kontaktu z redakcją nie zostały jeszcze zweryfikowane, dlatego dane kontaktowe nie są publikowane.
 
-- E-mail: Dane kontaktowe zostaną opublikowane po weryfikacji.
-- Telefon: Dane kontaktowe zostaną opublikowane po weryfikacji.
-
-Skorzystaj z tych danych, aby zgłosić korektę, zapytać o źródła, poinformować o niedziałającym linku, problemie z dostępnością lub zaproponować współpracę. W miarę możliwości podaj adres strony i dokładny fragment tekstu.
+Ta strona nie może obecnie przyjmować zgłoszeń. Nie przesyłaj danych osobowych ani poufnych informacji. Przed publikacją należy potwierdzić i dodać tożsamość podmiotu odpowiedzialnego oraz prawidłowe dane kontaktowe.
 
 Serwis jest portalem informacyjnym i porównawczym, a nie operatorem hazardowym. W sprawach konta kasynowego, wpłaty, wypłaty lub bonusu skontaktuj się z oficjalną obsługą danego operatora.
 
