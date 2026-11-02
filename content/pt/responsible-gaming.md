@@ -3,7 +3,7 @@ title: 'Jogo responsável: riscos, limites e proteção'
 description: 'Reconheça os riscos, defina limites e encontre apoio para jogar com mais segurança.'
 type: page
 seo_title: 'Jogo responsável: riscos, limites e proteção | Beef Casino'
-lastmod: '2026-10-28'
+lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -51,3 +51,13 @@ O jogo não é uma fonte de rendimento. Não jogue sob pressão nem com dinheiro
 ### O orçamento é um limite, não uma meta
 
 Não utilize dinheiro destinado a renda, alimentação, contas ou dívidas. Não peça dinheiro emprestado para jogar nem trate um bónus como rendimento. Se não conseguir respeitar os limites definidos, pare de jogar e procure apoio independente no seu país. Ferramentas de autoexclusão, bloqueadores e apoio de alguém de confiança podem ajudar a criar distância. Este site é informativo e não presta cuidados médicos. O jogo destina-se apenas a adultos e envolve risco de perda financeira.
+
+## Apoio e autoexclusão em Portugal
+
+Se sente que está a perder o controlo, pare de jogar e procure apoio independente. Existem recursos oficiais e confidenciais:
+
+- **Linha 1414 (ICAD):** gratuita, anónima e confidencial; dias úteis, das 10:00 às 18:00. Apoia pessoas afetadas por comportamentos aditivos, incluindo dependência do jogo, e familiares. Email: 1414@icad.min-saude.pt. Consulte os [serviços de apoio ao jogador do SRIJ](https://www.srij.turismodeportugal.pt/pt/sos-jogadores/servicos-de-apoio-ao-jogador).
+- **Autoexclusão do SRIJ:** pode ser pedida através da plataforma do regulador e, quando aplicada, abrange os sites de jogos e apostas online licenciados em Portugal. Consulte a página oficial de [autoexclusão e proibição](https://www.srij.turismodeportugal.pt/pt/sos-jogadores/autoexclusao-e-proibicao).
+
+**Importante:** o Beef Casino não foi identificado na lista oficial de entidades licenciadas consultada para esta revisão. A autoexclusão do SRIJ abrange operadores licenciados em Portugal; não presuma que bloqueia uma conta num site estrangeiro não licenciado localmente.
+
