@@ -98,6 +98,10 @@ Páginas relacionadas: [perfiles de autor]({{< relref "about" >}}), [FAQ]({{< re
 
 ---
 
+## Nota sobre los perfiles públicos
+
+Los perfiles siguientes se incluyen únicamente como referencias profesionales públicas. No se ha confirmado de forma independiente la relación actual de estas personas con Beef Casino ni el permiso para publicar estas biografías. Su inclusión no implica autoría, respaldo ni revisión de ninguna página de Beef Casino.
+
 ## Arthur Mustoe
 
 ## Sobre Arthur Mustoe
@@ -108,9 +112,9 @@ Arthur Mustoe es un redactor freelance del Reino Unido especializado en iGaming 
 
 Reseñas de casinos y slots, reglas de juego, información de proveedores y contenido orientado al cumplimiento
 
-### Contribución editorial en Beef Casino
+### Contexto del perfil público
 
-En Beef Casino, este perfil forma parte del trabajo editorial sobre información de casinos, explicaciones de juegos y comparación de condiciones. El área de especialidad determina el enfoque: las mecánicas se explican a partir de los datos disponibles, los bonos se organizan por sus condiciones y los métodos de pago se comparan según límites y tiempos indicados.
+Este perfil describe únicamente información profesional disponible públicamente. No se han confirmado de forma independiente la relación actual de esta persona con Beef Casino ni el permiso para publicar esta biografía. Su inclusión no implica autoría, respaldo ni revisión de ninguna página de Beef Casino.
 
 ### Cómo interpretar este perfil
 
@@ -136,9 +140,9 @@ Corey Levitan cubre entretenimiento, gastronomía y juego en Las Vegas. Su traye
 
 Las Vegas, noticias sobre juego, entretenimiento y periodismo de casinos
 
-### Contribución editorial en Beef Casino
+### Contexto del perfil público
 
-En Beef Casino, este perfil forma parte del trabajo editorial sobre información de casinos, explicaciones de juegos y comparación de condiciones. El área de especialidad determina el enfoque: las mecánicas se explican a partir de los datos disponibles, los bonos se organizan por sus condiciones y los métodos de pago se comparan según límites y tiempos indicados.
+Este perfil describe únicamente información profesional disponible públicamente. No se han confirmado de forma independiente la relación actual de esta persona con Beef Casino ni el permiso para publicar esta biografía. Su inclusión no implica autoría, respaldo ni revisión de ninguna página de Beef Casino.
 
 ### Cómo interpretar este perfil
 
@@ -164,9 +168,9 @@ Cristina Tudose es redactora y copywriter en inglés y rumano, especializada en 
 
 Contenido multilingüe de iGaming, reseñas de casinos, bonos, descripciones de juegos y SEO
 
-### Contribución editorial en Beef Casino
+### Contexto del perfil público
 
-En Beef Casino, este perfil forma parte del trabajo editorial sobre información de casinos, explicaciones de juegos y comparación de condiciones. El área de especialidad determina el enfoque: las mecánicas se explican a partir de los datos disponibles, los bonos se organizan por sus condiciones y los métodos de pago se comparan según límites y tiempos indicados.
+Este perfil describe únicamente información profesional disponible públicamente. No se han confirmado de forma independiente la relación actual de esta persona con Beef Casino ni el permiso para publicar esta biografía. Su inclusión no implica autoría, respaldo ni revisión de ninguna página de Beef Casino.
 
 ### Cómo interpretar este perfil
 
@@ -192,9 +196,9 @@ Dan Michalski es un periodista y editor con amplia trayectoria en juego, casinos
 
 Industria del juego, medios sobre casinos, análisis editorial y tecnología
 
-### Contribución editorial en Beef Casino
+### Contexto del perfil público
 
-En Beef Casino, este perfil forma parte del trabajo editorial sobre información de casinos, explicaciones de juegos y comparación de condiciones. El área de especialidad determina el enfoque: las mecánicas se explican a partir de los datos disponibles, los bonos se organizan por sus condiciones y los métodos de pago se comparan según límites y tiempos indicados.
+Este perfil describe únicamente información profesional disponible públicamente. No se han confirmado de forma independiente la relación actual de esta persona con Beef Casino ni el permiso para publicar esta biografía. Su inclusión no implica autoría, respaldo ni revisión de ninguna página de Beef Casino.
 
 ### Cómo interpretar este perfil
 
@@ -220,9 +224,9 @@ Dominic Field es un redactor freelance de iGaming con amplia experiencia en cont
 
 Casinos online, slots, póquer, apuestas deportivas e industria de iGaming
 
-### Contribución editorial en Beef Casino
+### Contexto del perfil público
 
-En Beef Casino, este perfil forma parte del trabajo editorial sobre información de casinos, explicaciones de juegos y comparación de condiciones. El área de especialidad determina el enfoque: las mecánicas se explican a partir de los datos disponibles, los bonos se organizan por sus condiciones y los métodos de pago se comparan según límites y tiempos indicados.
+Este perfil describe únicamente información profesional disponible públicamente. No se han confirmado de forma independiente la relación actual de esta persona con Beef Casino ni el permiso para publicar esta biografía. Su inclusión no implica autoría, respaldo ni revisión de ninguna página de Beef Casino.
 
 ### Cómo interpretar este perfil
 
@@ -248,9 +252,9 @@ Jon Pill trabaja como redactor freelance y periodista de juego desde 2015. Sus t
 
 Estrategia de juego, reglas de póquer, juegos de casino y análisis de mecánicas
 
-### Contribución editorial en Beef Casino
+### Contexto del perfil público
 
-En Beef Casino, este perfil forma parte del trabajo editorial sobre información de casinos, explicaciones de juegos y comparación de condiciones. El área de especialidad determina el enfoque: las mecánicas se explican a partir de los datos disponibles, los bonos se organizan por sus condiciones y los métodos de pago se comparan según límites y tiempos indicados.
+Este perfil describe únicamente información profesional disponible públicamente. No se han confirmado de forma independiente la relación actual de esta persona con Beef Casino ni el permiso para publicar esta biografía. Su inclusión no implica autoría, respaldo ni revisión de ninguna página de Beef Casino.
 
 ### Cómo interpretar este perfil
 
@@ -276,9 +280,9 @@ Marco Ibarra es un redactor, editor y gestor bilingüe de iGaming. Sus áreas de
 
 Casinos online, reseñas de slots, análisis de bonos y edición orientada al SEO
 
-### Contribución editorial en Beef Casino
+### Contexto del perfil público
 
-En Beef Casino, este perfil forma parte del trabajo editorial sobre información de casinos, explicaciones de juegos y comparación de condiciones. El área de especialidad determina el enfoque: las mecánicas se explican a partir de los datos disponibles, los bonos se organizan por sus condiciones y los métodos de pago se comparan según límites y tiempos indicados.
+Este perfil describe únicamente información profesional disponible públicamente. No se han confirmado de forma independiente la relación actual de esta persona con Beef Casino ni el permiso para publicar esta biografía. Su inclusión no implica autoría, respaldo ni revisión de ninguna página de Beef Casino.
 
 ### Cómo interpretar este perfil
 
