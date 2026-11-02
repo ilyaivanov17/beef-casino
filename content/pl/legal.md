@@ -142,6 +142,16 @@ Linki do zewnętrznych stron służą jako dodatkowe źródła lub oferty. Za ic
 
 Teksty, obrazy i inne materiały podlegają właściwym przepisom o prawach własności intelektualnej. Wykorzystanie wykraczające poza dozwolone prawem wyjątki wymaga zgody właściwego uprawnionego.
 
+## Nazwa wydawcy i wcześniej podawana licencja
+
+Nazwa wydawcy podana dla tej witryny to **Beef Gaming plc**.
+
+We wcześniejszych informacjach prawnych podawano licencję **Malta Gaming Authority (MGA), MGA/CRP/237/2013**, opisaną jako B2C Gaming Service Licence z pierwotną datą wydania 1 sierpnia 2018 r.
+
+**Ważne:** Aktualne [dynamiczne potwierdzenie autoryzacji MGA](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN) wskazuje **LeoVegas Gaming plc** jako licencjobiorcę i wymienia między innymi domeny leovegas.com, expekt.com, royalpanda.com oraz gogocasino.com. Nie wymienia Beef Gaming plc ani beef.casino. Dlatego wcześniejszy numer licencji pozostaje wyłącznie jako informacja historyczna. Nie stanowi dowodu, że Beef Gaming plc lub Beef Casino posiada licencję MGA, i nie może być przedstawiany jako aktualna licencja tej witryny ani kasyna.
+
+Dane rejestrowe wydawcy oraz zweryfikowany kontakt redakcyjny i kontakt w sprawach prywatności nadal wymagają potwierdzenia przed uruchomieniem serwisu.
+
 ## Dane operatora kasyna — BEEF Casino
 
 Poniższe informacje opisują markę kasyna omawianą w tym poradniku. Nie identyfikują ani nie licencjonują **wydawcy** tego niezależnego portalu informacyjnego.
@@ -164,4 +174,4 @@ Ta niezależna witryna jest portalem informacyjnym i porównawczym. Nie przyjmuj
 
 **Źródła pierwotne:** [regulamin BEEF Casino](https://beef.casino/terms-and-conditions), [oficjalna strona kontaktowa](https://beef.casino/contacts), [oficjalna polityka prywatności](https://beef.casino/privacy-policy). Niezależne źródło adresu e-mail wsparcia: [Casino City](https://online.casinocity.com/casinos/beef-casino/).
 
-**Ostatnia aktualizacja: 1 listopada 2026 r.**
+**Ostatnia aktualizacja: 2 listopada 2026 r.**
