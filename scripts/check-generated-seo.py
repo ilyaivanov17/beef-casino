@@ -8,11 +8,11 @@ BASE = "https://beef.slot-reviews.com/"
 EXPECTED_ROBOTS = "noindex,follow,noarchive"
 
 def tags(html, name):
-    return re.findall(r"<" + re.escape(name) + r"\\b[^>]*>", html, flags=re.IGNORECASE)
+    return re.findall(r"<" + re.escape(name) + r"\b[^>]*>", html, flags=re.IGNORECASE)
 
 def attrs(tag):
     found = {}
-    for match in re.finditer(r"""([a-zA-Z_:][-a-zA-Z0-9_:.]*)\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s>]+))""", tag):
+    for match in re.finditer(r"""([a-zA-Z_:][-a-zA-Z0-9_:.]*)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""", tag):
         found[match.group(1).lower()] = next(v for v in match.groups()[1:] if v is not None)
     return found
 
@@ -44,7 +44,7 @@ if "X-Robots-Tag: noindex, follow" not in headers:
 
 if errors:
     print("SEO OUTPUT AUDIT: FAIL")
-    print("\\n".join(errors[:100]))
+    print("\n".join(errors[:100]))
     sys.exit(1)
 
 print(f"SEO OUTPUT AUDIT: PASS ({len(pages)} HTML pages; canonical domain and noindex verified)")
