@@ -156,7 +156,7 @@ Esta página reúne los datos de pago guardados para Bitcoin. Los valores permit
 | Tipo de pago | Criptomoneda | Comprueba si se permite para depósitos, retiradas o ambas operaciones. |
 | Importe mínimo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Importe máximo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
-| Plazo indicado | 10 minutos | No es una garantía; los días bancarios y la verificación pueden causar demoras. |
+| Plazo indicado | Consultar la caja actual | No verificado de forma independiente |
 | Nota de bono | +150% auf 1. depósito | Un método puede quedar excluido de determinadas promociones. |
 
 ### Comparación con otros métodos
@@ -196,7 +196,7 @@ Esta página reúne los datos de pago guardados para Ethereum. Los valores permi
 | Tipo de pago | Criptomoneda | Comprueba si se permite para depósitos, retiradas o ambas operaciones. |
 | Importe mínimo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
 | Importe máximo | Consultar la caja actual | Los datos actuales dependen del país y de la cuenta. |
-| Plazo indicado | 5 minutos | No es una garantía; los días bancarios y la verificación pueden causar demoras. |
+| Plazo indicado | Consultar la caja actual | No verificado de forma independiente |
 | Nota de bono | +150% auf 1. depósito | Un método puede quedar excluido de determinadas promociones. |
 
 ### Comparación con otros métodos
