@@ -393,7 +393,7 @@ The site owner has confirmed the following items for this project. This addendum
   - Corey Levitan — https://corey-levitan-merklin.medium.com/
   - Jon Pill — https://medium.com/@JonPill and https://lcb.org/
   - Dominic Field — https://medium.com/@glowingwolf3930, https://substack.com/@dominicfield1 and https://cleobetraslots.wordpress.com/
-- **Localization/content checks:** the site owner confirms that the six localized versions and the supplied author-source details have already been reviewed. The profile URLs above have been synchronized across DE / EN / PL / ES / PT / JA author source files.
+- **Localization/content checks:** the site owner confirms that the six localized versions and the supplied author-source details have already been reviewed. The profile URLs above have been synchronized across DE / EN / PL / ES / PT / JA author source files, author-directory tables and the localized About author sections.
 
 The LCB URL is the LCB publication homepage, not a Jon Pill-specific author page; it is labelled as a publication link. The Medium URL is labelled as his profile.
 
