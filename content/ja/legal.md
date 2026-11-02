@@ -142,15 +142,13 @@ Beef Casinoは、ゲーム、ボーナス、決済方法などに関する編集
 
 文章、画像、その他の資料は適用される知的財産法により保護されます。法律上認められた範囲を超えて再利用する場合は、権利者の許可が必要です。
 
-## 発行者名と以前掲載されていたライセンス
+## 発行者名とMGAライセンス参照番号
 
 このサイトの発行者名として提供された名称は **Beef Gaming plc** です。
 
-以前の法的情報には、**Malta Gaming Authority（MGA）、MGA/CRP/237/2013** のライセンスが記載され、B2C Gaming Service Licence、当初の発行日は2018年8月1日と説明されていました。
+ライセンス参照番号 **MGA/CRP/237/2013** は、現在の[MGA認可ダイナミックシール](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN)で **Licensed（認可済み）** と表示されています。ただし、登録上のライセンス保有者は **LeoVegas Gaming plc** であり、leovegas.com、expekt.com、royalpanda.com、gogocasino.com などのドメインが掲載されています。**Beef Gaming plc と beef.casino はライセンス保有者または認可ドメインとして掲載されていません。**
 
-**重要:** MGAの現在の[認可ダイナミックシール](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN)では、ライセンス保有者は **LeoVegas Gaming plc** とされ、leovegas.com、expekt.com、royalpanda.com、gogocasino.com などのドメインが掲載されています。Beef Gaming plc と beef.casino は掲載されていません。そのため、以前のライセンス番号は履歴情報としてのみ残しています。Beef Gaming plc または Beef Casino がMGAライセンスを保有している証拠ではなく、このサイトやカジノの現在有効なライセンスとして表示してはいけません。
-
-発行者の法人登記情報、および確認済みの編集部・プライバシー連絡先は、公開前に引き続き確認が必要です。
+したがって、ライセンス自体はMGA登録簿で有効な状態ですが、この登録情報はBeef Gaming plc、GALAKTIKA N.V.、または beef.casino に対するMGAの認可を証明するものではありません。発行者名 **Beef Gaming plc** はサイト所有者から提供された名称として記載しており、独立して確認された法人名やライセンス保有者を意味しません。法人登記および編集・プライバシーに関する確認済みの連絡先は、公開前に公式書類で確認する必要があります。
 
 ## カジノ運営会社情報 — BEEF Casino
 
