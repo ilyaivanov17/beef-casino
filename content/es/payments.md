@@ -80,7 +80,7 @@ Utiliza únicamente medios de pago propios o que estés autorizado a usar. Nunca
 
 ## Comparación directa de métodos de pago
 
-La tabla reúne los mínimos, máximos y tiempos de procesamiento almacenados en el proyecto. El tiempo indicado no es una garantía de pago: pueden influir los días bancarios, la congestión de la red, la moneda de la cuenta, la verificación y los límites internos.
+Los nombres de métodos de esta tabla proceden del catálogo del proyecto; no confirman que el operador los ofrezca actualmente a todas las cuentas. Los límites, importes, plazos e indicaciones promocionales anteriores no se pudieron confirmar en una fuente pública actual del operador. Comprueba la disponibilidad y las condiciones en la caja para tu país y cuenta.
 
 | Método de pago | Tipo | Mínimo | Máximo | Tiempo indicado |
 | --- | --- | --- | --- | --- |
