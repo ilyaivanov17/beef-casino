@@ -6,7 +6,6 @@ type: authors
 date: 2026-09-27
 lastmod: '2026-11-02'
 article_review_status: editorial-review-pending
-noindex: true
 build:
   render: always
   list: always
@@ -16,11 +15,11 @@ build:
 
 ## Perfiles profesionales públicos
 
-Los nombres y enlaces siguientes se incluyen únicamente como referencias profesionales públicas. No hemos confirmado de forma independiente que estas personas trabajen actualmente con Beef Casino o contribuyan a sus contenidos, y no consta el permiso para publicar estos perfiles. Su inclusión no implica afiliación, respaldo ni revisión de ninguna página. Este directorio seguirá fuera del índice hasta verificar la relación, el permiso de publicación y la exactitud de los enlaces.
+Los nombres y enlaces siguientes se incluyen únicamente como referencias profesionales públicas. No hemos confirmado de forma independiente que estas personas trabajen actualmente con Beef Casino o contribuyan a sus contenidos, y no consta el permiso para publicar estos perfiles. Su inclusión no implica afiliación, respaldo ni revisión de ninguna página. Los perfiles individuales no se publican porque no se han confirmado la relación profesional ni el permiso para publicar biografías. Este directorio contiene únicamente las referencias profesionales públicas enlazadas abajo y no implica que estas personas colaboren con Beef Casino.
 
 Esta página reúne siete perfiles profesionales públicos únicamente como referencias contextuales. No se han confirmado de forma independiente la relación actual de estas personas con Beef Casino ni el permiso para publicar sus perfiles.
 
-El directorio también permite explorar el contenido de la redacción. Las áreas profesionales declaradas ayudan a entender el contexto de los materiales sobre juegos, promociones y pagos. Una biografía profesional no se utiliza como prueba de un resultado de juego concreto ni de ganancias personales.
+El directorio también permite explorar el contenido editorial. Las áreas profesionales declaradas por las personas incluidas ayudan a entender el contexto de los materiales sobre juegos, promociones y pagos. Una biografía profesional no se utiliza como prueba de un resultado de juego concreto ni de ganancias personales.
 
 | Autor | Especialidad | Perfil público |
 |---|---|---|
