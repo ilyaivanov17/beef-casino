@@ -110,7 +110,7 @@ Promocja może wymagać minimalnej wpłaty i wykluczać określone metody płatn
 
 Nie każdy operator pozwala na jednoczesne korzystanie z kilku aktywnych bonusów. Przyjęcie nowej promocji może wykluczyć udział w innej albo zakończyć już aktywny bonus. Przed przyjęciem kolejnej oferty sprawdź zasady łączenia promocji.
 
-KYC oznacza „Know Your Customer”. Na regulowanym rynku gier online w Niemczech tożsamość jest sprawdzana przed rozpoczęciem gry. W niektórych przypadkach mogą być wymagane dodatkowe dokumenty dotyczące tożsamości lub danych płatniczych. Przekazuj dokumenty wyłącznie przez oficjalne, bezpieczne kanały operatora i odpowiednio wcześnie wyjaśnij ewentualne braki.
+KYC oznacza „Know Your Customer”, czyli procedurę weryfikacji klienta. Operator może poprosić o dokumenty potwierdzające tożsamość, wiek lub źródło środków, zgodnie z właściwymi przepisami i własnymi warunkami. Przekazuj dokumenty wyłącznie przez oficjalne, bezpieczne kanały i przed wpłatą sprawdź, jakie kontrole mogą być wymagane.
 
 
 
@@ -155,7 +155,6 @@ Nie zawsze. Niektórych promocji nie można łączyć lub dozwolony jest tylko j
 
 ## Źródła i aktualność
 
-- [Rada Regionalna w Darmstadt: FAQ OASIS dla graczy](https://rp-darmstadt.hessen.de/sicherheit-und-kommunales/gluecksspiel/spielersperrsystem-oasis/spieler-faqs)
 
 *Oficjalne źródła sprawdzono 30.10.2026. Przed zatwierdzeniem ponownie sprawdź linki, dane kontaktowe, godziny i informacje prawne.*
 
