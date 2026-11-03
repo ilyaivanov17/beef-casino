@@ -29,7 +29,7 @@ Dieser Leitfaden bündelt vorhandene Informationen nach Themen, damit wichtige R
 
 Beef Casino ist ein Informations- und Vergleichsportal zu Online-Casino-Themen. Diese Datenschutzhinweise beschreiben die typischen Datenverarbeitungen, die bei einem Besuch dieser Website und bei einer Nachricht an die Redaktion entstehen können. Die tatsächlichen technischen Abläufe hängen auch von der eingesetzten Hosting- und E-Mail-Infrastruktur ab.
 
-Die verantwortliche Stelle und ein verifizierter Kontaktweg für Datenschutzanfragen sind derzeit noch nicht bestätigt. Bitte übermittle keine personenbezogenen oder vertraulichen Informationen über einen nicht verifizierten Kanal. Vor dem Start müssen die verantwortliche Stelle und ein erreichbarer Kontaktweg in diesem Hinweis ergänzt werden.
+Für Datenschutz- und redaktionelle Anfragen erreichst du uns unter [info@beef-casino.com](mailto:info@beef-casino.com). Der redaktionelle Sitz befindet sich in Malta.
 
 ## 2. Technische Zugriffsdaten
 
@@ -114,9 +114,13 @@ Du kannst Cookies meist im Browser löschen oder blockieren; dadurch funktionier
 
 **Beef Casino Redaktion**
 
-- Kontaktstatus: Die verantwortliche Stelle und ein erreichbarer redaktioneller Kontaktweg sind noch nicht verifiziert.
+**Beef Casino Redaktion**
 
-Diese rechtlichen Angaben sind unvollständig und kein vollständiges Impressum. Die verantwortliche Stelle sowie gültige Kontaktangaben müssen vor dem Start anhand offizieller Unterlagen ergänzt werden.
+E-Mail: [info@beef-casino.com](mailto:info@beef-casino.com)
+
+Redaktioneller Sitz: Malta.
+
+
 
 ## Art des Angebots
 
