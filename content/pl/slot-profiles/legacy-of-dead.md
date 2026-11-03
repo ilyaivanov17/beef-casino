@@ -1,7 +1,7 @@
 ---
 title: "Legacy of Dead – profil gry"
 description: "Legacy of Dead łączy Scatter Tomb pełniące też rolę Wild z darmowymi spinami i losowo wybieranym symbolem rozszerzającym bęben."
-seo_title: "Legacy of Dead: Tomb Scatter i rozszerzające się darmowe spiny | Beef Casino"
+seo_title: "Legacy of Dead: Tomb Scatter i darmowe spiny | Beef Casino"
 type: slots
 translationKey: "slot-profile-legacy-of-dead"
 url: "/pl/slots/legacy-of-dead/"
