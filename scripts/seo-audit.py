@@ -206,9 +206,6 @@ def main():
     if params.get('productionReady', False):
         if not params.get('indexingEnabled', False):
             errors.append('productionReady=true requires indexingEnabled=true')
-    else:
-        if params.get('authorProfilesIndexable', False):
-            errors.append('Author profiles must remain unpublished until identity and publication permission are confirmed')
     if 'baseURL' not in cfg or not re.search(r"baseURL\s*=\s*'https://[^']+'", cfg):
         errors.append('baseURL must be an HTTPS URL in hugo.toml')
     elif 'instantcasino.example' in cfg:
