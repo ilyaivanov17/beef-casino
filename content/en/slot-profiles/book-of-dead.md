@@ -15,10 +15,15 @@ build:
   list: always
 ---
 
+
 ![Book of Dead game artwork showing an explorer and a mysterious book in an ancient Egyptian setting](/images/slots/book-of-dead-cover.webp)
 
 Book of Dead by Play'n GO pairs an ancient-Egypt adventure setting with a recognisable free-spins feature. The key mechanics to understand are the Scatter trigger and the expanding symbol used during the bonus round. Exact rules should always be checked against the version that actually loads.
 
+
+| Provider | Documented mechanics | Check in the loaded version |
+|---|---|---|
+| Play'n GO | Tomb Scatters, free spins, expanding symbol | RTP, stake limits and active paylines |
 ### How the free spins begin
 
 Play'n GO's game guide says that three or more Tomb Scatter symbols start the free-spins feature. Before the round begins, the game randomly selects an ordinary symbol to act as the special expanding symbol for that sequence. The provider's explanation also describes how additional Scatters can award more free spins during the feature.
@@ -43,3 +48,4 @@ Book of Dead's defining comparison point is the combination of a Scatter-trigger
 - [Dragon's Luck]({{< relref "slot-profiles/dragons-luck" >}})
 
 [Back to the full slot catalogue]({{< relref "slots" >}})
+
