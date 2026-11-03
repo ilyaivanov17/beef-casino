@@ -1,12 +1,12 @@
 ---
 title: "Book of Dead – perfil do jogo"
-description: "Uma aventura no antigo Egito com símbolos scatter, rodadas grátis e símbolos expansíveis."
-seo_title: "Book of Dead: mecânicas e funcionalidades | Instant Casino"
+description: "Book of Dead da Play'n GO: como funcionam os rodadas grátis ativadas por Scatter e o símbolo expansível."
+seo_title: "Book of Dead: rodadas grátis e mecânica | Beef Casino"
 type: slots
 translationKey: "slot-profile-book-of-dead"
 url: "/pt/slots/book-of-dead/"
 ogImage: "/images/slots/book-of-dead-cover.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 aliases:
   - "/pt/catalog/slots/book-of-dead/"
@@ -17,76 +17,29 @@ build:
 
 ![Arte de Book of Dead com um explorador e um livro misterioso num cenário do antigo Egito](/images/slots/book-of-dead-cover.webp)
 
-Book of Dead passa-se num cenário de aventura inspirado no antigo Egito, com o livro como símbolo central. Scatters, rodadas grátis e um símbolo expansivo fazem parte das suas funcionalidades conhecidas. Consulte a tabela de pagamentos antes de jogar para perceber como começa a ronda grátis.
+Book of Dead, da Play'n GO, combina uma aventura no antigo Egito com uma funcionalidade de rodadas grátis bem definida. Para compreender o jogo, importa perceber a ativação por símbolos Scatter e o símbolo expansível utilizado na ronda de bónus. As regras exatas devem ser confirmadas na versão efetivamente aberta.
 
-### Dados do jogo
+### Como começam as rodadas grátis
 
-| Fornecedor | RTP teórico | Volatilidade | Intervalo de aposta | Funcionalidades |
-|---|---:|---|---|---|
-| Play'n GO | 96.21 % | Alta | 0.1–50 EUR | símbolos Scatter, rodadas grátis, símbolo expansivo |
+O guia da Play'n GO indica que três ou mais símbolos Tomb Scatter ativam as rodadas grátis. Antes do início, o jogo escolhe aleatoriamente um símbolo normal para funcionar como símbolo expansível especial durante essa sequência. O fornecedor também explica que novos Scatter podem atribuir rodadas grátis adicionais.
 
-### Como interpretar os valores
+### O que faz o símbolo expansível
 
-O RTP é um valor teórico calculado ao longo de um número muito elevado de rondas. Não prevê o resultado de uma jogada nem de uma sessão curta. A volatilidade indicada também não significa que vá ganhar.
+Durante as rodadas grátis, o símbolo escolhido pode expandir-se e ocupar as três posições de um rolo. Isso não acontece automaticamente em todas as ocorrências: segundo a informação do fornecedor, a expansão é feita quando pode criar prémios adicionais em linhas ativas. Por isso, é importante confirmar as linhas selecionadas e as regras da versão carregada.
 
-### O que verificar antes de jogar
+### O que verificar na ajuda do jogo
 
-Abra a tabela de pagamentos antes de jogar. Aí encontra os valores dos símbolos, as condições das funcionalidades e as regras de rodadas grátis ou jackpots. Defina um orçamento e jogue apenas onde for legal.
+Abra a tabela de pagamentos e confirme as regras dos Scatter, a forma como o símbolo expansível é escolhido e as condições para voltar a ativar rodadas grátis. O RTP, os limites de aposta e outras definições podem variar entre versões e operadores. Não aplique a uma configuração um valor publicado para outra.
 
----
+### Enquadramento editorial
 
-## Book of Dead: Análise editorial aprofundada
-Book of Dead está associado a Play'n GO. A ficha enumera símbolos Scatter, rodadas grátis, símbolo expansivo e um tema centrado em an ancient-Egypt adventure theme. Estes dados descrevem o registo do site, mas não substituem a verificação da versão carregada. Antes de publicar, confirma a ajuda do jogo, a tabela de pagamentos e os limites de aposta.
+O elemento que distingue Book of Dead é a combinação entre uma ronda de rodadas grátis acionada por Scatter e um símbolo escolhido aleatoriamente que pode expandir-se durante essa funcionalidade. Isto explica a mecânica, mas não permite prever a frequência da funcionalidade nem o resultado de uma sessão individual.
 
-### Tema e primeira impressão
+**Fonte primária:** [Play'n GO: How to play Book of Dead](https://www.playngo.com/post/book-of-dead-walkthrough).
 
-A apresentação visual dá identidade a Book of Dead, mas uma análise rigorosa tem de ir além do tema. Importam os valores dos símbolos, as condições de prémio, as regras especiais e a clareza da ajuda do jogo. A estética não permite prever a frequência de uma funcionalidade nem o resultado de uma sessão. Perspetiva analítica: chama a uma regra característica distintiva apenas quando a ajuda atual a confirma claramente. Uma observação concreta é útil; uma afirmação sobre resultados futuros não é. O artigo deve explicar a mecânica, não decidir pelo leitor.
+## Perfis de jogos relacionados
 
-### Jogo base e lógica de prémios
-
-A ronda base é o ponto de partida para compreender as funcionalidades. Confirma quais os símbolos relevantes, que combinações são exigidas e se os prémios dependem de linhas, grupos ou outra regra descrita na versão atual. Os detalhes devem vir da tabela de pagamentos do próprio jogo, não de publicidade ou de títulos com nomes semelhantes. Perspetiva de usabilidade: o leitor deve encontrar facilmente a aposta, o saldo, as regras e os controlos para parar. Descreve o que a interface mostra realmente. Conforto, ritmo e animações são critérios válidos, mas não devem ser confundidos com a probabilidade de ganhar.
-
-### Funcionalidades e gatilhos
-
-A descrição de uma funcionalidade só é útil se explicar claramente as condições. Confirma que símbolos ou eventos iniciam uma ronda especial e que regras se aplicam depois. Para Book of Dead, a fonte principal é a ajuda integrada; títulos relacionados podem ter gatilhos, pagamentos ou restrições diferentes. Perspetiva matemática: resultados aleatórios não formam uma sequência que a paciência ou apostas maiores venham corrigir. Os giros anteriores não determinam o próximo resultado. Um texto responsável explica esse limite e não promete recuperar perdas de forma segura.
-
-### Volatilidade e variação
-
-A indicação de volatilidade é, no máximo, uma orientação geral quando o fornecedor explica o seu significado. Não promete prémios pequenos frequentes nem grandes prémios raros. Uma amostra curta não reproduz de forma fiável a distribuição a longo prazo, pelo que uma sessão isolada não prova uma regra geral. Perspetiva de usabilidade: o leitor deve encontrar facilmente a aposta, o saldo, as regras e os controlos para parar. Descreve o que a interface mostra realmente. Conforto, ritmo e animações são critérios válidos, mas não devem ser confundidos com a probabilidade de ganhar.
-
-### Intervalo de apostas e orçamento
-
-O intervalo de apostas indicado na página deve ser comparado com a interface atual. Os limites podem variar com a moeda, o operador, o dispositivo ou a configuração. Define um orçamento e um limite de perdas antes de começar. Não aumentes a aposta para recuperar perdas; quando atingires o limite, termina a sessão. Perspetiva matemática: resultados aleatórios não formam uma sequência que a paciência ou apostas maiores venham corrigir. Os giros anteriores não determinam o próximo resultado. Um texto responsável explica esse limite e não promete recuperar perdas de forma segura.
-
-### Ritmo e usabilidade
-
-O ritmo depende das animações, pausas, transições automáticas e facilidade de compreender as funcionalidades. Testa Book of Dead num ecrã pequeno e num computador quando ambas as versões estiverem disponíveis. Os controlos de aposta, o saldo e as explicações devem ser fáceis de encontrar e não ficar escondidos pelos efeitos visuais. Perspetiva analítica: chama a uma regra característica distintiva apenas quando a ajuda atual a confirma claramente. Uma observação concreta é útil; uma afirmação sobre resultados futuros não é. O artigo deve explicar a mecânica, não decidir pelo leitor.
-
-### O que uma sessão de teste mostra
-
----
-
-### A nossa análise
-
-Book of Dead concentra o bónus num único símbolo expansivo escolhido para as rodadas grátis. Esta mecânica clara torna o jogo uma referência útil para comparar outros slots egípcios do tipo Book.
-
-
-
-
-
-
-
-
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Ver condições dos bónus</p>
-  <a href="/pt/slots/#affiliate-title">Ver condições dos bónus →</a>
-</div>
-
-## Mais perfis de jogos
-
+- [Legacy of Dead]({{< relref "slot-profiles/legacy-of-dead" >}})
 - [Dragon's Luck]({{< relref "slot-profiles/dragons-luck" >}})
-- [Fruit Party]({{< relref "slot-profiles/fruit-party" >}})
 
-[Voltar ao catálogo completo de jogos]({{< relref "slots" >}})
+[Voltar ao catálogo completo de slots]({{< relref "slots" >}})
