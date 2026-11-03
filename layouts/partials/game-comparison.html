@@ -1,0 +1,72 @@
+{{ $lang := .Site.Language.Lang }}
+{{ $catalog := site.Data.slot_catalog }}
+{{ $metrics := site.Data.slot_comparison }}
+<section class="interactive-tool game-comparison-tool" data-game-comparison
+  data-lang="{{ $lang }}"
+  data-default-games="bigger-bass-bonanza,book-of-dead"
+  data-missing="{{ if eq $lang "de" }}Nicht veröffentlicht{{ else if eq $lang "en" }}Not published{{ else if eq $lang "pl" }}Nieopublikowano{{ else if eq $lang "es" }}No publicado{{ else if eq $lang "pt" }}Não publicado{{ else }}未掲載{{ end }}"
+  data-vol-high="{{ if eq $lang "de" }}Hoch{{ else if eq $lang "en" }}High{{ else if eq $lang "pl" }}Wysoka{{ else if eq $lang "es" }}Alta{{ else if eq $lang "pt" }}Alta{{ else }}高{{ end }}"
+  data-vol-medium="{{ if eq $lang "de" }}Mittel{{ else if eq $lang "en" }}Medium{{ else if eq $lang "pl" }}Średnia{{ else if eq $lang "es" }}Media{{ else if eq $lang "pt" }}Média{{ else }}中{{ end }}"
+  data-vol-low="{{ if eq $lang "de" }}Niedrig{{ else if eq $lang "en" }}Low{{ else if eq $lang "pl" }}Niska{{ else if eq $lang "es" }}Baja{{ else if eq $lang "pt" }}Baixa{{ else }}低{{ end }}"
+  data-label-provider="{{ if eq $lang "de" }}Anbieter{{ else if eq $lang "en" }}Provider{{ else if eq $lang "pl" }}Dostawca{{ else if eq $lang "es" }}Proveedor{{ else if eq $lang "pt" }}Fornecedor{{ else }}プロバイダー{{ end }}"
+  data-label-rtp="RTP"
+  data-label-volatility="{{ if eq $lang "de" }}Volatilität{{ else if eq $lang "en" }}Volatility{{ else if eq $lang "pl" }}Zmienność{{ else if eq $lang "es" }}Volatilidad{{ else if eq $lang "pt" }}Volatilidade{{ else }}ボラティリティ{{ end }}"
+  data-label-stake="{{ if eq $lang "de" }}Einsatzbereich{{ else if eq $lang "en" }}Stake range{{ else if eq $lang "pl" }}Zakres stawek{{ else if eq $lang "es" }}Rango de apuesta{{ else if eq $lang "pt" }}Intervalo de aposta{{ else }}ベット範囲{{ end }}"
+  data-label-mechanics="{{ if eq $lang "de" }}Mechanik & Funktionen{{ else if eq $lang "en" }}Mechanics & features{{ else if eq $lang "pl" }}Mechanika i funkcje{{ else if eq $lang "es" }}Mecánicas y funciones{{ else if eq $lang "pt" }}Mecânicas e funcionalidades{{ else }}仕組みと機能{{ end }}"
+  data-label-profile="{{ if eq $lang "de" }}Spielprofil{{ else if eq $lang "en" }}Game profile{{ else if eq $lang "pl" }}Profil gry{{ else if eq $lang "es" }}Perfil del juego{{ else if eq $lang "pt" }}Perfil do jogo{{ else }}ゲームプロフィール{{ end }}"
+  data-remove-label="{{ if eq $lang "de" }}Entfernen{{ else if eq $lang "en" }}Remove{{ else if eq $lang "pl" }}Usuń{{ else if eq $lang "es" }}Quitar{{ else if eq $lang "pt" }}Remover{{ else }}削除{{ end }}"
+  data-at-least-two="{{ if eq $lang "de" }}Wähle mindestens zwei Spiele, um sie zu vergleichen.{{ else if eq $lang "en" }}Choose at least two games to compare.{{ else if eq $lang "pl" }}Wybierz co najmniej dwie gry do porównania.{{ else if eq $lang "es" }}Elige al menos dos juegos para compararlos.{{ else if eq $lang "pt" }}Escolha pelo menos dois jogos para comparar.{{ else }}比較するゲームを2つ以上選択してください。{{ end }}"
+  data-already-added="{{ if eq $lang "de" }}Dieses Spiel ist bereits ausgewählt.{{ else if eq $lang "en" }}This game is already selected.{{ else if eq $lang "pl" }}Ta gra jest już wybrana.{{ else if eq $lang "es" }}Este juego ya está seleccionado.{{ else if eq $lang "pt" }}Este jogo já está selecionado.{{ else }}このゲームはすでに選択されています。{{ end }}"
+  data-limit-reached="{{ if eq $lang "de" }}Du kannst höchstens vier Spiele vergleichen.{{ else if eq $lang "en" }}You can compare up to four games.{{ else if eq $lang "pl" }}Możesz porównać maksymalnie cztery gry.{{ else if eq $lang "es" }}Puedes comparar hasta cuatro juegos.{{ else if eq $lang "pt" }}Pode comparar até quatro jogos.{{ else }}比較できるのは最大4ゲームです。{{ end }}">
+  <div class="tool-section-heading">
+    <div>
+      <span class="tool-eyebrow">{{ if eq $lang "de" }}BEEF · SPIELANALYSE{{ else if eq $lang "en" }}BEEF · GAME INSIGHTS{{ else if eq $lang "pl" }}BEEF · ANALIZA GIER{{ else if eq $lang "es" }}BEEF · ANÁLISIS DE JUEGOS{{ else if eq $lang "pt" }}BEEF · ANÁLISE DE JOGOS{{ else }}BEEF · ゲーム分析{{ end }}</span>
+      <h2>{{ if eq $lang "de" }}Dein direkter Spielvergleich{{ else if eq $lang "en" }}Your side-by-side game comparison{{ else if eq $lang "pl" }}Porównaj wybrane gry{{ else if eq $lang "es" }}Compara tus juegos lado a lado{{ else if eq $lang "pt" }}Compare jogos lado a lado{{ else }}ゲームを並べて比較{{ end }}</h2>
+      <p>{{ if eq $lang "de" }}Wähle zwei bis vier Spiele aus dem Katalog. Verfügbare Angaben werden nebeneinander angezeigt – nicht dokumentierte Werte bleiben bewusst offen.{{ else if eq $lang "en" }}Choose two to four titles from the catalogue. Available details appear side by side; missing figures are clearly marked rather than guessed.{{ else if eq $lang "pl" }}Wybierz od dwóch do czterech tytułów. Dostępne dane zobaczysz obok siebie, a brakujące wartości pozostaną oznaczone jako nieopublikowane.{{ else if $lang "es" }}Elige entre dos y cuatro títulos. Los datos disponibles aparecerán juntos; las cifras no documentadas no se inventan.{{ else if $lang "pt" }}Escolha entre dois e quatro títulos. Os dados disponíveis aparecem lado a lado; os valores não documentados não são estimados.{{ else }}カタログから2〜4タイトルを選択できます。確認できる情報を並べて表示し、未掲載の数値は推測しません。{{ end }}</p>
+    </div>
+    <span class="tool-count-badge">{{ len $catalog.games }} {{ if eq $lang "de" }}Spiele{{ else if eq $lang "en" }}games{{ else if eq $lang "pl" }}gier{{ else if eq $lang "es" }}juegos{{ else if eq $lang "pt" }}jogos{{ else }}ゲーム{{ end }}</span>
+  </div>
+  <div class="compare-control-panel">
+    <div class="compare-search-wrap">
+      <label for="compare-game-search">{{ if eq $lang "de" }}Spiel oder Anbieter suchen{{ else if eq $lang "en" }}Search game or provider{{ else if eq $lang "pl" }}Szukaj gry lub dostawcy{{ else if eq $lang "es" }}Busca un juego o proveedor{{ else if eq $lang "pt" }}Pesquisar jogo ou fornecedor{{ else }}ゲーム名・プロバイダーを検索{{ end }}</label>
+      <input id="compare-game-search" type="search" autocomplete="off" placeholder="{{ if eq $lang "de" }}z. B. Book of Dead, Pragmatic Play…{{ else if eq $lang "en" }}e.g. Book of Dead, Pragmatic Play…{{ else if eq $lang "pl" }}np. Book of Dead, Pragmatic Play…{{ else if eq $lang "es" }}p. ej. Book of Dead, Pragmatic Play…{{ else if eq $lang "pt" }}ex. Book of Dead, Pragmatic Play…{{ else }}例：Book of Dead、Pragmatic Play…{{ end }}" data-compare-search>
+    </div>
+    <div class="compare-add-wrap">
+      <label for="compare-game-select">{{ if eq $lang "de" }}Spiel auswählen{{ else if eq $lang "en" }}Choose a game{{ else if eq $lang "pl" }}Wybierz grę{{ else if eq $lang "es" }}Elige un juego{{ else if eq $lang "pt" }}Escolher jogo{{ else }}ゲームを選択{{ end }}</label>
+      <div class="compare-select-row">
+        <select id="compare-game-select" data-compare-select>
+          {{ range $catalog.games }}
+            {{ $metric := index $metrics .anchor | default dict }}
+            {{ $alt := index .alt $lang | default (index .alt "en") }}
+            {{ $label := index .label $lang | default (index .label "en") }}
+            <option value="{{ .anchor }}"
+              data-name="{{ .name }}"
+              data-provider="{{ .provider }}"
+              data-image="{{ .image | relURL }}"
+              data-alt="{{ $alt }}"
+              data-rtp="{{ $metric.rtp | default "" }}"
+              data-volatility="{{ $metric.volatility | default "" }}"
+              data-min-stake="{{ $metric.min_stake | default "" }}"
+              data-max-stake="{{ $metric.max_stake | default "" }}"
+              data-label="{{ $label }}"
+              data-profile="{{ printf "slots/%s/" .anchor | relLangURL }}">{{ .name }} — {{ .provider }}</option>
+          {{ end }}
+        </select>
+        <button type="button" class="tool-primary-button" data-compare-add>{{ if eq $lang "de" }}Hinzufügen{{ else if eq $lang "en" }}Add game{{ else if eq $lang "pl" }}Dodaj grę{{ else if eq $lang "es" }}Añadir juego{{ else if eq $lang "pt" }}Adicionar jogo{{ else }}追加{{ end }} <span aria-hidden="true">+</span></button>
+      </div>
+    </div>
+  </div>
+  <div class="compare-selected-heading">
+    <div><strong>{{ if eq $lang "de" }}Ausgewählte Spiele{{ else if eq $lang "en" }}Selected games{{ else if eq $lang "pl" }}Wybrane gry{{ else if eq $lang "es" }}Juegos seleccionados{{ else if eq $lang "pt" }}Jogos selecionados{{ else }}選択したゲーム{{ end }}</strong><span data-compare-count></span></div>
+    <button type="button" class="tool-text-button" data-compare-reset>{{ if eq $lang "de" }}Auswahl zurücksetzen{{ else if eq $lang "en" }}Reset selection{{ else if eq $lang "pl" }}Wyczyść wybór{{ else if eq $lang "es" }}Restablecer selección{{ else if eq $lang "pt" }}Limpar seleção{{ else }}選択をリセット{{ end }}</button>
+  </div>
+  <div class="compare-selected-grid" data-compare-selected aria-live="polite"></div>
+  <p class="compare-feedback" data-compare-feedback aria-live="polite">{{ if eq $lang "de" }}Zwei Spiele sind vorausgewählt. Du kannst bis zu vier Titel hinzufügen.{{ else if eq $lang "en" }}Two games are preselected. Add up to four titles.{{ else if eq $lang "pl" }}Wstępnie wybrano dwie gry. Możesz dodać maksymalnie cztery tytuły.{{ else if eq $lang "es" }}Hay dos juegos preseleccionados. Puedes añadir hasta cuatro títulos.{{ else if eq $lang "pt" }}Dois jogos estão pré-selecionados. Pode adicionar até quatro títulos.{{ else }}2つのゲームをあらかじめ選択しています。最大4タイトルまで追加できます。{{ end }}</p>
+  <div class="compare-table-scroll" data-compare-table-wrap>
+    <div class="compare-table-placeholder">{{ if eq $lang "de" }}Die Vergleichstabelle wird hier angezeigt.{{ else if eq $lang "en" }}Your comparison table will appear here.{{ else if eq $lang "pl" }}Tabela porównawcza pojawi się tutaj.{{ else if eq $lang "es" }}Aquí aparecerá la tabla comparativa.{{ else if eq $lang "pt" }}A tabela comparativa aparecerá aqui.{{ else }}ここに比較表が表示されます。{{ end }}</div>
+  </div>
+  <div class="compare-footnote">
+    <span class="compare-footnote-icon" aria-hidden="true">i</span>
+    <p>{{ if eq $lang "de" }}RTP ist ein theoretischer Langzeitwert und keine Gewinnprognose. Werte können je nach Spielversion oder Betreiber abweichen. Vergleiche die Angaben mit der Hilfe der tatsächlich geladenen Version.{{ else if eq $lang "en" }}RTP is a theoretical long-run figure, not a prediction of results. Values may vary by game version or operator; check the help screen of the version actually loaded.{{ else if eq $lang "pl" }}RTP to teoretyczna wartość długoterminowa, a nie prognoza wyniku. Dane mogą różnić się zależnie od wersji gry lub operatora.{{ else if eq $lang "es" }}El RTP es un valor teórico a largo plazo, no una predicción. Puede variar según la versión del juego o el operador.{{ else if eq $lang "pt" }}O RTP é um valor teórico de longo prazo, não uma previsão. Pode variar consoante a versão do jogo ou o operador.{{ else }}RTPは長期的な理論値であり、結果の予測ではありません。ゲームのバージョンや運営事業者によって異なる場合があります。{{ end }}</p>
+  </div>
+</section>
