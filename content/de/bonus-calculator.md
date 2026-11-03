@@ -33,4 +33,4 @@ Manche Bedingungen beziehen sich nur auf den Bonus, andere auf Einzahlung plus B
 
 Maximaleinsatz, Ablaufdatum, ausgeschlossene Spiele, Einzahlungslimits, Länderbeschränkungen und Auszahlungsregeln können die Teilnahme beeinflussen. Sie müssen separat in den vollständigen Bonusbedingungen geprüft werden. Das Ergebnis ist eine Rechenhilfe, keine Gewinn- oder Auszahlungsprognose.
 
-Weitere Informationen: [Bonusbedingungen verstehen](/bonuses/) und [Spiele vergleichen](/game-comparison/).
+Weitere Informationen: [Bonusbedingungen verstehen]({{< relref "bonuses" >}}) und [Spiele vergleichen]({{< relref "game-comparison" >}}).
