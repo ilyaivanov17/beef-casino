@@ -1,12 +1,12 @@
 ---
 title: "Buffalo King Megaways – perfil de juego"
-description: "Una tragamonedas ambientada en búfalos y fauna salvaje en la pradera norteamericana, con rodillos Megaways y cascadas."
-seo_title: "Buffalo King Megaways: mecánicas y funciones | Instant Casino"
+description: "Buffalo King Megaways combina seis rodillos en cascada y más de 200.000 formas de ganar con Wilds multiplicadores y giros gratis reactivables."
+seo_title: "Buffalo King Megaways: cascadas, Wilds y giros gratis | Beef Casino"
 type: slots
 translationKey: "slot-profile-buffalo-king-megaways"
 url: "/es/slots/buffalo-king-megaways/"
 ogImage: "/images/slots/catalog-buffalo-king-megaways.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,36 +16,28 @@ build:
 
 ![Arte del juego Buffalo King Megaways con búfalos y fauna salvaje en la pradera norteamericana.](/images/slots/catalog-buffalo-king-megaways.webp)
 
-Una tragamonedas ambientada en búfalos y fauna salvaje en la pradera norteamericana, con rodillos Megaways y cascadas.
+Buffalo King Megaways, de Pragmatic Play, lleva la temática de fauna del original a un juego Megaways con seis rodillos en cascada y más de 200.000 formas posibles de ganar. Tras un premio, los símbolos ganadores desaparecen y caen otros nuevos que pueden formar otra combinación.
 
-| Proveedor | Funciones registradas |
-|---|---|
-| Pragmatic Play | Megaways, altura variable de los rodillos, cascadas |
+| Proveedor | Mecánicas documentadas | Qué revisar en la versión cargada |
+|---|---|---|
+| Pragmatic Play | Seis rodillos en cascada, más de 200.000 formas, Scatters Bonus, 12–22 giros gratis y Wilds 2x/3x/5x | Activación del bonus, giros concedidos y cálculo de multiplicadores |
 
+### Megaways y cascadas
 
-El número de símbolos de cada rodillo puede variar en cada giro y cambiar las formas de ganar. Las reglas del juego indican el rango exacto.
+La cantidad de símbolos en cada rodillo cambia, por lo que las formas de ganar pueden variar de una tirada a otra. Las cascadas eliminan los símbolos premiados y dejan caer otros nuevos. Así pueden producirse varias evaluaciones de premio dentro de una misma tirada.
 
-### Nuestro análisis
+### Scatters Bonus y giros gratis
 
-Buffalo King Megaways combina alturas variables de los rodillos con cascadas y Wild con multiplicadores en los giros gratis. Conviene separar las formas de ganar variables de las reglas de multiplicadores del bonus.
+Entre cuatro y seis símbolos Bonus activan la función. Según la cantidad, el juego concede de 12 a 22 giros gratis y un premio adicional de hasta 100x la apuesta. Durante los giros gratis, los símbolos Wild llevan multiplicadores aleatorios de 2x, 3x o 5x.
 
+### Reactivaciones y diferencias de la serie
 
+Según el proveedor, tres o más símbolos Bonus adicionales durante los giros gratis conceden cinco tiradas más; la función puede reactivarse. Buffalo King Megaways es distinto de Buffalo King y Buffalo King Untamed Megaways. Son lanzamientos separados con diseños de rodillos y reglas de bonus diferentes.
 
+**Fuentes primarias:** [Pragmatic Play – Buffalo King Megaways](https://www.pragmaticplay.com/de/spiele/buffalo-king-megaways/), [Pragmatic Play – anuncio de lanzamiento](https://www.pragmaticplay.com/en/news/pragmatic-play-revamps-a-classic-in-buffalo-king-megaways/).
 
+## Perfiles relacionados
+- [Wild West Gold]({{< relref "slot-profiles/wild-west-gold" >}})
+- [Bonanza]({{< relref "slot-profiles/bonanza" >}})
 
-
-
-
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Ver condiciones de bonos</p>
-  <a href="/es/slots/#affiliate-title">Ver condiciones de bonos →</a>
-</div>
-
-## Más perfiles de juegos
-
-- [Mega Fortune]({{< relref "slot-profiles/mega-fortune" >}})
-- [Dead or Alive 2]({{< relref "slot-profiles/dead-or-alive-2" >}})
-
-[Volver al catálogo completo de juegos]({{< relref "slots" >}})
+[Volver al catálogo de slots]({{< relref "slots" >}})
