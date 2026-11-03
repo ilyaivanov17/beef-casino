@@ -33,4 +33,4 @@ Algumas condições aplicam o multiplicador apenas ao bónus; outras aplicam-no 
 
 Limites de aposta máxima, prazos de validade, jogos excluídos, limites de depósito, restrições por país e regras de levantamento podem afetar a elegibilidade. Confirme-os nas condições completas. O resultado é uma ferramenta de cálculo, não uma previsão de ganhos ou levantamentos.
 
-Consulte o [guia de condições de bónus](/pt/bonuses/) ou [compare jogos](/pt/game-comparison/).
+Consulte o [guia de condições de bónus]({{< relref "bonuses" >}}) ou [compare jogos]({{< relref "game-comparison" >}}).
