@@ -31,4 +31,4 @@ Die Volatilität beschreibt die Schwankungsstruktur eines Spiels, nicht die Wahr
 
 Wir zeigen RTP, Volatilität und Einsatzbereiche nur dann, wenn sie im jeweiligen Spielprofil dokumentiert sind. Nicht veröffentlichte Werte werden nicht aus ähnlichen Spielen abgeleitet. Prüfe vor dem Spielen die Hilfeseite und Auszahlungstabelle der tatsächlich geladenen Version.
 
-Weiterführend: [alle Spielprofile](/slots/) und [Bonus-Rechner](/bonus-calculator/).
+Weiterführend: [alle Spielprofile]({{< relref "slots" >}}) und [Bonus-Rechner]({{< relref "bonus-calculator" >}}).
