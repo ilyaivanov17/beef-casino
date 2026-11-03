@@ -29,7 +29,7 @@ Ten przewodnik porządkuje istniejące informacje według tematów, aby łatwiej
 
 Beef Casino to serwis informacyjny i porównawczy poświęcony tematyce kasyn internetowych. Niniejsza informacja opisuje rodzaje przetwarzania, które mogą wystąpić podczas odwiedzania strony lub kontaktu z redakcją. Szczegóły techniczne zależą również od faktycznie wykorzystywanego hostingu i poczty elektronicznej.
 
-Podmiot odpowiedzialny i zweryfikowany kanał kontaktu w sprawach prywatności nie zostały jeszcze potwierdzone. Nie przesyłaj danych osobowych ani poufnych informacji przez niezweryfikowany kanał. Przed uruchomieniem serwisu należy uzupełnić tę informację o dane podmiotu odpowiedzialnego i działający sposób kontaktu.
+W sprawach prywatności i kontaktu z redakcją napisz na [info@beef-casino.com](mailto:info@beef-casino.com). Redakcja ma siedzibę na Malcie.
 
 ## 2. Techniczne dane dostępu
 
@@ -118,7 +118,11 @@ Korzystaj z ustawień zgody dostępnych na stronie. Usunięcie danych przegląda
 
 **Redakcja Beef Casino**
 
-- Status kontaktu: podmiot odpowiedzialny i działający kanał kontaktu z redakcją nie zostały jeszcze zweryfikowane.
+**Zespół redakcyjny Beef Casino**
+
+E-mail: [info@beef-casino.com](mailto:info@beef-casino.com)
+
+Siedziba redakcji: Malta.
 
 Te informacje prawne są niekompletne i nie stanowią pełnej informacji prawnej. Przed uruchomieniem serwisu należy uzupełnić dane podmiotu odpowiedzialnego i prawidłowe dane kontaktowe na podstawie oficjalnych dokumentów.
 
