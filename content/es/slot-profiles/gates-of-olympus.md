@@ -14,10 +14,15 @@ build:
   list: always
 ---
 
+
 ![Arte del juego Gates of Olympus con Zeus y un magnífico templo en el Olimpo.](/images/slots/catalog-gates-of-olympus.webp)
 
 Gates of Olympus, de Pragmatic Play, se inspira en la mitología griega y gira en torno a grupos de símbolos, cascadas y símbolos multiplicadores. Conviene identificar la edición exacta: el juego original no debe confundirse con otras versiones de la serie.
 
+
+| Proveedor | Mecánicas documentadas | Qué comprobar en la versión abierta |
+|---|---|---|
+| Pragmatic Play | Grupos de símbolos, cascadas, multiplicadores y giros gratis | Edición exacta, reglas de multiplicadores y condiciones del bono |
 ### Grupos de símbolos y cascadas
 
 El proveedor explica que se obtienen premios cuando aparecen grupos de símbolos coincidentes en cualquier lugar del área de juego. Los símbolos premiados desaparecen y otros ocupan los espacios libres, de modo que un mismo giro pagado puede dar lugar a varias cascadas consecutivas. Consulta la ayuda de la versión cargada para confirmar el requisito de coincidencia y las reglas de liquidación.
@@ -42,3 +47,4 @@ El punto clave para comparar esta tragamonedas es la interacción entre grupos d
 - [Starlight Princess]({{< relref "slot-profiles/starlight-princess" >}})
 
 [Volver al catálogo completo de slots]({{< relref "slots" >}})
+
