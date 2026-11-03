@@ -1,12 +1,12 @@
 ---
 title: "Sugar Rush – Slot profile"
-description: "A slot built around sweets, candy and a colourful fantasy world, featuring cluster wins and growing multipliers."
-seo_title: "Sugar Rush: Game mechanics & features | Instant Casino"
+description: "Sugar Rush uses a 7×7 cluster grid, Tumble cascades and marked multiplier spots that can grow to 128x."
+seo_title: "Sugar Rush: clusters, multiplier spots and free spins | Beef Casino"
 type: slots
 translationKey: "slot-profile-sugar-rush"
 url: "/en/slots/sugar-rush/"
 ogImage: "/images/slots/catalog-sugar-rush.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,30 +16,28 @@ build:
 
 ![Sugar Rush slot game artwork showing sweets, candy and a colourful fantasy world.](/images/slots/catalog-sugar-rush.webp)
 
-A slot built around sweets, candy and a colourful fantasy world, featuring cluster wins and growing multipliers.
+Sugar Rush by Pragmatic Play uses a 7×7 grid and cluster pays. Five or more connected matching symbols create a win. Winning symbols are removed and new ones tumble into the spaces. Its defining feature is a set of marked positions that can affect later cascades.
 
-| Provider | Listed features |
-|---|---|
-| Pragmatic Play | 7×7 clusters, Cascades, Multipliers |
+| Provider | Documented mechanics | Check in the loaded version |
+|---|---|---|
+| Pragmatic Play | 7×7 clusters, 5+ connected symbols, Tumble, multiplier spots up to 128x and free spins | Cluster rules, Scatter count and persistence of marked positions |
 
+### How multiplier spots build
 
-Wins are evaluated through adjacent symbol groups rather than standard paylines, so the required cluster size and symbol-clearing rules matter.
+When a cluster wins, the positions occupied by its symbols are marked. If another winning symbol lands on one of those positions during the same spin, a multiplier is added. It starts at 2x and doubles with further hits, up to 128x. That multiplier then applies when later winning symbols land on the marked spot.
 
-### Our analysis
+### Free spins and persistent positions
 
-Sugar Rush uses a 7×7 cluster grid with tumbles and multipliers that can remain on the board. The distinctive detail is how multiplier positions may influence later cascades in the same spin.
+Three, four, five, six or seven Scatters award 10, 12, 15, 20 or 30 free spins, respectively, according to the provider. During the feature, marked positions and their multipliers remain in place across the free spins. This differs from the base game, where the spots build within a single spin.
 
+### Keep the original separate from sequels
 
+Sugar Rush is not the same release as Sugar Rush 1000, Sugar Rush Xmas or Sugar Rush Super Scatter. Those later games alter multiplier ranges, symbols or bonus rules. This profile covers the original 7×7 title.
 
+**Primary sources:** [Pragmatic Play – Sugar Rush](https://www.pragmaticplay.com/en/games/sugar-rush/), [Pragmatic Play – launch announcement](https://www.pragmaticplay.com/en/news/pragmatic-play-delivers-a-real-treat-in-sugar-rush/).
 
-<div class="slot-profile-bonus-cta">
-  <p>Explore bonus terms</p>
-  <a href="/en/slots/#affiliate-title">Explore bonus terms →</a>
-</div>
+## Related game profiles
+- [Sweet Bonanza]({{< relref "slot-profiles/sweet-bonanza" >}})
+- [Fruit Party]({{< relref "slot-profiles/fruit-party" >}})
 
-## More game profiles
-
-- [Immortal Romance]({{< relref "slot-profiles/immortal-romance" >}})
-- [5 Lions Megaways]({{< relref "slot-profiles/5-lions-megaways" >}})
-
-[Back to the full game catalogue]({{< relref "slots" >}})
+[Back to the slot catalogue]({{< relref "slots" >}})
