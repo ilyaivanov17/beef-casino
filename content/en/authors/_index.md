@@ -1,10 +1,10 @@
 ---
 title: 'Public author profiles | Beef Casino'
-description: 'Public professional profiles listed for editorial background; affiliation and publication permission are pending.'
+description: "Seven publisher-confirmed editorial contributors with public professional profiles and clearly described subject areas."
 seo_title: Authors and editorial team | Beef Casino
 type: authors
 date: 2026-09-27
-lastmod: '2026-11-02'
+lastmod: '2026-11-03'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -13,14 +13,13 @@ build:
 
 ## Beef Casino editorial team
 
-## Public professional profiles
+## Public author profiles
 
-The names and links below are public professional references included for background only. We have not independently confirmed that these people currently work with or contribute to Beef Casino, and publication permission has not been documented. Listing a person does not imply affiliation, endorsement or that they reviewed any page. Individual profile pages are not published because affiliation and permission to publish biographies have not been confirmed. This directory lists only the public professional references linked below and does not imply that the individuals contribute to Beef Casino.
+These seven profiles introduce the editorial contributors confirmed by the publisher. The publisher has approved publication of the profiles. The information summarises publicly available professional details; it is not an independent audit of credentials or previous work. Inclusion is not an endorsement of any gambling operator.
 
-This page lists seven public professional profiles for background only. The individuals’ current relationship with Beef Casino and permission to publish these profiles have not been independently confirmed.
+Each profile outlines professional subject areas and links to public professional sources. Where available, the profile also lists Beef Casino articles attributed to that contributor.
 
-The directory is also a route into the editorial content. The listed individuals’ stated professional areas help readers understand the background behind material about casino games, promotions and payments. A professional biography is not used as evidence for a particular game result or personal winnings.
-
+An author byline identifies the contributor assigned to an article. A profile does not prove personal game testing, game outcomes or an endorsement of an operator.
 | Author | Focus | Public profile |
 |---|---|---|
 | Arthur Mustoe | iGaming, casino and slot reviews, game guides | [LinkedIn](https://uk.linkedin.com/in/arthur-mustoe-6051a477) · [Website](https://casinoreviews.com/) |
