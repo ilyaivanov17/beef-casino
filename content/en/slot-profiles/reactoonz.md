@@ -1,12 +1,12 @@
 ---
 title: "Reactoonz – Slot profile"
-description: "A slot built around colourful aliens in a space setting, featuring cluster wins and the Quantum Leap feature."
-seo_title: "Reactoonz: Game mechanics & features | Instant Casino"
+description: "Reactoonz uses a 7×7 cluster grid, Flux Capacitor Wilds and a Gargantoon energy meter that can unleash up to five Quantum features."
+seo_title: "Reactoonz: clusters, Gargantoon and Quantum Leap | Beef Casino"
 type: slots
 translationKey: "slot-profile-reactoonz"
 url: "/en/slots/reactoonz/"
 ogImage: "/images/slots/catalog-reactoonz.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,27 +16,28 @@ build:
 
 ![Reactoonz slot game artwork showing colourful aliens in a space setting.](/images/slots/catalog-reactoonz.webp)
 
-A slot built around colourful aliens in a space setting, featuring cluster wins and the Quantum Leap feature.
+Reactoonz by Play'n GO is a grid slot built around a 7×7 playfield rather than traditional paylines. Wins come from groups of at least five matching aliens. Winning symbols are then removed, allowing new characters to drop in from above.
 
-| Provider | Listed features |
-|---|---|
-| Play'n GO | Cluster pays, Quantum Leap |
+| Provider | Documented mechanics | Check in the loaded version |
+|---|---|---|
+| Play'n GO | 7×7 clusters, Flux Capacitor Wilds, Gargantoon energy and Quantum Leap | Minimum cluster size, energy meter and Quantum feature sequence |
 
+### Clusters and Flux Capacitors
 
-Wins are evaluated through adjacent symbol groups rather than standard paylines, so the required cluster size and symbol-clearing rules matter.
+Five or more matching aliens form a winning cluster. Flux Capacitors act as Wild symbols and can help complete a group. After a win, the aliens involved are teleported away and new symbols fall into the grid. This can create further clusters within the same round.
 
-### Our analysis
+### Charging Gargantoon
 
-Reactoonz is more than a cluster grid: its charge meter, creature transformations and chain reactions create a feature sequence that develops over time. The meter thresholds are central to understanding the game.
+Each winning cluster transfers energy to Gargantoon. When the meter is full, the creature grows and makes a Quantum Leap into the centre of the grid. It becomes completely Wild and starts a chain reaction.
 
-<div class="slot-profile-bonus-cta">
-  <p>Explore bonus terms</p>
-  <a href="/en/slots/#affiliate-title">Explore bonus terms →</a>
-</div>
+### Quantum features
 
-## More game profiles
+The Quantum reaction can release a sequence of up to five special features. The individual effects depend on the game's feature system and the version supplied. This profile describes the sequence, not a guaranteed number or size of wins.
 
-- [Wild West Gold]({{< relref "slot-profiles/wild-west-gold" >}})
-- [Starlight Princess]({{< relref "slot-profiles/starlight-princess" >}})
+**Primary source:** [Play'n GO – Reactoonz](https://www.playngo.com/games/reactoonz).
 
-[Back to the full game catalogue]({{< relref "slots" >}})
+## Related game profiles
+- [Temple Tumble]({{< relref "slot-profiles/temple-tumble" >}})
+- [Legacy of Dead]({{< relref "slot-profiles/legacy-of-dead" >}})
+
+[Back to the slot catalogue]({{< relref "slots" >}})
