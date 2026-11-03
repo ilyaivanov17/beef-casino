@@ -29,7 +29,7 @@ This guide groups existing information by topic so rules and limitations are eas
 
 Beef Casino is an information and comparison website about online-casino topics. This notice describes the types of processing that may occur when you visit the site or contact the editorial team. The precise technical details also depend on the hosting and email services actually used.
 
-The responsible legal entity and a verified contact channel for privacy enquiries have not yet been confirmed. Do not send personal or confidential information through an unverified channel. The responsible entity and a working contact method must be added to this notice before launch.
+For privacy and editorial enquiries, contact us at [info@beef-casino.com](mailto:info@beef-casino.com). The editorial office is based in Malta.
 
 ## 2. Technical access data
 
@@ -105,9 +105,13 @@ Use the consent controls shown on the website where available. Clearing browser 
 
 **Beef Casino Editorial Team**
 
-- Contact status: The responsible entity and a working editorial contact channel have not yet been verified.
+**Beef Casino Editorial Team**
 
-This legal information is incomplete and is not a complete legal notice. The responsible entity and valid contact details must be added from official records before launch.
+Email: [info@beef-casino.com](mailto:info@beef-casino.com)
+
+Editorial location: Malta.
+
+
 
 ## Nature of the website
 
