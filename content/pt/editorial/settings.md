@@ -34,18 +34,12 @@ menu:
 - name: Calculadora de bónus
   pageRef: /bonus-calculator
   weight: 25
-- name: Calculadora de bónus
-  pageRef: /bonus-calculator
-  weight: 25
 - name: Pagamentos
   pageRef: /payments
   weight: 30
 - name: Jogos
   pageRef: /slots
   weight: 40
-- name: Comparação de jogos
-  pageRef: /game-comparison
-  weight: 45
 - name: Comparação de jogos
   pageRef: /game-comparison
   weight: 45
