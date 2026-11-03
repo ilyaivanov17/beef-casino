@@ -1,12 +1,12 @@
 ---
 title: "Temple Tumble – Slot profile"
-description: "A jungle adventure on a 6×6 grid with up to 46,656 ways to win. Cascades and breaking stone blocks lead to free spins, where players choose between three bonus worlds."
-seo_title: "Temple Tumble: Game mechanics & features | Instant Casino"
+description: "Temple Tumble uses a 6×6 grid with 46,656 ways to win, cascading wins and breakable stone blocks that unlock a choice of three free-spins worlds."
+seo_title: "Temple Tumble: stone blocks, cascades and free spins | Beef Casino"
 type: slots
 translationKey: "slot-profile-temple-tumble"
 url: "/en/slots/temple-tumble/"
 ogImage: "https://clientarea.relax-gaming.com/gameassets/templetumble/thumbnail2x/WH6ZbZZczeFSfeb75huV/thumbnail_Temple_Tumble_600x600.png"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,28 +16,36 @@ build:
 
 ![Temple Tumble artwork showing its gold title in front of a jungle temple](https://clientarea.relax-gaming.com/gameassets/templetumble/thumbnail2x/WH6ZbZZczeFSfeb75huV/thumbnail_Temple_Tumble_600x600.png)
 
-Temple Tumble is a jungle adventure on a 6×6 grid with up to 46,656 ways to win. Winning symbols tumble away, while breakable stone blocks help open the route to free spins. The bonus round offers a choice between three worlds.
+Temple Tumble by Relax Gaming takes place in a jungle temple on a 6×6 grid with 46,656 ways to win. Winning symbols disappear after a hit and new ones tumble into place. Stone blocks obstruct parts of the grid; clearing them with wins on adjacent positions opens the route to the free-spins feature.
 
-| Provider | Listed mechanics |
-|---|---|
-| Relax Gaming | 6×6 grid, Megaways, cascades, breakable blocks, free spins with three selectable worlds |
+| Provider | Documented mechanics | Check in the loaded version |
+|---|---|---|
+| Relax Gaming | 6×6 grid, 46,656 ways to win, cascades, breakable stone blocks and three free-spins worlds | Ways-to-win rules, block-breaking conditions and selected bonus world |
 
-### What to check before playing
+### Cascades and stone blocks
 
-Relax Gaming lists different RTP configurations for different markets. Check the version label and rules in the game that is actually loaded. Confirm the available free-spin choices in its help screen.
+Winning symbols are removed, the remaining symbols fall and new symbols fill the gaps. The sequence repeats while further wins appear. Stone blocks can also break when they sit next to a winning combination. Each cleared block opens more of the playfield.
 
-### Editorial insight
+### How the free spins begin
 
-The game combines cascading wins with a progress mechanic built around stone blocks. The bonus round presents three worlds; their exact effects should be checked against the current game help. [Official game information](https://www.relax-gaming.com/products/casino/templetumble)
+Once every stone block has been cleared, the free-spins feature starts with six spins. Before the round begins, one of three underground worlds is selected. Special stone blocks in the bonus can reveal additional spins, multipliers or a combination of the two.
 
-<div class="slot-profile-bonus-cta">
-  <p>Explore bonus terms</p>
-  <a href="/en/slots/#affiliate-title">Explore bonus terms →</a>
-</div>
+### Three routes through the temple
 
-## More game profiles
+- **Extra Spins:** Special blocks can award additional free spins.
+- **Multipliers:** Breaking special blocks can reveal added win multipliers.
+- **Multipliers & Extra Spins:** Special blocks can contain either extra spins or multipliers.
 
-- [Bigger Bass Bonanza]({{< relref "slot-profiles/bigger-bass-bonanza" >}})
+The choice changes which type of reward is emphasised during the bonus. Check the loaded version's help screen for the exact symbols and rules attached to each option.
+
+### RTP and regional versions
+
+Relax Gaming lists different versions for different markets. RTP and game IDs can therefore vary; do not carry a figure across from another region. Use the information panel in the exact version supplied by the operator.
+
+**Primary source:** [Relax Gaming – Temple Tumble](https://www.relax-gaming.com/products/casino/templetumble).
+
+## Related game profiles
 - [Bonanza]({{< relref "slot-profiles/bonanza" >}})
+- [Reactoonz]({{< relref "slot-profiles/reactoonz" >}})
 
-[Back to the full game catalogue]({{< relref "slots" >}})
+[Back to the slot catalogue]({{< relref "slots" >}})
