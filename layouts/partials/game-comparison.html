@@ -38,11 +38,13 @@
           {{ range $catalog.games }}
             {{ $metric := index $metrics .anchor | default dict }}
             {{ $alt := index .alt $lang | default (index .alt "en") }}
+            {{ $parsedImage := urls.Parse .image }}
+            {{ $imageSrc := cond $parsedImage.IsAbs .image (.image | relURL) }}
             {{ $label := index .label $lang | default (index .label "en") }}
             <option value="{{ .anchor }}"
               data-name="{{ .name }}"
               data-provider="{{ .provider }}"
-              data-image="{{ .image | relURL }}"
+              data-image="{{ $imageSrc }}"
               data-alt="{{ $alt }}"
               data-rtp="{{ $metric.rtp | default "" }}"
               data-volatility="{{ $metric.volatility | default "" }}"
