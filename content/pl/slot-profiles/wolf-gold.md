@@ -32,7 +32,7 @@ Pojawienie się sześciu lub więcej symboli pieniężnych uruchamia Money Respi
 
 ### Dwie niezależne funkcje bonusowe
 
-Według dostawcy Money Respin może uruchomić się także podczas darmowych spinów. Duży symbol we фриспинах i respin monet należy więc traktować jako dwie osobne funkcje. Symbole pieniężne mogą pokazywać wartości do 100x, a Pragmatic Play wymienia trzy rodzaje jackpotów. Aktualne warunki udziału i konfigurację należy sprawdzić w uruchomionej wersji.
+Według dostawcy Money Respin może uruchomić się także podczas darmowych spinów. Duży symbol podczas darmowych spinów i funkcję respin monet należy więc traktować jako dwie osobne funkcje. Symbole pieniężne mogą pokazywać wartości do 100x, a Pragmatic Play wymienia trzy rodzaje jackpotów. Aktualne warunki udziału i konfigurację należy sprawdzić w uruchomionej wersji.
 
 **Źródło pierwotne:** [Pragmatic Play – Wolf Gold](https://www.pragmaticplay.com/en/games/wolf-gold-slot/).
 
