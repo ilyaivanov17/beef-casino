@@ -58,21 +58,21 @@ disableKinds = ['taxonomy', 'term']
 
 # Central design controls: routine brand/visual tuning happens here, not across templates.
 [params.design]
-  background = '#f3f6f8'
-  surface = '#ffffff'
-  surface_raised = '#e9eff3'
-  text = '#172a3b'
-  muted = '#617384'
-  accent = '#b8f34b'
-  accent_hover = '#a5e333'
-  border = 'rgba(20, 36, 52, 0.13)'
+  background = '#0c1016'
+  surface = '#171d26'
+  surface_raised = '#202936'
+  text = '#f4f7fb'
+  muted = '#9ba9b9'
+  accent = '#20e59a'
+  accent_hover = '#62f5b8'
+  border = 'rgba(186, 204, 221, 0.13)'
   radius = '18px'
-  content_width = '1240px'
-  hero_height = '360px'
-  hero_height_mobile = '410px'
-  card_image_height = '148px'
+  content_width = '1360px'
+  hero_height = '390px'
+  hero_height_mobile = '460px'
+  card_image_height = '160px'
   guide_columns = 3
-  section_spacing = '1.7rem'
+  section_spacing = '2rem'
 
 [params.images]
   hero = '/images/hero-premium.webp'
