@@ -1,12 +1,12 @@
 ---
 title: "Buffalo King Megaways ：ゲームプロフィール"
-description: "北米の草原に暮らすバッファローと野生動物をテーマに、Megawaysリールとカスケードを備えたスロットです。"
-seo_title: "Buffalo King Megaways: ゲームの仕組みと機能 | Instant Casino"
+description: "Buffalo King Megawaysは6本のカスケードリールと20万通り以上の配当方法に、倍率Wildと再トリガー可能なフリースピンを組み合わせています。"
+seo_title: "Buffalo King Megaways：カスケード、Wild、フリースピン | Beef Casino"
 type: slots
 translationKey: "slot-profile-buffalo-king-megaways"
 url: "/ja/slots/buffalo-king-megaways/"
 ogImage: "/images/slots/catalog-buffalo-king-megaways.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,27 +16,28 @@ build:
 
 ![Buffalo King Megawaysのゲームアート。北米の草原に暮らすバッファローと野生動物を描いています。](/images/slots/catalog-buffalo-king-megaways.webp)
 
-北米の草原に暮らすバッファローと野生動物をテーマに、Megawaysリールとカスケードを備えたスロットです。
+Pragmatic PlayのBuffalo King Megawaysは、初代の野生動物テーマをMegaways方式に発展させた作品です。6本のカスケードリールと20万通りを超える配当方法を採用しています。配当が成立すると該当シンボルが消え、新しいシンボルが落下して次の組み合わせが生まれることがあります。
 
-| プロバイダー | 登録されている機能 |
-|---|---|
-| Pragmatic Play | Megaways, リール高の変動, カスケード |
+| プロバイダー | 公開されている仕組み | 実際のゲームで確認する項目 |
+|---|---|---|
+| Pragmatic Play | 6本のカスケードリール、20万通り以上、Bonus Scatter、12～22回のフリースピン、2倍/3倍/5倍Wild | ボーナス条件、付与スピン数、倍率の精算方法 |
 
+### Megawaysとカスケード
 
-各リールのシンボル数はスピンごとに変わり、当たりの組み合わせ数も変化します。正確な範囲はゲームルールで確認できます。
+各リールのシンボル数が変わるため、配当方法の数もスピンごとに変化します。カスケードでは配当シンボルが消え、新しいシンボルが落下します。同じスピン内で複数回の配当判定が続く場合があります。
 
-### 独自分析
+### Bonus Scatterとフリースピン
 
-Buffalo King Megawaysはリールの高さが変化する仕組みに、カスケードとフリースピン中の倍率付きWildを組み合わせています。通常時のWays数とボーナス中の倍率ルールを分けて見る必要があります。
+Bonusシンボルが4～6個そろうとボーナスが始まります。個数に応じて12～22回のフリースピンと、ベットの最大100倍の追加賞金が付与されます。フリースピン中のWildには2倍、3倍、5倍のランダム倍率が付きます。
 
-<div class="slot-profile-bonus-cta">
-  <p>ボーナス条件を見る</p>
-  <a href="/ja/slots/#affiliate-title">ボーナス条件を見る →</a>
-</div>
+### 再トリガーとシリーズ内の違い
 
-## ほかのゲームプロフィール
+プロバイダーによると、フリースピン中にBonusシンボルが3個以上追加で出現すると5回が追加され、機能は再トリガーできます。Buffalo King Megawaysは初代Buffalo KingやBuffalo King Untamed Megawaysとは別の作品です。それぞれリール構成とボーナス規則が異なります。
 
-- [Mega Fortune]({{< relref "slot-profiles/mega-fortune" >}})
-- [Dead or Alive 2]({{< relref "slot-profiles/dead-or-alive-2" >}})
+**一次情報：** [Pragmatic Play – Buffalo King Megaways](https://www.pragmaticplay.com/de/spiele/buffalo-king-megaways/)、[Pragmatic Play – 発売情報](https://www.pragmaticplay.com/en/news/pragmatic-play-revamps-a-classic-in-buffalo-king-megaways/)。
 
-[ゲームカタログに戻る]({{< relref "slots" >}})
+## 関連ゲームプロフィール
+- [Wild West Gold]({{< relref "slot-profiles/wild-west-gold" >}})
+- [Bonanza]({{< relref "slot-profiles/bonanza" >}})
+
+[スロットカタログに戻る]({{< relref "slots" >}})
