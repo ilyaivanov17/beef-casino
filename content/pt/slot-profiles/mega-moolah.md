@@ -1,12 +1,12 @@
 ---
 title: "Mega Moolah – perfil do jogo"
-description: "Um slot inspirado em um leão e a savana africana, com níveis de jackpot progressivo."
-seo_title: "Mega Moolah: mecânicas e funcionalidades | Instant Casino"
+description: "Mega Moolah combina um tema de safari africano com quatro níveis de jackpot progressivo e uma roda de prémios separada."
+seo_title: "Mega Moolah: os quatro níveis de jackpot progressivo | Beef Casino"
 type: slots
 translationKey: "slot-profile-mega-moolah"
 url: "/pt/slots/mega-moolah/"
 ogImage: "/images/slots/mega-moolah.jpg"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,36 +16,26 @@ build:
 
 ![Arte do jogo Mega Moolah com um leão e a savana africana.](/images/slots/mega-moolah.jpg)
 
-Um slot inspirado em um leão e a savana africana, com níveis de jackpot progressivo.
+Mega Moolah é conhecido pela sua rede de quatro jackpots progressivos. A Roda do Jackpot é uma funcionalidade separada cujo resultado corresponde a um dos quatro níveis.
 
-| Fornecedor | Funcionalidades registadas |
-|---|---|
-| Microgaming | tema de safari, quatro níveis de jackpot progressivo |
+| Marca | Mecânicas documentadas | O que confirmar na versão carregada |
+|---|---|---|
+| Mega Moolah / origem Microgaming | Jackpots Mini, Minor, Major e Mega; roda ativada aleatoriamente | Elegibilidade, condições de aposta e regras das rodadas grátis |
 
+### Quatro níveis
 
-O jackpot tem regras próprias, que podem depender da versão ou do operador. Consulte no jogo as condições atuais e os detalhes do prémio.
+O sistema inclui Mini, Minor, Major e Mega. Os valores apresentados mudam à medida que o fundo cresce e os prémios são atribuídos. Consulte os montantes atuais diretamente no jogo, em vez de recorrer a uma página antiga.
 
-### A nossa análise
+### Roda e rodadas grátis
 
-Mega Moolah combina um slot clássico de linhas com quatro níveis de jackpot progressivo, enquanto as rodadas grátis acrescentam um multiplicador próprio. O perfil deve distinguir as funcionalidades normais do sistema de jackpot em rede.
+A Roda do Jackpot é diferente da funcionalidade normal de rodadas grátis. É ativada aleatoriamente; o número de jogadas anteriores ou um padrão de jogo não permite prever quando surgirá. As regras dos Scatters e das rodadas grátis podem variar consoante a versão do operador.
 
+### O que confirmar
 
+Confirme qual a edição disponível, se a participação progressiva está ativa e quais as condições de aposta. Os quatro nomes identificam níveis de uma rede partilhada, não prémios de valor fixo. **Fontes:** [Mega Moolah – informação sobre jackpots](https://www.megamoolah.com/), [Grosvenor Casinos – regras do jogo](https://www.grosvenorcasinos.com/games/mega-moolah).
 
+## Jogos relacionados
+- [Mega Fortune]({{< relref "slot-profiles/mega-fortune" >}})
+- [Money Train 3]({{< relref "slot-profiles/money-train-3" >}})
 
-
-
-
-
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Ver condições dos bónus</p>
-  <a href="/pt/slots/#affiliate-title">Ver condições dos bónus →</a>
-</div>
-
-## Mais perfis de jogos
-
-- [Pirots 4]({{< relref "slot-profiles/pirots-4" >}})
-- [Fire in the Hole 3]({{< relref "slot-profiles/fire-in-the-hole-3" >}})
-
-[Voltar ao catálogo completo de jogos]({{< relref "slots" >}})
+[Voltar ao catálogo de slots]({{< relref "slots" >}})
