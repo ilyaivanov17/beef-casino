@@ -524,7 +524,7 @@ body,body.bg-slate-950,body.site-body {
 
 
 /* Keep the global header and footer inside the BEEF dark lobby palette.
-   These rules intentionally outrank legacy Field Notes light-theme !important rules. */
+   These rules intentionally outrank older light-theme !important rules. */
 header.site-header.lobby-header {
   background:linear-gradient(180deg,#191d24 0%,#15191f 100%) !important;
   color:#f1f2f4 !important;
