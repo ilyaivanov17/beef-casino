@@ -1,42 +1,43 @@
 ---
 title: "Sweet Bonanza – profil gry"
-description: "Slot inspirowany motywem słodycze i owoce w kolorowym świecie fantasy, z funkcją: wygrane kaskadowe i mnożniki."
-seo_title: "Sweet Bonanza: mechanika i funkcje gry | Instant Casino"
+description: "Sweet Bonanza łączy grupy symboli na siatce 6×5 z kaskadami Tumble, darmowymi spinami i mnożnikami."
+seo_title: "Sweet Bonanza: grupy symboli i darmowe spiny | Beef Casino"
 type: slots
 translationKey: "slot-profile-sweet-bonanza"
 url: "/pl/slots/sweet-bonanza/"
 ogImage: "/images/slots/sweet-bonanza.jpg"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
-
 build:
   render: always
   list: always
 ---
 
-![Grafika gry Sweet Bonanza przedstawiająca słodycze i owoce w kolorowym świecie fantasy.](/images/slots/sweet-bonanza.jpg)
+![Grafika gry Sweet Bonanza przedstawiająca słodycze i owoce w kolorowej krainie fantasy.](/images/slots/sweet-bonanza.jpg)
 
-Slot inspirowany motywem słodycze i owoce w kolorowym świecie fantasy, z funkcją: wygrane kaskadowe i mnożniki.
+Sweet Bonanza od Pragmatic Play wykorzystuje siatkę 6×5 zamiast tradycyjnych linii wygrywających. Wygrane powstają po zebraniu odpowiedniej liczby takich samych symboli w dowolnych miejscach pola. Symbole tworzące wygraną znikają, a na ich miejsce spadają kolejne.
 
-| Dostawca | Zapisane funkcje |
-|---|---|
-| Pragmatic Play | grupy symboli, Tumble-kaskady, zufällige mnożniki |
+| Dostawca | Udokumentowane mechaniki | Co sprawdzić w uruchomionej wersji |
+|---|---|---|
+| Pragmatic Play | Grupy symboli, kaskady Tumble, darmowe spiny i mnożniki | Zasady Scatterów, tabela wypłat i limity stawek |
 
+### Zasada kaskad
 
-Wygrywające symbole znikają i są zastępowane nowymi, co pozwala uzyskać kolejne wyniki w ramach jednego opłaconego spinu. Zasady mnożników zależą od gry.
+Według opisu dostawcy wygrane tworzą grupy od 8 do 12 lub więcej pasujących symboli. Po rozliczeniu wygrane symbole są usuwane, a nowe spadają z góry. Sekwencja może trwać dalej, jeśli pojawi się kolejna grupa wygrywająca. To inny system niż ocena stałych linii.
 
-### Nasza analiza
+### Darmowe spiny i mnożniki
 
-Sweet Bonanza łączy klastry owoców i słodyczy z kaskadami oraz losowymi mnożnikami. Podstawą rozgrywki są kolejne spadki symboli w ramach jednego spinu i charakterystyczna kolorowa oprawa.
+Cztery do sześciu symboli Scatter uruchamia dziesięć darmowych spinów. W trakcie funkcji mogą pojawiać się symbole mnożnika o wartościach od 2x do 100x. Ich wartości są sumowane na końcu sekwencji kaskadowej i stosowane do wygranej. Szczegóły należy potwierdzić w konkretnej wersji gry.
 
-<div class="slot-profile-bonus-cta">
-  <p>Sprawdź warunki bonusów</p>
-  <a href="/pl/slots/#affiliate-title">Sprawdź warunki bonusów →</a>
-</div>
+### Co warto porównywać
 
-## Więcej profili gier
+Najważniejsze punkty to minimalna wielkość grupy, sposób rozliczania kolejnych kaskad oraz moment zastosowania mnożników. Oryginalnej Sweet Bonanza nie należy utożsamiać z osobnymi wydaniami, takimi jak Sweet Bonanza Super Scatter czy Sweet Bonanza 2500.
 
+**Źródło pierwotne:** [Pragmatic Play – Sweet Bonanza](https://www.pragmaticplay.com/en/games/sweet-bonanza-slot/).
+
+## Powiązane profile gier
+
+- [Fruit Party]({{< relref "slot-profiles/fruit-party" >}})
 - [Wolf Gold]({{< relref "slot-profiles/wolf-gold" >}})
-- [Mega Moolah]({{< relref "slot-profiles/mega-moolah" >}})
 
-[Wróć do pełnego katalogu gier]({{< relref "slots" >}})
+[Powrót do katalogu slotów]({{< relref "slots" >}})
