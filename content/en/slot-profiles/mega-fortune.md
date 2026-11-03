@@ -1,12 +1,12 @@
 ---
 title: "Mega Fortune – Slot profile"
-description: "A slot built around a luxury yacht and a glittering jackpot, featuring progressive jackpot tiers."
-seo_title: "Mega Fortune: Game mechanics & features | Instant Casino"
+description: "Mega Fortune combines 25 paylines with free spins and a separate three-wheel bonus game linked to progressive jackpots."
+seo_title: "Mega Fortune: free spins and the jackpot bonus game | Beef Casino"
 type: slots
 translationKey: "slot-profile-mega-fortune"
 url: "/en/slots/mega-fortune/"
 ogImage: "/images/slots/catalog-mega-fortune.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,27 +16,28 @@ build:
 
 ![Mega Fortune slot game artwork showing a luxury yacht and a glittering jackpot.](/images/slots/catalog-mega-fortune.webp)
 
-A slot built around a luxury yacht and a glittering jackpot, featuring progressive jackpot tiers.
+Mega Fortune by NetEnt pairs its luxury-yacht theme with two distinct bonus routes: a free-spins feature and a separate jackpot bonus game. These should not be presented as one and the same jackpot mechanic.
 
-| Provider | Listed features |
-|---|---|
-| NetEnt | Free spins, progressive jackpot system |
+| Provider | Documented mechanics | Check in the loaded version |
+|---|---|---|
+| NetEnt | 5 reels, 3 rows, 25 paylines, Wild, free spins and a three-wheel jackpot game | Active-line stake, Scatter trigger and jackpot eligibility |
 
+### Free spins and the Wild
 
-The jackpot element follows its own rules and may depend on the version or operator; check the live game display for current eligibility and prize details.
+The game uses a 5×3 reel layout with 25 paylines. Wild symbols substitute for other symbols in eligible combinations; NetEnt describes a 5x multiplier for qualifying line wins involving the Wild. Champagne Scatters trigger the free-spins feature. Confirm the exact award and selection rules in the loaded game's help screen.
 
-### Our analysis
+### The separate jackpot bonus game
 
-Mega Fortune has two distinct bonus routes: free spins with modifiers and a separate jackpot wheel. Jackpot eligibility and prize tiers are separate from ordinary symbol wins and must be checked in the live version.
+Three Bonus symbols on an active bet line trigger a bonus game with three wheels, according to NetEnt. This feature is linked to three progressive jackpot tiers. Its eligibility conditions and displayed tiers are separate from ordinary symbol payouts.
 
-<div class="slot-profile-bonus-cta">
-  <p>Explore bonus terms</p>
-  <a href="/en/slots/#affiliate-title">Explore bonus terms →</a>
-</div>
+### What to check before comparing
 
-## More game profiles
+Confirm whether the version on offer has progressive jackpot participation enabled, which lines and stakes qualify, and how the free spins are triggered. Jackpot balances change over time and should not be published as fixed values in a standing profile.
 
-- [Dead or Alive 2]({{< relref "slot-profiles/dead-or-alive-2" >}})
-- [Twin Spin]({{< relref "slot-profiles/twin-spin" >}})
+**Primary source:** [NetEnt – Mega Fortune](https://netent.com/games/mega-fortune).
 
-[Back to the full game catalogue]({{< relref "slots" >}})
+## Related game profiles
+- [Mega Moolah]({{< relref "slot-profiles/mega-moolah" >}})
+- [Starburst]({{< relref "slot-profiles/starburst" >}})
+
+[Back to the slot catalogue]({{< relref "slots" >}})
