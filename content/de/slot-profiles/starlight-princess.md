@@ -1,12 +1,12 @@
 ---
 title: "Starlight Princess – Slot-Profil"
-description: "Ein Fantasy-Slot mit Kaskaden und zufälligen Multiplikatoren."
-seo_title: "Starlight Princess: Spielmechanik & Funktionen | Instant Casino"
+description: "Starlight Princess zahlt Gruppen von 8–30 gleichen Symbolen überall auf dem Feld aus und kombiniert Tumble-Kaskaden mit Multiplikatoren bis 500x."
+seo_title: "Starlight Princess: Pay Anywhere und Multiplikatoren | Beef Casino"
 type: slots
 translationKey: "slot-profile-starlight-princess"
 url: "/slots/starlight-princess/"
 ogImage: "/images/slots/catalog-starlight-princess.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,37 +16,28 @@ build:
 
 ![Starlight Princess Spielgrafik mit eine magische Prinzessin in einer Fantasiewelt.](/images/slots/catalog-starlight-princess.webp)
 
-### Kurz erklärt
+Starlight Princess von Pragmatic Play verwendet ein Pay-Anywhere-System statt fester Gewinnlinien. Eine Gruppe von 8 bis 30 gleichen Symbolen kann an beliebigen Positionen auf dem Feld einen Gewinn bilden. Nach einem Treffer verschwinden die Symbole; neue fallen nach und können eine weitere Kaskade auslösen.
 
-Starlight Princess ist ein Fantasy-Slot, dessen Spielablauf von Kaskaden und zufällig erscheinenden Multiplikatoren geprägt wird.
+| Anbieter | Dokumentierte Mechanik | In der geladenen Version prüfen |
+|---|---|---|
+| Pragmatic Play | Pay Anywhere, 8–30 gleiche Symbole, Tumble, Multiplikatoren von 2x bis 500x und Freispiele | Scatter-Auslöser, Multiplikator-Abrechnung und Bonusregeln |
 
-### Spielprofil
+### Multiplikatoren im Grundspiel
 
-| Anbieter | Hinterlegte Funktionen |
-|---|---|
-| Pragmatic Play | Kaskaden, zufällige Multiplikatoren |
+Multiplikator-Symbole können sowohl im Grundspiel als auch im Bonus erscheinen. Ihre Werte liegen laut Anbieter zufällig zwischen 2x und 500x. Am Ende einer Kaskadenfolge werden die in dieser Folge gelandeten Multiplikatoren addiert und auf den Gesamtgewinn angewendet.
 
-### Was du vor dem Start wissen solltest
+### Freispiele und der fortlaufende Multiplikator
 
-Öffne die Hilfe und Auszahlungstabelle der tatsächlich geladenen Spielversion. Prüfe dort Auslöser, Ablauf und Grenzen der genannten Funktionen sowie gegebenenfalls RTP-Einstellung und Einsatzbereich. Diese Angaben können je nach Version und Betreiber abweichen; nicht dokumentierte Werte werden hier nicht ergänzt.
+Vier oder mehr Scatter starten 15 Freispiele. Während des Bonus wird ein Multiplikator-Symbol, das Teil einer Gewinnkaskade ist, zum fortlaufenden Gesamtmultiplikator addiert. Dieser Gesamtwert steigert die Gewinne während der verbleibenden Freispiele. Das unterscheidet sich von der einmaligen Addition der Multiplikatoren am Ende einer Kaskade im Grundspiel.
 
-### Mechanik im Fokus
+### Das Original von späteren Ausgaben trennen
 
-Bei Kaskaden werden Gewinnsymbole nach den Spielregeln entfernt und durch neue Symbole ersetzt. Prüfe, wann Multiplikatoren erscheinen und wie sie bei aufeinanderfolgenden Treffern verrechnet werden.
+Starlight Princess ist nicht mit Starlight Princess 1000 oder Starlight Princess Super Scatter gleichzusetzen. Diese späteren Veröffentlichungen haben eigene Bonus- und Symbolregeln. Dieses Profil beschreibt das ursprüngliche Pay-Anywhere-Spiel.
 
+**Primärquelle:** [Pragmatic Play – Starlight Princess](https://www.pragmaticplay.com/en/games/starlight-princess/).
 
----
+## Ähnliche Spielprofile
+- [Wild West Gold]({{< relref "slot-profiles/wild-west-gold" >}})
+- [Gates of Olympus]({{< relref "slot-profiles/gates-of-olympus" >}})
 
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Bonusangebote ansehen</p>
-  <a href="/slots/#de-affiliate-title">Bonusangebote ansehen →</a>
-</div>
-
-## Weitere Spielprofile
-
-- [Buffalo King Megaways]({{< relref "slot-profiles/buffalo-king-megaways" >}})
-- [Mega Fortune]({{< relref "slot-profiles/mega-fortune" >}})
-
-[Zum vollständigen Spielekatalog]({{< relref "slots" >}})
+[Zurück zum Slot-Katalog]({{< relref "slots" >}})
