@@ -1,10 +1,10 @@
 ---
 title: 'Öffentliche Autorenprofile | Beef Casino'
-description: 'Öffentliche Berufsprofile als redaktioneller Hintergrund; Zugehörigkeit und Veröffentlichungsfreigabe sind noch offen.'
+description: "Sieben vom Herausgeber bestätigte redaktionelle Mitwirkende mit öffentlichen Berufsprofilen und fachlichen Schwerpunkten."
 seo_title: Öffentliche Autorenprofile | Beef Casino
 type: authors
 date: 2026-09-27
-lastmod: '2026-11-02'
+lastmod: '2026-11-03'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -13,14 +13,13 @@ build:
 
 ## Redaktionsteam von Beef Casino
 
-## Öffentliche Berufsprofile
+## Öffentliche Autorenprofile
 
-Die folgenden Namen und Links dienen ausschließlich als öffentliche berufliche Hintergrundinformationen. Es wurde nicht unabhängig bestätigt, dass diese Personen derzeit für Beef Casino arbeiten oder Inhalte beisteuern; eine Freigabe zur Veröffentlichung der Profile ist nicht dokumentiert. Die Aufnahme bedeutet weder eine Zugehörigkeit noch eine Empfehlung oder Prüfung einzelner Seiten. Einzelne Profilseiten werden nicht veröffentlicht, solange Zugehörigkeit und die Erlaubnis zur Veröffentlichung von Biografien nicht bestätigt sind. Dieses Verzeichnis enthält ausschließlich die unten verlinkten öffentlichen beruflichen Quellen.
+Diese sieben Profile stellen die vom Herausgeber bestätigten redaktionellen Mitwirkenden vor. Der Herausgeber hat die Veröffentlichung der Profile freigegeben. Die Angaben fassen öffentlich zugängliche berufliche Informationen zusammen; sie sind keine unabhängige Prüfung von Qualifikationen oder bisherigen Arbeiten. Die Aufnahme ist keine Empfehlung eines Glücksspielanbieters.
 
-Diese Seite führt sieben öffentliche Berufsprofile ausschließlich als Hintergrundinformationen auf. Eine aktuelle Zusammenarbeit mit Beef Casino und die Erlaubnis zur Veröffentlichung sind nicht unabhängig bestätigt. Die Profile nennen ihre Fachgebiete, ordnen ihren beruflichen Hintergrund ein und verlinken auf öffentliche Profile. Dadurch können Leser nachvollziehen, welche Erfahrung die jeweilige Person in den Themen iGaming, Casino-Journalismus, Spielanalysen, Boni oder redaktioneller Arbeit mitbringt.
+Jedes Profil nennt fachliche Schwerpunkte und verlinkt auf öffentliche berufliche Quellen. Wo vorhanden, finden Sie außerdem Beiträge aus dem Beef-Casino-Angebot, die dem jeweiligen Autor zugeordnet sind.
 
-Das Verzeichnis bietet zugleich einen Einstieg in die redaktionellen Inhalte: Die angegebenen beruflichen Schwerpunkte helfen dabei, Informationen zu Casinospielen, Aktionen und Zahlungen einzuordnen. Angaben zu konkreten Spielrunden oder persönlichen Gewinnen werden nicht aus einer Biografie abgeleitet.
-
+Die Autorenangabe zeigt, wer einem Beitrag redaktionell zugeordnet ist. Ein Profil belegt keine persönlichen Tests, Spielergebnisse oder eine Empfehlung für einen Anbieter.
 | Autor | Schwerpunkt | Öffentliches Profil |
 |---|---|---|
 | Arthur Mustoe | iGaming, Casino- und Slot-Tests, Spielanleitungen | [LinkedIn](https://uk.linkedin.com/in/arthur-mustoe-6051a477) · [Website](https://casinoreviews.com/) |
