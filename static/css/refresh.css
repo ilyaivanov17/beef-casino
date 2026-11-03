@@ -452,3 +452,39 @@ footer .border-t { border-color:rgba(255,255,255,.14)!important; }
  .footer-grid { grid-template-columns:1fr; }
  .footer-feature { padding:22px!important; }
 }
+
+
+/* Catalogue layout refinements — keep the search usable on narrow screens
+   and preserve the editorial three-column game-card layout on desktop. */
+.slots-catalog-grid {
+  grid-template-columns:repeat(3,minmax(0,1fr));
+}
+.slot-game-card-link {
+  display:flex;
+  flex-direction:column;
+  height:100%;
+}
+.slot-game-card-art {
+  width:100%;
+  aspect-ratio:16/9;
+}
+.slot-game-card-art img {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+@media (min-width:768px) and (max-width:1100px) {
+  .slots-catalog-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:767px) {
+  .slots-catalog {
+    width:calc(100% + 48px);
+    margin-inline:-24px;
+    padding:14px;
+    border-radius:0;
+  }
+  .slots-catalog-tools,
+  .slot-search-panel { width:100%; min-width:0; }
+  .slots-catalog-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
