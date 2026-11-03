@@ -1,12 +1,12 @@
 ---
 title: "Twin Spin – Slot-Profil"
-description: "Ein klassischer Früchte-Slot, bei dem Walzen durch die Twin-Reel-Funktion gekoppelt werden können."
-seo_title: "Twin Spin: Spielmechanik & Funktionen | Instant Casino"
+description: "Twin Spin kombiniert fünf 3er-Walzen, 243 Gewinnwege und synchronisierte Nachbarwalzen, die sich zu bis zu fünf identischen Walzen ausweiten können."
+seo_title: "Twin Spin: synchronisierte Walzen und 243 Gewinnwege | Beef Casino"
 type: slots
 translationKey: "slot-profile-twin-spin"
 url: "/slots/twin-spin/"
 ogImage: "/images/slots/catalog-twin-spin.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,37 +16,28 @@ build:
 
 ![Twin Spin Spielgrafik mit klassische Spielautomaten-Symbole und verbundene Walzen.](/images/slots/catalog-twin-spin.webp)
 
-### Kurz erklärt
+Twin Spin von NetEnt verbindet einen klassischen Casino-Look mit einer Twin-Reel-Funktion. Das Spiel nutzt fünf Walzen mit drei Reihen und 243 Gewinnwegen statt klassischer Einsatzlinien. Bei jedem Spin werden mindestens zwei benachbarte Walzen miteinander verknüpft und zeigen identische Symbole.
 
-Twin Spin orientiert sich an klassischen Fruchtsymbolen. Die Besonderheit ist die Twin-Reel-Funktion, durch die Walzen miteinander gekoppelt werden können.
+| Anbieter | Dokumentierte Mechanik | In der geladenen Version prüfen |
+|---|---|---|
+| NetEnt | 5×3-Walzen, 243 Gewinnwege, Twin Reels und Wilds auf Walzen 2–5 | Welche Walzen verknüpft werden und wie Gewinnwege ausgewertet werden |
 
-### Spielprofil
+### Twin Reels
 
-| Anbieter | Hinterlegte Funktionen |
-|---|---|
-| NetEnt | Twin-Reel-Funktion, gekoppelte Walzen |
+Zu Beginn eines Spins werden mindestens zwei benachbarte Walzen als Twin Reels synchronisiert. Die identischen Walzen können sich während des Spins zu Drillingen, Vierlingen oder sogar Fünflingen ausweiten. Das verändert die Symbolverteilung, bevor die Gewinnwege geprüft werden.
 
-### Was du vor dem Start wissen solltest
+### Gewinnwege statt Einsatzlinien
 
-Öffne die Hilfe und Auszahlungstabelle der tatsächlich geladenen Spielversion. Prüfe dort Auslöser, Ablauf und Grenzen der genannten Funktionen sowie gegebenenfalls RTP-Einstellung und Einsatzbereich. Diese Angaben können je nach Version und Betreiber abweichen; nicht dokumentierte Werte werden hier nicht ergänzt.
+Twin Spin bietet 243 Wege und keine klassischen Gewinnlinien. Eine Kombination zählt, wenn gleiche Symbole auf mindestens drei benachbarten Walzen erscheinen, beginnend links und in Richtung rechts. Wild-Symbole auf den Walzen zwei bis fünf ersetzen andere Symbole und können passende Wege vervollständigen.
 
-### Mechanik im Fokus
+### Original und Varianten unterscheiden
 
-Prüfe, wann die Kopplung aktiv ist und welche Walzen beziehungsweise Symbole davon betroffen sind. Die genaue Auswirkung auf Gewinnkombinationen sollte anhand der Spielregeln und Auszahlungstabelle beurteilt werden.
+Twin Spin ist nicht dasselbe Spiel wie Twin Spin Megaways oder Twin Spin XXXtreme. Die späteren Veröffentlichungen ergänzen andere Walzenlayouts beziehungsweise zusätzliche Funktionen. Dieses Profil behandelt das ursprüngliche 5×3-Spiel mit 243 Gewinnwegen.
 
+**Primärquelle:** [NetEnt – Twin Spin](https://beta.netent.com/games/twin-spin).
 
----
+## Ähnliche Spielprofile
+- [Dead or Alive 2]({{< relref "slot-profiles/dead-or-alive-2" >}})
+- [Buffalo King Megaways]({{< relref "slot-profiles/buffalo-king-megaways" >}})
 
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Bonusangebote ansehen</p>
-  <a href="/slots/#de-affiliate-title">Bonusangebote ansehen →</a>
-</div>
-
-## Weitere Spielprofile
-
-- [Hand of Anubis]({{< relref "slot-profiles/hand-of-anubis" >}})
-- [Sugar Rush]({{< relref "slot-profiles/sugar-rush" >}})
-
-[Zum vollständigen Spielekatalog]({{< relref "slots" >}})
+[Zurück zum Slot-Katalog]({{< relref "slots" >}})
