@@ -1,0 +1,35 @@
+# Values transcribed from the German game-profile tables.
+# Missing values stay blank in the comparison UI; they are never inferred.
+bigger-bass-bonanza:
+  rtp: 96.71
+  volatility: high
+  min_stake: 0.2
+  max_stake: 125
+  source: /slots/bigger-bass-bonanza/
+  checked: "2026-11-01"
+bonanza:
+  rtp: 96.1
+  volatility: medium
+  min_stake: 0.1
+  max_stake: 50
+  source: /slots/bonanza/
+  checked: "2026-11-01"
+book-of-dead:
+  rtp: 96.21
+  volatility: high
+  min_stake: 0.1
+  max_stake: 50
+  source: /slots/book-of-dead/
+  checked: "2026-11-01"
+dragons-luck:
+  rtp: 94.71
+  volatility: high
+  source: /slots/dragons-luck/
+  checked: "2026-11-01"
+fruit-party:
+  rtp: 96.47
+  volatility: high
+  min_stake: 0.2
+  max_stake: 100
+  source: /slots/fruit-party/
+  checked: "2026-11-01"
