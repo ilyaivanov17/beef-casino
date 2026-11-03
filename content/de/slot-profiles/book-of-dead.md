@@ -1,12 +1,12 @@
 ---
 title: "Book of Dead – Slot-Profil"
-description: "Ein Ägypten-Abenteuer mit Scatter-Symbolen, Freispielen und einem expandierenden Symbol in der Bonusrunde."
-seo_title: "Book of Dead: Spielmechanik & Funktionen | Instant Casino"
+description: "Book of Dead von Play'n GO: Freispiele, Scatter und das zufällig gewählte expandierende Symbol verständlich erklärt."
+seo_title: "Book of Dead: Freispiele und Spielmechanik | Beef Casino"
 type: slots
 translationKey: "slot-profile-book-of-dead"
 url: "/slots/book-of-dead/"
 ogImage: "/images/slots/book-of-dead-cover.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 aliases:
   - "/catalog/slots/book-of-dead/"
@@ -17,38 +17,29 @@ build:
 
 ![Book of Dead Spielgrafik mit Abenteurer und magischem Buch vor ägyptischer Tempelkulisse](/images/slots/book-of-dead-cover.webp)
 
-Book of Dead setzt auf eine Abenteuerwelt rund um das alte Ägypten. Im Mittelpunkt stehen das Buchmotiv, Scatter-Symbole und Freispiele; das erweiternde Symbol gehört zu den bekannten Merkmalen des Spiels. Wer sich für den Bonus interessiert, sollte vor dem Start nachlesen, wann Freispiele ausgelöst werden und welche Symbole sich erweitern können.
+Book of Dead von Play'n GO verbindet ein Abenteuer im alten Ägypten mit einem klar erkennbaren Bonusablauf. Für die Einordnung sind vor allem die Scatter-Auslösung und das expandierende Symbol in den Freispielen wichtig. Die genaue Ausführung sollte immer mit der Hilfe der geladenen Spielversion abgeglichen werden.
 
-### Spielprofil
+### Auslöser und Ablauf der Freispiele
 
-| Anbieter | RTP (theoretisch) | Volatilität | Einsatzbereich | Funktionen |
-|---|---:|---|---|---|
-| Play'n GO | 96.21 % | Hoch | 0.1–50 EUR | Scatter, Freispiele, Erweiterndes Symbol |
+Laut der Spielbeschreibung von Play'n GO starten drei oder mehr Tomb-Scatter die Freispiele. Vor Beginn der Bonusrunde wird zufällig ein gewöhnliches Symbol ausgewählt, das während dieser Runde als besonderes expandierendes Symbol dient. Die Spielhilfe beschreibt außerdem, unter welchen Bedingungen weitere Scatter zusätzliche Freispiele auslösen können.
 
-### Was die Zahlen aussagen – und was nicht
+### Was das expandierende Symbol macht
 
-RTP ist ein theoretischer Wert über sehr viele Spielrunden. Er sagt nicht voraus, was in einer einzelnen Runde oder während einer kurzen Sitzung passiert. Auch die angegebene Volatilität ist keine Aussage darüber, ob du gewinnen wirst.
+Das ausgewählte Symbol kann sich während der Freispielrunde über die drei Positionen einer Walze ausdehnen. Das geschieht nicht automatisch bei jedem Auftreten: Laut Anbieterinformation wird es erweitert, wenn dadurch zusätzliche Gewinne auf aktiven Gewinnlinien entstehen können. Entscheidend sind deshalb die aktiven Linien und die Regeln der konkreten Version.
 
-### Was du vor dem Start wissen solltest
+### Angaben vor dem Start prüfen
 
-Öffne vor dem Spielen die Auszahlungstabelle. Dort findest du die Symbolwerte, die Bedingungen für Sonderfunktionen und gegebenenfalls Regeln für Freispiele oder Jackpots. Lege ein festes Budget fest und spiele nur, wenn dies an deinem Aufenthaltsort erlaubt ist.
+Öffne die Auszahlungstabelle und kontrolliere die Scatter-Regeln, die Auswahl des expandierenden Symbols und die Bedingungen für erneute Freispiele. RTP, Einsatzgrenzen und weitere Einstellungen können je nach Spielversion oder Betreiber abweichen. Übernimm solche Werte nicht aus einer anderen Ausgabe des Titels.
 
----
+### Redaktionelle Einordnung
 
-### Mechanik im Fokus
+Der besondere Vergleichspunkt von Book of Dead ist die Kombination aus Freispiele-Auslösung und einem zufällig bestimmten Symbol, das sich in der Bonusrunde ausdehnen kann. Das beschreibt die Mechanik, sagt aber nichts darüber aus, wie häufig die Funktion erscheint oder welches Ergebnis eine einzelne Sitzung bringt.
 
-Der zentrale Vergleichspunkt ist das expandierende Symbol in den Freispielen. Neben der Scatter-Auslösung sollte die Spielhilfe erklären, welches Symbol für die Bonusrunde ausgewählt wird und wie viele Walzen es abdecken kann. Diese Regeln sind anhand der geladenen Version zu kontrollieren, nicht aus ähnlichen Book-Slots abzuleiten.
+**Primärquelle:** [Play'n GO: How to play Book of Dead](https://www.playngo.com/post/book-of-dead-walkthrough).
 
+## Ähnliche Spielprofile
 
-
-<div class="slot-profile-bonus-cta">
-  <p>Bonusangebote ansehen</p>
-  <a href="/slots/#de-affiliate-title">Bonusangebote ansehen →</a>
-</div>
-
-## Weitere Spielprofile
-
+- [Legacy of Dead]({{< relref "slot-profiles/legacy-of-dead" >}})
 - [Dragon's Luck]({{< relref "slot-profiles/dragons-luck" >}})
-- [Fruit Party]({{< relref "slot-profiles/fruit-party" >}})
 
-[Zum vollständigen Spielekatalog]({{< relref "slots" >}})
+[Zum vollständigen Slot-Katalog]({{< relref "slots" >}})
