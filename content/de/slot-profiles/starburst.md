@@ -1,12 +1,12 @@
 ---
 title: "Starburst – Slot-Profil"
-description: "Ein Edelstein-Slot mit expandierenden Wild-Symbolen und Respins."
-seo_title: "Starburst: Spielmechanik & Funktionen | Instant Casino"
+description: "Starburst von NetEnt: So funktionieren expandierende Wild-Symbole und die daran gekoppelten Respins."
+seo_title: "Starburst: Wild-Symbole und Respins erklärt | Beef Casino"
 type: slots
 translationKey: "slot-profile-starburst"
 url: "/slots/starburst/"
 ogImage: "/images/slots/catalog-starburst.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,37 +16,25 @@ build:
 
 ![Starburst Spielgrafik mit Weltraum und bunte Edelsteine.](/images/slots/catalog-starburst.webp)
 
-### Kurz erklärt
+Starburst von NetEnt setzt auf ein Weltraum- und Edelsteinmotiv. Mechanisch steht eine kompakte Kombination aus expandierenden Wild-Symbolen und Respins im Mittelpunkt. Für einen sachlichen Vergleich ist wichtig, den Ablauf dieser Funktion zu verstehen – nicht aus dem Namen allein auf weitere Bonusregeln zu schließen.
 
-Starburst verbindet ein Weltraum- und Edelsteinmotiv mit einem klassischen Walzenlayout. Im Mittelpunkt stehen die expandierenden Wild-Symbole und die daran geknüpften Respins.
+### So arbeitet die Wild-Funktion
 
-### Spielprofil
+Laut NetEnt kann ein Starburst-Wild-Symbol auf dem Spielfeld erscheinen, sich über die gesamte Walze ausdehnen und einen Respin auslösen. Das expandierte Wild bleibt währenddessen an seiner Position, während die übrigen Walzen erneut drehen. Als Wild kann es andere Symbole ersetzen, soweit es die Gewinnregeln der geladenen Version vorsehen.
 
-| Anbieter | Hinterlegte Funktionen |
-|---|---|
-| NetEnt | Expandierende Wild-Symbole, Respins |
+### Was im Spiel geprüft werden sollte
 
-### Was du vor dem Start wissen solltest
+Die offizielle Spielbeschreibung erklärt den Grundablauf. Prüfe in der tatsächlich geöffneten Version zusätzlich, welche Walzen von der Funktion betroffen sind, wie ein Respin gewertet wird und welche Einsatz- und RTP-Einstellungen gelten. Diese Angaben können je nach Betreiber oder Konfiguration abweichen; hier werden deshalb keine universellen Zahlen behauptet.
 
-Öffne die Hilfe und Auszahlungstabelle der tatsächlich geladenen Spielversion. Prüfe dort Auslöser, Ablauf und Grenzen der genannten Funktionen sowie gegebenenfalls RTP-Einstellung und Einsatzbereich. Diese Angaben können je nach Version und Betreiber abweichen; nicht dokumentierte Werte werden hier nicht ergänzt.
+### Einordnung der Mechanik
 
-### Mechanik im Fokus
+Im Unterschied zu Slots, deren Schwerpunkt auf mehreren aufeinanderfolgenden Bonusphasen liegt, ist Starburst vor allem durch den Wild- und Respin-Ablauf geprägt. Das macht den Mechanismus leicht erkennbar, sagt aber nichts darüber aus, wie oft ein Wild erscheint oder wie eine Sitzung ausgeht.
 
-Für die Einordnung sind zwei Abläufe getrennt zu betrachten: wann ein Wild expandiert und unter welchen Bedingungen ein erneuter Dreh folgt. Die Spielhilfe der geladenen Version erklärt, welche Walzen betroffen sind und wie die Funktion ausgewertet wird.
+**Primärquelle:** [NetEnt: Starburst – Spielseite und Funktionen](https://netent.com/games/starburst).
 
+## Ähnliche Spielprofile
 
----
+- [Twin Spin]({{< relref "slot-profiles/twin-spin" >}})
+- [Gonzo's Quest]({{< relref "slot-profiles/gonzos-quest" >}})
 
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Bonusangebote ansehen</p>
-  <a href="/slots/#de-affiliate-title">Bonusangebote ansehen →</a>
-</div>
-
-## Weitere Spielprofile
-
-- [The Dog House]({{< relref "slot-profiles/the-dog-house" >}})
-- [Legacy of Dead]({{< relref "slot-profiles/legacy-of-dead" >}})
-
-[Zum vollständigen Spielekatalog]({{< relref "slots" >}})
+[Zum vollständigen Slot-Katalog]({{< relref "slots" >}})
