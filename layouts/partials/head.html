@@ -38,7 +38,7 @@
 {{/* Public content is indexable; utility redirects and author profiles remain excluded. */}}
 {{ $path := strings.TrimSuffix "/" .RelPermalink }}
 {{ $isGoRoute := or (eq $path "/go") (hasPrefix $path "/go/") }}
-{{ $isIndexable := and site.Params.indexingEnabled (not $isGoRoute) (not $isAuthorProfile) }}
+{{ $isIndexable := and site.Params.indexingEnabled (not $isGoRoute) (or (not $isAuthorProfile) (and site.Params.authorProfilesIndexable .Params.verified .Params.contributor_confirmed .Params.profile_permission_verified)) }}
 {{ if $isIndexable }}<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">{{ else }}<meta name="robots" content="noindex,follow,noarchive">{{ end }}
 <link rel="canonical" href="{{ printf "%s%s" $canonicalBase .RelPermalink }}">
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
