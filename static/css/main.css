@@ -3125,7 +3125,7 @@ svg.slot-search-icon{
   .slots-catalog-grid{gap:.85rem}
 }
 @media(max-width:380px){
-  .slot-search-panel{padding:.7rem}
+  .slot-search-panel{padding:.6rem}
   .slot-search-footer{align-items:flex-start}
   .slot-search-tip{font-size:.64rem}
 }
