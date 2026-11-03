@@ -33,4 +33,4 @@ Algunas condiciones aplican el multiplicador solo al bono; otras, al depósito m
 
 Los límites de apuesta máxima, fechas de caducidad, juegos excluidos, límites de depósito, restricciones por país y reglas de retirada pueden afectar a la elegibilidad. Compruébalos en las condiciones completas. El resultado es una ayuda de cálculo, no una predicción de ganancias o retiradas.
 
-Consulta [la guía de condiciones de bonos](/bonuses/) o [compara juegos](/game-comparison/).
+Consulta [la guía de condiciones de bonos](/es/bonuses/) o [compara juegos](/es/game-comparison/).
