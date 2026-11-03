@@ -444,7 +444,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 /* SEO/trust: distinguish a public profile from a confirmed contributor badge. */
 .author-profile-status{font-size:.72rem;line-height:1;color:rgb(148 163 184);border:1px solid rgb(255 255 255 / .12);border-radius:9999px;padding:.35rem .5rem;white-space:nowrap}
 
-/* Featured welcome-offer cards */
+/* Bonus and promotion panels — offer data remains source-verified. */
 .bonus-promo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem;margin:1.5rem 0 2rem}
 .bonus-promo-card{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 190px;align-items:center;min-height:340px;overflow:hidden;border:1px solid rgba(232,237,243,.10);border-radius:8px;background:#171a20}
 .bonus-promo-sports{background:#15191f;border-color:rgba(232,237,243,.10)}
@@ -454,8 +454,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .bonus-promo-card h3{max-width:470px;margin:.8rem 0;color:#fff;font-size:1.8rem;line-height:1.12}
 .bonus-promo-amount{margin:.4rem 0 1rem;color:#f39a53;font-size:1.6rem;line-height:1.15;font-weight:900;overflow-wrap:anywhere}
 .bonus-promo-sports .bonus-promo-amount{color:#ffc69d}
-.bonus-promo-card p{max-width:460px;color:#e1d5d9;font-size:.92rem;line-height:1.55}
-.bonus-promo-card .bonus-promo-note{margin:1rem 0;color:#b6a6ac;font-size:.74rem;line-height:1.45}
+.bonus-promo-card p{max-width:460px;color:#d7dde4;font-size:.92rem;line-height:1.55}
+.bonus-promo-card .bonus-promo-note{margin:1rem 0;color:#a2a8b2;font-size:.74rem;line-height:1.45}
 .bonus-promo-card .casino-primary{margin-top:.35rem;padding:.75rem 1rem}
 .bonus-promo-art{display:flex;align-items:center;justify-content:center;align-self:stretch;min-width:0;padding:.65rem;background:#22262e;border-left:1px solid rgba(232,237,243,.10)}
 .bonus-promo-art svg{display:block;width:100%;max-width:205px;max-height:240px}
