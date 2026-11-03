@@ -1,7 +1,7 @@
 ---
 title: "The Dog House – perfil do jogo"
 description: "The Dog House usa uma grelha 5×3 com 20 linhas, Wilds com multiplicadores nos rolos centrais e Wilds fixos nas rodadas grátis."
-seo_title: "The Dog House: Wilds com multiplicadores e rodadas grátis Sticky | Beef Casino"
+seo_title: "The Dog House: Wilds Sticky e rodadas grátis | Beef Casino"
 type: slots
 translationKey: "slot-profile-the-dog-house"
 url: "/pt/slots/the-dog-house/"
