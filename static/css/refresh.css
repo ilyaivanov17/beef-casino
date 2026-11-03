@@ -521,3 +521,32 @@ body,body.bg-slate-950,body.site-body {
 @media (max-width:767px) {
   .lobby-mobile-menu { background:#12161d; }
 }
+
+
+/* Keep the global header and footer inside the BEEF dark lobby palette.
+   These rules intentionally outrank legacy Field Notes light-theme !important rules. */
+header.site-header.lobby-header {
+  background:linear-gradient(180deg,#191d24 0%,#15191f 100%) !important;
+  color:#f1f2f4 !important;
+  border-bottom:1px solid rgba(232,237,243,.10) !important;
+  box-shadow:0 8px 28px rgba(0,0,0,.16) !important;
+}
+header.site-header.lobby-header a { color:#f1f2f4; }
+header.site-header.lobby-header .topbar-search { color:#a2a8b2 !important; }
+header.site-header.lobby-header .lobby-gold-cta { color:#08140e !important; }
+
+footer.site-footer {
+  background:linear-gradient(180deg,#15191f 0%,#101318 100%) !important;
+  color:#f1f2f4 !important;
+  border-top:1px solid rgba(232,237,243,.10) !important;
+}
+footer.site-footer a,
+footer.site-footer a:link,
+footer.site-footer a:visited { color:#a2a8b2 !important; }
+footer.site-footer a:hover { color:#22cf7a !important; }
+footer.site-footer a.lobby-gold-cta,
+footer.site-footer a.lobby-gold-cta:link,
+footer.site-footer a.lobby-gold-cta:visited { color:#08140e !important; }
+footer.site-footer .footer-grid h3,
+footer.site-footer .footer-feature h2,
+footer.site-footer .footer-bottom p { color:#f1f2f4; }
