@@ -1,12 +1,12 @@
 ---
 title: "Buffalo King Megaways – Slot-Profil"
-description: "Ein Tier-Slot mit variabler Megaways-Walzenhöhe und Kaskaden."
-seo_title: "Buffalo King Megaways: Spielmechanik & Funktionen | Instant Casino"
+description: "Buffalo King Megaways kombiniert sechs Kaskadenwalzen und über 200.000 Gewinnwege mit Wild-Multiplikatoren sowie wieder auslösbaren Freispielen."
+seo_title: "Buffalo King Megaways: Kaskaden, Wilds und Freispiele | Beef Casino"
 type: slots
 translationKey: "slot-profile-buffalo-king-megaways"
 url: "/slots/buffalo-king-megaways/"
 ogImage: "/images/slots/catalog-buffalo-king-megaways.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,37 +16,28 @@ build:
 
 ![Buffalo King Megaways Spielgrafik mit Büffel und Wildtiere in der nordamerikanischen Prärie.](/images/slots/catalog-buffalo-king-megaways.webp)
 
-### Kurz erklärt
+Buffalo King Megaways von Pragmatic Play bringt das Wildnis-Thema des Originals in ein Megaways-Spiel mit sechs Kaskadenwalzen und mehr als 200.000 möglichen Gewinnwegen. Nach einem Treffer verschwinden Gewinnsymbole; neue Symbole fallen nach und können weitere Kombinationen bilden.
 
-Buffalo King Megaways kombiniert ein Wildtiermotiv mit dem Megaways-Prinzip. Die Walzenhöhe kann variieren; außerdem gehören Kaskaden zu den hinterlegten Funktionen.
+| Anbieter | Dokumentierte Mechanik | In der geladenen Version prüfen |
+|---|---|---|
+| Pragmatic Play | Sechs Kaskadenwalzen, über 200.000 Gewinnwege, Bonus-Scatter, 12–22 Freispiele und Wilds mit 2x/3x/5x | Bonus-Auslöser, Freispiele und Multiplikator-Abrechnung |
 
-### Spielprofil
+### Megaways und Kaskaden
 
-| Anbieter | Hinterlegte Funktionen |
-|---|---|
-| Pragmatic Play | Megaways, variable Walzenhöhe, Kaskaden |
+Die Zahl der Symbole pro Walze verändert sich, wodurch sich die Zahl möglicher Gewinnwege von Spin zu Spin verschiebt. Die Kaskaden entfernen Gewinnsymbole und lassen neue nachrücken. Das ist die Grundlage für mehrere Gewinnprüfungen innerhalb eines Spins.
 
-### Was du vor dem Start wissen solltest
+### Bonus-Scatter und Freispiele
 
-Öffne die Hilfe und Auszahlungstabelle der tatsächlich geladenen Spielversion. Prüfe dort Auslöser, Ablauf und Grenzen der genannten Funktionen sowie gegebenenfalls RTP-Einstellung und Einsatzbereich. Diese Angaben können je nach Version und Betreiber abweichen; nicht dokumentierte Werte werden hier nicht ergänzt.
+Vier bis sechs Bonus-Symbole lösen die Bonusfunktion aus. Je nach Anzahl werden 12 bis 22 Freispiele und ein zusätzlicher Preis von bis zu 100x des Einsatzes vergeben. Während der Freispiele tragen Wild-Symbole zufällige Multiplikatoren von 2x, 3x oder 5x.
 
-### Mechanik im Fokus
+### Retrigger und Serienabgrenzung
 
-Für den Vergleich sind die variable Zahl der Symbole pro Walze und die daraus entstehenden Gewinnwege relevant. Die Spielhilfe erläutert außerdem, wie Kaskaden ablaufen und welche Bedingungen für Bonusfunktionen gelten.
+Drei oder mehr weitere Bonus-Symbole während der Freispiele gewähren laut Anbieter fünf zusätzliche Freispiele; die Funktion kann erneut ausgelöst werden. Buffalo King Megaways ist von Buffalo King und Buffalo King Untamed Megaways zu unterscheiden. Die drei Titel haben unterschiedliche Walzenlayouts und Bonusregeln.
 
+**Primärquellen:** [Pragmatic Play – Buffalo King Megaways](https://www.pragmaticplay.com/de/spiele/buffalo-king-megaways/), [Pragmatic Play – Veröffentlichung von Buffalo King Megaways](https://www.pragmaticplay.com/en/news/pragmatic-play-revamps-a-classic-in-buffalo-king-megaways/).
 
----
+## Ähnliche Spielprofile
+- [Wild West Gold]({{< relref "slot-profiles/wild-west-gold" >}})
+- [Bonanza]({{< relref "slot-profiles/bonanza" >}})
 
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Bonusangebote ansehen</p>
-  <a href="/slots/#de-affiliate-title">Bonusangebote ansehen →</a>
-</div>
-
-## Weitere Spielprofile
-
-- [Mega Fortune]({{< relref "slot-profiles/mega-fortune" >}})
-- [Dead or Alive 2]({{< relref "slot-profiles/dead-or-alive-2" >}})
-
-[Zum vollständigen Spielekatalog]({{< relref "slots" >}})
+[Zurück zum Slot-Katalog]({{< relref "slots" >}})
