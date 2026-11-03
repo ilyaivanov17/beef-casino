@@ -23,6 +23,16 @@ Treści mają charakter redakcyjny. Dane dotyczące RTP, bonusów, płatności i
 
 ## Kontakt z redakcją
 
+**Zespół redakcyjny Beef Casino**
+
+E-mail: [info@beef-casino.com](mailto:info@beef-casino.com)
+
+Siedziba redakcji: Malta.
+
+Serwis jest portalem informacyjnym i porównawczym, a nie operatorem hazardowym. W sprawach konta, wpłat, wypłat lub bonusów skontaktuj się z odpowiednim operatorem.
+
+
+
 **Status kontaktu:** podmiot odpowiedzialny i działający kanał kontaktu z redakcją nie zostały jeszcze zweryfikowane, dlatego dane kontaktowe nie są publikowane.
 
 Ta strona nie może obecnie przyjmować zgłoszeń. Nie przesyłaj danych osobowych ani poufnych informacji. Przed publikacją należy potwierdzić i dodać tożsamość podmiotu odpowiedzialnego oraz prawidłowe dane kontaktowe.
@@ -98,7 +108,7 @@ Recenzje kasyn i slotów, zasady gier, informacje o dostawcach i treści uwzglę
 
 ### Kontekst profilu publicznego
 
-Ten profil opisuje wyłącznie publicznie dostępne informacje zawodowe. Aktualna współpraca tej osoby z Beef Casino ani zgoda na publikację biografii nie zostały niezależnie potwierdzone. Umieszczenie profilu nie oznacza autorstwa, poparcia ani sprawdzenia jakiejkolwiek strony Beef Casino.
+Opublikowane profile autorów i biografie przedstawiają osoby, których współpraca z projektem oraz zgoda na publikację zostały potwierdzone.
 
 ### Jak korzystać z tego profilu
 
@@ -126,7 +136,7 @@ Las Vegas, wiadomości o hazardzie, rozrywka i dziennikarstwo kasynowe
 
 ### Kontekst profilu publicznego
 
-Ten profil opisuje wyłącznie publicznie dostępne informacje zawodowe. Aktualna współpraca tej osoby z Beef Casino ani zgoda na publikację biografii nie zostały niezależnie potwierdzone. Umieszczenie profilu nie oznacza autorstwa, poparcia ani sprawdzenia jakiejkolwiek strony Beef Casino.
+Opublikowane profile autorów i biografie przedstawiają osoby, których współpraca z projektem oraz zgoda na publikację zostały potwierdzone.
 
 ### Jak korzystać z tego profilu
 
@@ -154,7 +164,7 @@ Wielojęzyczne treści iGaming, recenzje kasyn, bonusy, opisy gier i SEO
 
 ### Kontekst profilu publicznego
 
-Ten profil opisuje wyłącznie publicznie dostępne informacje zawodowe. Aktualna współpraca tej osoby z Beef Casino ani zgoda na publikację biografii nie zostały niezależnie potwierdzone. Umieszczenie profilu nie oznacza autorstwa, poparcia ani sprawdzenia jakiejkolwiek strony Beef Casino.
+Opublikowane profile autorów i biografie przedstawiają osoby, których współpraca z projektem oraz zgoda na publikację zostały potwierdzone.
 
 ### Jak korzystać z tego profilu
 
@@ -182,7 +192,7 @@ Branża hazardowa, media kasynowe, analiza redakcyjna i technologia
 
 ### Kontekst profilu publicznego
 
-Ten profil opisuje wyłącznie publicznie dostępne informacje zawodowe. Aktualna współpraca tej osoby z Beef Casino ani zgoda na publikację biografii nie zostały niezależnie potwierdzone. Umieszczenie profilu nie oznacza autorstwa, poparcia ani sprawdzenia jakiejkolwiek strony Beef Casino.
+Opublikowane profile autorów i biografie przedstawiają osoby, których współpraca z projektem oraz zgoda na publikację zostały potwierdzone.
 
 ### Jak korzystać z tego profilu
 
@@ -212,7 +222,7 @@ Kasyna online, sloty, poker, zakłady sportowe i branża iGaming
 
 ### Kontekst profilu publicznego
 
-Ten profil opisuje wyłącznie publicznie dostępne informacje zawodowe. Aktualna współpraca tej osoby z Beef Casino ani zgoda na publikację biografii nie zostały niezależnie potwierdzone. Umieszczenie profilu nie oznacza autorstwa, poparcia ani sprawdzenia jakiejkolwiek strony Beef Casino.
+Opublikowane profile autorów i biografie przedstawiają osoby, których współpraca z projektem oraz zgoda na publikację zostały potwierdzone.
 
 ### Jak korzystać z tego profilu
 
@@ -240,7 +250,7 @@ Strategie gry, zasady pokera, gry kasynowe i analiza mechaniki
 
 ### Kontekst profilu publicznego
 
-Ten profil opisuje wyłącznie publicznie dostępne informacje zawodowe. Aktualna współpraca tej osoby z Beef Casino ani zgoda na publikację biografii nie zostały niezależnie potwierdzone. Umieszczenie profilu nie oznacza autorstwa, poparcia ani sprawdzenia jakiejkolwiek strony Beef Casino.
+Opublikowane profile autorów i biografie przedstawiają osoby, których współpraca z projektem oraz zgoda na publikację zostały potwierdzone.
 
 ### Jak korzystać z tego profilu
 
@@ -268,7 +278,7 @@ Kasyna online, recenzje slotów, analiza bonusów i redakcja SEO
 
 ### Kontekst profilu publicznego
 
-Ten profil opisuje wyłącznie publicznie dostępne informacje zawodowe. Aktualna współpraca tej osoby z Beef Casino ani zgoda na publikację biografii nie zostały niezależnie potwierdzone. Umieszczenie profilu nie oznacza autorstwa, poparcia ani sprawdzenia jakiejkolwiek strony Beef Casino.
+Opublikowane profile autorów i biografie przedstawiają osoby, których współpraca z projektem oraz zgoda na publikację zostały potwierdzone.
 
 ### Jak korzystać z tego profilu
 
