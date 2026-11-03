@@ -31,4 +31,4 @@ A volatilidade descreve o padrão de variação dos resultados, não a probabili
 
 O RTP, a volatilidade e o intervalo de apostas só aparecem quando estão documentados no perfil do jogo. Os valores em falta não são deduzidos a partir de títulos semelhantes. Consulte a ajuda e a tabela de pagamentos da versão efetivamente carregada.
 
-Explore [todos os perfis de jogos](/slots/) ou abra a [calculadora de bónus](/bonus-calculator/).
+Explore [todos os perfis de jogos](/pt/slots/) ou abra a [calculadora de bónus](/pt/bonus-calculator/).
