@@ -15,10 +15,15 @@ build:
   list: always
 ---
 
+
 ![Arte de Book of Dead con un explorador y un libro misterioso en un entorno del antiguo Egipto](/images/slots/book-of-dead-cover.webp)
 
 Book of Dead, de Play'n GO, combina una aventura ambientada en el antiguo Egipto con una función de giros gratis fácilmente reconocible. Para entender el juego conviene fijarse en la activación mediante Scatter y en el símbolo expansivo de la ronda adicional. Las reglas exactas deben comprobarse en la versión que se abre.
 
+
+| Proveedor | Mecánicas documentadas | Qué comprobar en la versión abierta |
+|---|---|---|
+| Play'n GO | Tomb Scatter, giros gratis, símbolo expansivo | RTP, límites de apuesta y líneas activas |
 ### Cómo se activa la ronda de giros gratis
 
 La guía de Play'n GO indica que tres o más símbolos Tomb Scatter activan los giros gratis. Antes de comenzar la ronda, el juego elige al azar un símbolo normal para convertirlo en el símbolo expansivo especial durante esa secuencia. El proveedor también explica cómo la aparición de más Scatter puede conceder giros adicionales.
@@ -43,3 +48,4 @@ El rasgo que distingue a Book of Dead es la combinación de una ronda de giros g
 - [Dragon's Luck]({{< relref "slot-profiles/dragons-luck" >}})
 
 [Volver al catálogo completo de slots]({{< relref "slots" >}})
+
