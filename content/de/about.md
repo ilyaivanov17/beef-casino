@@ -54,7 +54,7 @@ Beef Casino ist nicht der Betreiber der auf externen Websites angebotenen Glück
 
 ## Kontakt und Korrekturen
 
-**Kontaktstatus:** Die verantwortliche Stelle und ein erreichbarer redaktioneller Kontaktweg sind noch nicht verifiziert und werden deshalb nicht veröffentlicht.
+**Kontakt:** [info@beef-casino.com](mailto:info@beef-casino.com) · Redaktionssitz: Malta.
 
 Diese Seite kann derzeit keine Anfragen entgegennehmen. Bitte sende keine personenbezogenen oder vertraulichen Informationen. Vor Veröffentlichung müssen die Identität der verantwortlichen Stelle und gültige Kontaktangaben ergänzt werden.
 
