@@ -1,12 +1,12 @@
 ---
 title: "Starlight Princess – profil gry"
-description: "Slot inspirowany motywem magiczna księżniczka w świecie fantasy, z funkcją: wygrane kaskadowe i mnożniki."
-seo_title: "Starlight Princess: mechanika i funkcje gry | Instant Casino"
+description: "Starlight Princess wypłaca za grupy 8–30 takich samych symboli w dowolnym miejscu pola, łącząc kaskady Tumble z mnożnikami do 500x."
+seo_title: "Starlight Princess: Pay Anywhere i mnożniki | Beef Casino"
 type: slots
 translationKey: "slot-profile-starlight-princess"
 url: "/pl/slots/starlight-princess/"
 ogImage: "/images/slots/catalog-starlight-princess.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,27 +16,28 @@ build:
 
 ![Grafika gry Starlight Princess przedstawiająca magiczna księżniczka w świecie fantasy.](/images/slots/catalog-starlight-princess.webp)
 
-Slot inspirowany motywem magiczna księżniczka w świecie fantasy, z funkcją: wygrane kaskadowe i mnożniki.
+Starlight Princess od Pragmatic Play wykorzystuje system Pay Anywhere zamiast stałych linii wygrywających. Grupa od 8 do 30 takich samych symboli może utworzyć wygraną w dowolnym miejscu pola. Po trafieniu symbole znikają, a na ich miejsce spadają nowe, co może uruchomić kolejną kaskadę.
 
-| Dostawca | Zapisane funkcje |
-|---|---|
-| Pragmatic Play | kaskady, zufällige mnożniki |
+| Dostawca | Udokumentowane mechaniki | Co sprawdzić w uruchomionej wersji |
+|---|---|---|
+| Pragmatic Play | Pay Anywhere, 8–30 pasujących symboli, Tumble, mnożniki 2x–500x i darmowe spiny | Wyzwalacz Scatter, rozliczanie mnożników i zasady bonusu |
 
+### Mnożniki w grze podstawowej
 
-Wygrywające symbole znikają i są zastępowane nowymi, co pozwala uzyskać kolejne wyniki w ramach jednego opłaconego spinu. Zasady mnożników zależą od gry.
+Symbole mnożników mogą pojawiać się zarówno w grze podstawowej, jak i w bonusie. Według dostawcy mają losowe wartości od 2x do 500x. Na końcu każdej sekwencji kaskad wartości wszystkich mnożników z tej sekwencji są sumowane i stosowane do całkowitej wygranej.
 
-### Nasza analiza
+### Darmowe spiny i mnożnik narastający
 
-Starlight Princess łączy wygrane w dowolnym miejscu, kaskady i losowe mnożniki. Dobra analiza pokazuje, jak mnożniki są zbierane i stosowane do kolejnych kaskad.
+Cztery lub więcej Scatterów uruchamia 15 darmowych spinów. Podczas bonusu symbol mnożnika, który pojawi się w wygrywającej kaskadzie, zwiększa narastający mnożnik łączny. Wartość ta podnosi wygrane przez pozostałą część rundy darmowych spinów. To inny mechanizm niż jednorazowe sumowanie mnożników na końcu kaskady w grze podstawowej.
 
-<div class="slot-profile-bonus-cta">
-  <p>Sprawdź warunki bonusów</p>
-  <a href="/pl/slots/#affiliate-title">Sprawdź warunki bonusów →</a>
-</div>
+### Odróżnij oryginał od późniejszych wersji
 
-## Więcej profili gier
+Starlight Princess nie należy utożsamiać ze Starlight Princess 1000 ani Starlight Princess Super Scatter. Późniejsze wydania mają własne zasady bonusów i symboli. Ten profil opisuje oryginalną grę Pay Anywhere.
 
-- [Buffalo King Megaways]({{< relref "slot-profiles/buffalo-king-megaways" >}})
-- [Mega Fortune]({{< relref "slot-profiles/mega-fortune" >}})
+**Źródło pierwotne:** [Pragmatic Play – Starlight Princess](https://www.pragmaticplay.com/en/games/starlight-princess/).
 
-[Wróć do pełnego katalogu gier]({{< relref "slots" >}})
+## Powiązane profile gier
+- [Wild West Gold]({{< relref "slot-profiles/wild-west-gold" >}})
+- [Gates of Olympus]({{< relref "slot-profiles/gates-of-olympus" >}})
+
+[Powrót do katalogu slotów]({{< relref "slots" >}})
