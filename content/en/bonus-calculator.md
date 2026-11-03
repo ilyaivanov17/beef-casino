@@ -33,4 +33,4 @@ Some terms apply the multiplier to the bonus only; others apply it to the deposi
 
 Maximum stake rules, expiry dates, excluded games, deposit limits, country restrictions and withdrawal conditions can affect eligibility. Check them separately in the full offer terms. This is a calculation aid, not a prediction of winnings or withdrawals.
 
-Read the [bonus terms guide](/bonuses/) or [compare games](/game-comparison/).
+Read the [bonus terms guide](/en/bonuses/) or [compare games](/en/game-comparison/).
