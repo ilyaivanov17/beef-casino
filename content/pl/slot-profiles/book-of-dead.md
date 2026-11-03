@@ -15,10 +15,15 @@ build:
   list: always
 ---
 
+
 ![Grafika Book of Dead przedstawiająca poszukiwacza przygód i tajemniczą księgę na tle starożytnego Egiptu](/images/slots/book-of-dead-cover.webp)
 
 Book of Dead od Play'n GO łączy motyw przygody w starożytnym Egipcie z charakterystyczną rundą darmowych spinów. Najważniejsze elementy mechaniki to warunek uruchomienia rundy przez Scatter oraz rozszerzający się symbol. Szczegóły należy zawsze porównać z pomocą faktycznie uruchomionej wersji gry.
 
+
+| Dostawca | Udokumentowane mechaniki | Co sprawdzić w uruchomionej wersji |
+|---|---|---|
+| Play'n GO | Tomb Scatter, darmowe spiny, rozszerzający się symbol | RTP, limity stawek i aktywne linie |
 ### Jak uruchamiane są darmowe spiny
 
 Zgodnie z objaśnieniem Play'n GO trzy lub więcej symboli Tomb Scatter uruchamia rundę darmowych spinów. Przed jej rozpoczęciem gra losuje zwykły symbol, który staje się specjalnym symbolem rozszerzającym na czas tej rundy. Dostawca opisuje również możliwość uzyskania kolejnych darmowych spinów po ponownym pojawieniu się odpowiedniej liczby Scatterów.
@@ -43,3 +48,4 @@ Najważniejszą cechą Book of Dead jest połączenie rundy darmowych spinów ur
 - [Dragon's Luck]({{< relref "slot-profiles/dragons-luck" >}})
 
 [Powrót do pełnego katalogu slotów]({{< relref "slots" >}})
+
