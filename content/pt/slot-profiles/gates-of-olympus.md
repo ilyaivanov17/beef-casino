@@ -1,12 +1,12 @@
 ---
 title: "Gates of Olympus – perfil do jogo"
-description: "Um slot inspirado em Zeus e um magnífico templo no Olimpo, com prémios em cascata e multiplicadores."
-seo_title: "Gates of Olympus: mecânicas e funcionalidades | Instant Casino"
+description: "Gates of Olympus da Pragmatic Play: símbolos correspondentes, cascatas, multiplicadores e rodadas grátis."
+seo_title: "Gates of Olympus: cascatas e multiplicadores | Beef Casino"
 type: slots
 translationKey: "slot-profile-gates-of-olympus"
 url: "/pt/slots/gates-of-olympus/"
 ogImage: "/images/slots/catalog-gates-of-olympus.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -14,38 +14,37 @@ build:
   list: always
 ---
 
+
 ![Arte do jogo Gates of Olympus com Zeus e um magnífico templo no Olimpo.](/images/slots/catalog-gates-of-olympus.webp)
 
-Um slot inspirado em Zeus e um magnífico templo no Olimpo, com prémios em cascata e multiplicadores.
-
-| Fornecedor | Funcionalidades registadas |
-|---|---|
-| Pragmatic Play | sem linhas de pagamento tradicionais, cascatas, zufällige multiplicadores |
+Gates of Olympus, da Pragmatic Play, inspira-se na mitologia grega e combina grupos de símbolos, cascatas e símbolos multiplicadores. É importante identificar a edição exata: o título original não deve ser confundido com outras versões da série.
 
 
-Os símbolos vencedores desaparecem e são substituídos por outros, permitindo vários resultados numa única jogada paga. As regras dos multiplicadores variam.
+| Fornecedor | Mecânicas documentadas | O que confirmar na versão aberta |
+|---|---|---|
+| Pragmatic Play | Grupos de símbolos, cascatas, multiplicadores e rodadas grátis | Edição exata, regras dos multiplicadores e condições do bónus |
+### Grupos de símbolos e cascatas
 
-### A nossa análise
+O fornecedor explica que os prémios resultam de grupos de símbolos iguais em qualquer posição da área de jogo. Os símbolos premiados desaparecem e novos símbolos ocupam os espaços, pelo que uma única jogada paga pode gerar várias cascatas consecutivas. Consulte a ajuda da versão carregada para confirmar o requisito de combinação e as regras de liquidação.
 
-Gates of Olympus utiliza uma grelha sem linhas de pagamento e símbolos multiplicadores aleatórios, criando um ritmo diferente dos slots tradicionais. O detalhe principal é quando os multiplicadores são recolhidos e como se aplicam à sequência de cascatas atual.
+### Multiplicadores e rodadas grátis
 
+A Pragmatic Play descreve símbolos multiplicadores que podem surgir aleatoriamente tanto no jogo base como na funcionalidade de bónus. Segundo o fornecedor, quatro ou mais símbolos Scatter ativam 15 rodadas grátis. Durante esta funcionalidade, os valores dos multiplicadores que aparecem em jogadas com prémio são somados a um total acumulado, aplicado ao prémio correspondente.
 
+### Distinga as diferentes edições
 
+Gates of Olympus é uma série de jogos, não um único conjunto de regras. Edições como Gates of Olympus 2500 e Gates of Olympus POP são lançamentos distintos e podem apresentar intervalos de multiplicadores, formatos ou condições de bónus diferentes. Confirme o nome completo e a ajuda do jogo antes de utilizar qualquer valor do perfil.
 
+### Enquadramento editorial
 
+O principal aspeto a comparar é a interação entre grupos de símbolos, cascatas e multiplicadores. Esta combinação explica como os resultados sucessivos são avaliados dentro de uma jogada. Não permite prever a frequência dos prémios nem o resultado de uma sessão.
 
+**Fontes primárias:** [Pragmatic Play: Gates of Olympus](https://www.pragmaticplay.com/en/news/pragmatic-play-aims-for-the-heavens-in-gates-of-olympus/) · [Pragmatic Play: Gates of Olympus 2500](https://www.pragmaticplay.com/en/news/pragmatic-play-supercharges-iconic-series-in-gates-of-olympus-2500/).
 
+## Perfis de jogos relacionados
 
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Ver condições dos bónus</p>
-  <a href="/pt/slots/#affiliate-title">Ver condições dos bónus →</a>
-</div>
-
-## Mais perfis de jogos
-
-- [Gonzo's Quest]({{< relref "slot-profiles/gonzos-quest" >}})
 - [Sweet Bonanza]({{< relref "slot-profiles/sweet-bonanza" >}})
+- [Starlight Princess]({{< relref "slot-profiles/starlight-princess" >}})
 
-[Voltar ao catálogo completo de jogos]({{< relref "slots" >}})
+[Voltar ao catálogo completo de slots]({{< relref "slots" >}})
+

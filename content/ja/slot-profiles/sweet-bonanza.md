@@ -1,42 +1,43 @@
 ---
 title: "Sweet Bonanza ：ゲームプロフィール"
-description: "カラフルなファンタジー世界のお菓子とフルーツをテーマに、連続落下配当と倍率を備えたスロットです。"
-seo_title: "Sweet Bonanza: ゲームの仕組みと機能 | Instant Casino"
+description: "Sweet Bonanzaは6×5の盤面でシンボルの組み合わせ、Tumble連鎖、フリースピン、倍率を採用しています。"
+seo_title: "Sweet Bonanza：シンボルとフリースピン | Beef Casino"
 type: slots
 translationKey: "slot-profile-sweet-bonanza"
 url: "/ja/slots/sweet-bonanza/"
 ogImage: "/images/slots/sweet-bonanza.jpg"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
-
 build:
   render: always
   list: always
 ---
 
-![Sweet Bonanzaのゲームアート。カラフルなファンタジー世界のお菓子とフルーツを描いています。](/images/slots/sweet-bonanza.jpg)
+![Sweet Bonanzaのゲームアート。カラフルな世界のお菓子とフルーツを描いています。](/images/slots/sweet-bonanza.jpg)
 
-カラフルなファンタジー世界のお菓子とフルーツをテーマに、連続落下配当と倍率を備えたスロットです。
+Pragmatic PlayのSweet Bonanzaは、従来の固定ペイラインではなく6×5の盤面を採用しています。同じシンボルが一定数以上、盤面のどこかにそろうと配当が発生します。配当に関係したシンボルは消え、上から新しいシンボルが落下して次の組み合わせが生まれることがあります。
 
-| プロバイダー | 登録されている機能 |
-|---|---|
-| Pragmatic Play | シンボルグループ, Tumble-カスケード, zufällige 倍率 |
+| プロバイダー | 公開されている仕組み | 実際のゲームで確認する項目 |
+|---|---|---|
+| Pragmatic Play | シンボルグループ、Tumble連鎖、フリースピン、倍率 | Scatterの条件、配当表、ベット上限 |
 
+### Tumbleの流れ
 
-当たりシンボルが消えて新しいシンボルに置き換わるため、1回の有料スピン中に複数の結果が続くことがあります。倍率のルールはゲームごとに異なります。
+プロバイダーの説明では、8～12個以上の同じシンボルのグループが配当対象になります。配当シンボルが消えた後、新しいシンボルが上から落下します。次の組み合わせができれば、同じスピン内で連鎖が続きます。固定ペイラインを判定するゲームとは仕組みが異なります。
 
-### 独自分析
+### フリースピンと倍率
 
-Sweet Bonanzaはフルーツとキャンディのクラスターに、カスケードとランダム倍率を組み合わせています。1回のスピン内でシンボルが繰り返し落下する仕組みと、明るいビジュアルが中心です。
+Scatterが4～6個そろうと、10回のフリースピンが始まります。機能中には2倍から100倍までの倍率シンボルが出現する場合があります。Tumbleの連鎖が終了した時点で倍率の値を合算し、配当に適用します。細かな条件は提供されるゲーム版で確認してください。
 
-<div class="slot-profile-bonus-cta">
-  <p>ボーナス条件を見る</p>
-  <a href="/ja/slots/#affiliate-title">ボーナス条件を見る →</a>
-</div>
+### 比較時のポイント
 
-## ほかのゲームプロフィール
+確認したいのは、配当に必要なシンボル数、連続するTumbleの判定方法、倍率を適用するタイミングです。通常版Sweet Bonanzaと、Sweet Bonanza Super ScatterやSweet Bonanza 2500などの別タイトルは区別する必要があります。
 
+**一次情報：** [Pragmatic Play – Sweet Bonanza](https://www.pragmaticplay.com/en/games/sweet-bonanza-slot/)。
+
+## 関連ゲームプロフィール
+
+- [Fruit Party]({{< relref "slot-profiles/fruit-party" >}})
 - [Wolf Gold]({{< relref "slot-profiles/wolf-gold" >}})
-- [Mega Moolah]({{< relref "slot-profiles/mega-moolah" >}})
 
-[ゲームカタログに戻る]({{< relref "slots" >}})
+[スロットカタログに戻る]({{< relref "slots" >}})

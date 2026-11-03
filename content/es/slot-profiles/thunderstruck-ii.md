@@ -1,12 +1,12 @@
 ---
 title: "Thunderstruck II – perfil de juego"
-description: "Una tragamonedas ambientada en dioses nórdicos y el mundo vikingo, con giros gratis y funciones de bonificación especiales."
-seo_title: "Thunderstruck II: mecánicas y funciones | Instant Casino"
+description: "Thunderstruck II combina 243 formas de ganar con un Wild multiplicador, Wild Storm aleatorio y cuatro modos desbloqueables de Great Hall of Spins."
+seo_title: "Thunderstruck II: Great Hall, Wild Storm y cuatro bonus | Beef Casino"
 type: slots
 translationKey: "slot-profile-thunderstruck-ii"
 url: "/es/slots/thunderstruck-ii/"
 ogImage: "/images/slots/catalog-thunderstruck-ii.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,36 +16,37 @@ build:
 
 ![Arte del juego Thunderstruck II con dioses nórdicos y el mundo vikingo.](/images/slots/catalog-thunderstruck-ii.webp)
 
-Una tragamonedas ambientada en dioses nórdicos y el mundo vikingo, con giros gratis y funciones de bonificación especiales.
+Thunderstruck II, de Microgaming, es una tragamonedas de temática nórdica con cinco rodillos y 243 formas de ganar. El símbolo Wild multiplicador duplica las combinaciones que completa como Wild. También ofrece dos rutas de bonus distintas: Wild Storm, que se activa al azar, y Great Hall of Spins, con cuatro modos de giros gratis vinculados a personajes.
 
-| Proveedor | Funciones registradas |
-|---|---|
-| Microgaming | mitología nórdica, vier giros gratis-Modi |
+| Proveedor | Mecánicas documentadas | Qué revisar en la versión cargada |
+|---|---|---|
+| Microgaming / Stormcraft Studios | 5 rodillos, 243 formas, Wild multiplicador, Scatter, Wild Storm y Great Hall of Spins | Activadores del bonus, modo desbloqueado y reglas de reactivación |
 
+### Wild multiplicador y Scatter
 
-Los giros gratis tienen sus propias condiciones de activación y desarrollo, incluidas las posibles reactivaciones. La ayuda del juego recoge esos detalles.
+El Wild multiplicador sustituye a otros símbolos y duplica el premio de una combinación que completa. No sustituye a los Scatters. Si forma su propia combinación ganadora, ese premio independiente no vuelve a duplicarse. Los Scatters pueden pagar fuera de las formas de ganar y también intervienen en el acceso al bonus.
 
-### Nuestro análisis
+### Wild Storm
 
-Thunderstruck II organiza los giros gratis en cuatro cámaras vinculadas a personajes, cada una con un modificador diferente. El progreso para desbloquearlas y las diferencias entre modos son esenciales para entender el juego.
+Wild Storm puede activarse al azar durante el juego base. Hasta cinco rodillos se transforman en rodillos Wild. Durante esta función no aparecen los símbolos Wild multiplicador ni Scatter normales, por lo que es distinta de Great Hall of Spins.
 
+### Cuatro modos de Great Hall
 
+Great Hall of Spins contiene cuatro modos de giros gratis. Las activaciones sucesivas del bonus desbloquean nuevos modos asociados a personajes:
 
+- **Valkyrie:** Todas las ganancias de los giros gratis se multiplican por 5x. La función puede reactivarse.
+- **Loki:** Vampire Bats transforman símbolos aleatorios en Wilds multiplicadores. Los premios pueden multiplicarse hasta 6x. Los Bonus Hammers pueden conceder tiradas adicionales y la función puede reactivarse.
+- **Odin:** Cada premio activa Wild Raven. Símbolos aleatorios se convierten en Wilds multiplicadores, que pueden aumentar las ganancias hasta 6x. Este modo no permite reactivar los giros gratis.
+- **Thor:** Los premios activan Rolling Reels. Los símbolos ganadores desaparecen y los que están encima bajan; los premios sucesivos elevan el multiplicador hasta 5x. Este modo no permite reactivar los giros.
 
+### Comparar las reglas de cada modo
 
+Los cuatro modos cambian el comportamiento de los multiplicadores, las transformaciones de símbolos y Rolling Reels, no solo el número de giros concedidos. Comprueba qué modo está disponible en la versión ofrecida y sus condiciones de reactivación.
 
+**Fuente primaria:** [Thunderstruck II – reglas del juego](https://help.danskespil.dk/en/casino-help/slots/mgsthunderstruck2html).
 
+## Perfiles relacionados
+- [Immortal Romance]({{< relref "slot-profiles/immortal-romance" >}})
+- [Dead or Alive 2]({{< relref "slot-profiles/dead-or-alive-2" >}})
 
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Ver condiciones de bonos</p>
-  <a href="/es/slots/#affiliate-title">Ver condiciones de bonos →</a>
-</div>
-
-## Más perfiles de juegos
-
-- [Fruit Party 2]({{< relref "slot-profiles/fruit-party-2" >}})
-- [Gates of Olympus]({{< relref "slot-profiles/gates-of-olympus" >}})
-
-[Volver al catálogo completo de juegos]({{< relref "slots" >}})
+[Volver al catálogo de slots]({{< relref "slots" >}})

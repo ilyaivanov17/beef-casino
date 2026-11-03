@@ -1,12 +1,12 @@
 ---
 title: "Reactoonz – perfil de juego"
-description: "Una tragamonedas ambientada en alienígenas de colores en un entorno espacial, con premios por grupos y la función Quantum Leap."
-seo_title: "Reactoonz: mecánicas y funciones | Instant Casino"
+description: "Reactoonz utiliza una cuadrícula de clústeres 7×7, Wilds Flux Capacitor y un medidor de energía de Gargantoon que activa hasta cinco funciones Quantum."
+seo_title: "Reactoonz: clústeres, Gargantoon y Quantum Leap | Beef Casino"
 type: slots
 translationKey: "slot-profile-reactoonz"
 url: "/es/slots/reactoonz/"
 ogImage: "/images/slots/catalog-reactoonz.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,36 +16,28 @@ build:
 
 ![Arte del juego Reactoonz con alienígenas de colores en un entorno espacial.](/images/slots/catalog-reactoonz.webp)
 
-Una tragamonedas ambientada en alienígenas de colores en un entorno espacial, con premios por grupos y la función Quantum Leap.
+Reactoonz, de Play'n GO, es una tragamonedas de cuadrícula 7×7, no de líneas de pago tradicionales. Los premios se forman con grupos de al menos cinco alienígenas iguales. Después, los símbolos ganadores desaparecen y pueden caer nuevos personajes desde arriba.
 
-| Proveedor | Funciones registradas |
-|---|---|
-| Play'n GO | premios por clústeres, Quantum Leap |
+| Proveedor | Mecánicas documentadas | Qué revisar en la versión cargada |
+|---|---|---|
+| Play'n GO | Clústeres 7×7, Wilds Flux Capacitor, energía de Gargantoon y Quantum Leap | Tamaño mínimo del clúster, medidor de energía y secuencia Quantum |
 
+### Clústeres y Flux Capacitors
 
-Las combinaciones se forman con grupos de símbolos adyacentes, no con líneas de pago tradicionales. Importan el tamaño mínimo del grupo y las reglas para retirar símbolos.
+Cinco o más alienígenas iguales forman un clúster ganador. Los Flux Capacitors funcionan como Wilds y pueden completar grupos. Tras un premio, los alienígenas implicados se teletransportan y caen símbolos nuevos en la cuadrícula. Así pueden aparecer más clústeres durante la misma ronda.
 
-### Nuestro análisis
+### Cargar a Gargantoon
 
-Reactoonz es más que una cuadrícula de grupos: el medidor de carga, las transformaciones de criaturas y las reacciones en cadena crean una función que evoluciona con el tiempo. Los umbrales del medidor son fundamentales.
+Cada clúster ganador transfiere energía a Gargantoon. Cuando el medidor se llena, la criatura crece y realiza un Quantum Leap hacia el centro del tablero. Allí se vuelve completamente Wild e inicia una reacción en cadena.
 
+### Funciones Quantum
 
+La reacción Quantum puede activar una secuencia de hasta cinco funciones especiales. Los efectos concretos dependen del sistema de juego y de la versión suministrada. El perfil explica la mecánica, no garantiza una cantidad ni un importe de premios.
 
+**Fuente primaria:** [Play'n GO – Reactoonz](https://www.playngo.com/games/reactoonz).
 
+## Perfiles relacionados
+- [Temple Tumble]({{< relref "slot-profiles/temple-tumble" >}})
+- [Legacy of Dead]({{< relref "slot-profiles/legacy-of-dead" >}})
 
-
-
-
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Ver condiciones de bonos</p>
-  <a href="/es/slots/#affiliate-title">Ver condiciones de bonos →</a>
-</div>
-
-## Más perfiles de juegos
-
-- [Wild West Gold]({{< relref "slot-profiles/wild-west-gold" >}})
-- [Starlight Princess]({{< relref "slot-profiles/starlight-princess" >}})
-
-[Volver al catálogo completo de juegos]({{< relref "slots" >}})
+[Volver al catálogo de slots]({{< relref "slots" >}})

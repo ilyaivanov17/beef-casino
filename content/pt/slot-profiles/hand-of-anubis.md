@@ -1,12 +1,12 @@
 ---
 title: "Hand of Anubis – perfil do jogo"
-description: "Um slot inspirado em Anúbis e motivos do antigo Egito, com símbolos colecionáveis e funcionalidades de bónus."
-seo_title: "Hand of Anubis: mecânicas e funcionalidades | Instant Casino"
+description: "Hand of Anubis utiliza uma grelha de clusters 5×6 com cascatas, dois Wilds Soul Orb progressivos e os bónus Underworld e Judgment."
+seo_title: "Hand of Anubis: Soul Orbs e dois jogos de bónus | Beef Casino"
 type: slots
 translationKey: "slot-profile-hand-of-anubis"
 url: "/pt/slots/hand-of-anubis/"
 ogImage: "/images/slots/catalog-hand-of-anubis.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,30 +16,28 @@ build:
 
 ![Arte do jogo Hand of Anubis com Anúbis e motivos do antigo Egito.](/images/slots/catalog-hand-of-anubis.webp)
 
-Um slot inspirado em Anúbis e motivos do antigo Egito, com símbolos colecionáveis e funcionalidades de bónus.
+Hand of Anubis, da Hacksaw Gaming, é um slot egípcio de clusters com uma grelha 5×6. Os grupos vencedores ativam cascatas. Dois Wilds especiais Soul Orb podem acumular os seus próprios multiplicadores durante uma ronda e influenciar os prémios em que participam.
 
-| Fornecedor | Funcionalidades registadas |
-|---|---|
-| Hacksaw Gaming | prémios por clusters, símbolos colecionáveis, funcionalidades de bónus |
+| Fornecedor | Mecânicas documentadas | O que confirmar na versão carregada |
+|---|---|---|
+| Hacksaw Gaming | Grelha de clusters 5×6, cascatas, Soul Orb vermelho e azul, rodadas grátis Underworld e Judgment Hold & Win | Dimensão mínima do cluster, multiplicadores Orb e ativadores dos bónus |
 
+### Soul Orb vermelho e azul
 
-Os símbolos de coleção e os gatilhos de bónus determinam o desenvolvimento da funcionalidade. A tabela de pagamentos indica as condições exatas de recolha e atribuição.
+O Soul Orb vermelho aumenta o seu multiplicador em 1x por cada símbolo em cada cluster vencedor de que faz parte. O Soul Orb azul aumenta 1x por cada cluster vencedor. Os valores aplicam-se aos prémios em que participa o Orb correspondente e são reiniciados no início de uma nova ronda. Se ambos os Orbs fizerem parte do mesmo cluster vencedor, os respetivos multiplicadores são multiplicados entre si.
 
-### A nossa análise
+### Rodadas grátis Underworld
 
-Hand of Anubis combina prémios por grupos com funcionalidades de coleção e bónus. A análise deve focar-se na forma como os símbolos são recolhidos e como cada etapa altera o estado da ronda.
+Segundo as regras do jogo, três símbolos Free Spins ativam Underworld com dez rodadas grátis. Esta funcionalidade inclui um Soul Orb verde especial e símbolos modificadores de multiplicador. Os clusters vencedores acumulam multiplicadores por baixo dos rolos correspondentes; o Orb verde ativa os valores acumulados para os prémios do bónus. A ativação de um multiplicador de rolo também pode atribuir rodadas adicionais.
 
+### Judgment Hold & Win
 
+Quatro símbolos Free Spins ativam Judgment, uma ronda Hold & Win independente. Os símbolos especiais ficam bloqueados nas respetivas posições durante os respins. Este modo funciona de forma diferente de Underworld e deve ser analisado como uma funcionalidade de bónus autónoma.
 
+**Fontes primárias:** [Hacksaw Gaming – Hand of Anubis](https://www.hacksawgaming.com/news/new-game-release-april-summary), [Hand of Anubis – regras do jogo](https://clientzone.betconstruct.com/media/download/x1p0ha/Hand%20of%20Anubis_ProductSheet.pdf).
 
-<div class="slot-profile-bonus-cta">
-  <p>Ver condições dos bónus</p>
-  <a href="/pt/slots/#affiliate-title">Ver condições dos bónus →</a>
-</div>
+## Perfis relacionados
+- [Reactoonz]({{< relref "slot-profiles/reactoonz" >}})
+- [Pirots 4]({{< relref "slot-profiles/pirots-4" >}})
 
-## Mais perfis de jogos
-
-- [Sugar Rush]({{< relref "slot-profiles/sugar-rush" >}})
-- [Immortal Romance]({{< relref "slot-profiles/immortal-romance" >}})
-
-[Voltar ao catálogo completo de jogos]({{< relref "slots" >}})
+[Voltar ao catálogo de slots]({{< relref "slots" >}})

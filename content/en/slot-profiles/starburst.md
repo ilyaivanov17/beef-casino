@@ -1,12 +1,12 @@
 ---
 title: "Starburst – Slot profile"
-description: "A slot built around space and colourful gemstones, featuring expanding Wilds and respins."
-seo_title: "Starburst: Game mechanics & features | Instant Casino"
+description: "Starburst by NetEnt: how its expanding Wild symbols and linked respins work."
+seo_title: "Starburst: expanding Wilds and respins explained | Beef Casino"
 type: slots
 translationKey: "slot-profile-starburst"
 url: "/en/slots/starburst/"
 ogImage: "/images/slots/catalog-starburst.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -14,29 +14,33 @@ build:
   list: always
 ---
 
+
 ![Starburst slot game artwork showing space and colourful gemstones.](/images/slots/catalog-starburst.webp)
 
-A slot built around space and colourful gemstones, featuring expanding Wilds and respins.
-
-| Provider | Listed features |
-|---|---|
-| NetEnt | Expanding Wild symbols, Respins |
+Starburst by NetEnt uses a space-and-gem theme, with expanding Wild symbols and respins at the centre of its feature set. A useful profile explains that sequence clearly rather than implying that the game has additional bonus stages that are not documented.
 
 
-The expanding Wild feature can change how symbols connect across the reels; check the game rules for its exact trigger and respin conditions.
+| Provider | Documented mechanics | Check in the loaded version |
+|---|---|---|
+| NetEnt | Expanding Wild symbols, respins | RTP, stake range and exact respin rules |
+### How the Wild feature works
 
-### Our analysis
+NetEnt describes a Starburst Wild landing on the reels, expanding to cover the full reel and triggering a Respin. The expanded Wild stays in place while the other reels spin again. As a Wild, it can substitute for paying symbols according to the rules of the loaded version.
 
-Starburst is built around a compact Wild-and-respin loop instead of a long multi-stage bonus. Its uncluttered grid and easily recognised feature explain much of its enduring identity.
+### What to check in the game
 
-<div class="slot-profile-bonus-cta">
-  <p>Explore bonus terms</p>
-  <a href="/en/slots/#affiliate-title">Explore bonus terms →</a>
-</div>
+The provider's game page outlines the basic feature. In the version you open, check which reels can be affected, how the Respin is evaluated and which stake and RTP settings apply. These details can differ by operator or configuration, so a value shown for one version should not be assumed to apply everywhere.
 
-## More game profiles
+### Putting the mechanic in context
 
-- [The Dog House]({{< relref "slot-profiles/the-dog-house" >}})
-- [Legacy of Dead]({{< relref "slot-profiles/legacy-of-dead" >}})
+Starburst is recognised mainly for its Wild-and-respin sequence rather than a long chain of separate bonus rounds. That makes the feature straightforward to identify, but it does not indicate how often a Wild will appear or predict the result of a session.
 
-[Back to the full game catalogue]({{< relref "slots" >}})
+**Primary source:** [NetEnt: Starburst – game page and features](https://netent.com/games/starburst).
+
+## Related game profiles
+
+- [Twin Spin]({{< relref "slot-profiles/twin-spin" >}})
+- [Gonzo's Quest]({{< relref "slot-profiles/gonzos-quest" >}})
+
+[Back to the full slot catalogue]({{< relref "slots" >}})
+

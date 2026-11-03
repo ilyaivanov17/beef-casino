@@ -1,12 +1,12 @@
 ---
 title: "Legacy of Dead – Slot-Profil"
-description: "Ein Ägypten-Slot mit Freispielen und expandierenden Symbolen."
-seo_title: "Legacy of Dead: Spielmechanik & Funktionen | Instant Casino"
+description: "Legacy of Dead verbindet Tomb-Scatter als Wild und Freispiele mit einem zufällig gewählten expandierenden Symbol, das erneut ausgelöst werden kann."
+seo_title: "Legacy of Dead: Tomb-Scatter und expandierende Freispiele | Beef Casino"
 type: slots
 translationKey: "slot-profile-legacy-of-dead"
 url: "/slots/legacy-of-dead/"
 ogImage: "/images/slots/catalog-legacy-of-dead.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,37 +16,28 @@ build:
 
 ![Legacy of Dead Spielgrafik mit altägyptische Tempel und goldene Skarabäen.](/images/slots/catalog-legacy-of-dead.webp)
 
-### Kurz erklärt
+Legacy of Dead von Play'n GO nutzt fünf Walzen und bis zu zehn aktivierbare Gewinnlinien. Das Tomb-Symbol erfüllt zwei Aufgaben: Es ersetzt andere Symbole als Wild und löst zusammen mit weiteren Tomb-Scattern die Freispiele aus.
 
-Legacy of Dead greift das alte Ägypten als Spielthema auf. Zu den hinterlegten Merkmalen gehören Freispiele und expandierende Symbole.
+| Anbieter | Dokumentierte Mechanik | In der geladenen Version prüfen |
+|---|---|---|
+| Play'n GO | Tomb-Scatter/Wild, acht Freispiele, zufälliges Expanding Symbol und Retrigger | Aktivierte Linien, Scatter-Bedingungen und Expanding-Symbol-Regeln |
 
-### Spielprofil
+### Tomb-Scatter als Wild und Auslöser
 
-| Anbieter | Hinterlegte Funktionen |
-|---|---|
-| Play'n GO | Freispiele, expandierende Symbole |
+Drei oder mehr Tomb-Scatter starten laut Spielhilfe acht Freispiele. Bereits im Grundspiel kann das Tomb-Symbol andere Symbole ersetzen und so Gewinnkombinationen vervollständigen. Es ist deshalb sowohl für normale Treffer als auch für den Bonus relevant.
 
-### Was du vor dem Start wissen solltest
+### Das zufällig gewählte Expanding Symbol
 
-Öffne die Hilfe und Auszahlungstabelle der tatsächlich geladenen Spielversion. Prüfe dort Auslöser, Ablauf und Grenzen der genannten Funktionen sowie gegebenenfalls RTP-Einstellung und Einsatzbereich. Diese Angaben können je nach Version und Betreiber abweichen; nicht dokumentierte Werte werden hier nicht ergänzt.
+Zu Beginn der Freispiele wird ein reguläres Symbol zufällig als besonderes Expanding Symbol ausgewählt. Wenn genügend davon auf den Walzen erscheinen, kann es die jeweilige Walze vollständig ausfüllen. Für diese Sondergewinne erlaubt die Spielhilfe während der Freispiele auch Kombinationen mit Lücken.
 
-### Mechanik im Fokus
+### Retrigger und neue Auswahl
 
-Für eine sachliche Bewertung ist entscheidend, welche Symbole expandieren können und wie diese Funktion mit der Freispiele-Runde zusammenwirkt. Maßgeblich ist die Hilfe der tatsächlich geladenen Spielversion.
+Drei oder mehr weitere Tomb-Scatter während der Freispiele gewähren laut Hilfe acht zusätzliche Freispiele. Dabei wird erneut ein Expanding Symbol ausgewählt. Das ist der zentrale Unterschied zum bloßen Verlängern einer Bonusrunde ohne Änderung des Symbols.
 
+**Primärquellen:** [Play'n GO – Legacy of Dead](https://www.playngo.com/games/legacy-of-dead), [Legacy of Dead – offizielle Spielhilfe](https://cms.rationalcdn.com/v3/assets/blteecf9626d9a38b03/blt898cf269cdcf0f68/6669ae43664d450e1620e1a6/Legacy_of_Dead.pdf).
 
----
+## Ähnliche Spielprofile
+- [Book of Dead]({{< relref "slot-profiles/book-of-dead" >}})
+- [Dragon's Luck]({{< relref "slot-profiles/dragons-luck" >}})
 
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Bonusangebote ansehen</p>
-  <a href="/slots/#de-affiliate-title">Bonusangebote ansehen →</a>
-</div>
-
-## Weitere Spielprofile
-
-- [Reactoonz]({{< relref "slot-profiles/reactoonz" >}})
-- [Wild West Gold]({{< relref "slot-profiles/wild-west-gold" >}})
-
-[Zum vollständigen Spielekatalog]({{< relref "slots" >}})
+[Zurück zum Slot-Katalog]({{< relref "slots" >}})

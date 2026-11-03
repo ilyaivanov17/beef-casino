@@ -1,52 +1,43 @@
 ---
 title: "Gonzo's Quest – Slot-Profil"
-description: "Ein Abenteuer-Slot mit Avalanche-Kaskaden und steigenden Multiplikatoren."
-seo_title: "Gonzo's Quest: Spielmechanik & Funktionen | Instant Casino"
+description: "Gonzo's Quest verbindet Gewinnlinien mit Avalanche-Kaskaden und steigenden Multiplikatoren bis in die Free-Fall-Runde."
+seo_title: "Gonzo's Quest: Avalanche und Free Falls | Beef Casino"
 type: slots
 translationKey: "slot-profile-gonzos-quest"
 url: "/slots/gonzos-quest/"
 ogImage: "/images/slots/gonzos-quest.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
-
 build:
   render: always
   list: always
 ---
 
-![Gonzo's Quest Spielgrafik mit einen Abenteurer auf der Suche nach El Dorado.](/images/slots/gonzos-quest.webp)
+![Gonzo's Quest Spielgrafik mit einem Abenteurer auf der Suche nach El Dorado.](/images/slots/gonzos-quest.webp)
 
-### Kurz erklärt
+Gonzo's Quest von NetEnt ersetzt den üblichen Ablauf auf den Walzen durch Avalanche-Kaskaden. Das Spiel nutzt fünf Walzen, drei Reihen und feste Gewinnlinien. Nach einem Treffer verschwinden die beteiligten Symbole; neue Symbole rücken von oben nach.
 
-Gonzo's Quest ist ein Abenteuer-Slot mit Avalanche-Kaskaden und steigenden Multiplikatoren. Das zentrale Merkmal ist das wiederholte Nachrücken von Symbolen nach Treffern.
+| Anbieter | Dokumentierte Mechanik | In der geladenen Version prüfen |
+|---|---|---|
+| NetEnt | Avalanche, Gewinnmultiplikator, Free-Fall-Funktion und Wilds | Gewinnlinien, Scatter-Auslöser und Bonusregeln |
 
-### Spielprofil
+### Avalanche statt eines einzelnen Walzenergebnisses
 
-| Anbieter | Hinterlegte Funktionen |
-|---|---|
-| NetEnt | Avalanche-Kaskaden, steigende Multiplikatoren |
+Jeder neue Avalanche-Treffer innerhalb eines Spins erhöht den Gewinnmultiplikator. Im Basisspiel steigt er laut NetEnt bis auf 5x. Bleibt eine weitere Gewinnkombination aus, endet die Kaskadenfolge und der Multiplikator wird zurückgesetzt.
 
-### Was du vor dem Start wissen solltest
+### Die Free-Fall-Funktion
 
-Öffne die Hilfe und Auszahlungstabelle der tatsächlich geladenen Spielversion. Prüfe dort Auslöser, Ablauf und Grenzen der genannten Funktionen sowie gegebenenfalls RTP-Einstellung und Einsatzbereich. Diese Angaben können je nach Version und Betreiber abweichen; nicht dokumentierte Werte werden hier nicht ergänzt.
+Drei Free-Fall-Scatter auf den ersten drei Walzen lösen zehn Freispiele aus. Während der Bonusfunktion kann der Multiplikator laut Anbieter bis auf 15x steigen. Weitere Scatter können zusätzliche Freispiele auslösen. Maßgeblich bleiben die Regeln der konkret geladenen Ausgabe.
 
-### Mechanik im Fokus
+### Was die Mechanik besonders macht
 
-Für die Bewertung sind der Ablauf der Avalanche-Kaskaden und die Bedingungen für steigende Multiplikatoren entscheidend. Prüfe, wann eine Kaskade endet und wie der Multiplikator über aufeinanderfolgende Treffer hinweg behandelt wird.
+Für einen Vergleich sollte man Avalanche-Ketten und Multiplikator getrennt betrachten: Die Kaskade bestimmt, ob innerhalb desselben Spins weitere Treffer entstehen; der Multiplikator verändert die Bewertung dieser Treffer. Gonzo's Quest ist vom eigenständigen Nachfolger Gonzo's Quest II zu unterscheiden.
 
+**Primärquelle:** [NetEnt – Gonzo's Quest](https://netent.com/games/gonzos-quest).
 
----
+## Ähnliche Spielprofile
 
+- [Book of Dead]({{< relref "slot-profiles/book-of-dead" >}})
+- [Starburst]({{< relref "slot-profiles/starburst" >}})
 
-
-<div class="slot-profile-bonus-cta">
-  <p>Bonusangebote ansehen</p>
-  <a href="/slots/#de-affiliate-title">Bonusangebote ansehen →</a>
-</div>
-
-## Weitere Spielprofile
-
-- [Sweet Bonanza]({{< relref "slot-profiles/sweet-bonanza" >}})
-- [Wolf Gold]({{< relref "slot-profiles/wolf-gold" >}})
-
-[Zum vollständigen Spielekatalog]({{< relref "slots" >}})
+[Zurück zum Slot-Katalog]({{< relref "slots" >}})

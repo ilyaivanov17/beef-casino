@@ -1,12 +1,12 @@
 ---
 title: "Wolf Gold – Slot-Profil"
-description: "Ein Wildnis-Thema mit Freispielen, übergroßen Symbolen und einer separaten Jackpot-Respin-Funktion."
-seo_title: "Wolf Gold: Spielmechanik & Funktionen | Instant Casino"
+description: "Wolf Gold kombiniert fünf Freispiele mit einem übergroßen Symbol auf den Walzen 2–4 und einem separaten Money-Respin mit drei Respins."
+seo_title: "Wolf Gold: Freispiele und Money Respin erklärt | Beef Casino"
 type: slots
 translationKey: "slot-profile-wolf-gold"
 url: "/slots/wolf-gold/"
 ogImage: "/images/slots/wolf-gold.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,37 +16,28 @@ build:
 
 ![Wolf Gold Spielgrafik mit Wölfe und die nordamerikanische Wildnis.](/images/slots/wolf-gold.webp)
 
-### Kurz erklärt
+Wolf Gold von Pragmatic Play verbindet ein nordamerikanisches Wildnis-Thema mit zwei unterschiedlichen Bonuswegen. Drei Scatter starten Freispiele, in denen die Walzen zwei bis vier als ein großes Symbol zusammenarbeiten. Sechs oder mehr Geldsymbole lösen dagegen Money Respin aus.
 
-Wolf Gold verbindet ein Wildnis-Thema mit Freispielen, übergroßen Symbolen und einer separaten Jackpot-Respin-Funktion.
+| Anbieter | Dokumentierte Mechanik | In der geladenen Version prüfen |
+|---|---|---|
+| Pragmatic Play | Fünf Freispiele, riesiges Symbol auf Walzen 2–4, Money Respin mit drei Respins, Geldsymbole und drei Jackpot-Arten | Scatter-Auslöser, Geldsymbolwerte und Respin-Abrechnung |
 
-### Spielprofil
+### Freispiele mit einem großen Symbol
 
-| Anbieter | Hinterlegte Funktionen |
-|---|---|
-| Pragmatic Play | Freispiele, übergroße Symbole, Jackpot-Respins |
+Drei Scatter starten fünf Freispiele. Während dieser Funktion werden die Walzen zwei, drei und vier zu einem einzigen großen Symbol zusammengefasst. Weitere drei Scatter gewähren drei zusätzliche Freispiele; laut Anbieter gibt es keine feste Grenze für die Zahl der Retrigger.
 
-### Was du vor dem Start wissen solltest
+### Money Respin
 
-Öffne die Hilfe und Auszahlungstabelle der tatsächlich geladenen Spielversion. Prüfe dort Auslöser, Ablauf und Grenzen der genannten Funktionen sowie gegebenenfalls RTP-Einstellung und Einsatzbereich. Diese Angaben können je nach Version und Betreiber abweichen; nicht dokumentierte Werte werden hier nicht ergänzt.
+Landen sechs oder mehr Geldsymbole, beginnt Money Respin mit drei Respins. Normale Symbole werden entfernt; Geldsymbole bleiben stehen. Jedes neu landende Geldsymbol setzt den Zähler wieder auf drei. Die Runde endet, wenn keine Respins mehr übrig sind oder alle 15 Positionen belegt sind. Dann werden die sichtbaren Geldwerte addiert. Sind alle 15 Felder gefüllt, kommt zusätzlich der Mega-Jackpot von 1.000x hinzu.
 
-### Mechanik im Fokus
+### Zwei Bonuswege, auch in Freispielen
 
-Die Freispiele und die Jackpot-Respins sind als unterschiedliche Funktionen zu betrachten. Prüfe, wie übergroße Symbole ausgewertet werden und welche Bedingungen für die separate Jackpot-Funktion gelten.
+Money Respin kann laut Anbieter auch während der Freispiele ausgelöst werden. Deshalb sind das große Symbol der Freispiele und die Geldsymbol-Respin-Funktion getrennt zu betrachten. Die Geldsymbole können Werte bis 100x zeigen; zusätzlich nennt Pragmatic Play drei Jackpot-Arten. Aktuelle Teilnahmebedingungen und die angebotene Konfiguration sollten in der geladenen Version geprüft werden.
 
+**Primärquelle:** [Pragmatic Play – Wolf Gold](https://www.pragmaticplay.com/en/games/wolf-gold-slot/).
 
----
-
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Bonusangebote ansehen</p>
-  <a href="/slots/#de-affiliate-title">Bonusangebote ansehen →</a>
-</div>
-
-## Weitere Spielprofile
-
+## Ähnliche Spielprofile
 - [Mega Moolah]({{< relref "slot-profiles/mega-moolah" >}})
-- [Pirots 4]({{< relref "slot-profiles/pirots-4" >}})
+- [Bigger Bass Bonanza]({{< relref "slot-profiles/bigger-bass-bonanza" >}})
 
-[Zum vollständigen Spielekatalog]({{< relref "slots" >}})
+[Zurück zum Slot-Katalog]({{< relref "slots" >}})

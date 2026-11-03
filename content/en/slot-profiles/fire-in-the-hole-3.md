@@ -1,12 +1,12 @@
 ---
 title: "Fire in the Hole 3 – Slot profile"
-description: "A mining-themed slot with a collapsing playfield. xBomb Wilds, xSplit and xHole change the reel area, while Lucky Wagon Spins provide a separate bonus round."
-seo_title: "Fire in the Hole 3: Game mechanics & features | Instant Casino"
+description: "Fire in the Hole 3 uses a collapsing ice mine with up to six rows, xBomb multipliers, xSplit and xHole, plus the separate Lucky Wagon Spins feature."
+seo_title: "Fire in the Hole 3: Collapsing Mine and xMechanics | Beef Casino"
 type: slots
 translationKey: "slot-profile-fire-in-the-hole-3"
 url: "/en/slots/fire-in-the-hole-3/"
 ogImage: "https://fan-cdn.nolimitcity.com/Press_IMG_Fire_in_The_Hole_3_d2ed4e8c57_7db71b0cf6.png"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,28 +16,32 @@ build:
 
 ![Fire in the Hole 3 artwork showing a miner, dynamite and an icy mine](https://fan-cdn.nolimitcity.com/Press_IMG_Fire_in_The_Hole_3_d2ed4e8c57_7db71b0cf6.png)
 
-Fire in the Hole 3 takes place in an icy mine where the playfield changes through successive collapses. xBomb Wilds, xSplit and xHole affect symbols and reel positions, while Lucky Wagon Spins form a separate bonus feature.
+Fire in the Hole 3 by Nolimit City is set in an icy mine where the playfield changes through successive collapses. The game starts with three active rows; each collapse opens another row, up to six.
 
-| Provider | Listed mechanics |
-|---|---|
-| Nolimit City | Collapsing Mine, xBomb, xSplit, xHole, Wild Mining, Lucky Wagon Spins |
+| Provider | Documented mechanics | Check in the loaded version |
+|---|---|---|
+| Nolimit City | Collapsing Mine, xBomb Wild, xSplit, xHole, Wild Mining and Lucky Wagon Spins | Collapse triggers, symbol interactions and bonus entry |
 
-### What to check before playing
+### The Collapsing Mine loop
 
-The in-game help should clarify what triggers a mine collapse, how the xMechanics interact and which conditions apply to Lucky Wagon Spins.
+A collapse can be triggered by a win, an xBomb explosion, Wild Mining or xHole. Winning symbols are removed, the remaining symbols fall down and new ones can enter from above. Each collapse expands the playable area by one row.
 
-### Editorial insight
+### What the xMechanics do
 
-Unlike a conventional cascading slot, the mine can reveal additional rows as collapses occur. Nolimit City also describes buried features inside ice blocks and several enhancers during the bonus feature. [Official game information](https://nolimitcity.com/posts/fire-in-the-hole-3-now-live)
+xBomb is a Wild that can remove adjacent symbols. Its value increases the win multiplier for the next collapse. xSplit divides symbols on its reel and doubles their values. xHole draws in regular symbols and redistributes split versions; the empty position it leaves behind triggers another collapse.
 
-<div class="slot-profile-bonus-cta">
-  <p>Explore bonus terms</p>
-  <a href="/en/slots/#affiliate-title">Explore bonus terms →</a>
-</div>
+### Wild Mining and buried features
 
-## More game profiles
+Wild Mining can trigger when three to six matching symbols align horizontally or vertically, provided certain other effects are not active. Removing the aligned symbols can create more Wilds and further collapses. Ice blocks can also conceal additional features that become visible only after the ice is cleared.
 
+### Lucky Wagon Spins
+
+Three to five Bonus symbols start Lucky Wagon Spins with two, three or four rows initially open. Six Bonus symbols can guarantee a Persistent Dwarf. Coins and enhancers then affect the values in the bonus area. Confirm the exact sequence in the help screen for the loaded version.
+
+**Primary sources:** [Nolimit City – Fire in the Hole 3](https://nolimitcity.com/games/fire-in-the-hole-3), [Nolimit City – Fire in the Hole 3 is now live](https://nolimitcity.com/posts/fire-in-the-hole-3-now-live).
+
+## Related game profiles
 - [Razor Shark]({{< relref "slot-profiles/razor-shark" >}})
 - [Pink Elephants 2 – Reborn]({{< relref "slot-profiles/pink-elephants-2-reborn" >}})
 
-[Back to the full game catalogue]({{< relref "slots" >}})
+[Back to the slot catalogue]({{< relref "slots" >}})

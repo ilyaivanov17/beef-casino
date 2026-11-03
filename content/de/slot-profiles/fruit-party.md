@@ -1,12 +1,12 @@
 ---
 title: "Fruit Party – Slot-Profil"
-description: "Ein 7×7-Cluster-Slot mit Kaskaden, Symbolmultiplikatoren und einer Freispiele-Funktion."
-seo_title: "Fruit Party: Spielmechanik & Funktionen | Instant Casino"
+description: "Fruit Party nutzt ein 7×7-Clusterfeld mit Tumble-Kaskaden, Golden-Fruit-Scattern und zufälligen Multiplikatoren."
+seo_title: "Fruit Party: Cluster, Kaskaden und Freispiele | Beef Casino"
 type: slots
 translationKey: "slot-profile-fruit-party"
 url: "/slots/fruit-party/"
 ogImage: "/images/slots/fruit-party-cover.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 aliases:
   - "/catalog/slots/fruit-party/"
@@ -17,41 +17,22 @@ build:
 
 ![Fruit Party Spielgrafik mit bunten Früchten und dem mehrfarbigen Spieletitel](/images/slots/fruit-party-cover.webp)
 
-Fruit Party verbindet eine helle Fruchtoptik mit Tumble-Gewinnen und Multiplikatoren. Die gespeicherte Funktionsliste nennt außerdem Freispiele. Wie sich Gewinne aufeinander aufbauen können und welche Bedingungen für den Bonus gelten, erklärt die Spielhilfe.
+Fruit Party von Pragmatic Play nutzt ein 7×7-Feld mit Cluster-Auszahlungen. Nach einem Treffer verschwinden passende Symbole; neue Früchte fallen nach und können weitere Gewinne innerhalb desselben Spins bilden.
 
-### Spielprofil
+| Anbieter | Dokumentierte Mechanik | In der Spielversion prüfen |
+|---|---|---|
+| Pragmatic Play | 7×7-Cluster, Tumble, Golden-Fruit-Scatter und Multiplikatoren | Clustergröße, Scatter-Regeln und Bonusabrechnung |
 
-| Anbieter | RTP (theoretisch) | Volatilität | Einsatzbereich | Funktionen |
-|---|---:|---|---|---|
-| Pragmatic Play | 96.47 % | Hoch | 0.2–100 EUR | Tumble, Gewinnmultiplikatoren, Freispiele |
+### Golden Fruit und Freispiele
 
-### Was die Zahlen aussagen – und was nicht
+Drei oder mehr Golden-Fruit-Symbole lösen laut Anbieter die Bonusfunktion aus. Während der Freispiele können Gewinnblöcke zufällig mit 2x oder 4x multipliziert werden. Mehrere solcher Blöcke können den Effekt verstärken; der Anbieter nennt bis zu 256x des ursprünglichen Gewinns.
 
-RTP ist ein theoretischer Wert über sehr viele Spielrunden. Er sagt nicht voraus, was in einer einzelnen Runde oder während einer kurzen Sitzung passiert. Auch die angegebene Volatilität ist keine Aussage darüber, ob du gewinnen wirst.
+### Einordnung
 
-### Was du vor dem Start wissen solltest
+Die Cluster-Auswertung und Tumble-Kaskaden erlauben mehrere Treffer in einem Spin. Für einen Vergleich sind die Größe der Gewinnblöcke und die Multiplikator-Abrechnung getrennt zu betrachten. **Quelle:** [Pragmatic Play – Fruit Party](https://www.pragmaticplay.com/en/news/pragmatic-play-gets-summer-started-with-fruit-party/).
 
-Öffne vor dem Spielen die Auszahlungstabelle. Dort findest du die Symbolwerte, die Bedingungen für Sonderfunktionen und gegebenenfalls Regeln für Freispiele oder Jackpots. Lege ein festes Budget fest und spiele nur, wenn dies an deinem Aufenthaltsort erlaubt ist.
+## Ähnliche Spiele
+- [Fruit Party 2]({{< relref "slot-profiles/fruit-party-2" >}})
+- [Sweet Bonanza]({{< relref "slot-profiles/sweet-bonanza" >}})
 
----
-
-### Mechanik im Fokus
-
-Fruit Party arbeitet mit einem 7×7-Raster und Cluster-Auszahlungen. Nach einem Gewinn können Symbole verschwinden und neue nachrücken; Multiplikatoren beeinflussen die Abrechnung nach den Regeln der jeweiligen Funktion. Für einen fairen Vergleich sind Clustergröße, Kaskadenablauf und Multiplikatorregeln getrennt zu dokumentieren.
-
-
----
-
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Bonusangebote ansehen</p>
-  <a href="/slots/#de-affiliate-title">Bonusangebote ansehen →</a>
-</div>
-
-## Weitere Spielprofile
-
-- [Starburst]({{< relref "slot-profiles/starburst" >}})
-- [The Dog House]({{< relref "slot-profiles/the-dog-house" >}})
-
-[Zum vollständigen Spielekatalog]({{< relref "slots" >}})
+[Zurück zum Slot-Katalog]({{< relref "slots" >}})

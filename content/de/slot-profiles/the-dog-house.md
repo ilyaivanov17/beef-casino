@@ -1,12 +1,12 @@
 ---
 title: "The Dog House – Slot-Profil"
-description: "Ein Hundethema mit Sticky Wilds und einer Freispiele-Bonusrunde."
-seo_title: "The Dog House: Spielmechanik & Funktionen | Instant Casino"
+description: "The Dog House nutzt 5×3-Walzen mit 20 Gewinnlinien, Multiplikator-Wilds auf mittleren Walzen und klebenden Wilds in Freispielen."
+seo_title: "The Dog House: Multiplikator-Wilds und Sticky Freispiele | Beef Casino"
 type: slots
 translationKey: "slot-profile-the-dog-house"
 url: "/slots/the-dog-house/"
 ogImage: "/images/slots/catalog-the-dog-house.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,37 +16,28 @@ build:
 
 ![The Dog House Spielgrafik mit Hunde und ein gemütliches Hundehäuschen.](/images/slots/catalog-the-dog-house.webp)
 
-### Kurz erklärt
+The Dog House von Pragmatic Play ist ein 5×3-Slot mit 20 Gewinnlinien. Der zentrale Unterschied zwischen Grundspiel und Bonus liegt darin, wie Wild-Symbole auf den mittleren Walzen erscheinen und während der Freispiele an ihrer Position bleiben können.
 
-The Dog House setzt auf ein Hundemotiv und kombiniert es mit Sticky Wilds und einer Freispiele-Bonusrunde. Die Sonderfunktionen prägen den Ablauf stärker als das Thema allein.
+| Anbieter | Dokumentierte Mechanik | In der geladenen Version prüfen |
+|---|---|---|
+| Pragmatic Play | 20 Gewinnlinien, Wild-Multiplikatoren auf Walzen 2–4, Pfoten-Scatter und Sticky Wilds | Wild-Werte, Scatter-Auslöser und Zahl der Freispiele |
 
-### Spielprofil
+### Wilds im Grundspiel
 
-| Anbieter | Hinterlegte Funktionen |
-|---|---|
-| Pragmatic Play | Sticky Wilds, Freispiele |
+Wild-Symbole erscheinen auf den Walzen zwei, drei und vier und tragen zufällige Multiplikatoren. Sie ersetzen andere Symbole in Gewinnkombinationen. Prüfe die Spielhilfe, wie die Multiplikatoren bei mehreren Wilds in einer Kombination zusammenwirken.
 
-### Was du vor dem Start wissen solltest
+### Freispiele mit Sticky Wilds
 
-Öffne die Hilfe und Auszahlungstabelle der tatsächlich geladenen Spielversion. Prüfe dort Auslöser, Ablauf und Grenzen der genannten Funktionen sowie gegebenenfalls RTP-Einstellung und Einsatzbereich. Diese Angaben können je nach Version und Betreiber abweichen; nicht dokumentierte Werte werden hier nicht ergänzt.
+Drei Bonus-Pfoten lösen die Freispiele aus. Die Zahl der Freispiele wird laut Anbieter zufällig bestimmt. Während des Bonus bleiben gelandete Wilds auf den mittleren Walzen stehen; ihre Multiplikatoren gelten bis zum Ende der Runde weiter.
 
-### Mechanik im Fokus
+### Nicht mit Varianten verwechseln
 
-Prüfe, wann Sticky Wilds erscheinen, wie lange sie auf den Walzen bleiben und wodurch die Freispiele ausgelöst werden. Die konkreten Regeln und möglichen Einschränkungen sind der Auszahlungstabelle zu entnehmen.
+The Dog House ist vom späteren Megaways-, Multihold- und Dog-or-Alive-Ablegern zu unterscheiden. Deren Walzenlayouts und Bonusregeln sind nicht automatisch auf das ursprüngliche 5×3-Spiel übertragbar.
 
+**Primärquellen:** [Pragmatic Play – The Dog House](https://www.pragmaticplay.com/en/games/the-dog-house-slot/), [Pragmatic Play – Spielveröffentlichung](https://www.pragmaticplay.com/en/news/pragmatic-play-launches-the-dog-house/).
 
----
-
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Bonusangebote ansehen</p>
-  <a href="/slots/#de-affiliate-title">Bonusangebote ansehen →</a>
-</div>
-
-## Weitere Spielprofile
-
+## Ähnliche Spielprofile
 - [Legacy of Dead]({{< relref "slot-profiles/legacy-of-dead" >}})
 - [Reactoonz]({{< relref "slot-profiles/reactoonz" >}})
 
-[Zum vollständigen Spielekatalog]({{< relref "slots" >}})
+[Zurück zum Slot-Katalog]({{< relref "slots" >}})

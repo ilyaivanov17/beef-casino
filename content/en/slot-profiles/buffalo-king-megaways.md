@@ -1,12 +1,12 @@
 ---
 title: "Buffalo King Megaways – Slot profile"
-description: "A slot built around buffalo and wildlife across the North American prairie, featuring Megaways reels and cascades."
-seo_title: "Buffalo King Megaways: Game mechanics & features | Instant Casino"
+description: "Buffalo King Megaways combines six cascading reels and more than 200,000 ways with multiplier Wilds and retriggerable free spins."
+seo_title: "Buffalo King Megaways: cascades, Wilds and free spins | Beef Casino"
 type: slots
 translationKey: "slot-profile-buffalo-king-megaways"
 url: "/en/slots/buffalo-king-megaways/"
 ogImage: "/images/slots/catalog-buffalo-king-megaways.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,27 +16,28 @@ build:
 
 ![Buffalo King Megaways slot game artwork showing buffalo and wildlife across the North American prairie.](/images/slots/catalog-buffalo-king-megaways.webp)
 
-A slot built around buffalo and wildlife across the North American prairie, featuring Megaways reels and cascades.
+Buffalo King Megaways by Pragmatic Play brings the original's wildlife theme into a Megaways game with six cascading reels and more than 200,000 possible ways to win. Winning symbols disappear after a hit, allowing new symbols to fall in and create another combination.
 
-| Provider | Listed features |
-|---|---|
-| Pragmatic Play | Megaways, variable reel height, Cascades |
+| Provider | Documented mechanics | Check in the loaded version |
+|---|---|---|
+| Pragmatic Play | Six cascading reels, 200,000+ ways, Bonus Scatters, 12–22 free spins and 2x/3x/5x Wilds | Bonus trigger, free-spin award and multiplier settlement |
 
+### Megaways and cascades
 
-The number of symbols on each reel can vary from spin to spin, changing the available winning ways; the displayed game rules define the exact range.
+The number of symbols on each reel changes, so the available ways to win can vary from spin to spin. Cascades remove winning symbols and let new ones fall into place. This creates the possibility of several win evaluations within one spin.
 
-### Our analysis
+### Bonus Scatters and free spins
 
-Buffalo King Megaways combines variable reel heights with cascades and multiplier Wilds in free spins. Its two layers should be read separately: the changing number of ways in the base game and the multiplier rules in the bonus.
+Landing four to six Bonus symbols triggers the feature. Depending on the number, the game awards 12 to 22 free spins and an additional prize of up to 100x the stake. During free spins, Wild symbols carry random multipliers of 2x, 3x or 5x.
 
-<div class="slot-profile-bonus-cta">
-  <p>Explore bonus terms</p>
-  <a href="/en/slots/#affiliate-title">Explore bonus terms →</a>
-</div>
+### Retriggers and series differences
 
-## More game profiles
+Three or more additional Bonus symbols during free spins award five extra spins, according to the provider; the feature can retrigger. Buffalo King Megaways is distinct from Buffalo King and Buffalo King Untamed Megaways. The three releases use different reel layouts and bonus rules.
 
-- [Mega Fortune]({{< relref "slot-profiles/mega-fortune" >}})
-- [Dead or Alive 2]({{< relref "slot-profiles/dead-or-alive-2" >}})
+**Primary sources:** [Pragmatic Play – Buffalo King Megaways](https://www.pragmaticplay.com/en/games/buffalo-king-megaways/), [Pragmatic Play – release announcement](https://www.pragmaticplay.com/en/news/pragmatic-play-revamps-a-classic-in-buffalo-king-megaways/).
 
-[Back to the full game catalogue]({{< relref "slots" >}})
+## Related game profiles
+- [Wild West Gold]({{< relref "slot-profiles/wild-west-gold" >}})
+- [Bonanza]({{< relref "slot-profiles/bonanza" >}})
+
+[Back to the slot catalogue]({{< relref "slots" >}})

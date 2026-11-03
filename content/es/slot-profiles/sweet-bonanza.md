@@ -1,51 +1,43 @@
 ---
 title: "Sweet Bonanza – perfil de juego"
-description: "Una tragamonedas ambientada en dulces y frutas en un mundo fantástico lleno de color, con premios en cascada y multiplicadores."
-seo_title: "Sweet Bonanza: mecánicas y funciones | Instant Casino"
+description: "Sweet Bonanza combina grupos de símbolos en una cuadrícula 6×5 con cascadas Tumble, giros gratis y multiplicadores."
+seo_title: "Sweet Bonanza: grupos de símbolos y giros gratis | Beef Casino"
 type: slots
 translationKey: "slot-profile-sweet-bonanza"
 url: "/es/slots/sweet-bonanza/"
 ogImage: "/images/slots/sweet-bonanza.jpg"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
-
 build:
   render: always
   list: always
 ---
 
-![Arte del juego Sweet Bonanza con dulces y frutas en un mundo fantástico lleno de color.](/images/slots/sweet-bonanza.jpg)
+![Arte de Sweet Bonanza con caramelos y frutas en un mundo fantástico lleno de color.](/images/slots/sweet-bonanza.jpg)
 
-Una tragamonedas ambientada en dulces y frutas en un mundo fantástico lleno de color, con premios en cascada y multiplicadores.
+Sweet Bonanza, de Pragmatic Play, utiliza una cuadrícula de 6×5 en lugar de líneas de pago tradicionales. Los premios se forman al reunir suficientes símbolos iguales en cualquier posición del tablero. Después, los símbolos premiados desaparecen y caen otros nuevos, que pueden generar resultados adicionales en la misma tirada.
 
-| Proveedor | Funciones registradas |
-|---|---|
-| Pragmatic Play | grupos de símbolos, Tumble-cascadas, zufällige multiplicadores |
+| Proveedor | Mecánicas documentadas | Qué revisar en la versión cargada |
+|---|---|---|
+| Pragmatic Play | Grupos de símbolos, cascadas Tumble, giros gratis y multiplicadores | Reglas de Scatter, tabla de pagos y límites de apuesta |
 
+### Cómo funcionan las cascadas
 
-Los símbolos ganadores desaparecen y son sustituidos por otros, lo que permite varios resultados dentro de una misma tirada pagada. Las reglas de los multiplicadores varían.
+El proveedor describe premios por grupos de entre 8 y 12 o más símbolos coincidentes. Los símbolos que forman una combinación desaparecen y otros ocupan su lugar desde arriba. La secuencia puede continuar si aparece otro grupo ganador. Este sistema no evalúa líneas fijas.
 
-### Nuestro análisis
+### Giros gratis y multiplicadores
 
-Sweet Bonanza combina grupos de frutas y dulces con cascadas y multiplicadores aleatorios. Su ciclo central consiste en la caída repetida de símbolos dentro de una misma tirada, con una presentación visual muy reconocible.
+Cuatro a seis símbolos Scatter activan diez giros gratis, según la página del proveedor. Durante la función pueden aparecer multiplicadores de 2x a 100x. Sus valores se suman al final de una secuencia de cascadas y se aplican al premio. Conviene confirmar las condiciones en la edición concreta del juego.
 
+### Qué conviene comparar
 
+Los puntos clave son el tamaño mínimo del grupo ganador, cómo se evalúan las cascadas consecutivas y en qué momento se aplican los multiplicadores. La Sweet Bonanza original no debe confundirse con lanzamientos distintos como Sweet Bonanza Super Scatter o Sweet Bonanza 2500.
 
+**Fuente primaria:** [Pragmatic Play – Sweet Bonanza](https://www.pragmaticplay.com/en/games/sweet-bonanza-slot/).
 
+## Perfiles relacionados
 
-
-
-
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Ver condiciones de bonos</p>
-  <a href="/es/slots/#affiliate-title">Ver condiciones de bonos →</a>
-</div>
-
-## Más perfiles de juegos
-
+- [Fruit Party]({{< relref "slot-profiles/fruit-party" >}})
 - [Wolf Gold]({{< relref "slot-profiles/wolf-gold" >}})
-- [Mega Moolah]({{< relref "slot-profiles/mega-moolah" >}})
 
-[Volver al catálogo completo de juegos]({{< relref "slots" >}})
+[Volver al catálogo de slots]({{< relref "slots" >}})

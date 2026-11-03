@@ -1,12 +1,12 @@
 ---
 title: "The Dog House – perfil de juego"
-description: "Una tragamonedas ambientada en perros y una caseta de colores, con Sticky Wilds y giros gratis."
-seo_title: "The Dog House: mecánicas y funciones | Instant Casino"
+description: "The Dog House utiliza una cuadrícula 5×3 con 20 líneas, Wilds con multiplicador en los rodillos centrales y Wilds pegajosos en los giros gratis."
+seo_title: "The Dog House: Wilds con multiplicador y giros gratis Sticky | Beef Casino"
 type: slots
 translationKey: "slot-profile-the-dog-house"
 url: "/es/slots/the-dog-house/"
 ogImage: "/images/slots/catalog-the-dog-house.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,30 +16,28 @@ build:
 
 ![Arte del juego The Dog House con perros y una caseta de colores.](/images/slots/catalog-the-dog-house.webp)
 
-Una tragamonedas ambientada en perros y una caseta de colores, con Sticky Wilds y giros gratis.
+The Dog House, de Pragmatic Play, es una tragamonedas 5×3 con 20 líneas de pago. La diferencia principal entre el juego base y el bonus está en los Wilds de los rodillos centrales y en la posibilidad de que permanezcan fijos durante los giros gratis.
 
-| Proveedor | Funciones registradas |
-|---|---|
-| Pragmatic Play | Sticky Wilds, giros gratis |
+| Proveedor | Mecánicas documentadas | Qué revisar en la versión cargada |
+|---|---|---|
+| Pragmatic Play | 20 líneas, Wilds con multiplicador en los rodillos 2–4, Scatters de huella y Sticky Wilds | Valores de Wild, activación de Scatter y cantidad de giros gratis |
 
+### Wilds en el juego base
 
-Los Sticky Wild permanecen en su posición durante la función correspondiente. Por eso conviene revisar las reglas de la ronda de bonificación y la posición de los símbolos.
+Los símbolos Wild aparecen en los rodillos segundo, tercero y cuarto y llevan multiplicadores aleatorios. Sustituyen a otros símbolos en combinaciones ganadoras. Consulta la ayuda para saber cómo interactúan los multiplicadores cuando varios Wilds forman parte de un premio.
 
-### Nuestro análisis
+### Giros gratis con Sticky Wilds
 
-Los Sticky Wild hacen que el bonus de The Dog House dependa de la posición y la permanencia: un Wild que se queda en los rodillos cambia las combinaciones posibles en los siguientes giros. Conviene revisar las reglas de los barriles y las reactivaciones.
+Tres símbolos bonus con forma de huella activan los giros gratis. Según el proveedor, la cantidad se determina al azar. Durante la función, los Wilds que aparecen permanecen en los rodillos centrales y conservan sus multiplicadores hasta el final de la ronda.
 
+### Distinguir el original de sus variantes
 
+The Dog House es distinto de las entregas posteriores Megaways, Multihold y Dog-or-Alive. Sus diseños de rodillos y reglas de bonus no deben trasladarse automáticamente a este juego original de 5×3.
 
+**Fuentes primarias:** [Pragmatic Play – The Dog House](https://www.pragmaticplay.com/en/games/the-dog-house-slot/), [Pragmatic Play – anuncio de lanzamiento](https://www.pragmaticplay.com/en/news/pragmatic-play-launches-the-dog-house/).
 
-<div class="slot-profile-bonus-cta">
-  <p>Ver condiciones de bonos</p>
-  <a href="/es/slots/#affiliate-title">Ver condiciones de bonos →</a>
-</div>
-
-## Más perfiles de juegos
-
+## Perfiles relacionados
 - [Legacy of Dead]({{< relref "slot-profiles/legacy-of-dead" >}})
 - [Reactoonz]({{< relref "slot-profiles/reactoonz" >}})
 
-[Volver al catálogo completo de juegos]({{< relref "slots" >}})
+[Volver al catálogo de slots]({{< relref "slots" >}})

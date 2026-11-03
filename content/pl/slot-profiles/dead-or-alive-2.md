@@ -1,12 +1,12 @@
 ---
 title: "Dead or Alive 2 – profil gry"
-description: "Slot inspirowany motywem zakurzone miasteczko Dzikiego Zachodu i rewolwerowców, z funkcją: kilka trybów darmowych spinów."
-seo_title: "Dead or Alive 2: mechanika i funkcje gry | Instant Casino"
+description: "Dead or Alive 2 wykorzystuje układ 5×3 z dziewięcioma liniami i trzema trybami darmowych spinów do wyboru: Old Saloon, High Noon Saloon i Train Heist."
+seo_title: "Dead or Alive 2: trzy tryby darmowych spinów | Beef Casino"
 type: slots
 translationKey: "slot-profile-dead-or-alive-2"
 url: "/pl/slots/dead-or-alive-2/"
 ogImage: "/images/slots/catalog-dead-or-alive-2.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,27 +16,32 @@ build:
 
 ![Grafika gry Dead or Alive 2 przedstawiająca zakurzone miasteczko Dzikiego Zachodu i rewolwerowców.](/images/slots/catalog-dead-or-alive-2.webp)
 
-Slot inspirowany motywem zakurzone miasteczko Dzikiego Zachodu i rewolwerowców, z funkcją: kilka trybów darmowych spinów.
+Dead or Alive 2 od NetEnt to westernowy automat z pięcioma bębnami, trzema rzędami i dziewięcioma liniami wygrywającymi. Trzy symbole Scatter uruchamiają 12 darmowych spinów. Przed rozpoczęciem bonusu wybierany jest jeden z trzech trybów, które w różny sposób wykorzystują Wildy i mnożniki.
 
-| Dostawca | Zapisane funkcje |
-|---|---|
-| NetEnt | Mehrere auswählbare darmowe spiny-Modi |
+| Dostawca | Udokumentowane mechaniki | Co sprawdzić w uruchomionej wersji |
+|---|---|---|
+| NetEnt | Bębny 5×3, 9 linii, wygrane Scatter, Wildy-banici i trzy tryby darmowych spinów | Wybór trybu, zasady Sticky Wild i ponowne uruchomienia |
 
+### Wildy i wygrane Scatter
 
-Darmowe spiny mają własne warunki uruchomienia i przebiegu, w tym zasady ponownego przyznania. Szczegóły znajdują się w pomocy gry.
+Pięć symboli banitów pełni rolę Wild i zastępuje inne symbole wygrywające na linii. Scatter mogą również przyznawać bezpośrednie nagrody poza liniami; trzy lub więcej Scatter dodatkowo uruchamia darmowe spiny. Dokładny sposób rozliczania i podstawa stawki powinny być sprawdzone w pomocy uruchomionej wersji.
 
-### Nasza analiza
+### Trzy tryby darmowych spinów
 
-Trzy tryby darmowych spinów sprawiają, że wybór gracza jest częścią konstrukcji bonusu Dead or Alive 2. Warto porównać modyfikatory i zasady każdego trybu zamiast traktować bonus jako jedną funkcję.
+**Old Saloon** stosuje mnożnik wygranej 2x do wszystkich wygranych. Dwa Sticky Wild na bębnach przyznają pięć dodatkowych spinów.
 
-<div class="slot-profile-bonus-cta">
-  <p>Sprawdź warunki bonusów</p>
-  <a href="/pl/slots/#affiliate-title">Sprawdź warunki bonusów →</a>
-</div>
+**High Noon Saloon** zamienia Wildy w Wildy z mnożnikami. Dwa Wildy na tym samym bębnie mogą utworzyć Double Multiplier Wild, a trzy — Triple Multiplier Wild. Sticky Wild na wszystkich bębnach mogą przyznać kolejne pięć spinów.
 
-## Więcej profili gier
+**Train Heist** zapełnia pasek postępu o jeden krok za każdy wypadający symbol Wild. Po osiągnięciu 16 kroków mnożnik wygranej wynosi 16x, a gracz otrzymuje pięć dodatkowych spinów.
 
+### Dlaczego wybór trybu ma znaczenie
+
+Trzy tryby nie są kosmetycznymi wariantami tej samej rundy. Różnią się działaniem mnożników, zasadami Sticky Wild i sposobem przyznawania dodatkowych spinów. Warto porównywać zasady wybranej opcji, a nie tylko liczbę darmowych obrotów.
+
+**Źródło pierwotne:** [NetEnt – Dead or Alive 2](https://netent.com/games/dead-or-alive-2).
+
+## Powiązane profile gier
 - [Twin Spin]({{< relref "slot-profiles/twin-spin" >}})
-- [Hand of Anubis]({{< relref "slot-profiles/hand-of-anubis" >}})
+- [Wild West Gold]({{< relref "slot-profiles/wild-west-gold" >}})
 
-[Wróć do pełnego katalogu gier]({{< relref "slots" >}})
+[Powrót do katalogu slotów]({{< relref "slots" >}})

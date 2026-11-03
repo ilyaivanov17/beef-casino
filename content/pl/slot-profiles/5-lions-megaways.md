@@ -1,12 +1,12 @@
 ---
 title: "5 Lions Megaways – profil gry"
-description: "Slot inspirowany motywem pięć złotych lwów w świątynnym świecie inspirowanym Azją, z funkcją: bębny Megaways i darmowe spiny."
-seo_title: "5 Lions Megaways: mechanika i funkcje gry | Instant Casino"
+description: "5 Lions Megaways łączy zmienne bębny Megaways i kaskady ze złotymi Wildami Lion oraz siedmioma wariantami darmowych spinów do wyboru."
+seo_title: "5 Lions Megaways: mnożniki Wild i siedem opcji bonusu | Beef Casino"
 type: slots
 translationKey: "slot-profile-5-lions-megaways"
 url: "/pl/slots/5-lions-megaways/"
 ogImage: "/images/slots/catalog-5-lions-megaways.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,27 +16,28 @@ build:
 
 ![Grafika gry 5 Lions Megaways przedstawiająca pięć złotych lwów w świątynnym świecie inspirowanym Azją.](/images/slots/catalog-5-lions-megaways.webp)
 
-Slot inspirowany motywem pięć złotych lwów w świątynnym świecie inspirowanym Azją, z funkcją: bębny Megaways i darmowe spiny.
+5 Lions Megaways od Pragmatic Play to gra Megaways inspirowana motywami azjatyckimi, ze zmienną wysokością bębnów i kaskadami. Złote symbole Lion Wild mają mnożniki i mogą zastępować zwykłe symbole wygrywające. Bonus pozwala wybrać jedną z kilku opcji darmowych spinów zamiast uruchamiać zawsze tę samą rundę.
 
-| Dostawca | Zapisane funkcje |
-|---|---|
-| Pragmatic Play | Megaways, darmowe spiny |
+| Dostawca | Udokumentowane mechaniki | Co sprawdzić w uruchomionej wersji |
+|---|---|---|
+| Pragmatic Play | Megaways, Tumble, Lion Wild z mnożnikami 1x–40x i siedem opcji darmowych spinów | Wyzwalacz Bonus Scatter, wybrana opcja i mnożniki Wild |
 
+### Megaways i kaskady
 
-Liczba symboli na każdym bębnie może zmieniać się między spinami, wpływając na liczbę sposobów wygranej. Dokładny zakres określają zasady gry.
+Zmienna liczba symboli na każdym bębnie wpływa na liczbę możliwych sposobów wygranej w kolejnych spinach. Po trafieniu symbole wygrywające znikają, a nowe spadają na ich miejsce. Złoty Lion Wild zastępuje inne symbole poza Scatter i może mieć losowy mnożnik od 1x do 40x.
 
-### Nasza analiza
+### Siedem opcji darmowych spinów
 
-5 Lions Megaways łączy zmienną liczbę symboli na bębnach z azjatycką stylistyką i rundą darmowych spinów. Liczbę sposobów wygranej warto oddzielić od zasad bonusu.
+Trzy lub więcej symboli Bonus w dowolnym miejscu pola uruchamia funkcję. Następnie wybierana jest jedna z siedmiu opcji darmowych spinów. W zależności od wyboru bonus może łączyć do 25 spinów z mnożnikami Wild do 40x. Wybór wpływa więc zarówno na długość rundy, jak i zakres mnożników.
 
-<div class="slot-profile-bonus-cta">
-  <p>Sprawdź warunki bonusów</p>
-  <a href="/pl/slots/#affiliate-title">Sprawdź warunki bonusów →</a>
-</div>
+### Nie myl wydań z serii 5 Lions
 
-## Więcej profili gier
+5 Lions Megaways to osobna gra względem oryginalnego 5 Lions, 5 Lions Gold i 5 Lions Reborn. Poszczególne tytuły różnią się układem bębnów, działaniem Wild i wyborem bonusu. Ten profil dotyczy wyłącznie wersji Megaways.
 
-- [Le Bandit]({{< relref "slot-profiles/le-bandit" >}})
-- [Wanted Dead or a Wild]({{< relref "slot-profiles/wanted-dead-or-a-wild" >}})
+**Źródła pierwotne:** [Pragmatic Play – 5 Lions Megaways](https://www.pragmaticplay.com/en/games/5-lions-megaways/), [Pragmatic Play – zapowiedź wydania](https://www.pragmaticplay.com/en/news/pragmatic-play-recharges-asian-adventure-in-5-lions-megaways/).
 
-[Wróć do pełnego katalogu gier]({{< relref "slots" >}})
+## Powiązane profile gier
+- [Buffalo King Megaways]({{< relref "slot-profiles/buffalo-king-megaways" >}})
+- [Bonanza]({{< relref "slot-profiles/bonanza" >}})
+
+[Powrót do katalogu slotów]({{< relref "slots" >}})

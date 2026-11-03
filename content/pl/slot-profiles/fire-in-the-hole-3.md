@@ -1,12 +1,12 @@
 ---
 title: "Fire in the Hole 3 – profil gry"
-description: "Slot w klimacie kopalni z zapadającym się polem. xBomb Wild, xSplit i xHole zmieniają układ bębnów, a Lucky Wagon Spins tworzą osobną rundę bonusową."
-seo_title: "Fire in the Hole 3: mechanika i funkcje gry | Instant Casino"
+description: "Fire in the Hole 3 rozgrywa się w zapadającej się lodowej kopalni z maksymalnie sześcioma rzędami, funkcjami xBomb, xSplit i xHole oraz Lucky Wagon Spins."
+seo_title: "Fire in the Hole 3: Collapsing Mine i mechaniki x | Beef Casino"
 type: slots
 translationKey: "slot-profile-fire-in-the-hole-3"
 url: "/pl/slots/fire-in-the-hole-3/"
 ogImage: "https://fan-cdn.nolimitcity.com/Press_IMG_Fire_in_The_Hole_3_d2ed4e8c57_7db71b0cf6.png"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,28 +16,32 @@ build:
 
 ![Grafika Fire in the Hole 3 przedstawiająca górnika, dynamit i lodową kopalnię](https://fan-cdn.nolimitcity.com/Press_IMG_Fire_in_The_Hole_3_d2ed4e8c57_7db71b0cf6.png)
 
-Fire in the Hole 3 rozgrywa się w lodowej kopalni, której pole zmienia się podczas kolejnych zapadnięć. xBomb Wild, xSplit i xHole wpływają na symbole oraz układ bębnów, a Lucky Wagon Spins to osobna funkcja bonusowa.
+Fire in the Hole 3 od Nolimit City przenosi akcję do lodowej kopalni, której pole zmienia się w wyniku kolejnych zapadnięć. Gra rozpoczyna się z trzema aktywnymi rzędami; każdy Collapse odblokowuje następny, maksymalnie do sześciu.
 
-| Dostawca | Zapisane mechaniki |
-|---|---|
-| Nolimit City | Collapsing Mine, xBomb, xSplit, xHole, Wild Mining, Lucky Wagon Spins |
+| Dostawca | Udokumentowane mechaniki | Co sprawdzić w uruchomionej wersji |
+|---|---|---|
+| Nolimit City | Collapsing Mine, Wild xBomb, xSplit, xHole, Wild Mining i Lucky Wagon Spins | Wyzwalacze Collapse, interakcje symboli i aktywacja bonusu |
 
-### Co sprawdzić przed grą
+### Mechanika Collapsing Mine
 
-Pomoc w grze powinna wyjaśniać, co uruchamia zapadnięcie kopalni, jak współdziałają xMechanics i jakie warunki obowiązują w Lucky Wagon Spins.
+Collapse może uruchomić wygrana, eksplozja xBomb, Wild Mining lub xHole. Wygrywające symbole są usuwane, pozostałe spadają niżej, a od góry mogą pojawić się nowe. Każde zapadnięcie zwiększa pole o kolejny rząd.
 
-### Analiza redakcyjna
+### Działanie xMechanics
 
-W odróżnieniu od klasycznych slotów kaskadowych kolejne zapadnięcia mogą odsłaniać dodatkowe rzędy. Nolimit City opisuje też ukryte funkcje w lodowych blokach i wzmacniacze w rundzie bonusowej. [Oficjalne informacje o grze](https://nolimitcity.com/posts/fire-in-the-hole-3-now-live)
+xBomb to Wild, który może usuwać sąsiednie symbole. Jego wartość podnosi mnożnik wygranej przy następnym Collapse. xSplit dzieli symbole na swoim bębnie i podwaja ich wartości. xHole wciąga zwykłe symbole i rozrzuca ich podzielone warianty w nowych pozycjach; pozostawione puste miejsce uruchamia kolejne zapadnięcie.
 
-<div class="slot-profile-bonus-cta">
-  <p>Sprawdź warunki bonusów</p>
-  <a href="/pl/slots/#affiliate-title">Sprawdź warunki bonusów →</a>
-</div>
+### Wild Mining i ukryte funkcje
 
-## Więcej profili gier
+Wild Mining może się uruchomić, gdy trzy do sześciu takich samych symboli ułoży się poziomo lub pionowo, o ile nie działają określone inne funkcje. Usunięcie tych symboli może utworzyć kolejne Wildy i wywołać następne Collapse. Bloki lodu mogą skrywać dodatkowe funkcje ujawniane dopiero po usunięciu lodu.
 
+### Lucky Wagon Spins
+
+Od trzech do pięciu symboli Bonus uruchamia Lucky Wagon Spins, początkowo z dwoma, trzema lub czterema otwartymi rzędami. Sześć symboli Bonus może zagwarantować Persistent Dwarf. Monety i enhancery wpływają następnie na wartości w obszarze bonusowym. Szczegóły należy potwierdzić w pomocy uruchomionej wersji.
+
+**Źródła pierwotne:** [Nolimit City – Fire in the Hole 3](https://nolimitcity.com/games/fire-in-the-hole-3), [Nolimit City – premiera Fire in the Hole 3](https://nolimitcity.com/posts/fire-in-the-hole-3-now-live).
+
+## Powiązane profile gier
 - [Razor Shark]({{< relref "slot-profiles/razor-shark" >}})
 - [Pink Elephants 2 – Reborn]({{< relref "slot-profiles/pink-elephants-2-reborn" >}})
 
-[Wróć do pełnego katalogu gier]({{< relref "slots" >}})
+[Powrót do katalogu slotów]({{< relref "slots" >}})

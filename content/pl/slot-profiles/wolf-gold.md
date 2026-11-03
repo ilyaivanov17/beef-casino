@@ -1,12 +1,12 @@
 ---
 title: "Wolf Gold – profil gry"
-description: "Slot inspirowany motywem wilki i północnoamerykańską dziką przyrodę, z funkcją: symbole Wild, respiny i funkcje jackpot."
-seo_title: "Wolf Gold: mechanika i funkcje gry | Instant Casino"
+description: "Wolf Gold łączy pięć darmowych spinów z wielkim symbolem na bębnach 2–4 oraz osobną funkcją Money Respin z trzema respinami."
+seo_title: "Wolf Gold: darmowe spiny i Money Respin | Beef Casino"
 type: slots
 translationKey: "slot-profile-wolf-gold"
 url: "/pl/slots/wolf-gold/"
 ogImage: "/images/slots/wolf-gold.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,27 +16,28 @@ build:
 
 ![Grafika gry Wolf Gold przedstawiająca wilki i północnoamerykańską dziką przyrodę.](/images/slots/wolf-gold.webp)
 
-Slot inspirowany motywem wilki i północnoamerykańską dziką przyrodę, z funkcją: symbole Wild, respiny i funkcje jackpot.
+Wolf Gold od Pragmatic Play oferuje dwie różne ścieżki bonusowe. Trzy symbole Scatter uruchamiają darmowe spiny, podczas których bębny drugi, trzeci i czwarty łączą się w jeden duży symbol. Sześć lub więcej symboli pieniężnych aktywuje osobną funkcję Money Respin.
 
-| Dostawca | Zapisane funkcje |
-|---|---|
-| Pragmatic Play | darmowe spiny, übergroße Symbole, Jackpot-respiny |
+| Dostawca | Udokumentowane mechaniki | Co sprawdzić w uruchomionej wersji |
+|---|---|---|
+| Pragmatic Play | Pięć darmowych spinów, duży symbol na bębnach 2–4, Money Respin z trzema respinami, symbole pieniężne i trzy rodzaje jackpotów | Wyzwalacz Scatter, wartości symboli pieniężnych i rozliczenie respinów |
 
+### Darmowe spiny z jednym dużym symbolem
 
-Jackpot podlega osobnym zasadom, które mogą zależeć od wersji gry i operatora. Aktualne warunki oraz szczegóły nagrody sprawdź w grze.
+Trzy Scatter przyznają pięć darmowych spinów. Podczas bonusu bębny drugi, trzeci i czwarty łączą się w jeden powiększony symbol. Każdy kolejny zestaw trzech Scatter przyznaje trzy dodatkowe spiny; dostawca nie określa stałego limitu ponownych uruchomień.
 
-### Nasza analiza
+### Money Respin
 
-Wolf Gold łączy klasyczne linie wypłat z dużymi symbolami w darmowych spinach oraz osobną funkcją jackpot respin. Te dwie ścieżki bonusowe należy oceniać oddzielnie.
+Pojawienie się sześciu lub więcej symboli pieniężnych uruchamia Money Respin z trzema respinami. Zwykłe symbole znikają, a symbole pieniężne pozostają na polu. Każdy nowy symbol pieniężny resetuje licznik do trzech. Funkcja kończy się, gdy respiny się wyczerpią lub wszystkie 15 pozycji zostanie zajętych. Następnie sumowane są widoczne wartości monet. Wypełnienie wszystkich 15 pól przyznaje dodatkowo Mega Jackpot o wartości 1000x.
 
-<div class="slot-profile-bonus-cta">
-  <p>Sprawdź warunki bonusów</p>
-  <a href="/pl/slots/#affiliate-title">Sprawdź warunki bonusów →</a>
-</div>
+### Dwie niezależne funkcje bonusowe
 
-## Więcej profili gier
+Według dostawcy Money Respin może uruchomić się także podczas darmowych spinów. Duży symbol podczas darmowych spinów i funkcję respin monet należy więc traktować jako dwie osobne funkcje. Symbole pieniężne mogą pokazywać wartości do 100x, a Pragmatic Play wymienia trzy rodzaje jackpotów. Aktualne warunki udziału i konfigurację należy sprawdzić w uruchomionej wersji.
 
+**Źródło pierwotne:** [Pragmatic Play – Wolf Gold](https://www.pragmaticplay.com/en/games/wolf-gold-slot/).
+
+## Powiązane profile gier
 - [Mega Moolah]({{< relref "slot-profiles/mega-moolah" >}})
-- [Pirots 4]({{< relref "slot-profiles/pirots-4" >}})
+- [Bigger Bass Bonanza]({{< relref "slot-profiles/bigger-bass-bonanza" >}})
 
-[Wróć do pełnego katalogu gier]({{< relref "slots" >}})
+[Powrót do katalogu slotów]({{< relref "slots" >}})

@@ -1,12 +1,12 @@
 ---
 title: "Sugar Rush – profil gry"
-description: "Slot inspirowany motywem słodycze i kolorowy świat fantasy, z funkcją: wygrane klastrowe i rosnące mnożniki."
-seo_title: "Sugar Rush: mechanika i funkcje gry | Instant Casino"
+description: "Sugar Rush wykorzystuje siatkę klastrów 7×7, kaskady Tumble i oznaczane pola mnożników, które mogą wzrosnąć do 128x."
+seo_title: "Sugar Rush: klastry, pola mnożników i darmowe spiny | Beef Casino"
 type: slots
 translationKey: "slot-profile-sugar-rush"
 url: "/pl/slots/sugar-rush/"
 ogImage: "/images/slots/catalog-sugar-rush.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,30 +16,28 @@ build:
 
 ![Grafika gry Sugar Rush przedstawiająca słodycze i kolorowy świat fantasy.](/images/slots/catalog-sugar-rush.webp)
 
-Slot inspirowany motywem słodycze i kolorowy świat fantasy, z funkcją: wygrane klastrowe i rosnące mnożniki.
+Sugar Rush od Pragmatic Play wykorzystuje siatkę 7×7 i system wygranych klastrowych. Pięć lub więcej połączonych takich samych symboli tworzy wygraną. Trafione symbole znikają, a na ich miejsce spadają nowe. Charakterystycznym elementem są oznaczane pola, które wpływają na kolejne kaskady.
 
-| Dostawca | Zapisane funkcje |
-|---|---|
-| Pragmatic Play | klastry 7×7, kaskady, mnożniki |
+| Dostawca | Udokumentowane mechaniki | Co sprawdzić w uruchomionej wersji |
+|---|---|---|
+| Pragmatic Play | Klastry 7×7, co najmniej 5 połączonych symboli, Tumble, pola mnożników do 128x i darmowe spiny | Zasady klastrów, liczba Scatterów i trwałość oznaczonych pól |
 
+### Jak rosną mnożniki na polach
 
-Wygrane są tworzone przez sąsiadujące grupy symboli, a nie standardowe linie. Znaczenie mają wymagana wielkość klastra i zasady usuwania symboli.
+Po wygranej klastrowej pozycje zajmowane przez symbole zostają oznaczone. Jeśli w tym samym spinie kolejny symbol wygrywający pojawi się na oznaczonym polu, dodawany jest mnożnik. Zaczyna się od 2x i podwaja przy kolejnych trafieniach, maksymalnie do 128x. Mnożnik wpływa na kolejne wygrane symbole pojawiające się w tej pozycji.
 
-### Nasza analiza
+### Darmowe spiny i zachowane pozycje
 
-Sugar Rush wykorzystuje siatkę klastrów 7×7, kaskady i mnożniki, które mogą pozostać na planszy. Charakterystyczne jest to, jak ich położenie wpływa na kolejne kaskady w tym samym spinie.
+Według dostawcy trzy, cztery, pięć, sześć lub siedem Scatterów przyznaje odpowiednio 10, 12, 15, 20 lub 30 darmowych spinów. Podczas bonusu oznaczone pola i ich mnożniki pozostają aktywne przez całą rundę. W grze podstawowej pola budowane są natomiast w obrębie jednego spinu.
 
+### Odróżnij oryginał od kontynuacji
 
+Sugar Rush nie jest tym samym wydaniem co Sugar Rush 1000, Sugar Rush Xmas ani Sugar Rush Super Scatter. Późniejsze tytuły zmieniają zakres mnożników, symbole lub zasady bonusów. Ten profil opisuje oryginalną grę 7×7.
 
+**Źródła pierwotne:** [Pragmatic Play – Sugar Rush](https://www.pragmaticplay.com/en/games/sugar-rush/), [Pragmatic Play – zapowiedź gry](https://www.pragmaticplay.com/en/news/pragmatic-play-delivers-a-real-treat-in-sugar-rush/).
 
-<div class="slot-profile-bonus-cta">
-  <p>Sprawdź warunki bonusów</p>
-  <a href="/pl/slots/#affiliate-title">Sprawdź warunki bonusów →</a>
-</div>
+## Powiązane profile gier
+- [Sweet Bonanza]({{< relref "slot-profiles/sweet-bonanza" >}})
+- [Fruit Party]({{< relref "slot-profiles/fruit-party" >}})
 
-## Więcej profili gier
-
-- [Immortal Romance]({{< relref "slot-profiles/immortal-romance" >}})
-- [5 Lions Megaways]({{< relref "slot-profiles/5-lions-megaways" >}})
-
-[Wróć do pełnego katalogu gier]({{< relref "slots" >}})
+[Powrót do katalogu slotów]({{< relref "slots" >}})

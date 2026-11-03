@@ -1,42 +1,43 @@
 ---
 title: "Sweet Bonanza – Slot profile"
-description: "A slot built around sweets and fruit in a colourful fantasy world, featuring tumble wins and multipliers."
-seo_title: "Sweet Bonanza: Game mechanics & features | Instant Casino"
+description: "Sweet Bonanza combines symbol groups on a 6×5 grid with Tumble cascades, free spins and combined multipliers."
+seo_title: "Sweet Bonanza: symbol clusters and free spins | Beef Casino"
 type: slots
 translationKey: "slot-profile-sweet-bonanza"
 url: "/en/slots/sweet-bonanza/"
 ogImage: "/images/slots/sweet-bonanza.jpg"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
-
 build:
   render: always
   list: always
 ---
 
-![Sweet Bonanza slot game artwork showing sweets and fruit in a colourful fantasy world.](/images/slots/sweet-bonanza.jpg)
+![Sweet Bonanza slot artwork showing sweets and fruit in a colourful fantasy setting.](/images/slots/sweet-bonanza.jpg)
 
-A slot built around sweets and fruit in a colourful fantasy world, featuring tumble wins and multipliers.
+Sweet Bonanza by Pragmatic Play uses a 6×5 grid rather than traditional paylines. Wins are formed by landing enough matching symbols anywhere on the grid. Winning symbols then disappear, allowing new symbols to fall into place and potentially create further results in the same spin.
 
-| Provider | Listed features |
-|---|---|
-| Pragmatic Play | symbol groups, Tumble-Cascades, zufällige Multipliers |
+| Provider | Documented mechanics | Check in the loaded version |
+|---|---|---|
+| Pragmatic Play | Symbol groups, Tumble cascades, free spins and multipliers | Scatter rules, paytable and stake limits |
 
+### How the tumbles work
 
-Winning symbols are removed and replaced, allowing consecutive results within one paid spin; multiplier rules vary by game.
+The provider describes wins from groups of 8 to 12 or more matching symbols. Winning symbols are removed and replaced by new symbols falling from above. The sequence can continue while another winning group appears. This is different from a game that evaluates fixed paylines.
 
-### Our analysis
+### Free spins and multipliers
 
-Sweet Bonanza combines fruit-and-candy clusters with tumbles and random multipliers. Its central loop is the repeated symbol drop within a single spin, presented through a bright, distinctive visual theme.
+Four to six Scatter symbols trigger ten free spins, according to the provider's game page. Multiplier symbols valued from 2x to 100x may appear during the feature. Their values are added at the end of a tumble sequence and applied to the win. Exact details should be checked against the supplied game version.
 
-<div class="slot-profile-bonus-cta">
-  <p>Explore bonus terms</p>
-  <a href="/en/slots/#affiliate-title">Explore bonus terms →</a>
-</div>
+### What to compare
 
-## More game profiles
+The useful comparison points are the minimum winning group, how consecutive tumbles are evaluated and when multiplier values are applied. The original Sweet Bonanza should not be confused with separate releases such as Sweet Bonanza Super Scatter or Sweet Bonanza 2500.
 
+**Primary source:** [Pragmatic Play – Sweet Bonanza](https://www.pragmaticplay.com/en/games/sweet-bonanza-slot/).
+
+## Related game profiles
+
+- [Fruit Party]({{< relref "slot-profiles/fruit-party" >}})
 - [Wolf Gold]({{< relref "slot-profiles/wolf-gold" >}})
-- [Mega Moolah]({{< relref "slot-profiles/mega-moolah" >}})
 
-[Back to the full game catalogue]({{< relref "slots" >}})
+[Back to the slot catalogue]({{< relref "slots" >}})

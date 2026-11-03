@@ -1,12 +1,12 @@
 ---
 title: "5 Lions Megaways – Slot profile"
-description: "A slot built around five golden lions in an Asian-inspired temple setting, featuring Megaways reels and free spins."
-seo_title: "5 Lions Megaways: Game mechanics & features | Instant Casino"
+description: "5 Lions Megaways combines variable Megaways reels and cascades with Gold Lion Wilds and seven selectable free-spins options."
+seo_title: "5 Lions Megaways: Wild multipliers and seven bonus options | Beef Casino"
 type: slots
 translationKey: "slot-profile-5-lions-megaways"
 url: "/en/slots/5-lions-megaways/"
 ogImage: "/images/slots/catalog-5-lions-megaways.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,27 +16,28 @@ build:
 
 ![5 Lions Megaways slot game artwork showing five golden lions in an Asian-inspired temple setting.](/images/slots/catalog-5-lions-megaways.webp)
 
-A slot built around five golden lions in an Asian-inspired temple setting, featuring Megaways reels and free spins.
+5 Lions Megaways by Pragmatic Play is an Asian-themed Megaways slot with variable reel heights and cascades. Gold Lion Wilds carry multipliers and can substitute for regular paying symbols. Its bonus lets players choose from several free-spins options rather than entering one fixed feature.
 
-| Provider | Listed features |
-|---|---|
-| Pragmatic Play | Megaways, Free spins |
+| Provider | Documented mechanics | Check in the loaded version |
+|---|---|---|
+| Pragmatic Play | Megaways, Tumble, Gold Lion Wilds with 1x–40x multipliers and seven free-spins options | Bonus Scatter trigger, selected option and Wild multipliers |
 
+### Megaways and cascades
 
-The number of symbols on each reel can vary from spin to spin, changing the available winning ways; the displayed game rules define the exact range.
+The changing number of symbols on each reel alters the available ways to win from spin to spin. After a win, winning symbols disappear and new ones tumble into place. Gold Lion Wilds substitute for other symbols except Scatters and can arrive with a random multiplier from 1x to 40x.
 
-### Our analysis
+### Seven free-spins options
 
-5 Lions Megaways combines a variable-reel Megaways format with an Asian-inspired symbol set and a free-spins feature. Separate the changing ways count from the rules that govern the bonus round.
+Landing three or more Bonus symbols anywhere on the grid triggers the feature. The player then chooses one of seven free-spins options. Depending on the selection, the bonus can combine up to 25 free spins with Wild multipliers of up to 40x. The choice therefore affects both the length of the feature and the multiplier range.
 
-<div class="slot-profile-bonus-cta">
-  <p>Explore bonus terms</p>
-  <a href="/en/slots/#affiliate-title">Explore bonus terms →</a>
-</div>
+### Keep the 5 Lions releases separate
 
-## More game profiles
+5 Lions Megaways is a distinct release from the original 5 Lions, 5 Lions Gold and 5 Lions Reborn. The reel format, Wild mechanic and bonus selection differ between those games. This profile covers the Megaways edition only.
 
-- [Le Bandit]({{< relref "slot-profiles/le-bandit" >}})
-- [Wanted Dead or a Wild]({{< relref "slot-profiles/wanted-dead-or-a-wild" >}})
+**Primary sources:** [Pragmatic Play – 5 Lions Megaways](https://www.pragmaticplay.com/en/games/5-lions-megaways/), [Pragmatic Play – launch announcement](https://www.pragmaticplay.com/en/news/pragmatic-play-recharges-asian-adventure-in-5-lions-megaways/).
 
-[Back to the full game catalogue]({{< relref "slots" >}})
+## Related game profiles
+- [Buffalo King Megaways]({{< relref "slot-profiles/buffalo-king-megaways" >}})
+- [Bonanza]({{< relref "slot-profiles/bonanza" >}})
+
+[Back to the slot catalogue]({{< relref "slots" >}})

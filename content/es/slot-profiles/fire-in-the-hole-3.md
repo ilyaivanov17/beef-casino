@@ -1,12 +1,12 @@
 ---
 title: "Fire in the Hole 3 – perfil de juego"
-description: "Una tragamonedas minera con un tablero que se derrumba. Los Wild xBomb, xSplit y xHole modifican los rodillos; Lucky Wagon Spins ofrece una ronda de bonificación independiente."
-seo_title: "Fire in the Hole 3: mecánicas y funciones | Instant Casino"
+description: "Fire in the Hole 3 se desarrolla en una mina de hielo que se derrumba hasta seis filas, con xBomb, xSplit, xHole y la ronda Lucky Wagon Spins."
+seo_title: "Fire in the Hole 3: Collapsing Mine y xMechanics | Beef Casino"
 type: slots
 translationKey: "slot-profile-fire-in-the-hole-3"
 url: "/es/slots/fire-in-the-hole-3/"
 ogImage: "https://fan-cdn.nolimitcity.com/Press_IMG_Fire_in_The_Hole_3_d2ed4e8c57_7db71b0cf6.png"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,28 +16,32 @@ build:
 
 ![Arte de Fire in the Hole 3 con un minero, dinamita y una mina helada](https://fan-cdn.nolimitcity.com/Press_IMG_Fire_in_The_Hole_3_d2ed4e8c57_7db71b0cf6.png)
 
-Fire in the Hole 3 transcurre en una mina helada cuyo tablero cambia con cada derrumbe. Los Wild xBomb y las funciones xSplit y xHole afectan a los símbolos y rodillos; Lucky Wagon Spins es una bonificación independiente.
+Fire in the Hole 3, de Nolimit City, transcurre en una mina helada cuyo tablero cambia con sucesivos derrumbes. La partida comienza con tres filas activas; cada colapso abre otra, hasta un máximo de seis.
 
-| Proveedor | Mecánicas registradas |
-|---|---|
-| Nolimit City | Collapsing Mine, xBomb, xSplit, xHole, Wild Mining, Lucky Wagon Spins |
+| Proveedor | Mecánicas documentadas | Qué revisar en la versión cargada |
+|---|---|---|
+| Nolimit City | Collapsing Mine, Wild xBomb, xSplit, xHole, Wild Mining y Lucky Wagon Spins | Activadores de colapso, interacción de símbolos y entrada al bonus |
 
-### Qué comprobar antes de jugar
+### El ciclo de Collapsing Mine
 
-La ayuda debe aclarar qué activa el derrumbe de la mina, cómo interactúan las xMechanics y qué condiciones se aplican a Lucky Wagon Spins.
+Un colapso puede activarse mediante un premio, una explosión xBomb, Wild Mining o xHole. Los símbolos ganadores desaparecen, los restantes caen y otros nuevos pueden entrar desde arriba. Cada colapso amplía el tablero con una fila adicional.
 
-### Análisis editorial
+### Qué hacen las xMechanics
 
-A diferencia de una tragamonedas de cascadas convencional, los derrumbes pueden abrir filas adicionales. Nolimit City también describe funciones ocultas en bloques de hielo y potenciadores en la bonificación. [Información oficial del juego](https://nolimitcity.com/posts/fire-in-the-hole-3-now-live)
+xBomb es un Wild que puede eliminar símbolos adyacentes. Su valor aumenta el multiplicador de premio para el siguiente colapso. xSplit divide los símbolos de su rodillo y duplica sus valores. xHole absorbe símbolos normales y vuelve a distribuir sus versiones divididas; el espacio que deja libre activa otro colapso.
 
-<div class="slot-profile-bonus-cta">
-  <p>Ver condiciones de bonos</p>
-  <a href="/es/slots/#affiliate-title">Ver condiciones de bonos →</a>
-</div>
+### Wild Mining y funciones ocultas
 
-## Más perfiles de juegos
+Wild Mining puede activarse cuando entre tres y seis símbolos iguales se alinean horizontal o verticalmente, siempre que no estén activas determinadas funciones. Al retirar esos símbolos pueden aparecer más Wilds y producirse nuevos colapsos. Los bloques de hielo también pueden ocultar funciones que solo se revelan al despejar el hielo.
 
+### Lucky Wagon Spins
+
+Entre tres y cinco símbolos Bonus activan Lucky Wagon Spins con dos, tres o cuatro filas abiertas al inicio. Seis símbolos Bonus pueden garantizar un Persistent Dwarf. Después, las monedas y los potenciadores modifican los valores de la zona de bonus. Confirma la secuencia exacta en la ayuda de la versión cargada.
+
+**Fuentes primarias:** [Nolimit City – Fire in the Hole 3](https://nolimitcity.com/games/fire-in-the-hole-3), [Nolimit City – lanzamiento de Fire in the Hole 3](https://nolimitcity.com/posts/fire-in-the-hole-3-now-live).
+
+## Perfiles relacionados
 - [Razor Shark]({{< relref "slot-profiles/razor-shark" >}})
 - [Pink Elephants 2 – Reborn]({{< relref "slot-profiles/pink-elephants-2-reborn" >}})
 
-[Volver al catálogo completo de juegos]({{< relref "slots" >}})
+[Volver al catálogo de slots]({{< relref "slots" >}})

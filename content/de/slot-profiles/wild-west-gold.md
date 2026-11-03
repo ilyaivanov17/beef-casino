@@ -1,12 +1,12 @@
 ---
 title: "Wild West Gold – Slot-Profil"
-description: "Ein Western-Slot mit Sticky Wilds, Multiplikatoren und Respins."
-seo_title: "Wild West Gold: Spielmechanik & Funktionen | Instant Casino"
+description: "Wild West Gold nutzt 5×4-Walzen mit 40 Gewinnlinien, Wild-Multiplikatoren von 2x bis 5x und klebenden Wilds in Freispielen."
+seo_title: "Wild West Gold: Wild-Multiplikatoren und Freispiele | Beef Casino"
 type: slots
 translationKey: "slot-profile-wild-west-gold"
 url: "/slots/wild-west-gold/"
 ogImage: "/images/slots/catalog-wild-west-gold.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,37 +16,28 @@ build:
 
 ![Wild West Gold Spielgrafik mit Cowboys und Gold im Wilden Westen.](/images/slots/catalog-wild-west-gold.webp)
 
-### Kurz erklärt
+Wild West Gold von Pragmatic Play ist ein 5×4-Western-Slot mit 40 Gewinnlinien. Wild-Symbole tragen zufällige Multiplikatoren und können im Bonusspiel auf den Walzen kleben bleiben. Damit unterscheidet sich die Freispiele-Phase deutlich vom Grundspiel.
 
-Wild West Gold verbindet ein Western-Thema mit Sticky Wilds, Multiplikatoren und Respins. Diese Funktionen können den Verlauf einer Runde beeinflussen.
+| Anbieter | Dokumentierte Mechanik | In der geladenen Version prüfen |
+|---|---|---|
+| Pragmatic Play | 5×4-Walzen, 40 Gewinnlinien, 2x/3x/5x-Wilds, Scatter und Sticky Wilds | Gewinnlinien, Scatter-Regeln und Multiplikator-Abrechnung |
 
-### Spielprofil
+### Wild-Multiplikatoren im Grundspiel
 
-| Anbieter | Hinterlegte Funktionen |
-|---|---|
-| Pragmatic Play | Sticky Wilds, Multiplikatoren, Respins |
+Wild-Symbole erscheinen mit 2x-, 3x- oder 5x-Multiplikatoren. Treffen mehrere Wilds gleichzeitig in einer Gewinnkombination, werden ihre Multiplikatoren addiert und auf den Liniengewinn angewendet.
 
-### Was du vor dem Start wissen solltest
+### Freispiele und sticky Wilds
 
-Öffne die Hilfe und Auszahlungstabelle der tatsächlich geladenen Spielversion. Prüfe dort Auslöser, Ablauf und Grenzen der genannten Funktionen sowie gegebenenfalls RTP-Einstellung und Einsatzbereich. Diese Angaben können je nach Version und Betreiber abweichen; nicht dokumentierte Werte werden hier nicht ergänzt.
+Drei Scatter lösen zunächst acht Freispiele aus. Während des Bonus können zwei bis fünf weitere Scatter zusätzliche vier bis zwanzig Freispiele gewähren. Die Multiplikator-Wilds bleiben in dieser Phase auf den Walzen stehen und können so in späteren Spins erneut an Gewinnen teilnehmen.
 
-### Mechanik im Fokus
+### Nicht mit Megaways-Varianten verwechseln
 
-Wichtig ist, die Auslöser und Reihenfolge der Sonderfunktionen zu prüfen: Wann bleiben Wilds liegen, wann wird ein Respin gestartet und auf welche Gewinne wirkt ein Multiplikator? Verlasse dich dafür auf die Regeln im geöffneten Spiel.
+Wild West Gold ist nicht dasselbe Spiel wie Wild West Gold Megaways oder Wild West Gold Blazing Bounty. Diese eigenständigen Veröffentlichungen haben andere Walzenlayouts und Bonusregeln. Für dieses Profil gelten die Regeln des ursprünglichen 5×4-Titels.
 
+**Primärquelle:** [Pragmatic Play – Wild West Gold](https://www.pragmaticplay.com/en/games/wild-west-gold-slot/).
 
----
-
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Bonusangebote ansehen</p>
-  <a href="/slots/#de-affiliate-title">Bonusangebote ansehen →</a>
-</div>
-
-## Weitere Spielprofile
-
+## Ähnliche Spielprofile
 - [Starlight Princess]({{< relref "slot-profiles/starlight-princess" >}})
 - [Buffalo King Megaways]({{< relref "slot-profiles/buffalo-king-megaways" >}})
 
-[Zum vollständigen Spielekatalog]({{< relref "slots" >}})
+[Zurück zum Slot-Katalog]({{< relref "slots" >}})

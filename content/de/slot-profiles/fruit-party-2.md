@@ -1,12 +1,12 @@
 ---
 title: "Fruit Party 2 – Slot-Profil"
-description: "Ein Frucht-Cluster-Slot mit weiterentwickelten Wild- und Multiplikatoreffekten sowie Freispielen."
-seo_title: "Fruit Party 2: Spielmechanik & Funktionen | Instant Casino"
+description: "Fruit Party 2 erweitert Cluster-Kaskaden um Wild-Symbole, deren Multiplikatoren sich über weitere Treffer entwickeln können."
+seo_title: "Fruit Party 2: Wild-Multiplikatoren und Freispiele | Beef Casino"
 type: slots
 translationKey: "slot-profile-fruit-party-2"
 url: "/slots/fruit-party-2/"
 ogImage: "/images/slots/catalog-fruit-party-2.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,37 +16,26 @@ build:
 
 ![Fruit Party 2 Spielgrafik mit bunte Früchte und eine sonnige Fantasiewelt.](/images/slots/catalog-fruit-party-2.webp)
 
-### Kurz erklärt
+Fruit Party 2 von Pragmatic Play baut auf dem Cluster- und Tumble-Prinzip des Vorgängers auf, ergänzt es aber um Wild-Symbole mit ansteigenden Multiplikatoren. Wichtig ist deshalb auch, welche Wilds nach einem Treffer auf dem Feld bleiben.
 
-Fruit Party 2 knüpft an das Frucht- und Cluster-Thema an. Das Profil nennt weiterentwickelte Wild- und Multiplikatoreffekte sowie Freispiele.
+| Anbieter | Dokumentierte Mechanik | In der Spielversion prüfen |
+|---|---|---|
+| Pragmatic Play | Tumble-Cluster, progressive Wild-Multiplikatoren, Freispiele und Retrigger | Scatter-Anzahl, Free-Spin-Zahl und Wild-Regeln |
 
-### Spielprofil
+### Wilds im Basisspiel
 
-| Anbieter | Hinterlegte Funktionen |
-|---|---|
-| Pragmatic Play | Cluster-Auszahlungen, Wild- und Multiplikatoreffekte, Freispiele |
+Ein Gewinncluster kann zufällig ein Wild mit 2x-Multiplikator hinterlassen. Bei späteren Kaskaden kann es erneut erscheinen und seinen Multiplikator bis auf 256x verdoppeln. Mehrere Wild-Multiplikatoren innerhalb eines Clusters werden addiert.
 
-### Was du vor dem Start wissen solltest
+### Freispiele
 
-Öffne die Hilfe und Auszahlungstabelle der tatsächlich geladenen Spielversion. Prüfe dort Auslöser, Ablauf und Grenzen der genannten Funktionen sowie gegebenenfalls RTP-Einstellung und Einsatzbereich. Diese Angaben können je nach Version und Betreiber abweichen; nicht dokumentierte Werte werden hier nicht ergänzt.
+Drei bis sieben Scatter lösen laut Anbieter 10 bis 25 Freispiele aus. Die zufälligen Wild-Multiplikatoren beginnen dort bei 3x und können bis 729x steigen. Drei oder mehr zusätzliche Scatter bringen fünf weitere Freispiele.
 
-### Mechanik im Fokus
+### Unterschied zum Vorgänger
 
-Für die Einordnung sind Cluster-Auszahlungen, Wild-Funktionen und Multiplikatoren getrennt zu prüfen. Die Spielhilfe erklärt, wie diese Elemente zusammenspielen und welche Bedingungen für Freispiele gelten.
+Fruit Party 2 verändert vor allem die Rolle der Wilds. Vergleiche, wann Multiplikatoren entstehen, ob sie bei Kaskaden wachsen und wie mehrere Werte in einem Cluster verrechnet werden. **Quelle:** [Pragmatic Play – Fruit Party 2](https://www.pragmaticplay.com/en/games/fruit-party-2/).
 
+## Ähnliche Spiele
+- [Fruit Party]({{< relref "slot-profiles/fruit-party" >}})
+- [Sweet Bonanza]({{< relref "slot-profiles/sweet-bonanza" >}})
 
----
-
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Bonusangebote ansehen</p>
-  <a href="/slots/#de-affiliate-title">Bonusangebote ansehen →</a>
-</div>
-
-## Weitere Spielprofile
-
-- [Gates of Olympus]({{< relref "slot-profiles/gates-of-olympus" >}})
-- [Gonzo's Quest]({{< relref "slot-profiles/gonzos-quest" >}})
-
-[Zum vollständigen Spielekatalog]({{< relref "slots" >}})
+[Zurück zum Slot-Katalog]({{< relref "slots" >}})

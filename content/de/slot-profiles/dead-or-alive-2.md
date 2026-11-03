@@ -1,12 +1,12 @@
 ---
 title: "Dead or Alive 2 – Slot-Profil"
-description: "Ein Western-Slot mit mehreren auswählbaren Freispiele-Modi."
-seo_title: "Dead or Alive 2: Spielmechanik & Funktionen | Instant Casino"
+description: "Dead or Alive 2 bietet ein 5×3-Layout mit neun Gewinnlinien und drei auswählbaren Freispiele-Modi: Old Saloon, High Noon Saloon und Train Heist."
+seo_title: "Dead or Alive 2: drei Freispiele-Modi im Überblick | Beef Casino"
 type: slots
 translationKey: "slot-profile-dead-or-alive-2"
 url: "/slots/dead-or-alive-2/"
 ogImage: "/images/slots/catalog-dead-or-alive-2.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,37 +16,32 @@ build:
 
 ![Dead or Alive 2 Spielgrafik mit eine staubige Westernstadt und Revolverhelden.](/images/slots/catalog-dead-or-alive-2.webp)
 
-### Kurz erklärt
+Dead or Alive 2 von NetEnt ist ein Western-Slot mit fünf Walzen, drei Reihen und neun Gewinnlinien. Drei Scatter starten zwölf Freispiele. Vor der Bonusphase wird einer von drei Modi gewählt, die Wild-Symbole und Multiplikatoren auf unterschiedliche Weise einsetzen.
 
-Dead or Alive 2 greift das Western-Thema auf und bietet mehrere auswählbare Freispiele-Modi. Damit steht die Auswahl beziehungsweise Ausgestaltung der Bonusrunde im Mittelpunkt des Profils.
+| Anbieter | Dokumentierte Mechanik | In der geladenen Version prüfen |
+|---|---|---|
+| NetEnt | 5×3-Walzen, 9 Gewinnlinien, Scatter-Gewinne, Outlaw-Wilds und drei Freispiele-Modi | Moduswahl, Sticky-Wild-Regeln und Retrigger |
 
-### Spielprofil
+### Wilds und Scatter-Gewinne
 
-| Anbieter | Hinterlegte Funktionen |
-|---|---|
-| NetEnt | Mehrere auswählbare Freispiele-Modi |
+Die fünf Outlaw-Symbole fungieren als Wilds und ersetzen andere Gewinnsymbole auf einer Gewinnlinie. Scatter können auch außerhalb einer Gewinnlinie direkte Gewinne auslösen; drei oder mehr Scatter starten zusätzlich die Freispiele. Die genaue Abrechnung und Einsatzbasis sollten in der Spielhilfe der geladenen Version geprüft werden.
 
-### Was du vor dem Start wissen solltest
+### Drei Varianten der Freispiele
 
-Öffne die Hilfe und Auszahlungstabelle der tatsächlich geladenen Spielversion. Prüfe dort Auslöser, Ablauf und Grenzen der genannten Funktionen sowie gegebenenfalls RTP-Einstellung und Einsatzbereich. Diese Angaben können je nach Version und Betreiber abweichen; nicht dokumentierte Werte werden hier nicht ergänzt.
+**Old Saloon** wendet einen 2x-Gewinnmultiplikator auf alle Gewinne an. Zwei Sticky Wilds auf den Walzen lösen fünf zusätzliche Freispiele aus.
 
-### Mechanik im Fokus
+**High Noon Saloon** verwandelt Wilds in Multiplikator-Wilds. Zwei Wilds auf derselben Walze können ein Double Multiplier Wild bilden, drei ein Triple Multiplier Wild. Sticky-Wild-Symbole auf allen Walzen können weitere fünf Freispiele gewähren.
 
-Vergleiche die verfügbaren Freispiele-Modi anhand der Spielhilfe. Entscheidend sind ihre jeweiligen Auslöser, Unterschiede im Ablauf und die Regeln, nach denen Gewinne während der Bonusrunde berechnet werden.
+**Train Heist** füllt eine Fortschrittsanzeige mit jedem gelandeten Wild um einen Schritt. Bei 16 Schritten erreicht der Gewinnmultiplikator 16x und es werden fünf weitere Freispiele vergeben.
 
+### Warum die Moduswahl zählt
 
----
+Die drei Freispiele-Modi sind keine bloßen Varianten derselben Runde: Sie unterscheiden sich bei Multiplikatoren, Sticky Wilds und der Art, wie zusätzliche Freispiele entstehen. Vergleiche deshalb die Regeln des ausgewählten Modus statt nur die Anzahl der Freispiele.
 
+**Primärquelle:** [NetEnt – Dead or Alive 2](https://netent.com/games/dead-or-alive-2).
 
-
-<div class="slot-profile-bonus-cta">
-  <p>Bonusangebote ansehen</p>
-  <a href="/slots/#de-affiliate-title">Bonusangebote ansehen →</a>
-</div>
-
-## Weitere Spielprofile
-
+## Ähnliche Spielprofile
 - [Twin Spin]({{< relref "slot-profiles/twin-spin" >}})
-- [Hand of Anubis]({{< relref "slot-profiles/hand-of-anubis" >}})
+- [Wild West Gold]({{< relref "slot-profiles/wild-west-gold" >}})
 
-[Zum vollständigen Spielekatalog]({{< relref "slots" >}})
+[Zurück zum Slot-Katalog]({{< relref "slots" >}})
