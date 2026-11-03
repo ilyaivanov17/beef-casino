@@ -1,12 +1,12 @@
 ---
 title: "Bonanza – Slot-Profil"
-description: "Ein Megaways-Slot mit wechselnder Walzenhöhe, Kaskaden und einer eigenen Freispiele-Funktion."
-seo_title: "Bonanza: Spielmechanik & Funktionen | Instant Casino"
+description: "Bonanza verbindet variable Megaways-Walzen mit Dual-Reaction-Kaskaden und Freispielen, deren Multiplikator mit jeder Reaktion steigt."
+seo_title: "Bonanza: Megaways, Dual Reactions und Freispiele | Beef Casino"
 type: slots
 translationKey: "slot-profile-bonanza"
 url: "/slots/bonanza/"
 ogImage: "/images/slots/bonanza-cover.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 aliases:
   - "/catalog/slots/bonanza/"
@@ -17,38 +17,28 @@ build:
 
 ![Bonanza Spielgrafik mit rotem Edelstein und goldener Schrift auf einem hölzernen Schild](/images/slots/bonanza-cover.webp)
 
-Bonanza von Big Time Gaming nutzt das Megaways-Prinzip mit variabler Walzenhöhe und Kaskaden. Die Freispiele bilden eine eigene Bonusphase. Die genauen Auslöser und Regeln sind in der Hilfe der geladenen Spielversion zu prüfen.
+Bonanza von Big Time Gaming kombiniert sechs Megaways-Walzen mit Dual Reactions. Gewinnsymbole lösen Reaktionen aus, bei denen neue Symbole nicht nur von oben, sondern auch von rechts in das Spielfeld gelangen. Dadurch kann ein einzelner Spin mehrere aufeinanderfolgende Gewinnprüfungen enthalten.
 
-### Spielprofil
+| Anbieter | Dokumentierte Mechanik | In der geladenen Version prüfen |
+|---|---|---|
+| Big Time Gaming | Bis zu 117.649 Megaways, Dual Reactions, GOLD-Scatter und Freispiele | Scatter-Anzahl, Reaktionsregeln und Bonus-Multiplikator |
 
-| Anbieter | RTP (theoretisch) | Volatilität | Einsatzbereich | Funktionen |
-|---|---:|---|---|---|
-| Big Time Gaming | 96.1 % | Mittel | 0.1–50 EUR | Megaways, Kaskaden, Freispiele |
+### Dual Reactions und Megaways
 
-### Was die Zahlen aussagen – und was nicht
+Die variable Höhe der Walzen bestimmt die Zahl möglicher Gewinnwege pro Spin. Dual Reactions erweitert das übliche Kaskadenprinzip: Neue Symbole können von oben und von rechts nachrücken. Die Kombination aus beiden Systemen unterscheidet Bonanza von klassischen Linien-Slots.
 
-RTP ist ein theoretischer Wert über sehr viele Spielrunden. Er sagt nicht voraus, was in einer einzelnen Runde oder während einer kurzen Sitzung passiert. Auch die angegebene Volatilität ist keine Aussage darüber, ob du gewinnen wirst.
+### Freispiele und das Wort GOLD
 
-### Was du vor dem Start wissen solltest
+Vier Scatter bilden laut Anbieter das Wort GOLD und starten zwölf Freispiele. Jeder zusätzliche Scatter gewährt fünf weitere Freispiele. Während der Freispiele löst jeder Gewinn eine weitere Reaktion aus; mit jeder Reaktion steigt der Gewinnmultiplikator um eins. Der Anbieter beschreibt für diese Funktion keinen festen Multiplikator-Deckel.
 
-Öffne vor dem Spielen die Auszahlungstabelle. Dort findest du die Symbolwerte, die Bedingungen für Sonderfunktionen und gegebenenfalls Regeln für Freispiele oder Jackpots. Lege ein festes Budget fest und spiele nur, wenn dies an deinem Aufenthaltsort erlaubt ist.
+### Was beim Vergleich wichtig ist
 
----
+Prüfe getrennt, wie viele Megaways ein Spin erzeugt und wie Dual Reactions die nächste Symbolanordnung verändert. Im Bonus ist vor allem relevant, wie Reaktionen gezählt und Multiplikatoren weitergeführt werden. RTP und Einsatzbedingungen können je nach Konfiguration variieren.
 
-### Mechanik im Fokus
+**Primärquellen:** [Big Time Gaming – Bonanza](https://www.bigtimegaming.com/games/bonanza/), [Bonanza – Spielmechanik und Funktionen](https://beta.bigtimegaming.com/games/bonanza).
 
-Bonanza sollte nicht als Cluster-Slot beschrieben werden: Das prägende Merkmal ist Megaways mit variabler Walzenhöhe. In der Grundrunde sind die wechselnde Zahl der Gewinnwege und die Kaskaden getrennt zu betrachten. Für die Freispiele ist zusätzlich zu prüfen, wie der Multiplikator aufgebaut wird und wann die Bonusphase endet.
+## Ähnliche Spielprofile
+- [Temple Tumble]({{< relref "slot-profiles/temple-tumble" >}})
+- [Bigger Bass Bonanza]({{< relref "slot-profiles/bigger-bass-bonanza" >}})
 
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Bonusangebote ansehen</p>
-  <a href="/slots/#de-affiliate-title">Bonusangebote ansehen →</a>
-</div>
-
-## Weitere Spielprofile
-
-- [Book of Dead]({{< relref "slot-profiles/book-of-dead" >}})
-- [Dragon's Luck]({{< relref "slot-profiles/dragons-luck" >}})
-
-[Zum vollständigen Spielekatalog]({{< relref "slots" >}})
+[Zurück zum Slot-Katalog]({{< relref "slots" >}})
