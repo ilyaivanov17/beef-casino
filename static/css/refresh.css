@@ -444,3 +444,11 @@ td,th { border-color:rgba(190,207,222,.12); }
   .slot-search-panel { padding:8px; }
   .slot-search-field { min-width:0; }
 }
+
+/* Search field proportions for desktop and touch devices. */
+.slot-search-field { min-height:62px; }
+.slot-catalog-search { min-height:58px; }
+@media (max-width:767px) {
+  .slot-search-field { min-height:56px; }
+  .slot-catalog-search { min-height:52px; }
+}
