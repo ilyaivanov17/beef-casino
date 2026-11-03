@@ -36,6 +36,11 @@
       {{ if eq $variant "proof-first" }}{{ partial "cta-row.html" (dict "slot" "hero_cta") }}{{ partial "screenshots.html" . }}{{ end }}
       {{ if eq $variant "editorial" }}{{ partial "screenshots.html" . }}{{ end }}
     {{ end }}
+    {{ if eq .Params.tool "game-comparison" }}
+      {{ partial "game-comparison.html" . }}
+    {{ else if eq .Params.tool "bonus-calculator" }}
+      {{ partial "bonus-calculator.html" . }}
+    {{ end }}
     <div class="editorial-layout">
       {{ if .TableOfContents }}
       <aside class="editorial-toc" aria-label="{{ if eq .Site.Language.Lang "de" }}Inhaltsverzeichnis{{ else if eq .Site.Language.Lang "ja" }}目次{{ else if eq .Site.Language.Lang "es" }}Índice{{ else if eq .Site.Language.Lang "pt" }}Índice{{ else if eq .Site.Language.Lang "pl" }}Spis treści{{ else }}Contents{{ end }}">
@@ -50,6 +55,13 @@
     {{ if hasPrefix $translationKey "slot-profile-" }}{{ partial "slot-profile-expert-analysis.html" . }}{{ end }}
     {{ if eq $variant "compact" }}{{ partial "cta-row.html" (dict "slot" "hero_cta") }}{{ partial "screenshots.html" . }}{{ end }}
     {{ if in (slice "account-help" "payments") .File.BaseFileName }}{{ partial "promo-codes.html" . }}{{ end }}
+    {{ if eq .File.BaseFileName "bonuses" }}
+      <a class="tool-promo-card" href="{{ "bonus-calculator/" | relLangURL }}">
+        <span class="tool-promo-icon" aria-hidden="true">∑</span>
+        <span><strong>{{ if eq .Site.Language.Lang "de" }}Bonus-Rechner öffnen{{ else if eq .Site.Language.Lang "en" }}Open the bonus calculator{{ else if eq .Site.Language.Lang "pl" }}Otwórz kalkulator bonusu{{ else if eq .Site.Language.Lang "es" }}Abrir la calculadora de bonos{{ else if eq .Site.Language.Lang "pt" }}Abrir a calculadora de bónus{{ else }}ボーナス計算機を開く{{ end }}</strong><small>{{ if eq .Site.Language.Lang "de" }}Umsatz, Spielebeitrag und offenen Betrag live berechnen{{ else if eq .Site.Language.Lang "en" }}Estimate wagering, game contribution and what remains{{ else if eq .Site.Language.Lang "pl" }}Oblicz obrót, udział gry i pozostałą kwotę{{ else if eq .Site.Language.Lang "es" }}Calcula el requisito, la contribución y lo pendiente{{ else if eq .Site.Language.Lang "pt" }}Calcule o requisito, a contribuição e o valor em falta{{ else }}賭け条件・ゲーム寄与率・残りの必要額を計算{{ end }}</small></span>
+        <span class="tool-promo-arrow" aria-hidden="true">→</span>
+      </a>
+    {{ end }}
     {{ partial "faq-block.html" . }}
     {{ partial "related-links.html" . }}
     <div class="editorial-bottom-cta">{{ partial "cta-row.html" (dict "slot" "footer_cta") }}</div>

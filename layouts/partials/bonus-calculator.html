@@ -1,0 +1,94 @@
+{{ $lang := .Site.Language.Lang }}
+<section class="interactive-tool bonus-calculator-tool" data-bonus-lab data-lang="{{ $lang }}"
+  data-locale="{{ if eq $lang "de" }}de-DE{{ else if eq $lang "en" }}en-IE{{ else if eq $lang "pl" }}pl-PL{{ else if eq $lang "es" }}es-ES{{ else if eq $lang "pt" }}pt-PT{{ else }}ja-JP{{ end }}"
+  data-zero-contribution="{{ if eq $lang "de" }}Dieses Spiel zählt nicht zum Bonusumsatz.{{ else if eq $lang "en" }}This game does not contribute to bonus wagering.{{ else if eq $lang "pl" }}Ta gra nie wlicza się do obrotu bonusu.{{ else if eq $lang "es" }}Este juego no contribuye al requisito de apuesta.{{ else if eq $lang "pt" }}Este jogo não contribui para o requisito de aposta.{{ else }}このゲームはボーナス賭け条件の対象外です。{{ end }}"
+  data-remaining-label="{{ if eq $lang "de" }}Noch erforderliches Einsatzvolumen{{ else if eq $lang "en" }}Estimated remaining stake volume{{ else if eq $lang "pl" }}Szacowany pozostały obrót stawkami{{ else if eq $lang "es" }}Volumen de apuesta restante estimado{{ else if eq $lang "pt" }}Volume de apostas restante estimado{{ else }}残りの推定ベット総額{{ end }}">
+  <div class="bonus-calc-hero">
+    <div class="bonus-calc-hero-copy">
+      <span class="tool-eyebrow">{{ if eq $lang "de" }}BEEF · BONUS-WERKZEUG{{ else if eq $lang "en" }}BEEF · BONUS TOOL{{ else if eq $lang "pl" }}BEEF · NARZĘDZIE BONUSOWE{{ else if eq $lang "es" }}BEEF · HERRAMIENTA DE BONOS{{ else if eq $lang "pt" }}BEEF · FERRAMENTA DE BÓNUS{{ else }}BEEF · ボーナスツール{{ end }}</span>
+      <h2>{{ if eq $lang "de" }}Verstehe den Umsatz. Nicht nur den Bonus.{{ else if eq $lang "en" }}See the wagering behind the offer.{{ else if eq $lang "pl" }}Poznaj wymagany obrót, nie tylko kwotę bonusu.{{ else if eq $lang "es" }}Entiende el requisito de apuesta, no solo el bono.{{ else if eq $lang "pt" }}Veja o requisito de aposta, não apenas o bónus.{{ else }}ボーナス額だけでなく、賭け条件を確認{{ end }}</h2>
+      <p>{{ if eq $lang "de" }}Passe Einzahlung, Bonus und Umsatzbedingungen an. Das Ergebnis aktualisiert sich sofort – transparent und ohne Anmeldung.{{ else if eq $lang "en" }}Adjust your deposit, bonus and wagering terms. The estimate updates instantly, with no account or sign-up needed.{{ else if eq $lang "pl" }}Dostosuj depozyt, bonus i warunki obrotu. Wynik aktualizuje się natychmiast, bez rejestracji.{{ else if eq $lang "es" }}Ajusta el depósito, el bono y los requisitos. El cálculo se actualiza al instante y sin registro.{{ else if eq $lang "pt" }}Ajuste o depósito, o bónus e as condições. O cálculo é atualizado de imediato, sem registo.{{ else }}入金額、ボーナス額、賭け条件を調整すると、結果がすぐに更新されます。登録は不要です。{{ end }}</p>
+    </div>
+    <div class="bonus-calc-hero-art" aria-hidden="true">
+      <div class="bonus-calc-orbit bonus-calc-orbit-one"></div>
+      <div class="bonus-calc-orbit bonus-calc-orbit-two"></div>
+      <img src="{{ "/images/guides/bonuses.svg" | relURL }}" alt="" width="180" height="124" decoding="async">
+      <span>35×</span>
+    </div>
+  </div>
+
+  <div class="bonus-calc-layout">
+    <section class="bonus-calc-input-panel" aria-label="{{ if eq $lang "de" }}Bonusdaten{{ else if eq $lang "en" }}Bonus details{{ else if eq $lang "pl" }}Dane bonusu{{ else if eq $lang "es" }}Datos del bono{{ else if eq $lang "pt" }}Dados do bónus{{ else }}ボーナス条件{{ end }}">
+      <div class="bonus-calc-panel-head">
+        <div><span class="tool-eyebrow">{{ if eq $lang "de" }}DEINE ANGABEN{{ else if eq $lang "en" }}YOUR INPUTS{{ else if eq $lang "pl" }}TWOJE DANE{{ else if eq $lang "es" }}TUS DATOS{{ else if eq $lang "pt" }}OS SEUS DADOS{{ else }}入力項目{{ end }}</span>
+        <h3>{{ if eq $lang "de" }}Bonus einstellen{{ else if eq $lang "en" }}Set your bonus terms{{ else if eq $lang "pl" }}Ustaw warunki bonusu{{ else if eq $lang "es" }}Configura las condiciones{{ else if eq $lang "pt" }}Defina as condições{{ else }}ボーナス条件を設定{{ end }}</h3></div>
+        <span class="bonus-calc-step">01 / 04</span>
+      </div>
+
+      <div class="calc-control-group">
+        <div class="calc-control-head"><label for="calc-deposit-range">{{ if eq $lang "de" }}Deine Einzahlung{{ else if eq $lang "en" }}Your deposit{{ else if eq $lang "pl" }}Twój depozyt{{ else if eq $lang "es" }}Tu depósito{{ else if eq $lang "pt" }}O seu depósito{{ else }}入金額{{ end }}</label><output data-calc-view="deposit">100 €</output></div>
+        <input id="calc-deposit-range" type="range" min="0" max="5000" step="10" value="100" data-calc-range="deposit">
+        <div class="calc-number-row"><span>{{ if eq $lang "de" }}Einzahlungsbetrag{{ else if eq $lang "en" }}Deposit amount{{ else if eq $lang "pl" }}Kwota depozytu{{ else if eq $lang "es" }}Importe del depósito{{ else if eq $lang "pt" }}Valor do depósito{{ else }}入金額{{ end }}</span><div class="calc-number-input"><input type="number" min="0" max="5000" step="10" value="100" data-calc-number="deposit" aria-label="{{ if eq $lang "de" }}Einzahlung in Euro{{ else if eq $lang "en" }}Deposit in euro{{ else if eq $lang "pl" }}Depozyt w euro{{ else if eq $lang "es" }}Depósito en euros{{ else if eq $lang "pt" }}Depósito em euros{{ else }}ユーロ建て入金額{{ end }}"><span>€</span></div></div>
+      </div>
+
+      <div class="calc-control-group">
+        <div class="calc-control-head"><label for="calc-bonus-range">{{ if eq $lang "de" }}Bonusbetrag{{ else if eq $lang "en" }}Bonus amount{{ else if eq $lang "pl" }}Kwota bonusu{{ else if eq $lang "es" }}Importe del bono{{ else if eq $lang "pt" }}Valor do bónus{{ else }}ボーナス額{{ end }}</label><output data-calc-view="bonus">100 €</output></div>
+        <input id="calc-bonus-range" type="range" min="0" max="5000" step="10" value="100" data-calc-range="bonus">
+        <div class="calc-number-row"><span>{{ if eq $lang "de" }}Bonus in Euro{{ else if eq $lang "en" }}Bonus in euro{{ else if eq $lang "pl" }}Bonus w euro{{ else if eq $lang "es" }}Bono en euros{{ else if eq $lang "pt" }}Bónus em euros{{ else }}ボーナス額（ユーロ）{{ end }}</span><div class="calc-number-input"><input type="number" min="0" max="5000" step="10" value="100" data-calc-number="bonus" aria-label="{{ if eq $lang "de" }}Bonusbetrag in Euro{{ else if eq $lang "en" }}Bonus amount in euro{{ else if eq $lang "pl" }}Kwota bonusu w euro{{ else if eq $lang "es" }}Importe del bono en euros{{ else if eq $lang "pt" }}Valor do bónus em euros{{ else }}ボーナス額（ユーロ）{{ end }}"><span>€</span></div></div>
+      </div>
+
+      <div class="calc-divider"></div>
+      <div class="calc-control-group">
+        <div class="calc-control-head"><label for="calc-wager-range">{{ if eq $lang "de" }}Umsatzanforderung{{ else if eq $lang "en" }}Wagering requirement{{ else if eq $lang "pl" }}Wymóg obrotu{{ else if eq $lang "es" }}Requisito de apuesta{{ else if eq $lang "pt" }}Requisito de aposta{{ else }}賭け条件{{ end }}</label><output data-calc-view="wager">35×</output></div>
+        <input id="calc-wager-range" type="range" min="1" max="100" step="1" value="35" data-calc-range="wager">
+        <div class="calc-range-ends"><span>1×</span><span>100×</span></div>
+      </div>
+
+      <div class="calc-control-group">
+        <div class="calc-control-head"><label for="calc-contribution-range">{{ if eq $lang "de" }}Spielbeitrag zum Umsatz{{ else if eq $lang "en" }}Game contribution{{ else if eq $lang "pl" }}Udział gry w obrocie{{ else if eq $lang "es" }}Contribución del juego{{ else if eq $lang "pt" }}Contribuição do jogo{{ else }}ゲームの対象割合{{ end }}</label><output data-calc-view="contribution">100 %</output></div>
+        <input id="calc-contribution-range" type="range" min="0" max="100" step="5" value="100" data-calc-range="contribution">
+        <div class="calc-range-ends"><span>0 %</span><span>100 %</span></div>
+        <p class="calc-field-hint">{{ if eq $lang "de" }}Prüfe den tatsächlichen Spielebeitrag in den Bonusbedingungen.{{ else if eq $lang "en" }}Check the actual game contribution in the bonus terms.{{ else if eq $lang "pl" }}Sprawdź faktyczny udział gry w regulaminie bonusu.{{ else if eq $lang "es" }}Comprueba la contribución real del juego en las condiciones.{{ else if eq $lang "pt" }}Confirme a contribuição real do jogo nas condições.{{ else }}実際のゲーム寄与率をボーナス規約で確認してください。{{ end }}</p>
+      </div>
+
+      <div class="calc-control-group calc-basis-group">
+        <label for="calc-basis">{{ if eq $lang "de" }}Worauf wird der Umsatz berechnet?{{ else if eq $lang "en" }}Which amount is subject to wagering?{{ else if eq $lang "pl" }}Od jakiej kwoty liczony jest obrót?{{ else if eq $lang "es" }}¿Sobre qué importe se calcula el requisito?{{ else if eq $lang "pt" }}Sobre que valor é calculado o requisito?{{ else }}賭け条件の計算対象{{ end }}</label>
+        <select id="calc-basis" data-calc-basis>
+          <option value="bonus">{{ if eq $lang "de" }}Nur der Bonusbetrag{{ else if eq $lang "en" }}Bonus amount only{{ else if eq $lang "pl" }}Tylko kwota bonusu{{ else if eq $lang "es" }}Solo el importe del bono{{ else if eq $lang "pt" }}Apenas o valor do bónus{{ else }}ボーナス額のみ{{ end }}</option>
+          <option value="deposit_bonus">{{ if eq $lang "de" }}Einzahlung + Bonus{{ else if eq $lang "en" }}Deposit + bonus{{ else if eq $lang "pl" }}Depozyt + bonus{{ else if eq $lang "es" }}Depósito + bono{{ else if eq $lang "pt" }}Depósito + bónus{{ else }}入金＋ボーナス{{ end }}</option>
+        </select>
+      </div>
+
+      <div class="calc-control-group calc-progress-control">
+        <div class="calc-control-head"><label for="calc-progress-range">{{ if eq $lang "de" }}Bereits erfüllter Umsatz{{ else if eq $lang "en" }}Wagering already completed{{ else if eq $lang "pl" }}Zrealizowany obrót{{ else if eq $lang "es" }}Requisito ya completado{{ else if eq $lang "pt" }}Requisito já cumprido{{ else }}達成済みの賭け条件{{ end }}</label><output data-calc-view="progress">0 %</output></div>
+        <input id="calc-progress-range" type="range" min="0" max="100" step="1" value="0" data-calc-range="progress">
+        <div class="calc-range-ends"><span>0 %</span><span>100 %</span></div>
+      </div>
+      <div class="calc-form-actions"><button type="button" class="tool-text-button" data-calc-reset>{{ if eq $lang "de" }}Auf Standardwerte zurücksetzen{{ else if eq $lang "en" }}Reset to defaults{{ else if eq $lang "pl" }}Przywróć wartości domyślne{{ else if eq $lang "es" }}Restablecer valores{{ else if eq $lang "pt" }}Repor valores padrão{{ else }}初期値に戻す{{ end }}</button><span>{{ if eq $lang "de" }}Live-Berechnung{{ else if eq $lang "en" }}Live calculation{{ else if eq $lang "pl" }}Obliczenia na żywo{{ else if eq $lang "es" }}Cálculo en directo{{ else if eq $lang "pt" }}Cálculo em direto{{ else }}リアルタイム計算{{ end }}</span></div>
+    </section>
+
+    <aside class="bonus-calc-result-panel" aria-live="polite">
+      <div class="calc-result-topline"><span>{{ if eq $lang "de" }}DEINE BERECHNUNG{{ else if eq $lang "en" }}YOUR ESTIMATE{{ else if eq $lang "pl" }}TWOJE WYLICZENIE{{ else if eq $lang "es" }}TU CÁLCULO{{ else if eq $lang "pt" }}O SEU CÁLCULO{{ else }}計算結果{{ end }}</span><i></i></div>
+      <div class="calc-result-ring" data-calc-ring style="--calc-progress:0deg"><div><strong data-calc-output="progress">0 %</strong><small>{{ if eq $lang "de" }}erfüllt{{ else if eq $lang "en" }}completed{{ else if eq $lang "pl" }}wykonano{{ else if eq $lang "es" }}completado{{ else if eq $lang "pt" }}concluído{{ else }}達成{{ end }}</small></div></div>
+      <p class="calc-result-label">{{ if eq $lang "de" }}Noch erforderliches Einsatzvolumen{{ else if eq $lang "en" }}Estimated remaining stake volume{{ else if eq $lang "pl" }}Szacowany pozostały obrót stawkami{{ else if eq $lang "es" }}Volumen de apuesta restante estimado{{ else if eq $lang "pt" }}Volume de apostas restante estimado{{ else }}残りの推定ベット総額{{ end }}</p>
+      <strong class="calc-result-hero" data-calc-output="remaining-stakes">3.500,00 €</strong>
+      <span class="calc-result-caption">{{ if eq $lang "de" }}bei der gewählten Spielegewichtung{{ else if eq $lang "en" }}at the selected game contribution{{ else if eq $lang "pl" }}przy wybranym udziale gry{{ else if eq $lang "es" }}con la contribución seleccionada{{ else if eq $lang "pt" }}com a contribuição selecionada{{ else }}選択したゲーム寄与率の場合{{ end }}</span>
+      <div class="calc-result-divider"></div>
+      <div class="calc-result-breakdown">
+        <div><span>{{ if eq $lang "de" }}Umsatzbasis{{ else if eq $lang "en" }}Wagering base{{ else if eq $lang "pl" }}Podstawa obrotu{{ else if eq $lang "es" }}Base del requisito{{ else if eq $lang "pt" }}Base do requisito{{ else }}賭け条件の基準額{{ end }}</span><strong data-calc-output="base">100,00 €</strong></div>
+        <div><span>{{ if eq $lang "de" }}Erforderlicher Umsatz{{ else if eq $lang "en" }}Required wagering{{ else if eq $lang "pl" }}Wymagany obrót{{ else if eq $lang "es" }}Requisito total{{ else if eq $lang "pt" }}Requisito total{{ else }}必要な賭け額{{ end }}</span><strong data-calc-output="required">3.500,00 €</strong></div>
+        <div><span>{{ if eq $lang "de" }}Noch offener Umsatz{{ else if eq $lang "en" }}Remaining wagering{{ else if eq $lang "pl" }}Pozostały obrót{{ else if eq $lang "es" }}Requisito pendiente{{ else if eq $lang "pt" }}Requisito em falta{{ else }}残りの賭け額{{ end }}</span><strong data-calc-output="remaining">3.500,00 €</strong></div>
+      </div>
+      <div class="calc-progress-track"><span data-calc-progress-bar style="width:0%"></span></div>
+      <p class="calc-result-note" data-calc-note>{{ if eq $lang "de" }}Schätzung auf Basis deiner Eingaben. Prüfe immer die vollständigen Bonusbedingungen.{{ else if eq $lang "en" }}An estimate based on your inputs. Always check the full bonus terms.{{ else if eq $lang "pl" }}Szacunek na podstawie danych. Zawsze sprawdź pełny regulamin bonusu.{{ else if eq $lang "es" }}Estimación basada en tus datos. Consulta siempre las condiciones completas.{{ else if eq $lang "pt" }}Estimativa baseada nos seus dados. Consulte sempre as condições completas.{{ else }}入力内容に基づく概算です。必ずボーナス規約全体を確認してください。{{ end }}</p>
+      <a class="calc-terms-link" href="{{ "bonuses/" | relLangURL }}">{{ if eq $lang "de" }}Bonusbedingungen verstehen{{ else if eq $lang "en" }}Understand bonus terms{{ else if eq $lang "pl" }}Poznaj warunki bonusów{{ else if eq $lang "es" }}Entender las condiciones{{ else if eq $lang "pt" }}Entender as condições{{ else }}ボーナス条件を理解する{{ end }} <span aria-hidden="true">→</span></a>
+    </aside>
+  </div>
+
+  <div class="bonus-calc-method-card">
+    <div class="calc-method-icon" aria-hidden="true">∑</div>
+    <div><strong>{{ if eq $lang "de" }}So rechnet der Bonus-Rechner{{ else if eq $lang "en" }}How the calculator works{{ else if eq $lang "pl" }}Jak działa kalkulator{{ else if eq $lang "es" }}Cómo funciona el cálculo{{ else if eq $lang "pt" }}Como funciona o cálculo{{ else }}計算方法{{ end }}</strong>
+      <p>{{ if eq $lang "de" }}Umsatzbasis × Umsatzmultiplikator = erforderlicher Umsatz. Der erforderliche Umsatz wird anschließend durch den Spielebeitrag geteilt, um das geschätzte Einsatzvolumen zu zeigen.{{ else if eq $lang "en" }}Wagering base × wagering multiplier = required wagering. That figure is divided by the selected game contribution to estimate the total stake volume.{{ else if eq $lang "pl" }}Podstawa obrotu × mnożnik = wymagany obrót. Następnie wynik dzielony jest przez udział gry, aby oszacować łączną wartość stawek.{{ else if eq $lang "es" }}Base × multiplicador = requisito total. Después se divide por la contribución del juego para estimar el volumen de apuestas.{{ else if eq $lang "pt" }}Base × multiplicador = requisito total. Depois, divide-se pela contribuição do jogo para estimar o volume de apostas.{{ else }}賭け条件の基準額×倍率＝必要な賭け額。その金額をゲーム寄与率で割り、必要なベット総額を推定します。{{ end }}</p>
+    </div>
+  </div>
+</section>

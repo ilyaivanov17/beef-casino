@@ -481,4 +481,364 @@
       if (recommendation) recommendation.hidden = false;
     });
   });
+
+  /* Premium bonus calculator: live, localized and transparent about the formula. */
+  document.querySelectorAll('[data-bonus-lab]').forEach(function (calculator) {
+    var lang = calculator.getAttribute('data-lang') || 'en';
+    var locale = calculator.getAttribute('data-locale') || 'en-IE';
+    var ranges = {};
+    var numbers = {};
+    ['deposit', 'bonus'].forEach(function (key) {
+      ranges[key] = calculator.querySelector('[data-calc-range="' + key + '"]');
+      numbers[key] = calculator.querySelector('[data-calc-number="' + key + '"]');
+    });
+    ['wager', 'contribution', 'progress'].forEach(function (key) {
+      ranges[key] = calculator.querySelector('[data-calc-range="' + key + '"]');
+    });
+    var basis = calculator.querySelector('[data-calc-basis]');
+    var defaultNote = calculator.querySelector('[data-calc-note]');
+    var defaultNoteText = defaultNote ? defaultNote.textContent : '';
+    var labels = {
+      de: { zero: 'Dieses Spiel zählt nicht zum Bonusumsatz.', done: 'Der angegebene Umsatz ist vollständig erfüllt.' },
+      en: { zero: 'This game does not contribute to bonus wagering.', done: 'The stated wagering requirement is fully completed.' },
+      pl: { zero: 'Ta gra nie wlicza się do obrotu bonusu.', done: 'Wskazany wymóg obrotu został w pełni zrealizowany.' },
+      es: { zero: 'Este juego no contribuye al requisito de apuesta.', done: 'El requisito indicado se ha completado.' },
+      pt: { zero: 'Este jogo não contribui para o requisito de aposta.', done: 'O requisito indicado foi totalmente cumprido.' },
+      ja: { zero: 'このゲームはボーナス賭け条件の対象外です。', done: '指定された賭け条件はすべて達成されています。' }
+    };
+    var text = labels[lang] || labels.en;
+
+    function number(value, digits) {
+      return new Intl.NumberFormat(locale, { maximumFractionDigits: digits === undefined ? 2 : digits }).format(value);
+    }
+    function euro(value) {
+      return new Intl.NumberFormat(locale, { style: 'currency', currency: 'EUR', maximumFractionDigits: 2 }).format(value);
+    }
+    function read(key) {
+      var field = ranges[key];
+      var value = field ? Number(field.value) : 0;
+      return Number.isFinite(value) ? value : 0;
+    }
+    function setOutput(name, value) {
+      var output = calculator.querySelector('[data-calc-output="' + name + '"]');
+      if (output) output.textContent = value;
+    }
+    function setView(name, value) {
+      var output = calculator.querySelector('[data-calc-view="' + name + '"]');
+      if (output) output.textContent = value;
+    }
+    function update() {
+      var deposit = read('deposit');
+      var bonus = read('bonus');
+      var wager = read('wager');
+      var contribution = read('contribution');
+      var progress = read('progress');
+      var calculationBase = basis && basis.value === 'deposit_bonus' ? deposit + bonus : bonus;
+      var required = calculationBase * wager;
+      var completed = required * (progress / 100);
+      var remaining = Math.max(0, required - completed);
+      var remainingStakes = contribution > 0 ? remaining / (contribution / 100) : null;
+
+      setView('deposit', euro(deposit));
+      setView('bonus', euro(bonus));
+      setView('wager', number(wager, 0) + '×');
+      setView('contribution', number(contribution, 0) + ' %');
+      setView('progress', number(progress, 0) + ' %');
+
+      setOutput('base', euro(calculationBase));
+      setOutput('required', euro(required));
+      setOutput('remaining', euro(remaining));
+      setOutput('remaining-stakes', remainingStakes === null ? '—' : euro(remainingStakes));
+      setOutput('progress', number(progress, 0) + ' %');
+
+      var ring = calculator.querySelector('[data-calc-ring]');
+      if (ring) ring.style.setProperty('--calc-progress', (progress * 3.6) + 'deg');
+      var bar = calculator.querySelector('[data-calc-progress-bar]');
+      if (bar) bar.style.width = Math.min(100, Math.max(0, progress)) + '%';
+
+      if (defaultNote) {
+        if (contribution === 0) defaultNote.textContent = calculator.getAttribute('data-zero-contribution') || text.zero;
+        else if (required > 0 && progress >= 100) defaultNote.textContent = text.done;
+        else defaultNote.textContent = defaultNoteText;
+      }
+    }
+
+    Object.keys(ranges).forEach(function (key) {
+      var range = ranges[key];
+      if (!range) return;
+      range.addEventListener('input', function () {
+        if (numbers[key]) numbers[key].value = range.value;
+        update();
+      });
+    });
+    Object.keys(numbers).forEach(function (key) {
+      var field = numbers[key];
+      if (!field) return;
+      field.addEventListener('input', function () {
+        var range = ranges[key];
+        if (!range) return;
+        var parsed = Number(field.value);
+        if (!Number.isFinite(parsed)) parsed = 0;
+        var min = Number(range.min || 0);
+        var max = Number(range.max || 100000);
+        parsed = Math.min(max, Math.max(min, parsed));
+        range.value = String(parsed);
+        update();
+      });
+      field.addEventListener('change', function () {
+        var range = ranges[key];
+        if (range) field.value = range.value;
+        update();
+      });
+    });
+    if (basis) basis.addEventListener('change', update);
+    var reset = calculator.querySelector('[data-calc-reset]');
+    if (reset) reset.addEventListener('click', function () {
+      Object.keys(ranges).forEach(function (key) {
+        if (ranges[key]) ranges[key].value = ranges[key].defaultValue;
+        if (numbers[key] && ranges[key]) numbers[key].value = ranges[key].defaultValue;
+      });
+      if (basis) basis.value = 'bonus';
+      update();
+    });
+    update();
+  });
+
+  /* Interactive side-by-side slot comparison (2–4 games from the local catalogue). */
+  document.querySelectorAll('[data-game-comparison]').forEach(function (root) {
+    var select = root.querySelector('[data-compare-select]');
+    var search = root.querySelector('[data-compare-search]');
+    var add = root.querySelector('[data-compare-add]');
+    var selectedWrap = root.querySelector('[data-compare-selected]');
+    var tableWrap = root.querySelector('[data-compare-table-wrap]');
+    var feedback = root.querySelector('[data-compare-feedback]');
+    var count = root.querySelector('[data-compare-count]');
+    var reset = root.querySelector('[data-compare-reset]');
+    if (!select || !selectedWrap || !tableWrap) return;
+
+    var maxGames = 4;
+    var selected = [];
+    var missing = root.getAttribute('data-missing') || 'Not published';
+    var labels = {
+      provider: root.getAttribute('data-label-provider') || 'Provider',
+      rtp: root.getAttribute('data-label-rtp') || 'RTP',
+      volatility: root.getAttribute('data-label-volatility') || 'Volatility',
+      stake: root.getAttribute('data-label-stake') || 'Stake range',
+      mechanics: root.getAttribute('data-label-mechanics') || 'Mechanics & features',
+      profile: root.getAttribute('data-label-profile') || 'Game profile'
+    };
+    var volatilityLabels = {
+      high: root.getAttribute('data-vol-high') || 'High',
+      medium: root.getAttribute('data-vol-medium') || 'Medium',
+      low: root.getAttribute('data-vol-low') || 'Low'
+    };
+    var messages = {
+      minimum: root.getAttribute('data-at-least-two') || 'Choose at least two games to compare.',
+      duplicate: root.getAttribute('data-already-added') || 'This game is already selected.',
+      limit: root.getAttribute('data-limit-reached') || 'You can compare up to four games.',
+      remove: root.getAttribute('data-remove-label') || 'Remove'
+    };
+    var localeMap = { de: 'de-DE', en: 'en-IE', pl: 'pl-PL', es: 'es-ES', pt: 'pt-PT', ja: 'ja-JP' };
+    var locale = localeMap[root.getAttribute('data-lang')] || 'en-IE';
+
+    function optionFor(slug) {
+      return Array.prototype.find.call(select.options, function (option) { return option.value === slug; }) || null;
+    }
+    function gameFromOption(option) {
+      return {
+        slug: option.value,
+        name: option.dataset.name || option.textContent,
+        provider: option.dataset.provider || '',
+        image: option.dataset.image || '',
+        alt: option.dataset.alt || option.dataset.name || '',
+        rtp: option.dataset.rtp || '',
+        volatility: option.dataset.volatility || '',
+        minStake: option.dataset.minStake || '',
+        maxStake: option.dataset.maxStake || '',
+        label: option.dataset.label || '',
+        profile: option.dataset.profile || '#'
+      };
+    }
+    function currencyAmount(value) {
+      return new Intl.NumberFormat(locale, { minimumFractionDigits: 0, maximumFractionDigits: 2 }).format(value) + ' €';
+    }
+    function appendCell(row, value, className) {
+      var cell = document.createElement('td');
+      if (className) cell.className = className;
+      cell.textContent = value;
+      row.appendChild(cell);
+      return cell;
+    }
+    function setFeedback(message) {
+      if (feedback) feedback.textContent = message || '';
+    }
+    function renderCards() {
+      selectedWrap.textContent = '';
+      selected.forEach(function (game) {
+        var card = document.createElement('article');
+        card.className = 'compare-selected-card';
+        var image = document.createElement('img');
+        image.src = game.image;
+        image.alt = game.alt;
+        image.loading = 'lazy';
+        image.decoding = 'async';
+        var details = document.createElement('div');
+        details.className = 'compare-selected-copy';
+        var provider = document.createElement('small');
+        provider.textContent = game.provider;
+        var name = document.createElement('strong');
+        name.textContent = game.name;
+        details.appendChild(provider);
+        details.appendChild(name);
+        var remove = document.createElement('button');
+        remove.type = 'button';
+        remove.className = 'compare-remove-button';
+        remove.textContent = '×';
+        remove.setAttribute('aria-label', messages.remove + ': ' + game.name);
+        remove.addEventListener('click', function () {
+          selected = selected.filter(function (item) { return item.slug !== game.slug; });
+          setFeedback('');
+          render();
+        });
+        card.appendChild(image);
+        card.appendChild(details);
+        card.appendChild(remove);
+        selectedWrap.appendChild(card);
+      });
+    }
+    function buildTable() {
+      tableWrap.textContent = '';
+      if (selected.length < 2) {
+        var placeholder = document.createElement('div');
+        placeholder.className = 'compare-table-placeholder';
+        placeholder.textContent = messages.minimum;
+        tableWrap.appendChild(placeholder);
+        return;
+      }
+      var scroll = document.createElement('div');
+      scroll.className = 'compare-table-scroll-inner';
+      var table = document.createElement('table');
+      table.className = 'compare-data-table';
+      table.setAttribute('aria-label', labels.profile);
+
+      var thead = document.createElement('thead');
+      var headerRow = document.createElement('tr');
+      var corner = document.createElement('th');
+      corner.scope = 'col';
+      corner.textContent = '';
+      headerRow.appendChild(corner);
+      selected.forEach(function (game) {
+        var th = document.createElement('th');
+        th.scope = 'col';
+        var title = document.createElement('span');
+        title.className = 'compare-table-game-title';
+        title.textContent = game.name;
+        th.appendChild(title);
+        headerRow.appendChild(th);
+      });
+      thead.appendChild(headerRow);
+      table.appendChild(thead);
+
+      var rows = [
+        { key: 'provider', label: labels.provider, value: function (g) { return g.provider || missing; } },
+        { key: 'rtp', label: labels.rtp, value: function (g) { return g.rtp ? numberFormat(Number(g.rtp)) + ' %' : missing; } },
+        { key: 'volatility', label: labels.volatility, value: function (g) { return g.volatility ? (volatilityLabels[g.volatility] || g.volatility) : missing; } },
+        { key: 'stake', label: labels.stake, value: function (g) { return g.minStake !== '' && g.maxStake !== '' ? currencyAmount(Number(g.minStake)) + ' – ' + currencyAmount(Number(g.maxStake)) : missing; } },
+        { key: 'mechanics', label: labels.mechanics, value: function (g) { return g.label || missing; } }
+      ];
+      function numberFormat(value) {
+        return new Intl.NumberFormat(locale, { maximumFractionDigits: 2 }).format(value);
+      }
+      var tbody = document.createElement('tbody');
+      rows.forEach(function (definition) {
+        var row = document.createElement('tr');
+        var heading = document.createElement('th');
+        heading.scope = 'row';
+        heading.textContent = definition.label;
+        row.appendChild(heading);
+        selected.forEach(function (game) {
+          var cell = appendCell(row, definition.value(game), definition.key === 'rtp' ? 'compare-numeric-cell' : '');
+          if (cell.textContent === missing) cell.classList.add('compare-missing-value');
+        });
+        tbody.appendChild(row);
+      });
+      var profileRow = document.createElement('tr');
+      var profileHeading = document.createElement('th');
+      profileHeading.scope = 'row';
+      profileHeading.textContent = labels.profile;
+      profileRow.appendChild(profileHeading);
+      selected.forEach(function (game) {
+        var cell = document.createElement('td');
+        var link = document.createElement('a');
+        link.href = game.profile;
+        link.className = 'compare-profile-link';
+        link.textContent = root.getAttribute('data-lang') === 'de' ? 'Profil öffnen →' :
+          root.getAttribute('data-lang') === 'ja' ? 'プロフィールを見る →' :
+          root.getAttribute('data-lang') === 'pl' ? 'Otwórz profil →' :
+          root.getAttribute('data-lang') === 'es' ? 'Ver perfil →' :
+          root.getAttribute('data-lang') === 'pt' ? 'Ver perfil →' : 'View profile →';
+        cell.appendChild(link);
+        profileRow.appendChild(cell);
+      });
+      tbody.appendChild(profileRow);
+      table.appendChild(tbody);
+      scroll.appendChild(table);
+      tableWrap.appendChild(scroll);
+    }
+    function render() {
+      renderCards();
+      buildTable();
+      if (count) count.textContent = selected.length + ' / ' + maxGames;
+      if (add) add.disabled = selected.length >= maxGames || !select.value;
+    }
+    if (search) {
+      search.addEventListener('input', function () {
+        var query = search.value.trim().toLocaleLowerCase();
+        Array.prototype.forEach.call(select.options, function (option) {
+          var matches = !query || option.textContent.toLocaleLowerCase().indexOf(query) !== -1;
+          option.hidden = !matches;
+        });
+        var current = optionFor(select.value);
+        if (current && current.hidden) {
+          var firstVisible = Array.prototype.find.call(select.options, function (option) { return !option.hidden; });
+          if (firstVisible) select.value = firstVisible.value;
+        }
+        if (add) add.disabled = selected.length >= maxGames || !select.value;
+      });
+    }
+    if (add) {
+      add.addEventListener('click', function () {
+        var option = optionFor(select.value);
+        if (!option) return;
+        if (selected.some(function (game) { return game.slug === option.value; })) {
+          setFeedback(messages.duplicate);
+          return;
+        }
+        if (selected.length >= maxGames) {
+          setFeedback(messages.limit);
+          return;
+        }
+        selected.push(gameFromOption(option));
+        setFeedback('');
+        render();
+      });
+    }
+    if (reset) {
+      reset.addEventListener('click', function () {
+        selected = [];
+        root.getAttribute('data-default-games').split(',').forEach(function (slug) {
+          var option = optionFor(slug.trim());
+          if (option) selected.push(gameFromOption(option));
+        });
+        setFeedback('');
+        render();
+      });
+    }
+    (root.getAttribute('data-default-games') || 'bigger-bass-bonanza,book-of-dead').split(',').forEach(function (slug) {
+      var option = optionFor(slug.trim());
+      if (option) selected.push(gameFromOption(option));
+    });
+    render();
+  });
+
 })();
