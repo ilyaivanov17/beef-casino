@@ -43,6 +43,9 @@ menu:
 - name: Comparación de juegos
   pageRef: /game-comparison
   weight: 45
+- name: Autores
+  pageRef: /authors
+  weight: 55
 - name: Cuenta y FAQ
   pageRef: /account-help
   weight: 50
@@ -62,6 +65,9 @@ footer_areas:
 - name: FAQ
   pageRef: /account-help
   weight: 40
+- name: Autores
+  pageRef: /authors
+  weight: 50
 footer_legal:
 - name: Información legal
   pageRef: /legal
@@ -293,7 +299,7 @@ ui:
 seo_title: Política editorial y método de revisión | Beef Casino
 verification_note: Las ofertas, la disponibilidad, los métodos de pago y los límites pueden variar según el
   país, la cuenta y la información actual del proveedor. Comprueba las condiciones aplicables antes de operar.
-lastmod: '2026-10-28'
+lastmod: '2026-11-03'
 ---
 
 ## Política editorial y método de revisión
