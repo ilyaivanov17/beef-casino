@@ -20,13 +20,7 @@
 /*.bak /404.html 404
 /*.sql /404.html 404
 
-# Keep unverified individual author biographies out of legacy URLs: return to the noindex directory.
-/authors/:slug/ /authors/ 301
-/en/authors/:slug/ /en/authors/ 301
-/pl/authors/:slug/ /pl/authors/ 301
-/es/authors/:slug/ /es/authors/ 301
-/pt/authors/:slug/ /pt/authors/ 301
-/ja/authors/:slug/ /ja/authors/ 301
+# Publisher-confirmed author profiles are served at their canonical language-specific URLs.
 # Localized legacy editorial routes now resolve to the corresponding About page.
 /en/editorial-policy/ /en/about/ 301
 /en/contacts/ /en/about/ 301
