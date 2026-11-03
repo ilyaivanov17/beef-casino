@@ -48,11 +48,11 @@ disableKinds = ['taxonomy', 'term']
     weight = 6
 [params]
   # Public editorial pages are indexable; unpublished author source files remain excluded from output.
-  productionReady = true
+  productionReady = false
   indexingEnabled = true
   authorProfilesIndexable = true  # Publisher-confirmed author profiles are public and indexable.
   showExternalRatings = false
-  affiliatePolicy = 'affiliate-links' # Owner-confirmed affiliate disclosure policy.
+  affiliatePolicy = '' # Select only after affiliate-link inventory and disclosures are verified.
   googleAnalyticsID = ''
 
 
