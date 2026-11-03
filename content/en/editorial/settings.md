@@ -43,6 +43,9 @@ menu:
 - name: Game comparison
   pageRef: /game-comparison
   weight: 45
+- name: Authors
+  pageRef: /authors
+  weight: 55
 - name: Account & FAQ
   pageRef: /account-help
   weight: 50
@@ -62,6 +65,9 @@ footer_areas:
 - name: FAQ
   pageRef: /account-help
   weight: 40
+- name: Authors
+  pageRef: /authors
+  weight: 50
 footer_legal:
 - name: Legal information
   pageRef: /legal
@@ -290,7 +296,7 @@ ui:
 seo_title: Editorial policy and review method | Beef Casino
 verification_note: Offers, availability, payment routes and limits can vary by country, account and the provider’s
   current display. Check the terms that apply to you before a transaction.
-lastmod: '2026-10-28'
+lastmod: '2026-11-03'
 ---
 
 ## Editorial policy and review method
