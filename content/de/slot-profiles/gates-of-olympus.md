@@ -14,10 +14,15 @@ build:
   list: always
 ---
 
+
 ![Gates of Olympus Spielgrafik mit Zeus und einen prachtvollen Tempel auf dem Olymp.](/images/slots/catalog-gates-of-olympus.webp)
 
 Gates of Olympus von Pragmatic Play verlegt das Spielgeschehen in die Welt der griechischen Mythologie. Für die Mechanik sind Treffergruppen an beliebigen Positionen, Kaskaden und Multiplikator-Symbole entscheidend. Achte darauf, die Originalfassung nicht mit anderen Titeln der Reihe zu verwechseln.
 
+
+| Anbieter | Dokumentierte Mechaniken | In der Version prüfen |
+|---|---|---|
+| Pragmatic Play | Symbolgruppen, Kaskaden, Multiplikatoren, Freispiele | Exakte Edition, Multiplikatorregeln und Bonusbedingungen |
 ### Treffer und Kaskaden
 
 In der Beschreibung des Anbieters führen passende Symbolgruppen an beliebigen Stellen des Spielfelds zu einem Gewinn. Gewinnsymbole verschwinden anschließend, und neue Symbole fallen nach. Dadurch kann eine einzelne bezahlte Drehung mehrere aufeinanderfolgende Kaskaden enthalten. Die genaue Mindestanzahl und die Wertung sollten in der Hilfe der geladenen Version geprüft werden.
@@ -42,3 +47,4 @@ Der wichtigste Vergleichspunkt ist das Zusammenspiel aus Symbolgruppen, Kaskaden
 - [Starlight Princess]({{< relref "slot-profiles/starlight-princess" >}})
 
 [Zum vollständigen Slot-Katalog]({{< relref "slots" >}})
+
