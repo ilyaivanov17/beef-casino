@@ -23,6 +23,16 @@ El contenido es información editorial. Antes de publicar, los datos de RTP, bon
 
 ## Contacto con la redacción
 
+**Equipo editorial de Beef Casino**
+
+Correo electrónico: [info@beef-casino.com](mailto:info@beef-casino.com)
+
+Sede editorial: Malta.
+
+Este sitio es un portal informativo y comparativo, no un operador de juego. Para asuntos de cuentas, depósitos, retiradas o bonos, contacta con el operador correspondiente.
+
+
+
 **Estado del contacto:** la entidad responsable y un canal operativo de contacto editorial aún no se han verificado, por lo que no se publican datos de contacto.
 
 Esta página no puede recibir consultas actualmente. No envíes datos personales ni información confidencial. Antes de publicar, deben confirmarse e incluirse la identidad de la entidad responsable y los datos de contacto válidos.
