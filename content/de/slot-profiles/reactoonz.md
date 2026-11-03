@@ -1,12 +1,12 @@
 ---
 title: "Reactoonz – Slot-Profil"
-description: "Ein Cluster-Slot mit außerirdischen Figuren und der Quantum-Leap-Funktion."
-seo_title: "Reactoonz: Spielmechanik & Funktionen | Instant Casino"
+description: "Reactoonz nutzt ein 7×7-Clusterfeld mit Flux-Capacitor-Wilds und einem Gargantoon-Energiemeter, das bis zu fünf Quantum-Funktionen auslöst."
+seo_title: "Reactoonz: Cluster, Gargantoon und Quantum Leap | Beef Casino"
 type: slots
 translationKey: "slot-profile-reactoonz"
 url: "/slots/reactoonz/"
 ogImage: "/images/slots/catalog-reactoonz.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,37 +16,28 @@ build:
 
 ![Reactoonz Spielgrafik mit bunte Außerirdische in einer Weltraumwelt.](/images/slots/catalog-reactoonz.webp)
 
-### Kurz erklärt
+Reactoonz von Play'n GO ist ein Grid-Slot mit einem 7×7-Feld statt klassischer Gewinnlinien. Treffer entstehen durch Gruppen von mindestens fünf gleichen Aliens. Gewinnsymbole verschwinden anschließend, während neue Figuren von oben nachrücken können.
 
-Reactoonz ist ein Cluster-Slot mit außerirdischen Figuren und der Quantum-Leap-Funktion. Gewinne entstehen nicht über klassische Gewinnlinien, sondern über zusammenhängende Symbolgruppen.
+| Anbieter | Dokumentierte Mechanik | In der geladenen Version prüfen |
+|---|---|---|
+| Play'n GO | 7×7-Cluster, Flux Capacitor Wilds, Gargantoon-Energie und Quantum Leap | Mindestgröße des Clusters, Energieanzeige und Reihenfolge der Quantum-Funktionen |
 
-### Spielprofil
+### Cluster und Flux Capacitors
 
-| Anbieter | Hinterlegte Funktionen |
-|---|---|
-| Play'n GO | Cluster-Auszahlungen, Quantum Leap |
+Fünf oder mehr gleiche Aliens bilden einen Gewinncluster. Die Flux Capacitors fungieren als Wilds und können passende Gruppen ergänzen. Nach einem Treffer werden die beteiligten Aliens entfernt und durch neue Symbole ersetzt. Dadurch können in einer Runde weitere Cluster entstehen.
 
-### Was du vor dem Start wissen solltest
+### Gargantoon lädt sich auf
 
-Öffne die Hilfe und Auszahlungstabelle der tatsächlich geladenen Spielversion. Prüfe dort Auslöser, Ablauf und Grenzen der genannten Funktionen sowie gegebenenfalls RTP-Einstellung und Einsatzbereich. Diese Angaben können je nach Version und Betreiber abweichen; nicht dokumentierte Werte werden hier nicht ergänzt.
+Jeder gewinnende Cluster überträgt Energie an Gargantoon. Wenn die Anzeige vollständig geladen ist, wächst die Figur und springt mit Quantum Leap in die Mitte des Spielfelds. Dort wird sie vollständig wild und löst eine Kettenreaktion aus.
 
-### Mechanik im Fokus
+### Die Quantum-Funktionen
 
-Achte auf die Mindestgröße eines Clusters, den Ablauf nach einem Gewinn und die Rolle der Quantum-Leap-Funktion. Die Spielhilfe sollte erklären, wann sie aktiviert wird und wie sich der Spielzustand dadurch verändert.
+Die Quantum-Reaktion kann eine Folge von bis zu fünf Sonderfunktionen auslösen. Welche Effekte im Einzelnen erscheinen, hängt von der Spielmechanik und der geladenen Version ab. Das Profil beschreibt deshalb die Funktionsfolge, nicht eine garantierte Anzahl oder Höhe von Gewinnen.
 
+**Primärquelle:** [Play'n GO – Reactoonz](https://www.playngo.com/games/reactoonz).
 
----
+## Ähnliche Spielprofile
+- [Temple Tumble]({{< relref "slot-profiles/temple-tumble" >}})
+- [Legacy of Dead]({{< relref "slot-profiles/legacy-of-dead" >}})
 
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Bonusangebote ansehen</p>
-  <a href="/slots/#de-affiliate-title">Bonusangebote ansehen →</a>
-</div>
-
-## Weitere Spielprofile
-
-- [Wild West Gold]({{< relref "slot-profiles/wild-west-gold" >}})
-- [Starlight Princess]({{< relref "slot-profiles/starlight-princess" >}})
-
-[Zum vollständigen Spielekatalog]({{< relref "slots" >}})
+[Zurück zum Slot-Katalog]({{< relref "slots" >}})
