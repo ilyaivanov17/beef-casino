@@ -31,4 +31,4 @@ La volatilidad describe el patrón de variación de los resultados, no la probab
 
 El RTP, la volatilidad y el rango de apuesta solo aparecen cuando están documentados en el perfil correspondiente. No se deducen datos ausentes a partir de juegos similares. Consulta la ayuda y la tabla de pagos de la versión que se haya cargado.
 
-Explora [todos los perfiles](/slots/) o abre la [calculadora de bonos](/bonus-calculator/).
+Explora [todos los perfiles](/es/slots/) o abre la [calculadora de bonos](/es/bonus-calculator/).
