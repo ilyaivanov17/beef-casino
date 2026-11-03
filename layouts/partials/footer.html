@@ -1,21 +1,20 @@
 {{ $settings := (site.GetPage "/editorial/settings").Params }}
 <footer class="site-footer">
   <div class="container mx-auto px-4 py-12">
-    <section class="footer-feature glass-strong rounded-2xl p-8 mb-12">
+    <section class="footer-feature">
       <div class="footer-feature-copy">
+        <div class="footer-brand-lockup"><span class="sidebar-brand-mark" aria-hidden="true">B</span><span class="sidebar-brand-word">BEEF<span>.</span></span></div>
         <span class="footer-eyebrow">{{ partial "t.html" "independent_portal" }}</span>
         <h2>{{ $settings.brand }}</h2>
         <p>{{ partial "t.html" "affiliate_notice" }}</p>
       </div>
-      {{ with $settings.affiliate_link }}<a href="{{ . }}" class="lobby-gold-cta">{{ $settings.affiliate_cta_bonus }} <span aria-hidden="true">↗</span></a>{{ end }}
+      <div class="footer-feature-side">
+        <span class="footer-feature-chip"><i></i> {{ if eq .Site.Language.Lang "de" }}UNABHÄNGIGE INFORMATIONEN{{ else if eq .Site.Language.Lang "en" }}INDEPENDENT INFORMATION{{ else if eq .Site.Language.Lang "es" }}INFORMACIÓN INDEPENDIENTE{{ else if eq .Site.Language.Lang "pt" }}INFORMAÇÃO INDEPENDENTE{{ else if eq .Site.Language.Lang "ja" }}独立した情報{{ else }}NIEZALEŻNE INFORMACJE{{ end }}</span>
+        {{ with $settings.affiliate_link }}<a href="{{ . }}" class="lobby-gold-cta">{{ $settings.affiliate_cta_bonus }} <span aria-hidden="true">↗</span></a>{{ end }}
+      </div>
     </section>
-    <div class="footer-shortcuts">
-      <a href="{{ "about/" | relLangURL }}">{{ partial "t.html" "editorial_team" }} <span aria-hidden="true">↗</span></a>
-      <a href="{{ "authors/" | relLangURL }}">{{ partial "t.html" "authors" }} <span aria-hidden="true">↗</span></a>
-    </div>
     <div class="footer-grid">
       <div class="footer-brand-column">
-        <a href="{{ .Site.Home.RelPermalink }}" class="footer-brand">{{ $settings.brand }}<span>.</span></a>
         <p>{{ $settings.description }}</p>
         <p class="footer-verification">{{ partial "t.html" "verification_note" }}</p>
       </div>
@@ -24,6 +23,7 @@
       </ul></div>
       <div><h3>{{ partial "t.html" "legal" }}</h3><ul>
         {{ range $settings.footer_legal }}<li><a href="{{ .pageRef | relLangURL }}">{{ .name }}</a></li>{{ end }}
+        <li><a href="{{ "responsible-gaming/" | relLangURL }}">{{ partial "t.html" "responsible" }}</a></li>
       </ul></div>
       <div><h3>{{ partial "t.html" "contact" }}</h3><ul class="footer-contact">
         {{ with $settings.email }}<li>{{ partial "t.html" "email_label" }}<a href="mailto:{{ . }}">{{ . }}</a></li>{{ end }}
