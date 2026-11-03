@@ -38,7 +38,7 @@ Bigger Bass Bonanza is not the original Big Bass Bonanza or another themed seque
 **Primary source:** [Pragmatic Play – Bigger Bass Bonanza](https://www.pragmaticplay.com/en/games/bigger-bass-bonanza/).
 
 ## Related game profiles
-- [Big Bass Bonanza]({{< relref "slot-profiles/big-bass-bonanza" >}})
+- [Bonanza]({{< relref "slot-profiles/bonanza" >}})
 - [Fruit Party]({{< relref "slot-profiles/fruit-party" >}})
 
 [Back to the slot catalogue]({{< relref "slots" >}})
