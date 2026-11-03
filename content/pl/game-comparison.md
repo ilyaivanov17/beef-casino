@@ -31,4 +31,4 @@ Zmienność opisuje charakter wahań wyników, a nie prawdopodobieństwo osobist
 
 RTP, zmienność i zakres stawek pokazujemy tylko wtedy, gdy są opisane w danym profilu gry. Brakujące wartości nie są wyliczane na podstawie podobnych tytułów. Przed grą sprawdź pomoc i tabelę wypłat faktycznie uruchomionej wersji.
 
-Zobacz [katalog gier](/pl/slots/) lub [kalkulator bonusu](/pl/bonus-calculator/).
+Zobacz [katalog gier]({{< relref "slots" >}}) lub [kalkulator bonusu]({{< relref "bonus-calculator" >}}).
