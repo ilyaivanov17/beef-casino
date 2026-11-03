@@ -10,6 +10,7 @@
 {{ $canonicalBase := "https://beef.slot-reviews.com" }}
 {{ $canonicalURL := printf "%s%s" $canonicalBase .RelPermalink }}
 {{ $title := .Params.seo_title | default (cond .IsHome $brand (printf "%s | %s" .Title $brand)) }}
+{{ $title = replace $title "Instant Casino" $brand }}
 {{ $description := .Params.description | default $settings.description }}
 {{ $keywords := .Params.keywords | default slice }}
 {{ $authorSlug := .Params.author | default "" }}
@@ -157,6 +158,6 @@
 {{ end }}
 {{ end }}
 
-<link rel="stylesheet" href="{{ "css/main.css" | relURL }}?v=20261101-mobile-scroll-reveal-fix">
+<link rel="stylesheet" href="{{ "css/main.css" | relURL }}?v=20261103-beef-lobby-clean-v5">
 
-<link rel="stylesheet" href="{{ "css/refresh.css" | relURL }}?v=20261103-home-overlay-fix-v4">
+<link rel="stylesheet" href="{{ "css/refresh.css" | relURL }}?v=20261103-beef-lobby-clean-v5">
