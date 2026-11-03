@@ -34,18 +34,12 @@ menu:
 - name: Bonus calculator
   pageRef: /bonus-calculator
   weight: 25
-- name: Bonus calculator
-  pageRef: /bonus-calculator
-  weight: 25
 - name: Payments
   pageRef: /payments
   weight: 30
 - name: Games
   pageRef: /slots
   weight: 40
-- name: Game comparison
-  pageRef: /game-comparison
-  weight: 45
 - name: Game comparison
   pageRef: /game-comparison
   weight: 45
