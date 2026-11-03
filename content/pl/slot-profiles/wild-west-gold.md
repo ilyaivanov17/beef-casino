@@ -1,12 +1,12 @@
 ---
 title: "Wild West Gold – profil gry"
-description: "Slot inspirowany motywem kowboje i złoto Dzikiego Zachodu, z funkcją: Sticky Wild i respiny."
-seo_title: "Wild West Gold: mechanika i funkcje gry | Instant Casino"
+description: "Wild West Gold ma układ 5×4 i 40 linii, Wildy z mnożnikami 2x–5x oraz klejące się Wildy podczas darmowych spinów."
+seo_title: "Wild West Gold: mnożniki Wild i darmowe spiny | Beef Casino"
 type: slots
 translationKey: "slot-profile-wild-west-gold"
 url: "/pl/slots/wild-west-gold/"
 ogImage: "/images/slots/catalog-wild-west-gold.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,27 +16,28 @@ build:
 
 ![Grafika gry Wild West Gold przedstawiająca kowboje i złoto Dzikiego Zachodu.](/images/slots/catalog-wild-west-gold.webp)
 
-Slot inspirowany motywem kowboje i złoto Dzikiego Zachodu, z funkcją: Sticky Wild i respiny.
+Wild West Gold od Pragmatic Play to westernowy automat 5×4 z 40 liniami wygrywającymi. Symbole Wild mają losowe mnożniki i mogą pozostawać na bębnach podczas rundy bonusowej, dlatego darmowe spiny przebiegają inaczej niż gra podstawowa.
 
-| Dostawca | Zapisane funkcje |
-|---|---|
-| Pragmatic Play | Sticky Wildy, mnożniki, respiny |
+| Dostawca | Udokumentowane mechaniki | Co sprawdzić w uruchomionej wersji |
+|---|---|---|
+| Pragmatic Play | Bębny 5×4, 40 linii, Wildy 2x/3x/5x, Scatter i Sticky Wilds | Linie wygrywające, zasady Scatter i rozliczanie mnożników |
 
+### Mnożniki Wild w grze podstawowej
 
-Sticky Wild pozostają na swoich pozycjach podczas odpowiedniej funkcji. Dlatego warto sprawdzić zasady rundy bonusowej i rozmieszczenie symboli.
+Symbole Wild pojawiają się z mnożnikiem 2x, 3x lub 5x. Jeśli kilka Wildów uczestniczy jednocześnie w jednej wygrywającej kombinacji, ich mnożniki są sumowane i stosowane do wygranej na linii.
 
-### Nasza analiza
+### Darmowe spiny i klejące się Wildy
 
-Wild West Gold łączy Sticky Wild z mnożnikami i symbole gwiazd szeryfa, które mogą wydłużać darmowe spiny. Ważna jest interakcja między zatrzymanymi Wildami a dodatkowymi spinami.
+Trzy symbole Scatter uruchamiają początkowo osiem darmowych spinów. Podczas funkcji od dwóch do pięciu dodatkowych Scatterów może przyznać kolejne cztery do dwudziestu obrotów. Wildy z mnożnikami pozostają na bębnach przez czas trwania bonusu i mogą uczestniczyć w wygranych kolejnych spinów.
 
-<div class="slot-profile-bonus-cta">
-  <p>Sprawdź warunki bonusów</p>
-  <a href="/pl/slots/#affiliate-title">Sprawdź warunki bonusów →</a>
-</div>
+### Nie myl wersji Megaways
 
-## Więcej profili gier
+Wild West Gold to nie to samo co Wild West Gold Megaways ani Wild West Gold Blazing Bounty. Są to osobne wydania z innymi układami bębnów i zasadami bonusów. Ten profil dotyczy oryginalnej wersji 5×4.
 
+**Źródło pierwotne:** [Pragmatic Play – Wild West Gold](https://www.pragmaticplay.com/en/games/wild-west-gold-slot/).
+
+## Powiązane profile gier
 - [Starlight Princess]({{< relref "slot-profiles/starlight-princess" >}})
 - [Buffalo King Megaways]({{< relref "slot-profiles/buffalo-king-megaways" >}})
 
-[Wróć do pełnego katalogu gier]({{< relref "slots" >}})
+[Powrót do katalogu slotów]({{< relref "slots" >}})
