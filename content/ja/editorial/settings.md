@@ -42,6 +42,9 @@ menu:
 - name: ゲーム比較
   pageRef: /game-comparison
   weight: 45
+- name: 著者
+  pageRef: /authors
+  weight: 55
 - name: アカウント・FAQ
   pageRef: /account-help
   weight: 50
@@ -61,6 +64,9 @@ footer_areas:
 - name: FAQ
   pageRef: /account-help
   weight: 40
+- name: 著者
+  pageRef: /authors
+  weight: 50
 footer_legal:
 - name: 法的情報
   pageRef: /legal
@@ -281,7 +287,7 @@ ui:
   comparison: 比較
 seo_title: 編集方針と確認方法 | Beef Casino
 verification_note: オファー、利用可否、決済方法、限度額は国・アカウント・提供元の最新表示によって異なる場合があります。取引前に適用条件を確認してください。
-lastmod: '2026-10-28'
+lastmod: '2026-11-03'
 ---
 
 ## 編集方針と確認方法
