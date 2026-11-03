@@ -1,31 +1,39 @@
 {{ $settings := (site.GetPage "/editorial/settings").Params }}
-{{ $authors := where (where site.RegularPages "Type" "author") "Params.contributor_confirmed" true }}
-<footer class="border-t border-white/10 mt-20">
+<footer class="site-footer">
   <div class="container mx-auto px-4 py-12">
-    <div class="glass-strong rounded-2xl p-8 mb-12 text-center max-w-3xl mx-auto">
-      <div class="text-xs uppercase tracking-wide text-amber-400 font-bold mb-2">{{ partial "t.html" "independent_portal" }}</div>
-      <h2 class="text-2xl md:text-3xl font-black text-white mb-4">{{ $settings.brand }}</h2>
-      <p class="text-slate-300 mb-6">{{ partial "t.html" "affiliate_notice" }}</p>
-      {{ with $settings.affiliate_link }}<a href="{{ . }}" class="inline-flex items-center px-8 py-3 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold rounded-lg transition">{{ $settings.affiliate_cta_bonus }}</a>{{ end }}
+    <section class="footer-feature">
+      <div class="footer-feature-copy">
+        <div class="footer-brand-lockup"><span class="sidebar-brand-mark" aria-hidden="true">B</span><span class="sidebar-brand-word">BEEF<span>.</span></span></div>
+        <span class="footer-eyebrow">{{ partial "t.html" "independent_portal" }}</span>
+        <h2>{{ $settings.brand }}</h2>
+        <p>{{ partial "t.html" "affiliate_notice" }}</p>
+      </div>
+      <div class="footer-feature-side">
+        <span class="footer-feature-chip"><i></i> {{ if eq .Site.Language.Lang "de" }}UNABHÄNGIGE INFORMATIONEN{{ else if eq .Site.Language.Lang "en" }}INDEPENDENT INFORMATION{{ else if eq .Site.Language.Lang "es" }}INFORMACIÓN INDEPENDIENTE{{ else if eq .Site.Language.Lang "pt" }}INFORMAÇÃO INDEPENDENTE{{ else if eq .Site.Language.Lang "ja" }}独立した情報{{ else }}NIEZALEŻNE INFORMACJE{{ end }}</span>
+        {{ with $settings.affiliate_link }}<a href="{{ . }}" class="lobby-gold-cta">{{ $settings.affiliate_cta_bonus }} <span aria-hidden="true">↗</span></a>{{ end }}
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-brand-column">
+        <p>{{ $settings.description }}</p>
+        <p class="footer-verification">{{ partial "t.html" "verification_note" }}</p>
+      </div>
+      <div><h3>{{ partial "t.html" "areas" }}</h3><ul>
+        {{ range $settings.footer_areas }}<li><a href="{{ .pageRef | relLangURL }}">{{ .name }}</a></li>{{ end }}
+      </ul></div>
+      <div><h3>{{ partial "t.html" "legal" }}</h3><ul>
+        {{ range $settings.footer_legal }}<li><a href="{{ .pageRef | relLangURL }}">{{ .name }}</a></li>{{ end }}
+        <li><a href="{{ "responsible-gaming/" | relLangURL }}">{{ partial "t.html" "responsible" }}</a></li>
+      </ul></div>
+      <div><h3>{{ partial "t.html" "contact" }}</h3><ul class="footer-contact">
+        {{ with $settings.email }}<li>{{ partial "t.html" "email_label" }}<a href="mailto:{{ . }}">{{ . }}</a></li>{{ end }}
+        {{ with $settings.phone }}<li>{{ partial "t.html" "phone_label" }}<a href="{{ printf "tel:%s" (replaceRE "[^0-9+]" "" .) | safeURL }}">{{ . }}</a></li>{{ end }}
+        <li><a href="{{ "about/" | relLangURL }}">{{ partial "t.html" "all_contacts" }}</a></li>
+      </ul></div>
     </div>
-    <div class="mb-8 text-center flex flex-wrap items-center justify-center gap-x-6 gap-y-3"><a href="{{ "about/" | relLangURL }}" class="section-link">{{ partial "t.html" "editorial_team" }} →</a><a href="{{ "authors/" | relLangURL }}" class="section-link">{{ partial "t.html" "authors" }} →</a></div>
-    <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
-      <div><div class="text-xl font-black text-amber-400 mb-4">{{ $settings.brand }}</div><p class="text-slate-400 text-sm mb-4">{{ $settings.description }}</p><p class="text-slate-500 text-xs">{{ partial "t.html" "verification_note" }}</p></div>
-      <div><h3 class="text-white font-bold mb-4">{{ partial "t.html" "areas" }}</h3><ul class="space-y-2 text-sm">
-        {{ range $settings.footer_areas }}<li><a href="{{ .pageRef | relLangURL }}" class="text-slate-400 hover:text-amber-400 transition">{{ .name }}</a></li>{{ end }}
-      </ul></div>
-      <div><h3 class="text-white font-bold mb-4">{{ partial "t.html" "legal" }}</h3><ul class="space-y-2 text-sm">
-        {{ range $settings.footer_legal }}<li><a href="{{ .pageRef | relLangURL }}" class="text-slate-400 hover:text-amber-400 transition">{{ .name }}</a></li>{{ end }}
-      </ul></div>
-      <div><h3 class="text-white font-bold mb-4">{{ partial "t.html" "contact" }}</h3><ul class="space-y-2 text-sm text-slate-400">
-        {{ with $settings.email }}<li>{{ partial "t.html" "email_label" }}: <a href="mailto:{{ . }}" class="hover:text-amber-400 transition">{{ . }}</a></li>{{ end }}
-        {{ with $settings.phone }}<li>{{ partial "t.html" "phone_label" }}: <a href="{{ printf "tel:%s" (replaceRE "[^0-9+]" "" .) | safeURL }}" class="hover:text-amber-400 transition">{{ . }}</a></li>{{ end }}
-        <li><a href="{{ "about/" | relLangURL }}" class="hover:text-amber-400 transition">{{ partial "t.html" "all_contacts" }}</a></li>
-      </ul></div>
-    </div>
-    <div class="border-t border-white/10 mt-10 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
-      <p class="text-slate-500 text-sm">&copy; {{ $settings.year }} {{ $settings.brand }}. {{ partial "t.html" "hero_age_label" }}</p>
-      <p class="text-slate-600 text-xs">{{ partial "t.html" "gambling_warning" }}</p>
+    <div class="footer-bottom">
+      <p>&copy; {{ $settings.year }} {{ $settings.brand }}. {{ partial "t.html" "hero_age_label" }}</p>
+      <p>{{ partial "t.html" "gambling_warning" }}</p>
     </div>
   </div>
 </footer>

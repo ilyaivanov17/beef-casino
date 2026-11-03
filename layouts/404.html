@@ -1,8 +1,7 @@
-
 {{ define "main" }}
-{{ $settings := (site.GetPage "/editorial/settings").Params }}
 <section class="not-found-page">
-  <div class="not-found-orbit not-found-orbit-one"></div><div class="not-found-orbit not-found-orbit-two"></div>
+  <div class="not-found-orbit not-found-orbit-one" aria-hidden="true"></div>
+  <div class="not-found-orbit not-found-orbit-two" aria-hidden="true"></div>
   <div class="not-found-content">
     <div class="not-found-brand">BEEF CASINO <span>·</span> {{ upper .Site.Language.Lang }}</div>
     <div class="not-found-code">404</div>
