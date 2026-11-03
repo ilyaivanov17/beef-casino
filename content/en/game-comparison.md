@@ -31,4 +31,4 @@ Volatility describes the pattern of result variation, not the probability of a p
 
 RTP, volatility and stake ranges appear only when they are documented in the relevant game profile. Missing values are not inferred from similar titles. Check the help screen and paytable of the version actually loaded.
 
-Explore [all game profiles](/slots/) or open the [bonus calculator](/bonus-calculator/).
+Explore [all game profiles](/en/slots/) or open the [bonus calculator](/en/bonus-calculator/).
