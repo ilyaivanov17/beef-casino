@@ -1,10 +1,10 @@
 ---
 title: 'Perfis profissionais públicos | Beef Casino'
-description: 'Perfis profissionais públicos como contexto editorial; a colaboração e a autorização de publicação estão pendentes.'
+description: "Sete colaboradores editoriais confirmados pela publicação, com perfis profissionais públicos e áreas de especialização."
 seo_title: Autores e equipa editorial | Beef Casino
 type: authors
 date: 2026-09-27
-lastmod: '2026-11-02'
+lastmod: '2026-11-03'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -15,12 +15,11 @@ build:
 
 ## Perfis profissionais públicos
 
-Os nomes e links abaixo são apresentados apenas como referências profissionais públicas. Não confirmámos de forma independente que estas pessoas trabalhem atualmente com a Beef Casino ou contribuam para os seus conteúdos, e não está documentada autorização para publicar estes perfis. A inclusão não implica colaboração, recomendação ou revisão de qualquer página. Os perfis individuais não são publicados porque a relação profissional e a autorização para publicar biografias não foram confirmadas. Este diretório contém apenas as referências profissionais públicas ligadas abaixo e não implica que estas pessoas colaborem com a Beef Casino.
+Estes sete perfis apresentam os colaboradores editoriais confirmados pela publicação. A publicação autorizou a divulgação dos perfis. A informação resume dados profissionais disponíveis publicamente; não constitui uma auditoria independente de qualificações ou trabalhos anteriores. A inclusão não representa uma recomendação de qualquer operador de jogo.
 
-Esta página reúne sete perfis profissionais públicos apenas como referências contextuais. A relação atual destas pessoas com a Beef Casino e a autorização para publicar os perfis não foram confirmadas de forma independente.
+Cada perfil apresenta as áreas profissionais e liga a fontes públicas. Quando disponíveis, mostra também os artigos da Beef Casino atribuídos a essa pessoa.
 
-O diretório também ajuda a explorar os conteúdos editoriais. As áreas profissionais declaradas pelas pessoas listadas contextualizam os materiais sobre jogos, promoções e pagamentos. Uma biografia profissional não é usada como prova de um resultado de jogo específico nem de ganhos pessoais.
-
+A assinatura identifica o colaborador editorialmente associado a um artigo. O perfil não comprova testes pessoais de jogos, resultados ou recomendações de operadores.
 | Autor | Especialidade | Perfil público |
 |---|---|---|
 | Arthur Mustoe | iGaming, análises de casinos e slots, guias de jogo | [LinkedIn](https://uk.linkedin.com/in/arthur-mustoe-6051a477) · [Site](https://casinoreviews.com/) |
