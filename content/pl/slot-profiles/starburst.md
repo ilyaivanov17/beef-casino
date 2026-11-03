@@ -14,10 +14,15 @@ build:
   list: always
 ---
 
+
 ![Grafika gry Starburst przedstawiająca kosmos i kolorowe klejnoty.](/images/slots/catalog-starburst.webp)
 
 Starburst od NetEnt wykorzystuje motyw kosmosu i kolorowych klejnotów. Najważniejszą funkcją są rozszerzające się symbole Wild połączone z respinami. Rzetelny opis powinien wyjaśniać kolejność tych zdarzeń, zamiast sugerować dodatkowe rundy bonusowe, których nie potwierdzają zasady gry.
 
+
+| Dostawca | Udokumentowane mechaniki | Co sprawdzić w uruchomionej wersji |
+|---|---|---|
+| NetEnt | Rozszerzające się symbole Wild, respiny | RTP, zakres stawek i dokładne zasady respinów |
 ### Jak działa funkcja Wild
 
 Według opisu NetEnt symbol Starburst Wild może pojawić się na bębnach, rozszerzyć na całą walec i uruchomić respin. Rozszerzony Wild pozostaje w miejscu, a pozostałe bębny obracają się ponownie. Symbol Wild może zastępować symbole wypłat zgodnie z regułami uruchomionej wersji.
@@ -38,3 +43,4 @@ Starburst wyróżnia przede wszystkim sekwencja Wild i respinu, a nie rozbudowan
 - [Gonzo's Quest]({{< relref "slot-profiles/gonzos-quest" >}})
 
 [Powrót do pełnego katalogu slotów]({{< relref "slots" >}})
+
