@@ -1,7 +1,7 @@
 ---
 title: "5 Lions Megaways – Slot-Profil"
 description: "5 Lions Megaways verbindet variable Megaways-Walzen und Kaskaden mit Gold-Lion-Wilds sowie sieben auswählbaren Freispiel-Optionen."
-seo_title: "5 Lions Megaways: Wild-Multiplikatoren und sieben Bonusoptionen | Beef Casino"
+seo_title: "5 Lions Megaways: Wilds und sieben Bonusoptionen | Beef Casino"
 type: slots
 translationKey: "slot-profile-5-lions-megaways"
 url: "/slots/5-lions-megaways/"
