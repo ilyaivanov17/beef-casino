@@ -43,6 +43,9 @@ menu:
 - name: Porównanie gier
   pageRef: /game-comparison
   weight: 45
+- name: Autorzy
+  pageRef: /authors
+  weight: 55
 - name: Konto i FAQ
   pageRef: /account-help
   weight: 50
@@ -62,6 +65,9 @@ footer_areas:
 - name: FAQ
   pageRef: /account-help
   weight: 40
+- name: Autorzy
+  pageRef: /authors
+  weight: 50
 footer_legal:
 - name: Informacje prawne
   pageRef: /legal
@@ -290,7 +296,7 @@ ui:
 seo_title: Polityka redakcyjna i metoda weryfikacji | Beef Casino
 verification_note: Oferty, dostępność, metody płatności i limity mogą zależeć od kraju, konta i aktualnych
   informacji operatora. Przed transakcją sprawdź warunki dotyczące Ciebie.
-lastmod: '2026-10-28'
+lastmod: '2026-11-03'
 ---
 
 ## Polityka redakcyjna i metoda weryfikacji
