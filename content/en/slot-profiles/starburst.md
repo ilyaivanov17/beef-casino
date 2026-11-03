@@ -14,10 +14,15 @@ build:
   list: always
 ---
 
+
 ![Starburst slot game artwork showing space and colourful gemstones.](/images/slots/catalog-starburst.webp)
 
 Starburst by NetEnt uses a space-and-gem theme, with expanding Wild symbols and respins at the centre of its feature set. A useful profile explains that sequence clearly rather than implying that the game has additional bonus stages that are not documented.
 
+
+| Provider | Documented mechanics | Check in the loaded version |
+|---|---|---|
+| NetEnt | Expanding Wild symbols, respins | RTP, stake range and exact respin rules |
 ### How the Wild feature works
 
 NetEnt describes a Starburst Wild landing on the reels, expanding to cover the full reel and triggering a Respin. The expanded Wild stays in place while the other reels spin again. As a Wild, it can substitute for paying symbols according to the rules of the loaded version.
@@ -38,3 +43,4 @@ Starburst is recognised mainly for its Wild-and-respin sequence rather than a lo
 - [Gonzo's Quest]({{< relref "slot-profiles/gonzos-quest" >}})
 
 [Back to the full slot catalogue]({{< relref "slots" >}})
+
