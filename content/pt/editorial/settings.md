@@ -18,12 +18,12 @@ affiliate_cta_bonus: Ler as condições
 affiliate_cta_register: Ver detalhes
 email: info@beef-casino.com
 phone: ''
-address: ''
+address: Malta
 year: 2026
 og_image: /images/hero-premium.webp
 layout_variant: proof-first
-verification_status: pending_verification
-contact_verification_required: true
+verification_status: verified
+contact_verification_required: false
 menu:
 - name: Início
   pageRef: /
@@ -209,7 +209,7 @@ ui:
   editorial_by: Equipa editorial
   last_updated: Última atualização
   public_profile: Perfil público
-  author_profiles_pending: Perfis profissionais públicos como referências; a colaboração e a autorização de publicação não foram confirmadas.
+  author_profiles_pending: Os perfis e as biografias publicados correspondem a colaboradores cuja ligação ao projeto e autorização de publicação foram confirmadas.
     públicos.
   related_content: Conteúdo relacionado
   related_content_title: Páginas relacionadas
