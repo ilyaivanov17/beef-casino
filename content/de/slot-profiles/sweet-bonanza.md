@@ -1,52 +1,43 @@
 ---
 title: "Sweet Bonanza – Slot-Profil"
-description: "Ein Slot mit Symbolgruppen, Tumble-Kaskaden und zufälligen Multiplikatoren."
-seo_title: "Sweet Bonanza: Spielmechanik & Funktionen | Instant Casino"
+description: "Sweet Bonanza kombiniert Symbolgruppen auf einem 6×5-Feld mit Tumble-Kaskaden, Freispielen und addierten Multiplikatoren."
+seo_title: "Sweet Bonanza: Symbolgruppen und Freispiele | Beef Casino"
 type: slots
 translationKey: "slot-profile-sweet-bonanza"
 url: "/slots/sweet-bonanza/"
 ogImage: "/images/slots/sweet-bonanza.jpg"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
-
 build:
   render: always
   list: always
 ---
 
-![Sweet Bonanza Spielgrafik mit Süßigkeiten und Früchte in einer bunten Fantasiewelt.](/images/slots/sweet-bonanza.jpg)
+![Sweet Bonanza Spielgrafik mit Süßigkeiten und Früchten in einer bunten Fantasiewelt.](/images/slots/sweet-bonanza.jpg)
 
-### Kurz erklärt
+Sweet Bonanza von Pragmatic Play nutzt ein 6×5-Spielfeld ohne klassische Gewinnlinien. Gewinne entstehen durch ausreichend viele gleiche Symbole an beliebigen Positionen; anschließend können Kaskaden weitere Treffer innerhalb desselben Spiels erzeugen.
 
-Sweet Bonanza setzt auf ein Süßigkeitenmotiv und Symbolgruppen statt klassischer Gewinnlinien. Tumble-Kaskaden und zufällige Multiplikatoren prägen den Rundenablauf.
+| Anbieter | Dokumentierte Mechanik | In der geladenen Version prüfen |
+|---|---|---|
+| Pragmatic Play | Symbolgruppen, Tumble-Kaskaden, Freispiele und Multiplikatoren | Scatter-Regeln, Auszahlungsprofil und Einsatzgrenzen |
 
-### Spielprofil
+### Wie die Kaskaden funktionieren
 
-| Anbieter | Hinterlegte Funktionen |
-|---|---|
-| Pragmatic Play | Symbolgruppen, Tumble-Kaskaden, zufällige Multiplikatoren |
+Laut Anbieter zahlen Gruppen von 8 bis 12 oder mehr passenden Symbolen. Gewinnsymbole verschwinden danach vom Feld und neue Symbole fallen nach. Der Ablauf kann sich fortsetzen, solange erneut eine Gewinnkombination entsteht. Das ist ein anderes Prinzip als feste Gewinnlinien.
 
-### Was du vor dem Start wissen solltest
+### Freispiele und Multiplikatoren
 
-Öffne die Hilfe und Auszahlungstabelle der tatsächlich geladenen Spielversion. Prüfe dort Auslöser, Ablauf und Grenzen der genannten Funktionen sowie gegebenenfalls RTP-Einstellung und Einsatzbereich. Diese Angaben können je nach Version und Betreiber abweichen; nicht dokumentierte Werte werden hier nicht ergänzt.
+Vier bis sechs Scatter lösen laut Spielbeschreibung zehn Freispiele aus. Während der Funktion können Multiplikatorsymbole mit Werten von 2x bis 100x erscheinen. Ihre Werte werden am Ende einer Kaskadenfolge addiert und auf den Gewinn angewendet. Einzelheiten können je nach Spielausgabe abweichen.
 
-### Mechanik im Fokus
+### Worauf es beim Vergleich ankommt
 
-Achte auf die erforderliche Symbolgruppe, das Entfernen von Gewinnsymbolen und das Nachrücken neuer Symbole. Die Spielhilfe sollte erklären, wann Multiplikatoren in die Gewinnberechnung einfließen.
+Entscheidend sind die Mindestgröße einer Symbolgruppe, der Umgang mit aufeinanderfolgenden Kaskaden und der Zeitpunkt, an dem Multiplikatoren verrechnet werden. Sweet Bonanza ist nicht mit Varianten wie Sweet Bonanza Super Scatter oder Sweet Bonanza 2500 gleichzusetzen.
 
+**Primärquelle:** [Pragmatic Play – Sweet Bonanza](https://www.pragmaticplay.com/en/games/sweet-bonanza-slot/).
 
----
+## Ähnliche Spielprofile
 
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Bonusangebote ansehen</p>
-  <a href="/slots/#de-affiliate-title">Bonusangebote ansehen →</a>
-</div>
-
-## Weitere Spielprofile
-
+- [Fruit Party]({{< relref "slot-profiles/fruit-party" >}})
 - [Wolf Gold]({{< relref "slot-profiles/wolf-gold" >}})
-- [Mega Moolah]({{< relref "slot-profiles/mega-moolah" >}})
 
-[Zum vollständigen Spielekatalog]({{< relref "slots" >}})
+[Zurück zum Slot-Katalog]({{< relref "slots" >}})
