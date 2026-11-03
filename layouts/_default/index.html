@@ -20,6 +20,39 @@
   </div>
 </section>
 {{ partial "promo-codes.html" . }}
+
+<section class="lobby-quicklinks" aria-label="{{ if eq .Site.Language.Lang "de" }}Wichtige Themen{{ else if eq .Site.Language.Lang "en" }}Key topics{{ else if eq .Site.Language.Lang "es" }}Temas principales{{ else if eq .Site.Language.Lang "pt" }}Temas principais{{ else if eq .Site.Language.Lang "ja" }}主なトピック{{ else }}Najważniejsze tematy{{ end }}">
+  <div class="container mx-auto px-4">
+    <div class="lobby-quicklinks-head">
+      <div>
+        <div class="lobby-section-kicker">BEEF CASINO · {{ upper .Site.Language.Lang }}</div>
+        <h2>{{ if eq .Site.Language.Lang "de" }}Wichtige Bereiche auf einen Blick{{ else if eq .Site.Language.Lang "en" }}Explore the main sections{{ else if eq .Site.Language.Lang "es" }}Explora las secciones principales{{ else if eq .Site.Language.Lang "pt" }}Explore as principais secções{{ else if eq .Site.Language.Lang "ja" }}主なカテゴリーを見る{{ else }}Najważniejsze działy{{ end }}</h2>
+      </div>
+    </div>
+    {{ $quickLinks := slice
+      (dict "href" "slots/" "icon" "/images/guides/slot-strategy.svg" "label_de" "Spielprofile" "label_en" "Game profiles" "label_es" "Perfiles de juegos" "label_pt" "Perfis de jogos" "label_ja" "ゲーム紹介" "label_pl" "Profile gier" "desc_de" "Spiele und Mechaniken" "desc_en" "Games and mechanics" "desc_es" "Juegos y mecánicas" "desc_pt" "Jogos e mecânicas" "desc_ja" "ゲームと仕組み" "desc_pl" "Gry i mechanika")
+      (dict "href" "bonuses/" "icon" "/images/guides/bonuses.svg" "label_de" "Bonusbedingungen" "label_en" "Bonus terms" "label_es" "Condiciones de bonos" "label_pt" "Condições de bónus" "label_ja" "ボーナス条件" "label_pl" "Warunki bonusów" "desc_de" "Umsatz, Fristen, Limits" "desc_en" "Wagering, expiry, limits" "desc_es" "Requisitos, plazos y límites" "desc_pt" "Requisitos, prazos e limites" "desc_ja" "賭け条件・期限・上限" "desc_pl" "Obrót, terminy i limity")
+      (dict "href" "payments/" "icon" "/images/guides/payments.svg" "label_de" "Zahlungen" "label_en" "Payments" "label_es" "Pagos" "label_pt" "Pagamentos" "label_ja" "決済" "label_pl" "Płatności" "desc_de" "Ein- und Auszahlungen" "desc_en" "Deposits and withdrawals" "desc_es" "Depósitos y retiradas" "desc_pt" "Depósitos e levantamentos" "desc_ja" "入金と出金" "desc_pl" "Wpłaty i wypłaty")
+      (dict "href" "account-help/" "icon" "/images/guides/account-help.svg" "label_de" "Konto & FAQ" "label_en" "Account & FAQ" "label_es" "Cuenta y preguntas" "label_pt" "Conta e FAQ" "label_ja" "アカウント・FAQ" "label_pl" "Konto i FAQ" "desc_de" "Login, Verifizierung, Hilfe" "desc_en" "Login, verification, help" "desc_es" "Acceso, verificación y ayuda" "desc_pt" "Acesso, verificação e ajuda" "desc_ja" "ログイン・認証・ヘルプ" "desc_pl" "Logowanie i weryfikacja")
+      (dict "href" "responsible-gaming/" "icon" "/images/guides/responsible-gaming.svg" "label_de" "Sicher spielen" "label_en" "Safer play" "label_es" "Juego responsable" "label_pt" "Jogo responsável" "label_ja" "責任あるプレイ" "label_pl" "Odpowiedzialna gra" "desc_de" "Grenzen und Schutz" "desc_en" "Limits and safeguards" "desc_es" "Límites y protección" "desc_pt" "Limites e proteção" "desc_ja" "上限設定と保護" "desc_pl" "Limity i ochrona")
+      (dict "href" "about/" "icon" "/images/guides/about.svg" "label_de" "Redaktion" "label_en" "Editorial team" "label_es" "Redacción" "label_pt" "Equipa editorial" "label_ja" "編集方針" "label_pl" "Redakcja" "desc_de" "Methodik und Transparenz" "desc_en" "Methodology and transparency" "desc_es" "Método y transparencia" "desc_pt" "Método e transparência" "desc_ja" "編集方針と透明性" "desc_pl" "Metodyka i przejrzystość")
+    }}
+    <nav class="quicklink-grid">
+      {{ range $quickLinks }}
+        {{ $label := index . (printf "label_%s" $.Site.Language.Lang) }}
+        {{ $description := index . (printf "desc_%s" $.Site.Language.Lang) }}
+        {{ if not $label }}{{ $label = index . "label_en" }}{{ end }}
+        {{ if not $description }}{{ $description = index . "desc_en" }}{{ end }}
+        <a class="quicklink-card" href="{{ .href | relLangURL }}">
+          <span class="quicklink-icon"><img src="{{ .icon | relURL }}" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
+          <span class="quicklink-copy"><strong>{{ $label }}</strong><small>{{ $description }}</small></span>
+          <span class="quicklink-arrow" aria-hidden="true">→</span>
+        </a>
+      {{ end }}
+    </nav>
+  </div>
+</section>
+
 <section class="lobby-section">
   <div class="container mx-auto px-4">
     <div class="lobby-section-head"><div><div class="lobby-section-kicker">Beef Casino</div><h2>{{ if eq .Site.Language.Lang "de" }}Leitfäden auf einen Blick{{ else if eq .Site.Language.Lang "en" }}Explore our guides{{ else if eq .Site.Language.Lang "es" }}Explora nuestras guías{{ else if eq .Site.Language.Lang "pt" }}Explore os nossos guias{{ else if eq .Site.Language.Lang "ja" }}ガイド一覧{{ else }}Przewodniki tematyczne{{ end }}</h2><p class="lobby-section-intro">{{ if eq .Site.Language.Lang "de" }}Kompakte Erklärungen zu Spielen, Bedingungen, Zahlungen und Sicherheit.{{ else if eq .Site.Language.Lang "en" }}Practical explanations of game mechanics, bonus rules, deposits, withdrawals and account security.{{ else if eq .Site.Language.Lang "es" }}Explicaciones prácticas sobre juegos, bonos, pagos y seguridad de la cuenta.{{ else if eq .Site.Language.Lang "pt" }}Explicações práticas sobre jogos, bónus, pagamentos e segurança da conta.{{ else if eq .Site.Language.Lang "ja" }}ゲームの仕組み、ボーナス条件、決済、アカウントの安全性を解説します。{{ else }}Praktyczne informacje o grach, bonusach, płatnościach i bezpieczeństwie konta.{{ end }}</p></div></div>
@@ -44,8 +77,21 @@
 <section class="featured-games-section"><div class="container mx-auto px-4">
   <div class="lobby-section-head featured-games-head"><div><div class="lobby-section-kicker">{{ if eq .Site.Language.Lang "de" }}Spielprofile{{ else if eq .Site.Language.Lang "en" }}Game profiles{{ else if eq .Site.Language.Lang "es" }}Perfiles de juegos{{ else if eq .Site.Language.Lang "pt" }}Perfis de jogos{{ else if eq .Site.Language.Lang "ja" }}ゲーム紹介{{ else }}Profile gier{{ end }}</div><h2>{{ if eq .Site.Language.Lang "de" }}Spielwelten entdecken{{ else if eq .Site.Language.Lang "en" }}Explore casino game worlds{{ else if eq .Site.Language.Lang "es" }}Descubre distintos juegos{{ else if eq .Site.Language.Lang "pt" }}Explore diferentes jogos{{ else if eq .Site.Language.Lang "ja" }}さまざまなゲームを知る{{ else }}Poznaj różne gry{{ end }}</h2><p class="lobby-section-intro">{{ if eq .Site.Language.Lang "de" }}Beispiele bekannter Spielautomaten — mit Informationen zu Regeln, Funktionen und Spielmechaniken.{{ else if eq .Site.Language.Lang "en" }}Explore selected slot titles and learn about their rules, features and mechanics.{{ else if eq .Site.Language.Lang "es" }}Conoce algunos títulos y sus reglas, funciones y mecánicas.{{ else if eq .Site.Language.Lang "pt" }}Conheça alguns títulos e saiba mais sobre regras, funcionalidades e mecânicas.{{ else if eq .Site.Language.Lang "ja" }}スロットのルール、機能、ゲームの仕組みを確認しましょう。{{ else }}Poznaj wybrane tytuły oraz ich zasady, funkcje i mechanikę.{{ end }}</p></div><a class="featured-view-all" href="{{ "slots/" | relLangURL }}">{{ if eq .Site.Language.Lang "de" }}Alle Spielprofile{{ else if eq .Site.Language.Lang "en" }}All game guides{{ else if eq .Site.Language.Lang "es" }}Ver todas las guías{{ else if eq .Site.Language.Lang "pt" }}Ver todos os guias{{ else if eq .Site.Language.Lang "ja" }}すべてのガイド{{ else }}Wszystkie profile{{ end }} <span aria-hidden="true">→</span></a></div>
   <div class="featured-game-grid">
-    {{ $games := slice (dict "title" "Book of Dead" "image" "/images/slots/book-of-dead.jpg" "alt" "Book of Dead slot game artwork") (dict "title" "Wolf Gold" "image" "/images/slots/wolf-gold.webp" "alt" "Wolf Gold slot game artwork") (dict "title" "Gates of Olympus" "image" "/images/slots/gates-of-olympus.jpg" "alt" "Gates of Olympus slot game artwork") (dict "title" "Sweet Bonanza" "image" "/images/slots/sweet-bonanza.jpg" "alt" "Sweet Bonanza slot game artwork") }}
-    {{ range $games }}<a class="featured-game-card" href="{{ "slots/" | relLangURL }}"><div class="featured-game-image"><img src="{{ .image | relURL }}" alt="{{ .alt }}" loading="lazy" decoding="async" width="640" height="360"></div><div class="featured-game-copy"><h3>{{ .title }}</h3><span>{{ if eq $.Site.Language.Lang "de" }}Profil ansehen{{ else if eq $.Site.Language.Lang "en" }}Explore profile{{ else if eq $.Site.Language.Lang "es" }}Ver perfil{{ else if eq $.Site.Language.Lang "pt" }}Ver perfil{{ else if eq $.Site.Language.Lang "ja" }}プロフィールを見る{{ else }}Zobacz profil{{ end }} <span aria-hidden="true">→</span></span></div></a>{{ end }}
+    {{ range first 8 site.Data.slot_catalog.games }}
+      {{ $game := . }}
+      {{ $alt := index .alt $.Site.Language.Lang }}
+      {{ $label := index .label $.Site.Language.Lang }}
+      {{ if not $alt }}{{ $alt = .name }}{{ end }}
+      {{ if not $label }}{{ $label = index .label "en" }}{{ end }}
+      <a class="featured-game-card" href="{{ printf "slots/%s/" .anchor | relLangURL }}">
+        <div class="featured-game-image">
+          <img src="{{ .image | relURL }}" alt="{{ $alt }}" width="640" height="360" loading="lazy" decoding="async">
+          <span class="featured-game-provider">{{ .provider }}</span>
+        </div>
+        <div class="featured-game-copy"><h3>{{ .name }}</h3><span>{{ if eq $.Site.Language.Lang "de" }}Profil ansehen{{ else if eq $.Site.Language.Lang "en" }}View profile{{ else if eq $.Site.Language.Lang "es" }}Ver perfil{{ else if eq $.Site.Language.Lang "pt" }}Ver perfil{{ else if eq $.Site.Language.Lang "ja" }}プロフィールを見る{{ else }}Zobacz profil{{ end }} →</span></div>
+        <p class="featured-game-label">{{ $label }}</p>
+      </a>
+    {{ end }}
   </div>
 </div></section>
 <section class="home-editorial-panels"><div class="container mx-auto px-4"><div class="home-editorial-grid">
