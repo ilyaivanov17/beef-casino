@@ -14,10 +14,15 @@ build:
   list: always
 ---
 
+
 ![Gates of Olympus slot game artwork showing Zeus and a grand temple on Mount Olympus.](/images/slots/catalog-gates-of-olympus.webp)
 
 Gates of Olympus by Pragmatic Play draws on Greek mythology, with Zeus overlooking a game built around symbol matches, tumbles and multiplier symbols. One important distinction is the exact edition: the original title should not be treated as interchangeable with other games in the series.
 
+
+| Provider | Documented mechanics | Check in the loaded version |
+|---|---|---|
+| Pragmatic Play | Symbol matches, tumbles, multipliers, free spins | Exact edition, multiplier rules and bonus terms |
 ### Matching symbols and tumbles
 
 The provider describes wins from matching symbol groups that land anywhere on the play area. Winning symbols are removed and new ones fall into the open spaces, so a single paid spin can produce a sequence of tumbles. Check the help screen of the loaded version for the precise match requirement and settlement rules.
@@ -42,3 +47,4 @@ The central comparison point is the interaction between symbol groups, tumbles a
 - [Starlight Princess]({{< relref "slot-profiles/starlight-princess" >}})
 
 [Back to the full slot catalogue]({{< relref "slots" >}})
+
