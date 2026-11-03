@@ -1,12 +1,12 @@
 ---
 title: "Gates of Olympus – Slot-Profil"
-description: "Ein Slot ohne klassische Gewinnlinien mit Kaskaden und zufällig erscheinenden Multiplikatoren."
-seo_title: "Gates of Olympus: Spielmechanik & Funktionen | Instant Casino"
+description: "Gates of Olympus von Pragmatic Play: Treffergruppen, Kaskaden, Multiplikatoren und Freispiele im Überblick."
+seo_title: "Gates of Olympus: Kaskaden und Multiplikatoren | Beef Casino"
 type: slots
 translationKey: "slot-profile-gates-of-olympus"
 url: "/slots/gates-of-olympus/"
 ogImage: "/images/slots/catalog-gates-of-olympus.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,37 +16,29 @@ build:
 
 ![Gates of Olympus Spielgrafik mit Zeus und einen prachtvollen Tempel auf dem Olymp.](/images/slots/catalog-gates-of-olympus.webp)
 
-### Kurz erklärt
+Gates of Olympus von Pragmatic Play verlegt das Spielgeschehen in die Welt der griechischen Mythologie. Für die Mechanik sind Treffergruppen an beliebigen Positionen, Kaskaden und Multiplikator-Symbole entscheidend. Achte darauf, die Originalfassung nicht mit anderen Titeln der Reihe zu verwechseln.
 
-Gates of Olympus stellt Zeus in den Mittelpunkt und verzichtet auf klassische Gewinnlinien. Der Spielablauf kombiniert Kaskaden mit zufällig erscheinenden Multiplikatoren.
+### Treffer und Kaskaden
 
-### Spielprofil
+In der Beschreibung des Anbieters führen passende Symbolgruppen an beliebigen Stellen des Spielfelds zu einem Gewinn. Gewinnsymbole verschwinden anschließend, und neue Symbole fallen nach. Dadurch kann eine einzelne bezahlte Drehung mehrere aufeinanderfolgende Kaskaden enthalten. Die genaue Mindestanzahl und die Wertung sollten in der Hilfe der geladenen Version geprüft werden.
 
-| Anbieter | Hinterlegte Funktionen |
-|---|---|
-| Pragmatic Play | Keine klassischen Gewinnlinien, Kaskaden, zufällige Multiplikatoren |
+### Multiplikatoren und Freispiele
 
-### Was du vor dem Start wissen solltest
+Pragmatic Play beschreibt Multiplikator-Symbole, die während des Basis- und Bonusspiels zufällig erscheinen können. Vier oder mehr Scatter starten laut Anbieter die Bonusrunde mit 15 Freispielen. Während der Freispiele werden Multiplikatorwerte, die bei gewinnenden Drehungen erscheinen, zu einem laufenden Gesamtmultiplikator addiert und auf den jeweiligen Gewinn angewendet.
 
-Öffne die Hilfe und Auszahlungstabelle der tatsächlich geladenen Spielversion. Prüfe dort Auslöser, Ablauf und Grenzen der genannten Funktionen sowie gegebenenfalls RTP-Einstellung und Einsatzbereich. Diese Angaben können je nach Version und Betreiber abweichen; nicht dokumentierte Werte werden hier nicht ergänzt.
+### Original und Sonderausgaben unterscheiden
 
-### Mechanik im Fokus
+Gates of Olympus ist Teil einer Spielreihe. Ausgaben wie Gates of Olympus 2500 oder Gates of Olympus POP sind eigenständige Varianten und können andere Multiplikatorwerte, Raster oder Bonusregeln verwenden. Prüfe deshalb den vollständigen Spielnamen und die Hilfeseite, bevor du Zahlen aus einem Profil übernimmst.
 
-Prüfe, welche Symbole eine Auszahlung bilden, wie Kaskaden aufeinanderfolgen und wann Multiplikatoren erscheinen. Ihre konkrete Anwendung auf Gewinne ergibt sich aus den Regeln der geladenen Version.
+### Redaktionelle Einordnung
 
+Der wichtigste Vergleichspunkt ist das Zusammenspiel aus Symbolgruppen, Kaskaden und Multiplikatoren. Diese Mechanik erklärt, wie Gewinne innerhalb einer Drehung weiter ausgewertet werden. Sie ist keine Vorhersage für die Häufigkeit von Treffern oder das Ergebnis einer Sitzung.
 
----
+**Primärquellen:** [Pragmatic Play: Gates of Olympus](https://www.pragmaticplay.com/en/news/pragmatic-play-aims-for-the-heavens-in-gates-of-olympus/) · [Pragmatic Play: Gates of Olympus 2500](https://www.pragmaticplay.com/en/news/pragmatic-play-supercharges-iconic-series-in-gates-of-olympus-2500/).
 
+## Ähnliche Spielprofile
 
-
-<div class="slot-profile-bonus-cta">
-  <p>Bonusangebote ansehen</p>
-  <a href="/slots/#de-affiliate-title">Bonusangebote ansehen →</a>
-</div>
-
-## Weitere Spielprofile
-
-- [Gonzo's Quest]({{< relref "slot-profiles/gonzos-quest" >}})
 - [Sweet Bonanza]({{< relref "slot-profiles/sweet-bonanza" >}})
+- [Starlight Princess]({{< relref "slot-profiles/starlight-princess" >}})
 
-[Zum vollständigen Spielekatalog]({{< relref "slots" >}})
+[Zum vollständigen Slot-Katalog]({{< relref "slots" >}})
