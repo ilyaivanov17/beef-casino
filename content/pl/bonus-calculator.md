@@ -33,4 +33,4 @@ Niektóre warunki obejmują tylko bonus, inne depozyt wraz z bonusem. Wybierz po
 
 Limity maksymalnej stawki, termin ważności, wykluczone gry, limity depozytu, ograniczenia krajowe i zasady wypłat mogą wpływać na kwalifikację. Sprawdź je osobno w pełnych warunkach bonusu. Wynik jest pomocą obliczeniową, a nie prognozą wygranej lub wypłaty.
 
-Przeczytaj [warunki bonusów](/bonuses/) lub [porównaj gry](/game-comparison/).
+Przeczytaj [warunki bonusów](/pl/bonuses/) lub [porównaj gry](/pl/game-comparison/).
