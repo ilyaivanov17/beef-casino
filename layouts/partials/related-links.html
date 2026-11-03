@@ -1,3 +1,59 @@
-{{- $path := .File.ContentBaseName -}}
-{{- $items := slice (dict "path" "/slots" "label" (cond (eq .Site.Language.Lang "de") "Spielprofile" (cond (eq .Site.Language.Lang "en") "Game profiles" "Game profiles")) "short" "") (dict "path" "/bonuses" "label" "Bonusbedingungen" "short" "") (dict "path" "/payments" "label" "Payments" "short" "") (dict "path" "/account-help" "label" "Account help" "short" "") (dict "path" "/responsible-gaming" "label" "Safer gambling" "short" "") -}}
-<section class="mt-16 pt-10 border-t border-white/10" aria-labelledby="related-content-title"><div class="section-heading-row mb-5"><div><span class="eyebrow">{{ partial "t.html" "related_content" }}</span><h2 id="related-content-title" class="text-2xl font-bold text-white mt-1">{{ partial "t.html" "related_content_title" }}</h2></div></div><nav class="grid gap-3 sm:grid-cols-3" aria-label="{{ partial "t.html" "related_content" }}">{{ range $items }}{{ with site.GetPage .path }}<a href="{{ .RelPermalink }}" class="glass rounded-xl p-4 hover:bg-white/10 transition group"><span class="text-white font-semibold group-hover:text-amber-400">{{ .Title }}</span><span class="block text-sm text-slate-500 mt-1">{{ .Description | plainify | truncate 100 }}</span></a>{{ end }}{{ end }}</nav></section>
+{{- $paths := slice -}}
+{{- if eq .Params.tool "bonus-calculator" -}}
+  {{- $paths = slice "/bonuses" "/payments" "/game-comparison" "/account-help" -}}
+{{- else if eq .Params.tool "game-comparison" -}}
+  {{- $paths = slice "/slots" "/bonuses" "/bonus-calculator" "/slot-strategy" -}}
+{{- else if eq .Section "slots" -}}
+  {{- $paths = slice "/slots" "/game-comparison" "/bonuses" "/bonus-calculator" -}}
+{{- else if eq .File.ContentBaseName "bonuses" -}}
+  {{- $paths = slice "/bonus-calculator" "/payments" "/account-help" "/responsible-gaming" -}}
+{{- else if eq .File.ContentBaseName "payments" -}}
+  {{- $paths = slice "/bonuses" "/account-help" "/responsible-gaming" "/trustly-casino" -}}
+{{- else if eq .File.ContentBaseName "account-help" -}}
+  {{- $paths = slice "/payments" "/responsible-gaming" "/legal" "/about" -}}
+{{- else if eq .File.ContentBaseName "responsible-gaming" -}}
+  {{- $paths = slice "/account-help" "/bonuses" "/legal" -}}
+{{- else if eq .File.ContentBaseName "about" -}}
+  {{- $paths = slice "/authors" "/legal" "/responsible-gaming" -}}
+{{- else if eq .File.ContentBaseName "slot-strategy" -}}
+  {{- $paths = slice "/slots" "/slot-features" "/game-comparison" "/mega-fortune-progressive-jackpot" -}}
+{{- else if eq .File.ContentBaseName "slot-features" -}}
+  {{- $paths = slice "/slots" "/slot-strategy" "/game-comparison" -}}
+{{- else if eq .File.ContentBaseName "trustly-casino" -}}
+  {{- $paths = slice "/payments" "/account-help" "/bonuses" -}}
+{{- else if or (eq .File.ContentBaseName "auszahlung") (eq .File.ContentBaseName "schnelle-auszahlung") (eq .File.ContentBaseName "withdrawals") (eq .File.ContentBaseName "fast-withdrawals") (eq .File.ContentBaseName "levantamentos") (eq .File.ContentBaseName "levantamentos-rapidos") -}}
+  {{- $paths = slice "/payments" "/trustly-casino" "/account-help" "/bonuses" -}}
+{{- else if eq .File.ContentBaseName "mega-fortune-progressive-jackpot" -}}
+  {{- $paths = slice "/slots/mega-fortune" "/slots" "/game-comparison" -}}
+{{- else -}}
+  {{- $paths = slice "/slots" "/bonuses" "/payments" -}}
+{{- end -}}
+{{- $related := slice -}}
+{{- $seen := slice .RelPermalink -}}
+{{- range $paths -}}
+  {{- with site.GetPage . -}}
+    {{- if not (in $seen .RelPermalink) -}}
+      {{- $related = $related | append . -}}
+      {{- $seen = $seen | append .RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if gt (len $related) 0 }}
+<section class="mt-16 pt-10 border-t border-white/10" aria-labelledby="related-content-title">
+  <div class="section-heading-row mb-5">
+    <div>
+      <span class="eyebrow">{{ partial "t.html" "related_content" }}</span>
+      <h2 id="related-content-title" class="text-2xl font-bold text-white mt-1">{{ partial "t.html" "related_content_title" }}</h2>
+    </div>
+  </div>
+  <nav class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3" aria-label="{{ partial "t.html" "related_content" }}">
+    {{- range first 3 $related }}
+    <a href="{{ .RelPermalink }}" class="glass rounded-xl p-4 hover:bg-white/10 transition group">
+      <span class="text-white font-semibold group-hover:text-emerald-300">{{ .Title }}</span>
+      <span class="block text-sm text-slate-400 mt-1">{{ .Description | plainify | truncate 110 }}</span>
+      <span class="block text-xs font-bold text-emerald-300 mt-3">{{ if eq $.Site.Language.Lang "de" }}Weiterlesen →{{ else if eq $.Site.Language.Lang "pl" }}Czytaj dalej →{{ else if eq $.Site.Language.Lang "es" }}Leer más →{{ else if eq $.Site.Language.Lang "pt" }}Ler mais →{{ else if eq $.Site.Language.Lang "ja" }}続きを読む →{{ else }}Read more →{{ end }}</span>
+    </a>
+    {{- end }}
+  </nav>
+</section>
+{{- end }}
