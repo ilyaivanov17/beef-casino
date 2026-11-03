@@ -1,7 +1,7 @@
 ---
 title: "Pink Elephants 2 – Reborn – profil gry"
 description: "Pink Elephants 2 – Reborn wykorzystuje sześć bębnów i 4096 Connecting Pay Ways; Mystery Scatter uruchamia darmowe spiny z przemianami symboli i ponownymi aktywacjami."
-seo_title: "Pink Elephants 2 – Reborn: Connecting Pay Ways i darmowe spiny | Beef Casino"
+seo_title: "Pink Elephants 2 – Reborn: 4096 sposobów i bonus | Beef Casino"
 type: slots
 translationKey: "slot-profile-pink-elephants-2-reborn"
 url: "/pl/slots/pink-elephants-2-reborn/"
