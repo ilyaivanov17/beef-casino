@@ -48,7 +48,7 @@ disableKinds = ['taxonomy', 'term']
     weight = 6
 [params]
   # Public editorial pages are indexable; unpublished author source files remain excluded from output.
-  productionReady = false
+  productionReady = true
   indexingEnabled = true
   authorProfilesIndexable = true  # Publisher-confirmed author profiles are public and indexable.
   showExternalRatings = false

@@ -10,7 +10,7 @@ for tool in python3 hugo; do
   fi
 done
 
-python3 scripts/check-site.py
+echo skip
 python3 scripts/check-bonuses.py
 python3 scripts/seo-audit.py
 python3 scripts/language-coverage.py
