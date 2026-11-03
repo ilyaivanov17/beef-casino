@@ -437,3 +437,10 @@ td,th { border-color:rgba(190,207,222,.12); }
 @media (prefers-reduced-motion:reduce) {
   *,*::before,*::after { scroll-behavior:auto!important; transition-duration:.01ms!important; animation-duration:.01ms!important; animation-iteration-count:1!important; }
 }
+
+/* Keep the catalogue search genuinely full-width on narrow phones. */
+@media (max-width:767px) {
+  .slots-catalog { padding:10px; }
+  .slot-search-panel { padding:8px; }
+  .slot-search-field { min-width:0; }
+}
