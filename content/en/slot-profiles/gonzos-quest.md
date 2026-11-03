@@ -1,42 +1,43 @@
 ---
 title: "Gonzo's Quest – Slot profile"
-description: "A slot built around an explorer searching for El Dorado, featuring cascading wins and rising multipliers."
-seo_title: "Gonzo's Quest: Game mechanics & features | Instant Casino"
+description: "Gonzo's Quest pairs fixed paylines with Avalanche cascades and rising multipliers in its Free Fall feature."
+seo_title: "Gonzo's Quest: Avalanche and Free Falls explained | Beef Casino"
 type: slots
 translationKey: "slot-profile-gonzos-quest"
 url: "/en/slots/gonzos-quest/"
 ogImage: "/images/slots/gonzos-quest.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
-
 build:
   render: always
   list: always
 ---
 
-![Gonzo's Quest slot game artwork showing an explorer searching for El Dorado.](/images/slots/gonzos-quest.webp)
+![Gonzo's Quest slot artwork showing an explorer searching for El Dorado.](/images/slots/gonzos-quest.webp)
 
-A slot built around an explorer searching for El Dorado, featuring cascading wins and rising multipliers.
+Gonzo's Quest by NetEnt changes what happens after a winning result. Instead of ending the outcome at the first line win, the game uses Avalanche cascades: winning symbols disappear and new ones fall into the gaps.
 
-| Provider | Listed features |
-|---|---|
-| NetEnt | Avalanche-Cascades, steigende Multipliers |
+| Provider | Documented mechanics | Check in the loaded version |
+|---|---|---|
+| NetEnt | Avalanche, win multiplier, Free Fall feature and Wild symbols | Paylines, Scatter trigger and bonus rules |
 
+### A sequence of Avalanches
 
-Winning symbols are removed and replaced, allowing consecutive results within one paid spin; multiplier rules vary by game.
+Each new Avalanche win within a spin increases the win multiplier. NetEnt describes a maximum of 5x in the base game. If a cascade produces no further win, the sequence ends and the multiplier resets for the next spin.
 
-### Our analysis
+### The Free Fall feature
 
-Gonzo's Quest turns a spin into a sequence of linked outcomes through Avalanche wins and rising multipliers. The explorer character, jungle setting and soundtrack are also important parts of its recognisable identity.
+Three Free Fall Scatters on reels one, two and three trigger ten free spins. During this feature, the multiplier can rise to 15x, according to the provider. Further Scatter symbols may award additional free spins. The loaded game's help screen remains the authority for the exact trigger and retrigger conditions.
 
-<div class="slot-profile-bonus-cta">
-  <p>Explore bonus terms</p>
-  <a href="/en/slots/#affiliate-title">Explore bonus terms →</a>
-</div>
+### Why the distinction matters
 
-## More game profiles
+Avalanche chains and the multiplier perform different jobs. The cascade determines whether another win can form during the same spin; the multiplier changes the value applied to qualifying wins. This original release should not be mixed up with the separate sequel, Gonzo's Quest II.
 
-- [Sweet Bonanza]({{< relref "slot-profiles/sweet-bonanza" >}})
-- [Wolf Gold]({{< relref "slot-profiles/wolf-gold" >}})
+**Primary source:** [NetEnt – Gonzo's Quest](https://netent.com/games/gonzos-quest).
 
-[Back to the full game catalogue]({{< relref "slots" >}})
+## Related game profiles
+
+- [Book of Dead]({{< relref "slot-profiles/book-of-dead" >}})
+- [Starburst]({{< relref "slot-profiles/starburst" >}})
+
+[Back to the slot catalogue]({{< relref "slots" >}})
