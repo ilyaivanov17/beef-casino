@@ -1,6 +1,6 @@
 # Production canonical domain supplied for this project.
 baseURL = 'https://beef.slot-reviews.com/'
-# Individual author source files must set build.render: never until identity, affiliation and publication permission are confirmed.
+# Published author profiles have confirmed project affiliation and publication permission.
 title = "Beef Casino"
 defaultContentLanguage = 'de'
 defaultContentLanguageInSubdir = false
@@ -47,7 +47,7 @@ disableKinds = ['taxonomy', 'term']
     locale = 'ja-JP'
     weight = 6
 [params]
-  # Public editorial pages are indexable; unpublished author source files remain excluded from output.
+  # Public editorial pages and confirmed author profiles are indexable.
   productionReady = true
   indexingEnabled = true
   authorProfilesIndexable = true  # Publisher-confirmed author profiles are public and indexable.
