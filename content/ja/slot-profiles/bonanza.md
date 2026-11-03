@@ -1,12 +1,12 @@
 ---
 title: "Bonanza ：ゲームプロフィール"
-description: "金鉱をテーマに、リール構成が変化し、シンボルが連続して落下するスロットです。"
-seo_title: "Bonanza: ゲームの仕組みと機能 | Instant Casino"
+description: "Bonanzaは可変MegawaysリールとDual Reactions連鎖を組み合わせ、反応のたびに倍率が上がるフリースピンを備えています。"
+seo_title: "Bonanza：Megaways、Dual Reactions、フリースピン | Beef Casino"
 type: slots
 translationKey: "slot-profile-bonanza"
 url: "/ja/slots/bonanza/"
 ogImage: "/images/slots/bonanza-cover.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 aliases:
   - "/ja/catalog/slots/bonanza/"
@@ -17,53 +17,28 @@ build:
 
 ![赤い宝石と木製の看板に描かれた金色の文字が特徴のBonanzaゲームアート](/images/slots/bonanza-cover.webp)
 
-Bonanzaは、リールの高さが変化するMegaways方式とカスケードを採用しています。フリースピンは独立したボーナスラウンドです。プレイ前にゲーム内ヘルプと配当表を確認し、機能の発動条件や利用できるバージョンの制限を把握してください。
+Big Time GamingのBonanzaは、6本のMegawaysリールとDual Reactionsを組み合わせています。配当が成立すると反応が起こり、新しいシンボルが上からだけでなく右側からも盤面に入ります。そのため、1回のスピン内で複数回の配当判定が続くことがあります。
 
-### ゲーム概要
+| プロバイダー | 公開されている仕組み | 実際のゲームで確認する項目 |
+|---|---|---|
+| Big Time Gaming | 最大117,649通りのMegaways、Dual Reactions、GOLD Scatter、フリースピン | Scatter数、反応の規則、ボーナス倍率 |
 
-| プロバイダー | 理論RTP | ボラティリティ | ベット範囲 | 機能 |
-|---|---:|---|---|---|
-| Big Time Gaming | 96.1 % | 中 | 0.1–50 EUR | Megaways, カスケード, フリースピン |
+### Dual ReactionsとMegaways
 
-### 数値の見方
+リールの高さがスピンごとに変わり、配当方法の数を決定します。Dual Reactionsは通常のカスケードを拡張し、新しいシンボルが上から落下するだけでなく右側からも入ります。この組み合わせが従来型のペイラインスロットとの違いです。
 
-RTP は非常に多くのゲームラウンドを対象にした理論値です。1 回のスピンや短時間のプレイ結果を予測するものではありません。ボラティリティも勝敗を保証する指標ではありません。
+### GOLDとフリースピン
 
-### プレイ前に確認したいこと
+プロバイダーによると、Scatterが4個そろってGOLDの文字を完成させると12回のフリースピンが始まります。追加のScatterごとに5回が加算されます。機能中は配当が発生するたびに反応が起こり、反応ごとに配当倍率が1ずつ上昇します。プロバイダーはこの機能に固定の倍率上限を設けていません。
 
-プレイ前に配当表を開き、シンボルの配当、機能の発動条件、フリースピンやジャックポットのルールを確認してください。予算を決め、合法的に利用できる場合に限ってプレイしてください。
+### 比較のポイント
 
----
+1回のスピンで成立するMegawaysの数と、Dual Reactionsによる次のシンボル配置の変化を分けて確認しましょう。ボーナス中は反応の数え方と倍率の進み方が重要です。RTPやベット条件は設定によって異なる場合があります。
 
-## 実務的な確認
+**一次情報：** [Big Time Gaming – Bonanza](https://www.bigtimegaming.com/games/bonanza/)、[Bonanza – 仕組みと機能](https://beta.bigtimegaming.com/games/bonanza/)。
 
-掲載されている機能を実際に読み込まれたバージョンで確認してください。ヘルプには発動条件、効果、制限が記載されている必要があります。機能名だけでは発生頻度や配当は判断できません。
+## 関連ゲームプロフィール
+- [Temple Tumble]({{< relref "slot-profiles/temple-tumble" >}})
+- [Bigger Bass Bonanza]({{< relref "slot-profiles/bigger-bass-bonanza" >}})
 
-表示中のゲームのバージョンとRTPを照合してください。出典と確認日を記録し、未確認の数値は未確認と明記してください。
-
-## 編集部からのケースノート
-
-以下は編集上の例示シナリオであり、実際にプレイした個人的体験を主張するものではありません。
-
-Bonanzaのレビューでは、体験についての一般的な宣伝文句ではなく、確認できる機能から検証を始めます。重要なのは、画面に表示される内容と、ルールで確認できる内容を分けることです。レビューでは、まずゲーム内ヘルプとこのページの情報を照合し、操作性や制限事項を記録します。一度の印象から長期的な還元や将来の結果を予測することはできません。
-
----
-
-### 独自分析
-
-Bonanzaは変化するMegawaysリール、カスケード、フリースピン中に上昇する倍率を組み合わせています。各カスケードが次の倍率段階にどう影響するかが特徴です。
-
-
-
-
-<div class="slot-profile-bonus-cta">
-  <p>ボーナス条件を見る</p>
-  <a href="/ja/slots/#affiliate-title">ボーナス条件を見る →</a>
-</div>
-
-## ほかのゲームプロフィール
-
-- [Book of Dead]({{< relref "slot-profiles/book-of-dead" >}})
-- [Dragon's Luck]({{< relref "slot-profiles/dragons-luck" >}})
-
-[ゲームカタログに戻る]({{< relref "slots" >}})
+[スロットカタログに戻る]({{< relref "slots" >}})
