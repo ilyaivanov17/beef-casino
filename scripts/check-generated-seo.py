@@ -76,15 +76,48 @@ else:
     for lang in ("de", "en", "pl", "es", "pt", "ja"):
         prefix = "" if lang == "de" else f"/{lang}"
         source = f"{prefix}/authors/:slug/"
-        target = f"{prefix}/authors/"
-        if (source, target, "301") not in redirect_rules:
-            errors.append(f"static/_redirects: missing legacy author redirect {source} -> {target}")
+        if any(rule[0] == source for rule in redirect_rules):
+            errors.append(f"static/_redirects: published author profiles must not redirect from {source}")
     for lang in ("en", "pl", "es", "pt", "ja"):
         for legacy in ("editorial-policy", "contacts", "editorial"):
             source = f"/{lang}/{legacy}/"
             target = f"/{lang}/about/"
             if (source, target, "301") not in redirect_rules:
                 errors.append(f"static/_redirects: missing localized legacy redirect {source} -> {target}")
+
+AUTHOR_SLUGS = (
+    "arthur-mustoe",
+    "corey-levitan",
+    "cristina-tudose",
+    "dan-michalski",
+    "dominic-field",
+    "jon-pill",
+    "marco-ibarra",
+)
+for lang in ("de", "en", "pl", "es", "pt", "ja"):
+    lang_root = root if lang == "de" else root / lang
+    for slug in AUTHOR_SLUGS:
+        profile = lang_root / "authors" / slug / "index.html"
+        if not profile.exists():
+            errors.append(f"{lang}: missing published author profile {profile.relative_to(root)}")
+            continue
+        html = profile.read_text(encoding="utf-8", errors="replace")
+        canonical = [attrs(t).get("href", "") for t in tags(html, "link") if attrs(t).get("rel", "").lower() == "canonical"]
+        robots = [attrs(t).get("content", "").replace(" ", "").lower() for t in tags(html, "meta") if attrs(t).get("name", "").lower() == "robots"]
+        expected_url = f"{BASE}{'' if lang == 'de' else lang + '/'}authors/{slug}/"
+        if canonical != [expected_url]:
+            errors.append(f"{profile.relative_to(root)}: expected canonical {expected_url}, got {canonical}")
+        if EXPECTED_ROBOTS not in robots:
+            errors.append(f"{profile.relative_to(root)}: expected indexable author profile, got robots={robots}")
+
+for page in pages:
+    html = page.read_text(encoding="utf-8", errors="replace")
+    for anchor in tags(html, "a"):
+        a = attrs(anchor)
+        if "author" in a.get("rel", "").lower().split():
+            href = a.get("href", "")
+            if not href.startswith("/") and not href.startswith(BASE):
+                errors.append(f"{page.relative_to(root)}: author byline must use a root-relative or canonical URL, got {href}")
 
 headers = Path("static/_headers").read_text(encoding="utf-8")
 header_lines = headers.splitlines()
