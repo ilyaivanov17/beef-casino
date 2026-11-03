@@ -15,10 +15,15 @@ build:
   list: always
 ---
 
+
 ![Book of Dead Spielgrafik mit Abenteurer und magischem Buch vor ägyptischer Tempelkulisse](/images/slots/book-of-dead-cover.webp)
 
 Book of Dead von Play'n GO verbindet ein Abenteuer im alten Ägypten mit einem klar erkennbaren Bonusablauf. Für die Einordnung sind vor allem die Scatter-Auslösung und das expandierende Symbol in den Freispielen wichtig. Die genaue Ausführung sollte immer mit der Hilfe der geladenen Spielversion abgeglichen werden.
 
+
+| Anbieter | Dokumentierte Mechaniken | In der Version prüfen |
+|---|---|---|
+| Play'n GO | Tomb-Scatter, Freispiele, expandierendes Symbol | RTP, Einsatzgrenzen und aktive Gewinnlinien |
 ### Auslöser und Ablauf der Freispiele
 
 Laut der Spielbeschreibung von Play'n GO starten drei oder mehr Tomb-Scatter die Freispiele. Vor Beginn der Bonusrunde wird zufällig ein gewöhnliches Symbol ausgewählt, das während dieser Runde als besonderes expandierendes Symbol dient. Die Spielhilfe beschreibt außerdem, unter welchen Bedingungen weitere Scatter zusätzliche Freispiele auslösen können.
@@ -43,3 +48,4 @@ Der besondere Vergleichspunkt von Book of Dead ist die Kombination aus Freispiel
 - [Dragon's Luck]({{< relref "slot-profiles/dragons-luck" >}})
 
 [Zum vollständigen Slot-Katalog]({{< relref "slots" >}})
+
