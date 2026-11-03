@@ -641,3 +641,81 @@ footer.site-footer .footer-bottom p { color:#f1f2f4; }
   .home-page .lobby-hero-art img { filter:brightness(1.16) saturate(1.15) !important; }
   .home-page .lobby-hero-actions .lobby-outline-cta { background:#303b46 !important; }
 }
+
+
+/* Critical hero stacking fix: the legacy ::after dimming layer was painting
+   above the copy because both layers shared z-index: 1. Keep the veil above
+   the artwork but explicitly below all hero copy and controls. */
+.home-page .lobby-hero-art {
+  z-index:0 !important;
+}
+.home-page .lobby-hero-card::after {
+  z-index:2 !important;
+  background:linear-gradient(
+    90deg,
+    rgba(7,11,16,.66) 0%,
+    rgba(7,11,16,.48) 44%,
+    rgba(7,11,16,.10) 78%,
+    rgba(7,11,16,.02) 100%
+  ) !important;
+}
+.home-page .lobby-hero-copy {
+  position:relative !important;
+  z-index:4 !important;
+  opacity:1 !important;
+  filter:none !important;
+}
+.home-page .lobby-hero-copy h1,
+.home-page .lobby-hero-copy h1 *,
+.home-page .lobby-hero h1 {
+  color:#ffffff !important;
+  -webkit-text-fill-color:#ffffff !important;
+  text-shadow:0 2px 22px rgba(0,0,0,.38) !important;
+}
+.home-page .lobby-hero-copy > p {
+  color:#e5ebf0 !important;
+  -webkit-text-fill-color:#e5ebf0 !important;
+}
+.home-page .lobby-kicker,
+.home-page .lobby-trust-row,
+.home-page .lobby-trust-row span {
+  position:relative !important;
+  z-index:5 !important;
+  color:#e6edf2 !important;
+  opacity:1 !important;
+}
+.home-page .lobby-kicker {
+  color:#93f2bc !important;
+  -webkit-text-fill-color:#93f2bc !important;
+}
+.home-page .lobby-trust-row span:first-child {
+  color:#93f2bc !important;
+  -webkit-text-fill-color:#93f2bc !important;
+}
+.home-page .lobby-hero-actions {
+  position:relative !important;
+  z-index:6 !important;
+  opacity:1 !important;
+}
+.home-page .lobby-hero-actions .lobby-gold-cta {
+  color:#07150e !important;
+  -webkit-text-fill-color:#07150e !important;
+  background:#30df88 !important;
+}
+.home-page .lobby-hero-actions .lobby-outline-cta {
+  color:#ffffff !important;
+  -webkit-text-fill-color:#ffffff !important;
+  background:#303b46 !important;
+  border-color:rgba(231,239,245,.48) !important;
+}
+@media (max-width:767px) {
+  .home-page .lobby-hero-card::after {
+    background:linear-gradient(
+      180deg,
+      rgba(7,11,16,.08) 0%,
+      rgba(7,11,16,.34) 42%,
+      rgba(7,11,16,.70) 100%
+    ) !important;
+  }
+  .home-page .lobby-hero-copy { z-index:4 !important; }
+}
