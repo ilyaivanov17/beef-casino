@@ -1,12 +1,12 @@
 ---
 title: "Starburst – perfil do jogo"
-description: "Um slot inspirado em o espaço e as gemas coloridas, com símbolos Wild expansivos e respins."
-seo_title: "Starburst: mecânicas e funcionalidades | Instant Casino"
+description: "Starburst da NetEnt: funcionamento dos símbolos Wild expansíveis e dos respins associados."
+seo_title: "Starburst: Wild expansíveis e respins | Beef Casino"
 type: slots
 translationKey: "slot-profile-starburst"
 url: "/pt/slots/starburst/"
 ogImage: "/images/slots/catalog-starburst.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,36 +16,25 @@ build:
 
 ![Arte do jogo Starburst com o espaço e as gemas coloridas.](/images/slots/catalog-starburst.webp)
 
-Um slot inspirado em o espaço e as gemas coloridas, com símbolos Wild expansivos e respins.
+Starburst, da NetEnt, apresenta um tema espacial com pedras preciosas coloridas. A sua mecânica mais reconhecível combina símbolos Wild expansíveis e respins. Um perfil informativo deve explicar essa sequência sem atribuir ao jogo outras fases de bónus que não estejam documentadas.
 
-| Fornecedor | Funcionalidades registadas |
-|---|---|
-| NetEnt | símbolos Wild expansivos, respins |
+### Como funciona a funcionalidade Wild
 
+A NetEnt explica que um símbolo Starburst Wild pode surgir nos rolos, expandir-se para cobrir todo o rolo e ativar um Respin. O Wild expandido mantém-se na sua posição enquanto os restantes rolos voltam a girar. Enquanto Wild, pode substituir símbolos de prémio de acordo com as regras da versão carregada.
 
-Os Wild expansivos podem alterar as ligações entre símbolos nos rolos. A ajuda do jogo explica os respetivos gatilhos e as condições dos respins.
+### O que confirmar no jogo
 
-### A nossa análise
+A página do fornecedor descreve o funcionamento geral. Na versão aberta, confirme também quais os rolos abrangidos, como é avaliado o Respin e que definições de aposta e RTP estão disponíveis. Estes dados podem variar consoante o operador ou a configuração; um valor indicado para uma versão não deve ser tratado como universal.
 
-Starburst assenta num ciclo compacto de Wild e respins, em vez de um bónus longo com várias fases. A grelha simples e a funcionalidade facilmente reconhecível definem a identidade do jogo.
+### Como enquadrar esta mecânica
 
+Starburst é sobretudo reconhecido pelo ciclo de Wild e Respin, e não por uma sequência longa de rondas de bónus independentes. Isso torna a funcionalidade central fácil de identificar, mas não permite prever a frequência dos Wilds nem o resultado de uma sessão.
 
+**Fonte primária:** [NetEnt: Starburst – página do jogo e funcionalidades](https://netent.com/games/starburst).
 
+## Perfis de jogos relacionados
 
+- [Twin Spin]({{< relref "slot-profiles/twin-spin" >}})
+- [Gonzo's Quest]({{< relref "slot-profiles/gonzos-quest" >}})
 
-
-
-
-
-
-<div class="slot-profile-bonus-cta">
-  <p>Ver condições dos bónus</p>
-  <a href="/pt/slots/#affiliate-title">Ver condições dos bónus →</a>
-</div>
-
-## Mais perfis de jogos
-
-- [The Dog House]({{< relref "slot-profiles/the-dog-house" >}})
-- [Legacy of Dead]({{< relref "slot-profiles/legacy-of-dead" >}})
-
-[Voltar ao catálogo completo de jogos]({{< relref "slots" >}})
+[Voltar ao catálogo completo de slots]({{< relref "slots" >}})
