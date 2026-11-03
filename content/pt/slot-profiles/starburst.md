@@ -14,10 +14,15 @@ build:
   list: always
 ---
 
+
 ![Arte do jogo Starburst com o espaço e as gemas coloridas.](/images/slots/catalog-starburst.webp)
 
 Starburst, da NetEnt, apresenta um tema espacial com pedras preciosas coloridas. A sua mecânica mais reconhecível combina símbolos Wild expansíveis e respins. Um perfil informativo deve explicar essa sequência sem atribuir ao jogo outras fases de bónus que não estejam documentadas.
 
+
+| Fornecedor | Mecânicas documentadas | O que confirmar na versão aberta |
+|---|---|---|
+| NetEnt | Wild expansíveis, respins | RTP, intervalo de aposta e regras do Respin |
 ### Como funciona a funcionalidade Wild
 
 A NetEnt explica que um símbolo Starburst Wild pode surgir nos rolos, expandir-se para cobrir todo o rolo e ativar um Respin. O Wild expandido mantém-se na sua posição enquanto os restantes rolos voltam a girar. Enquanto Wild, pode substituir símbolos de prémio de acordo com as regras da versão carregada.
@@ -38,3 +43,4 @@ Starburst é sobretudo reconhecido pelo ciclo de Wild e Respin, e não por uma s
 - [Gonzo's Quest]({{< relref "slot-profiles/gonzos-quest" >}})
 
 [Voltar ao catálogo completo de slots]({{< relref "slots" >}})
+
