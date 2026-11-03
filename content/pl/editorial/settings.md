@@ -34,18 +34,12 @@ menu:
 - name: Kalkulator bonusów
   pageRef: /bonus-calculator
   weight: 25
-- name: Kalkulator bonusów
-  pageRef: /bonus-calculator
-  weight: 25
 - name: Płatności
   pageRef: /payments
   weight: 30
 - name: Gry
   pageRef: /slots
   weight: 40
-- name: Porównanie gier
-  pageRef: /game-comparison
-  weight: 45
 - name: Porównanie gier
   pageRef: /game-comparison
   weight: 45
