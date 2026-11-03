@@ -550,3 +550,94 @@ footer.site-footer a.lobby-gold-cta:visited { color:#08140e !important; }
 footer.site-footer .footer-grid h3,
 footer.site-footer .footer-feature h2,
 footer.site-footer .footer-bottom p { color:#f1f2f4; }
+
+
+/* Homepage readability tune: lift the hero out of near-black and make every
+   first-screen label, paragraph and action legible at a glance. */
+.home-page .lobby-hero-card {
+  background:linear-gradient(112deg,#1b232b 0%,#202a33 55%,#29343e 100%) !important;
+  border-color:rgba(216,229,239,.22) !important;
+  box-shadow:0 24px 64px rgba(0,0,0,.28) !important;
+}
+.home-page .lobby-hero-card:before {
+  background:
+    radial-gradient(480px 340px at 80% 42%,rgba(34,207,122,.12),transparent 72%),
+    linear-gradient(90deg,rgba(12,15,19,.80) 0%,rgba(12,15,19,.60) 45%,rgba(12,15,19,.06) 100%) !important;
+}
+.home-page .lobby-hero-art img {
+  opacity:1 !important;
+  filter:brightness(1.12) saturate(1.18) contrast(1.04) !important;
+}
+.home-page .lobby-hero-copy h1,
+.home-page .lobby-hero h1 {
+  color:#ffffff !important;
+  text-shadow:0 2px 22px rgba(0,0,0,.42) !important;
+}
+.home-page .lobby-hero-copy > p {
+  color:#e0e6ec !important;
+  font-size:1.04rem !important;
+  line-height:1.75 !important;
+  text-shadow:0 1px 8px rgba(0,0,0,.28);
+}
+.home-page .lobby-kicker {
+  color:#82f0b4 !important;
+  background:rgba(22,105,67,.28) !important;
+  border-color:rgba(92,229,155,.38) !important;
+}
+.home-page .lobby-trust-row span {
+  color:#e1e7ed !important;
+  background:rgba(255,255,255,.075) !important;
+  border-color:rgba(226,235,242,.20) !important;
+}
+.home-page .lobby-trust-row span:first-child {
+  color:#8bf0b8 !important;
+  background:rgba(34,207,122,.12) !important;
+  border-color:rgba(76,224,145,.42) !important;
+}
+.home-page .lobby-hero-actions .lobby-gold-cta {
+  background:#28dc83 !important;
+  border:1px solid #28dc83 !important;
+  color:#07150e !important;
+  box-shadow:0 8px 24px rgba(34,207,122,.24) !important;
+  font-weight:950 !important;
+}
+.home-page .lobby-hero-actions .lobby-outline-cta {
+  color:#ffffff !important;
+  background:rgba(48,59,70,.92) !important;
+  border:1px solid rgba(221,231,239,.38) !important;
+  box-shadow:0 5px 18px rgba(0,0,0,.16);
+}
+.home-page .lobby-hero-actions .lobby-outline-cta:hover {
+  color:#9af5c2 !important;
+  border-color:#28dc83 !important;
+  background:#26352e !important;
+}
+.home-page .lobby-section-head h2,
+.home-page .featured-games-head h2,
+.home-page .home-authors-head h2 {
+  color:#f7f9fb !important;
+}
+.home-page .lobby-section-intro,
+.home-page .guide-card-copy p,
+.home-page .home-editorial-copy p {
+  color:#c1cbd5 !important;
+}
+.home-page .guide-image-card,
+.home-page .featured-game-card,
+.home-page .home-principles-grid > div {
+  background:linear-gradient(145deg,#202831,#191f26) !important;
+  border-color:rgba(215,226,235,.15) !important;
+}
+.home-page .guide-card-copy h3,
+.home-page .featured-game-copy h3,
+.home-page .home-principles-grid h3 {
+  color:#f4f6f8 !important;
+}
+@media (max-width:767px) {
+  .home-page .lobby-hero-card:before {
+    background:
+      linear-gradient(180deg,rgba(12,15,19,.10) 0%,rgba(12,15,19,.52) 40%,rgba(12,15,19,.88) 100%) !important;
+  }
+  .home-page .lobby-hero-art img { filter:brightness(1.16) saturate(1.15) !important; }
+  .home-page .lobby-hero-actions .lobby-outline-cta { background:#303b46 !important; }
+}
