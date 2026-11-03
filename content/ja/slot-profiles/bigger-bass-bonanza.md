@@ -38,7 +38,7 @@ Bigger Bass Bonanzaは初代Big Bass Bonanzaや別テーマの続編とは異な
 **一次情報：** [Pragmatic Play – Bigger Bass Bonanza](https://www.pragmaticplay.com/en/games/bigger-bass-bonanza/)。
 
 ## 関連ゲームプロフィール
-- [Big Bass Bonanza]({{< relref "slot-profiles/big-bass-bonanza" >}})
+- [Bonanza]({{< relref "slot-profiles/bonanza" >}})
 - [Fruit Party]({{< relref "slot-profiles/fruit-party" >}})
 
 [スロットカタログに戻る]({{< relref "slots" >}})
