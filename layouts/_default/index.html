@@ -1,9 +1,11 @@
 {{ define "main" }}
+<div class="home-page">
 {{ $images := .Site.Params.images }}
 <section class="lobby-hero">
   <div class="container mx-auto px-4">
     <div class="lobby-hero-card">
-      {{ $heroAlt := index (index $.Site.Data.guide_image_alt "slots") $.Site.Language.Lang | default "Illuminated slot machines on a casino gaming floor" }}\n      <div class="lobby-hero-art"><img src="{{ $images.hero | relURL }}" alt="{{ $heroAlt }}" width="1200" height="675" fetchpriority="high"></div>
+      {{ $heroAlt := index (index $.Site.Data.guide_image_alt "slots") $.Site.Language.Lang | default "Illuminated slot machines on a casino gaming floor" }}
+      <div class="lobby-hero-art"><img src="{{ $images.hero | relURL }}" alt="{{ $heroAlt }}" width="1200" height="675" fetchpriority="high"></div>
       <div class="lobby-hero-copy">
         <div class="lobby-kicker"><span class="pulse-dot"></span> Beef Casino · {{ upper .Site.Language.Lang }}</div>
         <h1>{{ .Title }}</h1>
