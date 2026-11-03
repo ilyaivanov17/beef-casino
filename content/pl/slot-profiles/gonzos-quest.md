@@ -1,42 +1,43 @@
 ---
 title: "Gonzo's Quest – profil gry"
-description: "Slot inspirowany motywem odkrywcę poszukującego El Dorado, z funkcją: wygrane kaskadowe i rosnące mnożniki."
-seo_title: "Gonzo's Quest: mechanika i funkcje gry | Instant Casino"
+description: "Gonzo's Quest łączy stałe linie wygrywające z kaskadami Avalanche i rosnącymi mnożnikami w funkcji Free Fall."
+seo_title: "Gonzo's Quest: Avalanche i darmowe spiny Free Fall | Beef Casino"
 type: slots
 translationKey: "slot-profile-gonzos-quest"
 url: "/pl/slots/gonzos-quest/"
 ogImage: "/images/slots/gonzos-quest.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
-
 build:
   render: always
   list: always
 ---
 
-![Grafika gry Gonzo's Quest przedstawiająca odkrywcę poszukującego El Dorado.](/images/slots/gonzos-quest.webp)
+![Grafika Gonzo's Quest przedstawiająca odkrywcę poszukującego El Dorado.](/images/slots/gonzos-quest.webp)
 
-Slot inspirowany motywem odkrywcę poszukującego El Dorado, z funkcją: wygrane kaskadowe i rosnące mnożniki.
+Gonzo's Quest od NetEnt zmienia przebieg rundy po uzyskaniu wygranej. Symbole tworzące kombinację znikają, a nowe elementy spadają na ich miejsce. Ta mechanika nosi nazwę Avalanche i pozwala na kolejne wyniki w ramach jednego spinu.
 
-| Dostawca | Zapisane funkcje |
-|---|---|
-| NetEnt | Avalanche-kaskady, steigende mnożniki |
+| Dostawca | Udokumentowane mechaniki | Co sprawdzić w uruchomionej wersji |
+|---|---|---|
+| NetEnt | Avalanche, mnożnik wygranej, funkcja Free Fall i Wild | Linie wygrywające, Scatter i zasady bonusu |
 
+### Kolejne kaskady Avalanche
 
-Wygrywające symbole znikają i są zastępowane nowymi, co pozwala uzyskać kolejne wyniki w ramach jednego opłaconego spinu. Zasady mnożników zależą od gry.
+Każda następna wygrana Avalanche w ramach spinu zwiększa mnożnik. Według NetEnt w grze podstawowej może on osiągnąć 5x. Jeśli kolejna kaskada nie utworzy wygranej, sekwencja się kończy, a mnożnik zostaje zresetowany.
 
-### Nasza analiza
+### Funkcja Free Fall
 
-Gonzo's Quest zmienia pojedynczy spin w sekwencję powiązanych wyników dzięki kaskadom Avalanche i rosnącym mnożnikom. Postać odkrywcy, dżungla i ścieżka dźwiękowa budują rozpoznawalny charakter gry.
+Trzy symbole Free Fall Scatter na pierwszych trzech bębnach uruchamiają dziesięć darmowych spinów. W tej funkcji mnożnik może wzrosnąć do 15x. Kolejne symbole Scatter mogą przyznać dodatkowe obroty. Dokładne warunki aktywacji i ponownego uruchomienia należy sprawdzić w pomocy załadowanej wersji.
 
-<div class="slot-profile-bonus-cta">
-  <p>Sprawdź warunki bonusów</p>
-  <a href="/pl/slots/#affiliate-title">Sprawdź warunki bonusów →</a>
-</div>
+### Dlaczego warto rozdzielić te mechaniki
 
-## Więcej profili gier
+Kaskady i mnożnik pełnią różne role. Avalanche określa, czy w tym samym spinie pojawi się kolejna wygrana, natomiast mnożnik wpływa na jej wartość. Tego oryginalnego wydania nie należy mylić z osobną kontynuacją Gonzo's Quest II.
 
-- [Sweet Bonanza]({{< relref "slot-profiles/sweet-bonanza" >}})
-- [Wolf Gold]({{< relref "slot-profiles/wolf-gold" >}})
+**Źródło pierwotne:** [NetEnt – Gonzo's Quest](https://netent.com/games/gonzos-quest).
 
-[Wróć do pełnego katalogu gier]({{< relref "slots" >}})
+## Powiązane profile gier
+
+- [Book of Dead]({{< relref "slot-profiles/book-of-dead" >}})
+- [Starburst]({{< relref "slot-profiles/starburst" >}})
+
+[Powrót do katalogu slotów]({{< relref "slots" >}})
