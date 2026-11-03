@@ -38,7 +38,7 @@ Bigger Bass Bonanza ist nicht mit dem ursprünglichen Big Bass Bonanza oder spä
 **Primärquelle:** [Pragmatic Play – Bigger Bass Bonanza](https://www.pragmaticplay.com/de/spiele/bigger-bass-bonanza/).
 
 ## Ähnliche Spielprofile
-- [Big Bass Bonanza]({{< relref "slot-profiles/big-bass-bonanza" >}})
+- [Bonanza]({{< relref "slot-profiles/bonanza" >}})
 - [Fruit Party]({{< relref "slot-profiles/fruit-party" >}})
 
 [Zurück zum Slot-Katalog]({{< relref "slots" >}})
