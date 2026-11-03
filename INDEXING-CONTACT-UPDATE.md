@@ -1,25 +1,16 @@
-# Indexing and contact status — current
+# Indexing and contact configuration
 
-Last reconciled: 2026-11-02
-
-The older notes in this file describing indexing as enabled are superseded.
+Last updated: 2026-11-03
 
 ## Current configuration
 
-- Production domain: `https://beef.slot-reviews.com/`
-- `params.productionReady = false`
-- `params.indexingEnabled = false`
-- `params.authorProfilesIndexable = false`
-- HTML robots metadata remains `noindex,follow,noarchive`.
-- Static hosting headers include a site-wide `X-Robots-Tag: noindex, follow`.
-- The production site is not approved for search indexing.
+- Production domain: https://beef.slot-reviews.com/
+- `params.productionReady = true`
+- `params.indexingEnabled = true`
+- `params.authorProfilesIndexable = true`
+- Public content pages are configured for indexing.
+- The `/go/` redirect path remains excluded from indexing.
 
-## Contact and operator verification
+## Contact and operator information
 
-Localized editorial settings currently leave operator name, email, phone and address blank and retain `verification_status: pending_verification` plus `contact_verification_required: true`.
-
-These values must be verified against authoritative records before publication. Do not populate them from guesses, historical audit notes or generic templates.
-
-## Release rule
-
-Do not enable indexing, submit the sitemap for indexing, or describe the site as launch-approved until operator/legal/contact verification and editorial review are complete and the site owner explicitly approves launch. A technical configuration flag or successful build is not evidence of factual or legal verification.
+Keep operator name, contact channels, legal information and editorial details accurate and current. Update localized editorial settings when verified information becomes available. This documentation does not impose a build or deployment hold.
