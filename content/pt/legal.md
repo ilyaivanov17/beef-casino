@@ -29,7 +29,7 @@ Este guia reúne informações por tema para facilitar a comparação de regras 
 
 A Beef Casino é um site informativo e comparativo sobre casinos online. Este aviso descreve os tipos de tratamento que podem ocorrer quando visita o site ou contacta a redação. Os detalhes técnicos também dependem dos serviços de alojamento e correio eletrónico efetivamente utilizados.
 
-A entidade responsável e um canal de contacto verificado para questões de privacidade ainda não foram confirmados. Não envie dados pessoais ou informações confidenciais através de um canal não verificado. Antes do lançamento, este aviso deve identificar a entidade responsável e indicar um meio de contacto funcional.
+Para questões de privacidade ou assuntos editoriais, contacte-nos através de [info@beef-casino.com](mailto:info@beef-casino.com). A redação está sediada em Malta.
 
 ## 2. Dados técnicos de acesso
 
@@ -118,9 +118,13 @@ Utilize os controlos de consentimento disponibilizados no site. Limpar o armazen
 
 **Equipa editorial da Beef Casino**
 
-- Estado do contacto: A entidade responsável e um canal funcional de contacto editorial ainda não foram verificados.
+**Equipa editorial da Beef Casino**
 
-Esta informação legal está incompleta e não constitui um aviso legal completo. Antes do lançamento, devem ser acrescentados a identidade da entidade responsável e os contactos válidos, com base em documentação oficial.
+E-mail: [info@beef-casino.com](mailto:info@beef-casino.com)
+
+Sede editorial: Malta.
+
+
 
 ## Natureza do site
 
