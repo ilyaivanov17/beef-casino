@@ -1,12 +1,12 @@
 ---
 title: "Pirots 4 ：ゲームプロフィール"
-description: "6×6グリッドの宇宙テーマのスロットです。CollectR、フィールド拡張、シンボル変換に加え、Space BanditとLost in Spaceのコインゲームが登場します。"
-seo_title: "Pirots 4: ゲームの仕組みと機能 | Instant Casino"
+description: "Pirots 4は6×6グリッドにCollectR、拡張するフィールド、シンボル変換、Space Bandit、Lost in Spaceのコインゲームを組み合わせています。"
+seo_title: "Pirots 4：CollectR、Space Bandit、Lost in Space | Beef Casino"
 type: slots
 translationKey: "slot-profile-pirots-4"
 url: "/ja/slots/pirots-4/"
 ogImage: "https://www.elk-studios.com/app/uploads/2025/06/pirots4_lostinspace.png"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,28 +16,32 @@ build:
 
 ![宇宙を旅する鳥たちとCollectRロゴを描いたPirots 4のゲームアート](https://www.elk-studios.com/app/uploads/2025/06/pirots4_lostinspace.png)
 
-Pirots 4は6×6グリッドの宇宙テーマのスロットです。CollectR、フィールド拡張、シンボル変換がゲーム展開を形作り、Space BanditとLost in Spaceのコインゲームも登場します。
+ELK StudiosのPirots 4は、6×6グリッドの宇宙を舞台にCollectR機能を展開します。プレイフィールドが拡張し、シンボルが変化するほか、複数のイベントがラウンドの進行に影響します。
 
-| プロバイダー | 主な仕組み |
-|---|---|
-| ELK Studios | 6×6グリッド、CollectR、フィールド拡張、シンボル変換、ボーナスとコインゲーム |
+| プロバイダー | 公開されている仕組み | 実際のゲームで確認する項目 |
+|---|---|---|
+| ELK Studios | CollectR、拡張グリッド、シンボル変換、Space Bandit、Black Hole、Lost in Space | 収集メーターの進行、グリッド拡張、ボーナス発動条件 |
 
-### プレイ前に確認すること
+### CollectRとプレイフィールド
 
-起動したバージョンのヘルプで、CollectRシンボルの収集と評価方法、ボーナス開始条件、グリッド拡張のルールを確認してください。
+CollectRがゲームの中心です。鳥たちがシンボルを集め、機能メーターを進めます。爆弾によってグリッドが拡張され、鳥たちがさらに別の区画へ進める場合があります。シンボルのアップグレードと変換によって、盤面に登場する機能も変化します。
 
-### 編集部の見解
+### Space BanditとBlack Hole
 
-CollectRの基本ルールと追加イベントを分けて理解すると特徴を把握しやすくなります。ELK Studiosによると、ボーナス中も一部の進行状況やアップグレードが維持されます。 [公式ゲーム情報](https://www.elk-studios.com/games/pirots-4/)
+Space Banditはシンボルを集め、鳥たちとの決闘を始める場合があります。決闘に勝つとBanditの倍率が上昇します。Black Holeはシンボルと鳥を吸収し、ランダムな位置に戻します。最大3羽の鳥が取り除かれる場合があります。
 
-<div class="slot-profile-bonus-cta">
-  <p>ボーナス条件を見る</p>
-  <a href="/ja/slots/#affiliate-title">ボーナス条件を見る →</a>
-</div>
+### ボーナスとLost in Space
 
-## ほかのゲームプロフィール
+鳥たちがBonusシンボルを3個集めるとFree Dropsボーナスが始まります。そのうち1個がSuper Bonusなら、Super Bonus版が起動します。ボーナス中もグリッドサイズ、収集メーターの進行、宝石のアップグレードは維持されます。Spacecorn機能中にグリッド全体をクリアすると、Lost in Spaceのコインゲームが始まる場合があります。
 
+### 比較時のポイント
+
+CollectRの進行、グリッドの変化、Space Bandit、Black Hole、Lost in Spaceの相互作用が特徴です。実際のゲーム版でボーナスの発動条件と、ボーナス中に引き継がれる進行状況を確認しましょう。
+
+**一次情報：** [ELK Studios – Pirots 4](https://www.elk-studios.com/games/pirots-4)。
+
+## 関連ゲームプロフィール
 - [Fire in the Hole 3]({{< relref "slot-profiles/fire-in-the-hole-3" >}})
-- [Razor Shark]({{< relref "slot-profiles/razor-shark" >}})
+- [Temple Tumble]({{< relref "slot-profiles/temple-tumble" >}})
 
-[ゲームカタログに戻る]({{< relref "slots" >}})
+[スロットカタログに戻る]({{< relref "slots" >}})
