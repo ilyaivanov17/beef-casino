@@ -33,7 +33,7 @@ Serwis jest portalem informacyjnym i porównawczym, a nie operatorem hazardowym.
 
 
 
-**Status kontaktu:** podmiot odpowiedzialny i działający kanał kontaktu z redakcją nie zostały jeszcze zweryfikowane, dlatego dane kontaktowe nie są publikowane.
+**Kontakt:** [info@beef-casino.com](mailto:info@beef-casino.com) · Siedziba redakcji: Malta.
 
 Ta strona nie może obecnie przyjmować zgłoszeń. Nie przesyłaj danych osobowych ani poufnych informacji. Przed publikacją należy potwierdzić i dodać tożsamość podmiotu odpowiedzialnego oraz prawidłowe dane kontaktowe.
 
