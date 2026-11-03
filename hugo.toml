@@ -58,14 +58,14 @@ disableKinds = ['taxonomy', 'term']
 
 # Central design controls: routine brand/visual tuning happens here, not across templates.
 [params.design]
-  background = '#0c1016'
-  surface = '#171d26'
-  surface_raised = '#202936'
-  text = '#f4f7fb'
-  muted = '#9ba9b9'
-  accent = '#20e59a'
-  accent_hover = '#62f5b8'
-  border = 'rgba(186, 204, 221, 0.13)'
+  background = '#0d0f13'
+  surface = '#171a20'
+  surface_raised = '#22262e'
+  text = '#f1f2f4'
+  muted = '#a2a8b2'
+  accent = '#22cf7a'
+  accent_hover = '#40df91'
+  border = 'rgba(232, 237, 243, 0.10)'
   radius = '18px'
   content_width = '1360px'
   hero_height = '390px'
