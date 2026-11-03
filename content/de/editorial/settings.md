@@ -42,6 +42,9 @@ menu:
 - name: Spielvergleich
   pageRef: /game-comparison
   weight: 45
+- name: Autoren
+  pageRef: /authors
+  weight: 55
 - name: Konto & FAQ
   pageRef: /account-help
   weight: 50
@@ -61,6 +64,9 @@ footer_areas:
 - name: FAQ
   pageRef: /account-help
   weight: 40
+- name: Autoren
+  pageRef: /authors
+  weight: 50
 footer_legal:
 - name: Rechtliches
   pageRef: /legal
@@ -295,5 +301,5 @@ ui:
 seo_title: Site settings | Beef Casino
 verification_note: Angebote, Verfügbarkeit, Zahlungswege und Limits können je nach Land, Konto und aktueller
   Anbieteranzeige variieren. Prüfe die für dich geltenden Bedingungen vor einer Transaktion.
-lastmod: '2026-10-28'
+lastmod: '2026-11-03'
 ---
