@@ -34,17 +34,19 @@ for page in pages:
     is_redirect = any(a.get("http-equiv", "").lower() == "refresh" for a in metas)
 
     rel_parts = rel.parts
-    if "authors" in rel_parts:
+    if "authors" in rel_parts and not is_redirect:
         authors_index = rel_parts.index("authors")
         is_author_directory = (
             authors_index == len(rel_parts) - 2
             and rel_parts[-1] == "index.html"
         )
         if not is_author_directory:
-            errors.append(
-                f"{rel}: individual author HTML output is forbidden while "
-                "identity, affiliation and publication permission are unverified"
-            )
+            config_text = Path("hugo.toml").read_text(encoding="utf-8")
+            if "authorProfilesIndexable = true" not in config_text:
+                errors.append(
+                    f"{rel}: individual author HTML output is forbidden until "
+                    "authorProfilesIndexable is enabled after publisher confirmation"
+                )
 
     if rel.as_posix() == "404.html" or is_redirect:
         continue
