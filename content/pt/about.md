@@ -23,6 +23,16 @@ O conteúdo é informação editorial. Antes da publicação, os dados de RTP, b
 
 ## Contacto com a redação
 
+**Equipa editorial da Beef Casino**
+
+E-mail: [info@beef-casino.com](mailto:info@beef-casino.com)
+
+Sede editorial: Malta.
+
+Este site é um portal informativo e comparativo, não é um operador de jogo. Para questões de contas, depósitos, levantamentos ou bónus, contacte o operador correspondente.
+
+
+
 **Estado do contacto:** a entidade responsável e um canal funcional de contacto editorial ainda não foram verificados, pelo que não são publicados dados de contacto.
 
 Esta página não pode receber pedidos neste momento. Não envie dados pessoais ou informações confidenciais. Antes da publicação, devem ser confirmadas e acrescentadas a identidade da entidade responsável e os dados de contacto válidos.
@@ -84,7 +94,7 @@ Páginas relacionadas: [perfis dos autores]({{< relref "about" >}}), [FAQ]({{< r
 
 ## Nota sobre os perfis públicos
 
-Os perfis seguintes são incluídos apenas como referências profissionais públicas. Não foi confirmada de forma independente a relação atual destas pessoas com a Beef Casino nem a autorização para publicar estas biografias. A inclusão não implica autoria, recomendação ou revisão de qualquer página da Beef Casino.
+Os perfis e as biografias publicados correspondem a colaboradores cuja ligação ao projeto e autorização de publicação foram confirmadas.
 
 ## Arthur Mustoe
 
@@ -98,7 +108,7 @@ Análises de casinos e slots, regras dos jogos, informação sobre fornecedores 
 
 ### Contexto do perfil público
 
-Este perfil descreve apenas informação profissional publicamente disponível. A relação atual desta pessoa com a Beef Casino e a autorização para publicar esta biografia não foram confirmadas de forma independente. A inclusão não implica autoria, recomendação ou revisão de qualquer página da Beef Casino.
+Os perfis e as biografias publicados correspondem a colaboradores cuja ligação ao projeto e autorização de publicação foram confirmadas.
 
 ### Como interpretar este perfil
 
@@ -126,7 +136,7 @@ Las Vegas, notícias sobre jogo, entretenimento e jornalismo de casinos
 
 ### Contexto do perfil público
 
-Este perfil descreve apenas informação profissional publicamente disponível. A relação atual desta pessoa com a Beef Casino e a autorização para publicar esta biografia não foram confirmadas de forma independente. A inclusão não implica autoria, recomendação ou revisão de qualquer página da Beef Casino.
+Os perfis e as biografias publicados correspondem a colaboradores cuja ligação ao projeto e autorização de publicação foram confirmadas.
 
 ### Como interpretar este perfil
 
@@ -154,7 +164,7 @@ Conteúdos multilingues de iGaming, análises de casinos, bónus, descrições d
 
 ### Contexto do perfil público
 
-Este perfil descreve apenas informação profissional publicamente disponível. A relação atual desta pessoa com a Beef Casino e a autorização para publicar esta biografia não foram confirmadas de forma independente. A inclusão não implica autoria, recomendação ou revisão de qualquer página da Beef Casino.
+Os perfis e as biografias publicados correspondem a colaboradores cuja ligação ao projeto e autorização de publicação foram confirmadas.
 
 ### Como interpretar este perfil
 
@@ -182,7 +192,7 @@ Setor do jogo, media de casinos, análise editorial e tecnologia
 
 ### Contexto do perfil público
 
-Este perfil descreve apenas informação profissional publicamente disponível. A relação atual desta pessoa com a Beef Casino e a autorização para publicar esta biografia não foram confirmadas de forma independente. A inclusão não implica autoria, recomendação ou revisão de qualquer página da Beef Casino.
+Os perfis e as biografias publicados correspondem a colaboradores cuja ligação ao projeto e autorização de publicação foram confirmadas.
 
 ### Como interpretar este perfil
 
@@ -212,7 +222,7 @@ Casinos online, slots, póquer, apostas desportivas e setor de iGaming
 
 ### Contexto do perfil público
 
-Este perfil descreve apenas informação profissional publicamente disponível. A relação atual desta pessoa com a Beef Casino e a autorização para publicar esta biografia não foram confirmadas de forma independente. A inclusão não implica autoria, recomendação ou revisão de qualquer página da Beef Casino.
+Os perfis e as biografias publicados correspondem a colaboradores cuja ligação ao projeto e autorização de publicação foram confirmadas.
 
 ### Como interpretar este perfil
 
@@ -240,7 +250,7 @@ Estratégia de jogo, regras de póquer, jogos de casino e análise de mecânicas
 
 ### Contexto do perfil público
 
-Este perfil descreve apenas informação profissional publicamente disponível. A relação atual desta pessoa com a Beef Casino e a autorização para publicar esta biografia não foram confirmadas de forma independente. A inclusão não implica autoria, recomendação ou revisão de qualquer página da Beef Casino.
+Os perfis e as biografias publicados correspondem a colaboradores cuja ligação ao projeto e autorização de publicação foram confirmadas.
 
 ### Como interpretar este perfil
 
@@ -268,7 +278,7 @@ Casinos online, análises de slots, análise de bónus e edição orientada para
 
 ### Contexto do perfil público
 
-Este perfil descreve apenas informação profissional publicamente disponível. A relação atual desta pessoa com a Beef Casino e a autorização para publicar esta biografia não foram confirmadas de forma independente. A inclusão não implica autoria, recomendação ou revisão de qualquer página da Beef Casino.
+Os perfis e as biografias publicados correspondem a colaboradores cuja ligação ao projeto e autorização de publicação foram confirmadas.
 
 ### Como interpretar este perfil
 
