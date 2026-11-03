@@ -15,10 +15,15 @@ build:
   list: always
 ---
 
+
 ![Arte de Book of Dead com um explorador e um livro misterioso num cenário do antigo Egito](/images/slots/book-of-dead-cover.webp)
 
 Book of Dead, da Play'n GO, combina uma aventura no antigo Egito com uma funcionalidade de rodadas grátis bem definida. Para compreender o jogo, importa perceber a ativação por símbolos Scatter e o símbolo expansível utilizado na ronda de bónus. As regras exatas devem ser confirmadas na versão efetivamente aberta.
 
+
+| Fornecedor | Mecânicas documentadas | O que confirmar na versão aberta |
+|---|---|---|
+| Play'n GO | Tomb Scatter, rodadas grátis, símbolo expansível | RTP, limites de aposta e linhas ativas |
 ### Como começam as rodadas grátis
 
 O guia da Play'n GO indica que três ou mais símbolos Tomb Scatter ativam as rodadas grátis. Antes do início, o jogo escolhe aleatoriamente um símbolo normal para funcionar como símbolo expansível especial durante essa sequência. O fornecedor também explica que novos Scatter podem atribuir rodadas grátis adicionais.
@@ -43,3 +48,4 @@ O elemento que distingue Book of Dead é a combinação entre uma ronda de rodad
 - [Dragon's Luck]({{< relref "slot-profiles/dragons-luck" >}})
 
 [Voltar ao catálogo completo de slots]({{< relref "slots" >}})
+
