@@ -1,16 +1,46 @@
 {{ define "main" }}
-<section class="casino-section py-12">
+<section class="casino-section archive-page">
   <div class="container mx-auto px-4">
-    <h1 class="text-3xl font-bold mb-6">{{ .Title }}</h1>
-    {{ with .Content }}<div class="prose prose-invert max-w-none mb-8">{{ . }}</div>{{ end }}
+    <nav class="breadcrumbs text-sm mb-5" aria-label="{{ partial "t.html" "breadcrumb" }}">
+      <a href="{{ .Site.Home.RelPermalink }}">{{ partial "t.html" "home" }}</a><span aria-hidden="true">→</span><span>{{ .Title }}</span>
+    </nav>
+    <header class="archive-header">
+      <div class="lobby-section-kicker">BEEF CASINO · {{ upper .Site.Language.Lang }}</div>
+      <h1>{{ .Title }}</h1>
+      {{ with .Description }}<p class="lobby-section-intro">{{ . }}</p>{{ end }}
+    </header>
+    {{ with .Content }}<div class="prose prose-invert max-w-none archive-intro">{{ . }}</div>{{ end }}
     {{ $pages := .RegularPages.ByWeight }}
     {{ if $pages }}
-      <ul class="space-y-4">
+      <div class="archive-grid">
         {{ range $pages }}
-          <li><a class="underline" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+          <article class="archive-card">
+            {{ with .Params.image }}<a class="archive-card-image" href="{{ $.RelPermalink }}"><img src="{{ . | relURL }}" alt="{{ $.Title }}" loading="lazy"></a>{{ end }}
+            <div class="archive-card-body">
+              {{ with .Date }}<time class="archive-card-date" datetime="{{ .Format "2006-01-02" }}">{{ .Format "2 Jan 2006" }}</time>{{ end }}
+              <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+              {{ with .Description }}<p>{{ . }}</p>{{ else }}<p>{{ .Summary | plainify | truncate 150 }}</p>{{ end }}
+              <a class="archive-card-link" href="{{ .RelPermalink }}">{{ if eq $.Site.Language.Lang "de" }}Weiterlesen{{ else if eq $.Site.Language.Lang "en" }}Read guide{{ else if eq $.Site.Language.Lang "es" }}Leer guía{{ else if eq $.Site.Language.Lang "pt" }}Ler guia{{ else if eq $.Site.Language.Lang "ja" }}続きを読む{{ else }}Czytaj dalej{{ end }} <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
         {{ end }}
-      </ul>
+      </div>
+    {{ else }}
+      <p class="archive-empty">{{ if eq .Site.Language.Lang "de" }}Hier erscheinen bald weitere Inhalte.{{ else if eq .Site.Language.Lang "en" }}More guides will appear here soon.{{ else if eq .Site.Language.Lang "es" }}Pronto encontrarás más guías aquí.{{ else if eq .Site.Language.Lang "pt" }}Em breve encontrará mais guias aqui.{{ else if eq .Site.Language.Lang "ja" }}新しいガイドを近日公開します。{{ else }}Wkrótce pojawią się tu kolejne poradniki.{{ end }}</p>
     {{ end }}
   </div>
 </section>
+<style>
+.archive-header{max-width:850px;margin-bottom:28px}.archive-header h1{margin-top:12px}.archive-intro{margin:20px 0 30px}
+.archive-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.archive-card{overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--bc-line);border-radius:18px;background:linear-gradient(145deg,#2a1e1c,#191211);box-shadow:0 12px 35px rgba(0,0,0,.18);transition:transform .2s,border-color .2s}
+.archive-card:hover{transform:translateY(-4px);border-color:rgba(232,189,114,.5)}
+.archive-card-image{height:175px;overflow:hidden;background:#211716}.archive-card-image img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.archive-card:hover img{transform:scale(1.04)}
+.archive-card-body{padding:20px;display:flex;flex-direction:column;flex:1}.archive-card-date{color:var(--bc-gold);font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+.archive-card h2{font-size:1.16rem;line-height:1.3;font-weight:850;margin:9px 0;color:var(--bc-ink)}.archive-card h2 a:hover{color:var(--bc-gold-pale)}
+.archive-card p{color:var(--bc-muted);font-size:.9rem;line-height:1.7}.archive-card-link{color:var(--bc-gold);font-size:.84rem;font-weight:850;margin-top:auto;padding-top:18px}
+.archive-empty{padding:26px;border:1px solid var(--bc-line);border-radius:14px;color:var(--bc-muted);background:var(--bc-panel)}
+@media(max-width:850px){.archive-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.archive-grid{grid-template-columns:1fr}.archive-card-image{height:200px}}
+</style>
 {{ end }}
