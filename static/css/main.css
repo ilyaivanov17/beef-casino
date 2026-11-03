@@ -632,7 +632,7 @@ body:before{
   min-height:44px;
   padding:0 1.2rem;
   border-radius:999px;
-  background:linear-gradient(135deg,var(--lobby-gold) 0%,#ffe776 46%,#ffbb1d 100%);
+  background:linear-gradient(135deg,#22cf7a 0%,#40df91 52%,#22cf7a 100%);
   color:#22262e;
   font-size:.86rem;
   font-weight:900;
@@ -1434,7 +1434,7 @@ main article.container .slot-card{
 
 /* Footer polish */
 footer{
-  background:linear-gradient(180deg,transparent,#060304 14%);
+  background:linear-gradient(180deg,transparent,#0a0c10 14%);
 }
 footer .glass-strong,
 footer .footer-authors{
