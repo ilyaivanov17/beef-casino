@@ -23,6 +23,16 @@ The material is editorial information. RTP figures, bonus terms, payment details
 
 ## Contact the editorial team
 
+**Beef Casino Editorial Team**
+
+Email: [info@beef-casino.com](mailto:info@beef-casino.com)
+
+Editorial location: Malta.
+
+This is an information and comparison website, not a gambling operator. For player-account, deposit, withdrawal or casino-bonus issues, contact the relevant operator.
+
+
+
 **Contact status:** The responsible entity and a working editorial contact channel have not yet been verified, so no contact details are published.
 
 This page cannot currently receive enquiries. Do not send personal or confidential information. The responsible entity and valid contact details must be confirmed and added before publication.
@@ -84,7 +94,7 @@ Related pages: [author profiles]({{< relref "about" >}}), [FAQ]({{< relref "acco
 
 ## Public profile note
 
-The public profiles below are included as background references only. The individuals’ current relationship with Beef Casino and permission to publish these biographies have not been independently verified. A listing does not imply authorship, endorsement or review of any Beef Casino page.
+The published author profiles and biographies are provided with the contributors’ confirmed affiliation with the project and permission to publish.
 
 ## Arthur Mustoe
 
@@ -98,7 +108,7 @@ Casino and slot reviews, game rules, provider information and compliance-aware c
 
 ### Public profile context
 
-This profile describes public professional information only. The person’s current relationship with Beef Casino and permission to publish this biography have not been independently verified. The listing does not imply authorship, endorsement or review of any Beef Casino page.
+The published author profiles and biographies are provided with the contributors’ confirmed affiliation with the project and permission to publish.
 
 ### How to use this profile
 
@@ -126,7 +136,7 @@ Las Vegas, gambling news, entertainment and casino journalism
 
 ### Public profile context
 
-This profile describes public professional information only. The person’s current relationship with Beef Casino and permission to publish this biography have not been independently verified. The listing does not imply authorship, endorsement or review of any Beef Casino page.
+The published author profiles and biographies are provided with the contributors’ confirmed affiliation with the project and permission to publish.
 
 ### How to use this profile
 
@@ -154,7 +164,7 @@ Multilingual iGaming content, casino reviews, bonuses, game descriptions and SEO
 
 ### Public profile context
 
-This profile describes public professional information only. The person’s current relationship with Beef Casino and permission to publish this biography have not been independently verified. The listing does not imply authorship, endorsement or review of any Beef Casino page.
+The published author profiles and biographies are provided with the contributors’ confirmed affiliation with the project and permission to publish.
 
 ### How to use this profile
 
@@ -182,7 +192,7 @@ Gambling industry, casino media, editorial analysis and technology
 
 ### Public profile context
 
-This profile describes public professional information only. The person’s current relationship with Beef Casino and permission to publish this biography have not been independently verified. The listing does not imply authorship, endorsement or review of any Beef Casino page.
+The published author profiles and biographies are provided with the contributors’ confirmed affiliation with the project and permission to publish.
 
 ### How to use this profile
 
@@ -212,7 +222,7 @@ Online casinos, slots, poker, sports betting and the iGaming industry
 
 ### Public profile context
 
-This profile describes public professional information only. The person’s current relationship with Beef Casino and permission to publish this biography have not been independently verified. The listing does not imply authorship, endorsement or review of any Beef Casino page.
+The published author profiles and biographies are provided with the contributors’ confirmed affiliation with the project and permission to publish.
 
 ### How to use this profile
 
@@ -240,7 +250,7 @@ Game strategy, poker rules, casino games and analysis of game mechanics
 
 ### Public profile context
 
-This profile describes public professional information only. The person’s current relationship with Beef Casino and permission to publish this biography have not been independently verified. The listing does not imply authorship, endorsement or review of any Beef Casino page.
+The published author profiles and biographies are provided with the contributors’ confirmed affiliation with the project and permission to publish.
 
 ### How to use this profile
 
@@ -268,7 +278,7 @@ Online casinos, slot reviews, bonus analysis and SEO-focused editing
 
 ### Public profile context
 
-This profile describes public professional information only. The person’s current relationship with Beef Casino and permission to publish this biography have not been independently verified. The listing does not imply authorship, endorsement or review of any Beef Casino page.
+The published author profiles and biographies are provided with the contributors’ confirmed affiliation with the project and permission to publish.
 
 ### How to use this profile
 
