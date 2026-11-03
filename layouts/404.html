@@ -1,9 +1,14 @@
+
 {{ define "main" }}
 {{ $settings := (site.GetPage "/editorial/settings").Params }}
-<section class="container mx-auto px-4 py-24 max-w-3xl text-center">
-  <div class="text-7xl font-black text-amber-400 mb-6">404</div>
-  <h1 class="text-4xl font-black text-white mb-4">{{ partial "t.html" "not_found" }}</h1>
-  <p class="text-slate-300 mb-8">{{ $settings.brand }}</p>
-  <a href="{{ .Site.Home.RelPermalink }}" class="inline-flex items-center px-6 py-3 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold rounded-lg transition">{{ partial "t.html" "back_home" }}</a>
+<section class="not-found-page">
+  <div class="not-found-orbit not-found-orbit-one"></div><div class="not-found-orbit not-found-orbit-two"></div>
+  <div class="not-found-content">
+    <div class="not-found-brand">BEEF CASINO <span>·</span> {{ upper .Site.Language.Lang }}</div>
+    <div class="not-found-code">404</div>
+    <h1>{{ partial "t.html" "not_found" }}</h1>
+    <p>{{ if eq .Site.Language.Lang "de" }}Diese Seite ist leider nicht verfügbar oder wurde verschoben.{{ else if eq .Site.Language.Lang "es" }}Esta página no está disponible o se ha movido.{{ else if eq .Site.Language.Lang "pt" }}Esta página não está disponível ou foi movida.{{ else if eq .Site.Language.Lang "ja" }}お探しのページは存在しないか、移動した可能性があります。{{ else if eq .Site.Language.Lang "pl" }}Ta strona jest niedostępna lub została przeniesiona.{{ else }}This page may have moved or is no longer available.{{ end }}</p>
+    <a href="{{ .Site.Home.RelPermalink }}" class="lobby-gold-cta">{{ partial "t.html" "back_home" }} <span aria-hidden="true">→</span></a>
+  </div>
 </section>
 {{ end }}
