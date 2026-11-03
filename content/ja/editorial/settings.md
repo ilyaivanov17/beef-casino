@@ -30,12 +30,24 @@ menu:
 - name: ボーナス
   pageRef: /bonuses
   weight: 20
+- name: ボーナス計算機
+  pageRef: /bonus-calculator
+  weight: 25
+- name: ボーナス計算機
+  pageRef: /bonus-calculator
+  weight: 25
 - name: 決済
   pageRef: /payments
   weight: 30
 - name: ゲーム
   pageRef: /slots
   weight: 40
+- name: ゲーム比較
+  pageRef: /game-comparison
+  weight: 45
+- name: ゲーム比較
+  pageRef: /game-comparison
+  weight: 45
 - name: アカウント・FAQ
   pageRef: /account-help
   weight: 50
