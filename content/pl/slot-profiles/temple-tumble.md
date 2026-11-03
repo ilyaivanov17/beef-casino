@@ -1,12 +1,12 @@
 ---
 title: "Temple Tumble – profil gry"
-description: "Przygoda w dżungli na siatce 6×6 z maksymalnie 46 656 sposobami wygrywania. Kaskady i kamienne bloki prowadzą do darmowych spinów z wyborem jednego z trzech światów."
-seo_title: "Temple Tumble: mechanika i funkcje gry | Instant Casino"
+description: "Temple Tumble wykorzystuje pole 6×6 z 46 656 sposobami wygranej, kaskady i niszczone kamienne bloki, które odblokowują wybór jednego z trzech bonusów darmowych spinów."
+seo_title: "Temple Tumble: kamienne bloki, kaskady i darmowe spiny | Beef Casino"
 type: slots
 translationKey: "slot-profile-temple-tumble"
 url: "/pl/slots/temple-tumble/"
 ogImage: "https://clientarea.relax-gaming.com/gameassets/templetumble/thumbnail2x/WH6ZbZZczeFSfeb75huV/thumbnail_Temple_Tumble_600x600.png"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,28 +16,36 @@ build:
 
 ![Grafika Temple Tumble ze złotym tytułem na tle świątyni w dżungli](https://clientarea.relax-gaming.com/gameassets/templetumble/thumbnail2x/WH6ZbZZczeFSfeb75huV/thumbnail_Temple_Tumble_600x600.png)
 
-Temple Tumble to przygoda w dżungli na siatce 6×6 z maksymalnie 46 656 sposobami wygrywania. Symbole znikają w kaskadach, a kamienne bloki otwierają drogę do darmowych spinów. W rundzie bonusowej wybiera się jeden z trzech światów.
+Temple Tumble od Relax Gaming przenosi gracza do świątyni w dżungli na polu 6×6 z 46 656 sposobami wygranej. Trafione symbole znikają, a nowe spadają na ich miejsce. Kamienne bloki blokują część pola; niszczenie ich przez wygrane w sąsiednich pozycjach otwiera drogę do darmowych spinów.
 
-| Dostawca | Zapisane mechaniki |
-|---|---|
-| Relax Gaming | siatka 6×6, Megaways, kaskady, bloki do rozbicia, darmowe spiny z wyborem świata |
+| Dostawca | Udokumentowane mechaniki | Co sprawdzić w uruchomionej wersji |
+|---|---|---|
+| Relax Gaming | Pole 6×6, 46 656 sposobów wygranej, kaskady, niszczone kamienne bloki i trzy światy darmowych spinów | Zasady sposobów wygranej, niszczenia bloków i wybrany świat bonusowy |
 
-### Co sprawdzić przed grą
+### Kaskady i kamienne bloki
 
-Relax Gaming publikuje różne konfiguracje RTP dla rynków. Sprawdź oznaczenie i zasady uruchomionej wersji. Warto też poznać skutki wyboru podczas rundy darmowych spinów.
+Wygrywające symbole są usuwane, pozostałe spadają, a nowe wypełniają wolne miejsca. Proces powtarza się, dopóki powstają kolejne wygrane. Kamienne bloki również mogą zostać zniszczone, gdy znajdują się obok wygrywającej kombinacji. Każdy usunięty blok odsłania kolejną część pola.
 
-### Analiza redakcyjna
+### Jak uruchamiają się darmowe spiny
 
-Gra łączy kaskady z mechaniką postępu opartą na kamiennych blokach. Runda bonusowa oferuje trzy światy, których działanie należy potwierdzić w aktualnej pomocy gry. [Oficjalne informacje o grze](https://www.relax-gaming.com/products/casino/templetumble)
+Po usunięciu wszystkich kamiennych bloków rozpoczyna się funkcja z sześcioma darmowymi spinami. Przed rozpoczęciem wybierany jest jeden z trzech podziemnych światów. Specjalne kamienne bloki w bonusie mogą odsłaniać dodatkowe spiny, mnożniki albo połączenie obu nagród.
 
-<div class="slot-profile-bonus-cta">
-  <p>Sprawdź warunki bonusów</p>
-  <a href="/pl/slots/#affiliate-title">Sprawdź warunki bonusów →</a>
-</div>
+### Trzy ścieżki przez świątynię
 
-## Więcej profili gier
+- **Extra Spins:** Specjalne bloki mogą przyznawać dodatkowe darmowe spiny.
+- **Multipliers:** Zniszczenie specjalnych bloków może odsłonić dodatkowe mnożniki wygranej.
+- **Multipliers & Extra Spins:** Specjalne bloki mogą zawierać dodatkowe spiny albo mnożniki.
 
-- [Bigger Bass Bonanza]({{< relref "slot-profiles/bigger-bass-bonanza" >}})
+Wybór decyduje o tym, jaki rodzaj nagród jest najważniejszy w bonusie. Dokładne symbole i warunki każdej opcji sprawdź w pomocy uruchomionej wersji.
+
+### RTP i wersje regionalne
+
+Relax Gaming publikuje różne wersje na poszczególne rynki. RTP i identyfikatory gry mogą się więc różnić; nie przenoś wartości z innego regionu. Korzystaj z panelu informacyjnego konkretnej wersji oferowanej przez operatora.
+
+**Źródło pierwotne:** [Relax Gaming – Temple Tumble](https://www.relax-gaming.com/products/casino/templetumble).
+
+## Powiązane profile gier
 - [Bonanza]({{< relref "slot-profiles/bonanza" >}})
+- [Reactoonz]({{< relref "slot-profiles/reactoonz" >}})
 
-[Wróć do pełnego katalogu gier]({{< relref "slots" >}})
+[Powrót do katalogu slotów]({{< relref "slots" >}})
