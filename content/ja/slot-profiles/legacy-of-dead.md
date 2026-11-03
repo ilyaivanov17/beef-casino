@@ -1,12 +1,12 @@
 ---
 title: "Legacy of Dead ：ゲームプロフィール"
-description: "古代エジプトの神殿と黄金のスカラベをテーマに、フリースピンと拡張シンボルを備えたスロットです。"
-seo_title: "Legacy of Dead: ゲームの仕組みと機能 | Instant Casino"
+description: "Legacy of DeadはTomb ScatterのWild機能と、ランダム選択されたシンボルが拡張するフリースピン、再トリガーを組み合わせています。"
+seo_title: "Legacy of Dead：Tomb Scatterと拡張フリースピン | Beef Casino"
 type: slots
 translationKey: "slot-profile-legacy-of-dead"
 url: "/ja/slots/legacy-of-dead/"
 ogImage: "/images/slots/catalog-legacy-of-dead.webp"
-lastmod: "2026-11-01"
+lastmod: "2026-11-03"
 article_review_status: editorial-review-pending
 
 build:
@@ -16,27 +16,28 @@ build:
 
 ![Legacy of Deadのゲームアート。古代エジプトの神殿と黄金のスカラベを描いています。](/images/slots/catalog-legacy-of-dead.webp)
 
-古代エジプトの神殿と黄金のスカラベをテーマに、フリースピンと拡張シンボルを備えたスロットです。
+Play'n GOのLegacy of Deadは5リール、最大10本の有効ペイラインを採用しています。Tombシンボルには2つの役割があります。Wildとしてほかのシンボルを代用し、さらに複数のTomb Scatterがそろうとフリースピンを開始します。
 
-| プロバイダー | 登録されている機能 |
-|---|---|
-| Play'n GO | フリースピン, 拡張シンボル |
+| プロバイダー | 公開されている仕組み | 実際のゲームで確認する項目 |
+|---|---|---|
+| Play'n GO | Tomb Scatter/Wild、8回のフリースピン、ランダムなExpanding Symbol、再トリガー | 有効ライン、Scatter条件、拡張シンボル規則 |
 
+### Wildと発動シンボルを兼ねるTomb Scatter
 
-拡張機能はフリースピン中にリールの構成を変化させます。選ばれるシンボルと拡張の仕組みは配当表で確認してください。
+ゲーム内ヘルプによると、Tomb Scatterが3個以上そろうと8回のフリースピンが始まります。通常ゲーム中もTombはWildとしてほかのシンボルを代用し、配当組み合わせを作ります。通常配当とボーナス発動の両方に関わるシンボルです。
 
-### 独自分析
+### ランダムに選ばれるExpanding Symbol
 
-Legacy of Deadは拡張シンボルを使うBook系の仕組みを発展させ、再発動によって追加の拡張シンボルが加わる場合があります。この進行の仕組みが類似タイトルとの主な違いです。
+フリースピンの開始時に、通常シンボルの中から1種類がランダムに特別なExpanding Symbolとして選ばれます。そのシンボルが必要数そろうと、リール全体を覆うように拡張します。ヘルプでは、フリースピン中のこの特別シンボルの配当は、途中に空きがある組み合わせも対象になると説明されています。
 
-<div class="slot-profile-bonus-cta">
-  <p>ボーナス条件を見る</p>
-  <a href="/ja/slots/#affiliate-title">ボーナス条件を見る →</a>
-</div>
+### 再トリガーで別のシンボルを選択
 
-## ほかのゲームプロフィール
+フリースピン中にTomb Scatterがさらに3個以上そろうと、ヘルプによれば8回が追加されます。その際、新しいExpanding Symbolが選ばれます。同じボーナスを単純に延長するだけでなく、次のラウンドで対象となるシンボルが変わる点が特徴です。
 
-- [Reactoonz]({{< relref "slot-profiles/reactoonz" >}})
-- [Wild West Gold]({{< relref "slot-profiles/wild-west-gold" >}})
+**一次情報：** [Play'n GO – Legacy of Dead](https://www.playngo.com/games/legacy-of-dead)、[Legacy of Dead – 公式ゲームヘルプ](https://cms.rationalcdn.com/v3/assets/blteecf9626d9a38b03/blt898cf269cdcf0f68/6669ae43664d450e1620e1a6/Legacy_of_Dead.pdf)。
 
-[ゲームカタログに戻る]({{< relref "slots" >}})
+## 関連ゲームプロフィール
+- [Book of Dead]({{< relref "slot-profiles/book-of-dead" >}})
+- [Dragon's Luck]({{< relref "slot-profiles/dragons-luck" >}})
+
+[スロットカタログに戻る]({{< relref "slots" >}})
