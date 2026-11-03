@@ -275,10 +275,10 @@ footer .border-t { border-color:rgba(255,255,255,.14)!important; }
 .text-slate-500,.text-slate-600 { color:#738493!important; }
 .text-amber-400,.text-amber-500 { color:#16879a!important; }
 .bg-amber-500 { background-color:var(--brand-accent)!important; color:var(--brand-ink)!important; }
-.hover\\:bg-amber-400:hover { background-color:var(--brand-accent-hover)!important; }
-.border-white\\/10 { border-color:var(--brand-border)!important; }
+[class~="hover:bg-amber-400"]:hover { background-color:var(--brand-accent-hover)!important; }
+[class~="border-white/10"] { border-color:var(--brand-border)!important; }
 .text-emerald-400,.text-emerald-500 { color:#168a77!important; }
-.bg-white\\/5 { background:#fff!important; }
+[class~="bg-white/5"] { background:#fff!important; }
 .text-slate-950 { color:var(--brand-ink)!important; }
 .prose-invert { --tw-prose-body:#43596a; --tw-prose-headings:#172a3b; --tw-prose-links:#087b8d; --tw-prose-bold:#172a3b; --tw-prose-counters:#617384; --tw-prose-bullets:#16879a; --tw-prose-hr:#d9e2e7; --tw-prose-quotes:#33495a; --tw-prose-quote-borders:#b8f34b; --tw-prose-captions:#617384; --tw-prose-code:#12566b; --tw-prose-th-borders:#d9e2e7; --tw-prose-td-borders:#e5ecef; }
 
