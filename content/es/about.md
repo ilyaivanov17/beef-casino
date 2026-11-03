@@ -33,7 +33,7 @@ Este sitio es un portal informativo y comparativo, no un operador de juego. Para
 
 
 
-**Estado del contacto:** la entidad responsable y un canal operativo de contacto editorial aún no se han verificado, por lo que no se publican datos de contacto.
+**Contacto:** [info@beef-casino.com](mailto:info@beef-casino.com) · Sede editorial: Malta.
 
 Esta página no puede recibir consultas actualmente. No envíes datos personales ni información confidencial. Antes de publicar, deben confirmarse e incluirse la identidad de la entidad responsable y los datos de contacto válidos.
 
