@@ -1,19 +1,49 @@
 {{ $settings := (site.GetPage "/editorial/settings").Params }}
+{{ $icons := dict "/" "⌂" "/bonuses" "✦" "/payments" "⇄" "/slots" "▦" "/account-help" "?" "/about" "◎" }}
+<aside class="site-sidebar" aria-label="{{ partial "t.html" "aria_primary_navigation" }}">
+  <a href="{{ .Site.Home.RelPermalink }}" class="sidebar-brand" aria-label="{{ $settings.brand }}">
+    <span class="sidebar-brand-mark" aria-hidden="true">B</span>
+    <span class="sidebar-brand-word">BEEF<span>.</span></span>
+  </a>
+  <div class="sidebar-brand-sub">CASINO INFORMATION HUB</div>
+  <div class="sidebar-divider"></div>
+  <div class="sidebar-section-label">{{ partial "t.html" "overview" }}</div>
+  <nav class="sidebar-nav">
+    {{ range $settings.menu }}
+      {{ $icon := (index $icons .pageRef) | default "•" }}
+      <a href="{{ .pageRef | relLangURL }}" class="sidebar-nav-link{{ if eq $.RelPermalink (.pageRef | relLangURL) }} is-active{{ end }}">
+        <span class="sidebar-nav-icon" aria-hidden="true">{{ $icon }}</span>
+        <span class="sidebar-nav-name">{{ .name }}</span>
+        {{ if eq $.RelPermalink (.pageRef | relLangURL) }}<span class="sidebar-active-dot" aria-hidden="true"></span>{{ end }}
+      </a>
+    {{ end }}
+  </nav>
+  <div class="sidebar-spacer"></div>
+  <div class="sidebar-responsible">
+    <span class="sidebar-responsible-icon" aria-hidden="true">18+</span>
+    <div>
+      <strong>{{ if eq .Site.Language.Lang "de" }}Bewusst informiert{{ else if eq .Site.Language.Lang "en" }}Stay informed{{ else if eq .Site.Language.Lang "es" }}Infórmate bien{{ else if eq .Site.Language.Lang "pt" }}Informe-se{{ else if eq .Site.Language.Lang "ja" }}正しい情報を{{ else }}Graj świadomie{{ end }}</strong>
+      <p>{{ if eq .Site.Language.Lang "de" }}Spielen birgt Risiken. Setze dir klare Grenzen.{{ else if eq .Site.Language.Lang "en" }}Gambling carries risk. Set clear limits.{{ else if eq .Site.Language.Lang "es" }}El juego implica riesgos. Fija límites.{{ else if eq .Site.Language.Lang "pt" }}O jogo envolve riscos. Define limites.{{ else if eq .Site.Language.Lang "ja" }}ギャンブルにはリスクがあります。{{ else }}Hazard wiąże się z ryzykiem. Ustal limity.{{ end }}</p>
+      <a href="{{ "responsible-gaming/" | relLangURL }}">{{ if eq .Site.Language.Lang "de" }}Mehr erfahren{{ else if eq .Site.Language.Lang "en" }}Learn more{{ else if eq .Site.Language.Lang "es" }}Más información{{ else if eq .Site.Language.Lang "pt" }}Saiba mais{{ else if eq .Site.Language.Lang "ja" }}詳細を見る{{ else }}Dowiedz się więcej{{ end }} →</a>
+    </div>
+  </div>
+  <div class="sidebar-bottom-note">BEEF CASINO <span>·</span> 2026</div>
+</aside>
+
 <header class="lobby-header site-header">
   <div class="lobby-header-inner container mx-auto px-4">
-    <a href="{{ .Site.Home.RelPermalink }}" class="lobby-logo" aria-label="{{ $settings.brand }}">
-      <span class="lobby-logo-mark" aria-hidden="true">
-        <svg viewBox="0 0 32 32" fill="none"><path d="M5 7h22v18H5z" stroke="currentColor" stroke-width="2"/><path d="m9 20 4-7 3 5 3-4 4 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="23" cy="10" r="2" fill="currentColor"/></svg>
-      </span>
-      <span class="lobby-logo-type">Beef<span aria-hidden="true">.</span>Casino</span>
+    <a href="{{ .Site.Home.RelPermalink }}" class="topbar-brand" aria-label="{{ $settings.brand }}">
+      <span class="sidebar-brand-mark" aria-hidden="true">B</span><span class="sidebar-brand-word">BEEF<span>.</span></span>
     </a>
-    <nav class="lobby-nav hidden md:flex" aria-label="{{ partial "t.html" "aria_primary_navigation" }}">
-      {{ range $settings.menu }}
-      <a href="{{ .pageRef | relLangURL }}" class="lobby-nav-link{{ if eq $.RelPermalink (.pageRef | relLangURL) }} is-active{{ end }}">
-        <span class="nav-dot" aria-hidden="true"></span>{{ .name }}
-      </a>
-      {{ end }}
-    </nav>
+    <div class="topbar-context">
+      <span class="topbar-context-kicker">BEEF CASINO <i></i> {{ if eq .Site.Language.Lang "de" }}INFORMATIONS-LOBBY{{ else if eq .Site.Language.Lang "en" }}CASINO GUIDE{{ else if eq .Site.Language.Lang "es" }}GUÍA DE CASINO{{ else if eq .Site.Language.Lang "pt" }}GUIA DE CASINO{{ else if eq .Site.Language.Lang "ja" }}カジノガイド{{ else }}PRZEWODNIK KASYNOWY{{ end }}</span>
+      <strong>{{ if .IsHome }}{{ partial "t.html" "home" }}{{ else }}{{ .Title }}{{ end }}</strong>
+    </div>
+    <a class="topbar-search" href="{{ "slots/" | relLangURL }}" aria-label="{{ partial "t.html" "search_placeholder" }}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.2 4.2"/></svg>
+      <span>{{ partial "t.html" "search_placeholder" }}</span>
+      <kbd>/</kbd>
+    </a>
     <div class="lobby-actions">
       <div class="language-switcher">
         <label class="sr-only" for="language-select">{{ partial "t.html" "language" }}</label>
@@ -28,8 +58,7 @@
         </select>
       </div>
       {{ with $settings.affiliate_link }}
-      <a href="{{ . }}" class="lobby-ghost-cta">{{ partial "t.html" "sign_in" }}</a>
-      <a href="{{ . }}" class="lobby-gold-cta">{{ $settings.affiliate_cta }}</a>
+        <a href="{{ . }}" class="lobby-gold-cta topbar-cta">{{ $settings.affiliate_cta }}</a>
       {{ end }}
       <button id="mobile-menu-btn" class="lobby-menu-btn md:hidden" aria-label="{{ partial "t.html" "menu" }}" aria-expanded="false" aria-controls="mobile-menu">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -38,7 +67,9 @@
   </div>
   <nav id="mobile-menu" class="md:hidden hidden lobby-mobile-menu" aria-label="{{ partial "t.html" "aria_primary_navigation" }}">
     <div class="container mx-auto px-4 py-3">
-      {{ range $settings.menu }}<a href="{{ .pageRef | relLangURL }}">{{ .name }}</a>{{ end }}
+      {{ range $settings.menu }}
+        <a href="{{ .pageRef | relLangURL }}">{{ .name }}</a>
+      {{ end }}
       <div class="mobile-language-row">
         <label for="mobile-language-select">{{ partial "t.html" "language" }}</label>
         <select id="mobile-language-select" class="language-select lobby-language" onchange="if(this.value) window.location.href=this.value">
