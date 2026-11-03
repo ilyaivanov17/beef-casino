@@ -14,10 +14,15 @@ build:
   list: always
 ---
 
+
 ![Starburst Spielgrafik mit Weltraum und bunte Edelsteine.](/images/slots/catalog-starburst.webp)
 
 Starburst von NetEnt setzt auf ein Weltraum- und Edelsteinmotiv. Mechanisch steht eine kompakte Kombination aus expandierenden Wild-Symbolen und Respins im Mittelpunkt. Für einen sachlichen Vergleich ist wichtig, den Ablauf dieser Funktion zu verstehen – nicht aus dem Namen allein auf weitere Bonusregeln zu schließen.
 
+
+| Anbieter | Dokumentierte Mechaniken | In der Version prüfen |
+|---|---|---|
+| NetEnt | Expandierende Wild-Symbole, Respins | RTP, Einsatzbereich und genaue Respin-Regeln |
 ### So arbeitet die Wild-Funktion
 
 Laut NetEnt kann ein Starburst-Wild-Symbol auf dem Spielfeld erscheinen, sich über die gesamte Walze ausdehnen und einen Respin auslösen. Das expandierte Wild bleibt währenddessen an seiner Position, während die übrigen Walzen erneut drehen. Als Wild kann es andere Symbole ersetzen, soweit es die Gewinnregeln der geladenen Version vorsehen.
@@ -38,3 +43,4 @@ Im Unterschied zu Slots, deren Schwerpunkt auf mehreren aufeinanderfolgenden Bon
 - [Gonzo's Quest]({{< relref "slot-profiles/gonzos-quest" >}})
 
 [Zum vollständigen Slot-Katalog]({{< relref "slots" >}})
+
