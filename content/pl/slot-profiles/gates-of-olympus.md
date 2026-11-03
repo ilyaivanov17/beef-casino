@@ -14,10 +14,15 @@ build:
   list: always
 ---
 
+
 ![Grafika gry Gates of Olympus przedstawiająca Zeusa i wspaniałą świątynię na Olimpie.](/images/slots/catalog-gates-of-olympus.webp)
 
 Gates of Olympus od Pragmatic Play czerpie z mitologii greckiej, a jego mechanika opiera się na grupach symboli, kaskadach i symbolach mnożników. Ważne jest rozróżnienie konkretnej edycji: oryginalnej gry nie należy utożsamiać z innymi tytułami z tej serii.
 
+
+| Dostawca | Udokumentowane mechaniki | Co sprawdzić w uruchomionej wersji |
+|---|---|---|
+| Pragmatic Play | Grupy symboli, kaskady, mnożniki, darmowe spiny | Konkretne wydanie, mnożniki i warunki bonusu |
 ### Grupy symboli i kaskady
 
 Według opisu dostawcy wygrane tworzą odpowiednie grupy symboli pojawiające się w dowolnym miejscu pola gry. Symbole tworzące wygraną znikają, a na ich miejsce spadają kolejne. Jedno opłacone obrócenie może więc obejmować kilka następujących po sobie kaskad. Dokładny wymagany układ i sposób rozliczania sprawdź w pomocy uruchomionej wersji.
@@ -42,3 +47,4 @@ Najważniejszą cechą tej mechaniki jest współdziałanie grup symboli, kaskad
 - [Starlight Princess]({{< relref "slot-profiles/starlight-princess" >}})
 
 [Powrót do pełnego katalogu slotów]({{< relref "slots" >}})
+
