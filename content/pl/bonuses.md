@@ -22,7 +22,7 @@ aliases:
 - /pl/catalog/bonuses/welcome-package/
 slug: bonuses
 screenshots:
-- /images/guides/bonuses.svg
+- /images/guides/bonuses-casino.webp
 screenshots_note: 'Ilustracja redakcyjna, nie zrzut ekranu rzeczywistego interfejsu operatora.'
 ---
 
