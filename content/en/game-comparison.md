@@ -15,7 +15,7 @@ build:
   list: always
 ---
 
-### How to compare slot games: a technical guide to RTP, volatility and mechanics
+#### How to compare slot games: a technical guide to RTP, volatility and mechanics
 
 A useful slot comparison looks beyond a headline RTP or provider name. Two games can publish similar theoretical returns yet differ substantially in prize distribution, hit frequency, bonus structure, win conditions and available stake configurations. This guide explains what the main metrics mean, what they cannot tell you, and how to check whether a figure applies to the exact game version you have loaded. It is educational information, not a prediction tool or a recommendation to gamble.
 
