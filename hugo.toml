@@ -75,17 +75,17 @@ disableKinds = ['taxonomy', 'term']
   section_spacing = '2rem'
 
 [params.images]
-  hero = '/images/hero-premium.webp'
+  hero = '/images/hero.svg'
   social = '/images/og-default.webp'
 
 [params.images.guides]
-  slots = '/images/guides/slots-casino.webp'
-  bonuses = '/images/guides/bonuses-casino.webp'
-  payments = '/images/guides/payments-casino.webp'
-  account-help = '/images/guides/security-casino.webp'
-  responsible-gaming = '/images/guides/blackjack-casino.webp'
-  about = '/images/guides/live-casino.webp'
-  legal = '/images/guides/privacy-documents.webp'
+  slots = '/images/guides/slots.svg'
+  bonuses = '/images/guides/bonuses.svg'
+  payments = '/images/guides/payments.svg'
+  account-help = '/images/guides/account.svg'
+  responsible-gaming = '/images/guides/responsible.svg'
+  about = '/images/guides/editorial.svg'
+  legal = '/images/guides/editorial.svg'
   slot-features = '/images/slots/gates-of-olympus.jpg'
   slot-strategy = '/images/slots/book-of-dead.webp'
   mega-fortune-progressive-jackpot = '/images/mega-fortune-editorial.webp'
