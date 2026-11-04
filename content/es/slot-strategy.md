@@ -16,7 +16,7 @@ aliases:
 - /es/catalog/slots/rich-wilde-book-of-dead/
 slug: slot-strategy
 screenshots:
-- /images/guides/slot-strategy.svg
+- /images/guides/slots-casino.webp
 screenshots_note: 'Ilustración editorial, no es una captura de una interfaz real del operador.'
 ---
 ## Guía de tragamonedas: funciones y mecánicas
