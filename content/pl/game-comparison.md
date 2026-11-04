@@ -15,11 +15,11 @@ build:
   list: always
 ---
 
-# Jak porównywać sloty: przewodnik po RTP, zmienności i mechanice
+### Jak porównywać sloty: przewodnik po RTP, zmienności i mechanice
 
 Dobre porównanie slotów nie kończy się na jednym wskaźniku RTP ani nazwie dostawcy. Dwie gry o podobnym teoretycznym RTP mogą różnić się rozkładem nagród, częstotliwością trafień, funkcjami bonusowymi, zasadami wypłat i konfiguracją stawek. Poniżej wyjaśniamy, co oznaczają te parametry, czego nie można z nich wywnioskować i jak sprawdzić, czy dane dotyczą uruchomionej wersji gry. To materiał informacyjny, a nie prognoza wyników.
 
-## 1. RTP to wartość długoterminowa
+### 1. RTP to wartość długoterminowa
 
 Return to Player (RTP) oznacza teoretyczny procent łącznych stawek zwracany w nagrodach w bardzo dużej liczbie rozgrywek. RTP 96% odpowiada matematycznej przewadze kasyna 4% przy tych samych zasadach i ustawieniach.
 
@@ -27,7 +27,7 @@ Przy 1 000 000 zł łącznych stawek model z RTP 96% przewiduje 960 000 zł nagr
 
 Brytyjska Gambling Commission odróżnia teoretyczne RTP zaprojektowane w grze od rzeczywistego RTP obliczanego z zarejestrowanych stawek i nagród w określonym okresie. Wyjaśnia też, dlaczego wyniki z małych prób mogą odbiegać od wartości teoretycznej. Są to brytyjskie objaśnienia regulacyjne; przepisy dla konkretnej gry zależą od rynku i licencji.
 
-## 2. Teoretyczne, rzeczywiste i wyświetlane RTP
+### 2. Teoretyczne, rzeczywiste i wyświetlane RTP
 
 - **Teoretyczne RTP** wynika z modelu matematycznego i zasad gry.
 - **Rzeczywiste RTP** to historyczny stosunek wypłaconych nagród do stawek w określonym okresie.
@@ -37,17 +37,17 @@ Brytyjska Gambling Commission odróżnia teoretyczne RTP zaprojektowane w grze o
 
 Jeśli zarejestrowano 90 420 zł nagród przy 100 000 zł stawek, rzeczywiste RTP tej próby wynosi 90,42%. Sam wynik nie dowodzi zmiany teoretycznego RTP ani usterki. Liczą się wielkość próby, zmienność, okres pomiaru i konfiguracja. Porównanie powinno zawsze wskazywać rodzaj RTP, źródło i datę.
 
-## 3. Dlaczego RTP tego samego tytułu może się różnić
+### 3. Dlaczego RTP tego samego tytułu może się różnić
 
 Jeden tytuł może mieć kilka ustawień RTP. Operator lub rynek może udostępniać tylko wybrane warianty; znaczenie mogą mieć też aktualizacje i wersje gry. Sprawdź wartość w pomocy i tabeli wypłat faktycznie uruchomionej gry, ustal czy obejmuje grę podstawową czy także jackpot, oraz zanotuj wersję, rynek i datę źródła. Wartość ze starej recenzji lub innego kasyna nie musi dotyczyć obecnej wersji.
 
-## 4. Zmienność, wariancja i odchylenie standardowe
+### 4. Zmienność, wariancja i odchylenie standardowe
 
 RTP opisuje długoterminową średnią, a zmienność – rozrzut możliwych wyników wokół wartości oczekiwanej. Wariancja mierzy ten rozrzut, a odchylenie standardowe jest jej pierwiastkiem kwadratowym. Organy nadzoru często używają odchylenia standardowego jako miary zmienności.
 
 W uproszczeniu wysoka zmienność może oznaczać większe, ale rzadsze nagrody; niska – mniejsze, występujące częściej. Zmienność **nie przewiduje** następnego wyniku, momentu uruchomienia bonusu ani indywidualnej straty. Kategorie niska, średnia i wysoka nie są uniwersalną skalą wszystkich dostawców. Bez wspólnej metodologii pozostają opisami jakościowymi.
 
-## 5. Częstotliwość trafień i mechaniki
+### 5. Częstotliwość trafień i mechaniki
 
 Częstotliwość trafień określa, jak często wynik jest liczony jako wygrana. Definicje bywają różne: niektóre źródła liczą każdy zwrot, inne tylko nagrody przekraczające stawkę. Mały zwrot może być trafieniem, choć nie daje zysku netto. Porównuj ten wskaźnik tylko przy tej samej definicji.
 
@@ -62,11 +62,11 @@ Nazwy funkcji opisują zasady, nie gwarantowane wyniki:
 
 Nazwa funkcji nie określa prawdopodobieństwa jej uruchomienia. Sprawdzaj zasady i tabelę wypłat.
 
-## 6. Stawki i maksymalna wygrana
+### 6. Stawki i maksymalna wygrana
 
 Zakres stawek zależy od operatora, waluty, rynku, urządzenia i wersji. Maksymalna wygrana z reklamy nie jest typowym ani prawdopodobnym wynikiem. Porównuj stawki tylko przy tej samej walucie i konfiguracji; w innym przypadku oznacz dane jako niepotwierdzone lub je pomiń.
 
-## 7. Metoda porównania i dane Beef Casino
+### 7. Metoda porównania i dane Beef Casino
 
 Dla każdej gry:
 1. Potwierdź tytuł, dostawcę i uruchomioną wersję.
@@ -82,11 +82,11 @@ Narzędzie Beef Casino zestawia tytuł i dostawcę z wartościami RTP, zmiennoś
 
 To opracowanie redakcyjne, nie niezależny test statystyczny. Nie twierdzimy, że symulowaliśmy miliony spinów, audytowaliśmy transakcje operatorów lub certyfikowaliśmy generator liczb losowych.
 
-## 8. RTP nie usuwa ryzyka
+### 8. RTP nie usuwa ryzyka
 
 Teoretyczny zwrot jest obliczany dla bardzo dużej liczby rozgrywek; nie chroni pojedynczej sesji i nie określa osobistego budżetu. Wyższe RTP nie gwarantuje lepszego krótkoterminowego wyniku, a niska zmienność nie oznacza braku strat. Ustal limity, nie używaj pieniędzy na podstawowe wydatki i nie próbuj odgrywać strat. Jeśli trudno kontrolować grę, przerwij i skorzystaj z lokalnej pomocy.
 
-## Najczęstsze pytania
+### Najczęstsze pytania
 
 ### Czy RTP 96% gwarantuje zwrot 96 zł ze stawki 100 zł?
 Nie. To teoretyczna średnia dla bardzo dużej liczby rozgrywek, a nie wynik pojedynczej osoby lub sesji.
@@ -100,7 +100,7 @@ Nie ma jednej lepszej kategorii. Zmienność opisuje rozkład wyników, a nie ja
 ### Dlaczego niektóre pola porównania są puste?
 Źródło dla danego profilu nie dokumentuje wartości. Nie szacujemy jej na podstawie innej gry.
 
-## Źródła
+### Źródła
 
 - [UK Gambling Commission: teoretyczne i rzeczywiste RTP oraz zmienność](https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/page/key-terms-relating-to-live-return-to-player-performance-monitoring-of-games)
 - [UK Gambling Commission: obliczanie RTP](https://www.gamblingcommission.gov.uk/authorities/codes-of-practice/guide/page/how-to-calculate-return-to-player-rtp)
