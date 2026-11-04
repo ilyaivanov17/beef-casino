@@ -92,3 +92,94 @@ wild-west-gold:
   provider_source_checked: "2026-11-04"
   provider_source_scope: "mechanics_only"
   rtp_review_status: "not_published_on_provider_source"
+
+starlight-princess:
+  rtp: 96.50
+  rtp_source_type: "secondary_database"
+  rtp_source_url: "https://gulsahonen.com/pages/games"
+  rtp_review_status: "secondary_reference_only"
+  rtp_review_note: "SlotInsight secondary database; provider-specific configuration not independently confirmed."
+
+mega-fortune:
+  rtp: 96.60
+  rtp_source_type: "secondary_database"
+  rtp_source_url: "https://gulsahonen.com/pages/games"
+  rtp_review_status: "secondary_reference_only"
+  rtp_review_note: "SlotInsight secondary database; operator configuration may differ."
+
+sugar-rush:
+  rtp: 96.50
+  rtp_source_type: "secondary_database"
+  rtp_source_url: "https://gulsahonen.com/pages/games"
+  rtp_review_status: "secondary_reference_only"
+  rtp_review_note: "SlotInsight secondary database; operator configuration may differ."
+
+immortal-romance:
+  rtp: 96.86
+  rtp_source_type: "secondary_database"
+  rtp_source_url: "https://luggo25.com/tools/rtp-database/"
+  rtp_review_status: "secondary_reference_only"
+  rtp_review_note: "Secondary RTP database; operator configuration may differ."
+
+5-lions-megaways:
+  rtp: 96.50
+  rtp_source_type: "secondary_database"
+  rtp_source_url: "https://gulsahonen.com/pages/games"
+  rtp_review_status: "secondary_reference_only"
+  rtp_review_note: "SlotInsight secondary database; operator configuration may differ."
+
+wanted-dead-or-a-wild:
+  rtp: 96.38
+  rtp_source_type: "secondary_database"
+  rtp_source_url: "https://gulsahonen.com/pages/games"
+  rtp_review_status: "secondary_reference_only"
+  rtp_review_note: "SlotInsight secondary database; operator configuration may differ."
+
+money-train-3:
+  rtp: 96.10
+  rtp_source_type: "secondary_database"
+  rtp_source_url: "https://slotfactsheet.co.uk/slots/"
+  rtp_review_status: "secondary_reference_only"
+  rtp_review_note: "Secondary fact sheet; operator configuration may differ."
+
+thunderstruck-ii:
+  rtp: 96.65
+  rtp_source_type: "secondary_database"
+  rtp_source_url: "https://gulsahonen.com/pages/games"
+  rtp_review_status: "secondary_reference_only"
+  rtp_review_note: "SlotInsight secondary database; operator configuration may differ."
+
+fruit-party-2:
+  rtp: 96.50
+  rtp_source_type: "secondary_database"
+  rtp_source_url: "https://gulsahonen.com/pages/games"
+  rtp_review_status: "secondary_reference_only"
+  rtp_review_note: "SlotInsight secondary database; operator configuration may differ."
+
+gates-of-olympus:
+  rtp: 96.50
+  rtp_source_type: "secondary_database"
+  rtp_source_url: "https://slotfactsheet.co.uk/slots/"
+  rtp_review_status: "secondary_reference_only"
+  rtp_review_note: "Secondary fact sheet; operator configuration may differ."
+
+sweet-bonanza:
+  rtp: 96.48
+  rtp_source_type: "secondary_database"
+  rtp_source_url: "https://gulsahonen.com/pages/games"
+  rtp_review_status: "secondary_reference_only"
+  rtp_review_note: "SlotInsight secondary database; operator configuration may differ."
+
+wolf-gold:
+  rtp: 96.01
+  rtp_source_type: "secondary_database"
+  rtp_source_url: "https://slotfactsheet.co.uk/slots/"
+  rtp_review_status: "secondary_reference_only"
+  rtp_review_note: "Secondary fact sheet; operator configuration may differ."
+
+mega-moolah:
+  rtp: 88.12
+  rtp_source_type: "secondary_database"
+  rtp_source_url: "https://gulsahonen.com/pages/games"
+  rtp_review_status: "secondary_reference_only"
+  rtp_review_note: "SlotInsight secondary database; progressive jackpot configuration may affect displayed return."
