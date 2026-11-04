@@ -625,7 +625,8 @@
       volatility: root.getAttribute('data-label-volatility') || 'Volatility',
       stake: root.getAttribute('data-label-stake') || 'Stake range',
       mechanics: root.getAttribute('data-label-mechanics') || 'Mechanics & features',
-      profile: root.getAttribute('data-label-profile') || 'Game profile'
+      profile: root.getAttribute('data-label-profile') || 'Game profile',
+      source: root.getAttribute('data-label-source') || 'Provider information'
     };
     var volatilityLabels = {
       high: root.getAttribute('data-vol-high') || 'High',
@@ -652,6 +653,9 @@
         image: option.dataset.image || '',
         alt: option.dataset.alt || option.dataset.name || '',
         rtp: option.dataset.rtp || '',
+        providerSource: option.dataset.providerSource || '',
+        providerSourceChecked: option.dataset.providerSourceChecked || '',
+        rtpStatus: option.dataset.rtpStatus || '',
         volatility: option.dataset.volatility || '',
         minStake: option.dataset.minStake || '',
         maxStake: option.dataset.maxStake || '',
@@ -759,9 +763,46 @@
         selected.forEach(function (game) {
           var cell = appendCell(row, definition.value(game), definition.key === 'rtp' ? 'compare-numeric-cell' : '');
           if (cell.textContent === missing) cell.classList.add('compare-missing-value');
+          if (definition.key === 'rtp' && game.rtpStatus === 'conflict') {
+            cell.classList.add('compare-source-conflict');
+            cell.title = root.getAttribute('data-rtp-conflict') || 'Provider and profile values differ; verify the game configuration.';
+          }
         });
         tbody.appendChild(row);
       });
+      var sourceRow = document.createElement('tr');
+      var sourceHeading = document.createElement('th');
+      sourceHeading.scope = 'row';
+      sourceHeading.textContent = labels.source;
+      sourceRow.appendChild(sourceHeading);
+      selected.forEach(function (game) {
+        var cell = document.createElement('td');
+        if (game.providerSource) {
+          var sourceLink = document.createElement('a');
+          sourceLink.href = game.providerSource;
+          sourceLink.target = '_blank';
+          sourceLink.rel = 'noopener noreferrer';
+          sourceLink.className = 'compare-profile-link';
+          sourceLink.textContent = root.getAttribute('data-lang') === 'de' ? 'Offizielle Seite ↗' :
+            root.getAttribute('data-lang') === 'pl' ? 'Oficjalna strona ↗' :
+            root.getAttribute('data-lang') === 'es' ? 'Página oficial ↗' :
+            root.getAttribute('data-lang') === 'pt' ? 'Página oficial ↗' :
+            root.getAttribute('data-lang') === 'ja' ? '公式ページ ↗' : 'Provider page ↗';
+          cell.appendChild(sourceLink);
+          if (game.providerSourceChecked) {
+            var checked = document.createElement('small');
+            checked.className = 'compare-source-date';
+            checked.textContent = game.providerSourceChecked;
+            cell.appendChild(checked);
+          }
+        } else {
+          cell.textContent = missing;
+          cell.classList.add('compare-missing-value');
+        }
+        sourceRow.appendChild(cell);
+      });
+      tbody.appendChild(sourceRow);
+
       var profileRow = document.createElement('tr');
       var profileHeading = document.createElement('th');
       profileHeading.scope = 'row';
