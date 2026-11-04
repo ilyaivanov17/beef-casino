@@ -15,11 +15,11 @@ build:
   list: always
 ---
 
-# How to compare slot games: a technical guide to RTP, volatility and mechanics
+### How to compare slot games: a technical guide to RTP, volatility and mechanics
 
 A useful slot comparison looks beyond a headline RTP or provider name. Two games can publish similar theoretical returns yet differ substantially in prize distribution, hit frequency, bonus structure, win conditions and available stake configurations. This guide explains what the main metrics mean, what they cannot tell you, and how to check whether a figure applies to the exact game version you have loaded. It is educational information, not a prediction tool or a recommendation to gamble.
 
-## 1. RTP is a long-run mathematical property
+### 1. RTP is a long-run mathematical property
 
 Return to Player (RTP) is the theoretical percentage of total stakes that a game is designed to return as prizes over a very large number of plays. A theoretical RTP of 96% has a mathematical complement of 4% under the same rules and configuration.
 
@@ -27,7 +27,7 @@ For illustration, 96% of £1,000,000 in total stakes is £960,000 in prizes in t
 
 The UK Gambling Commission distinguishes theoretical RTP, designed into a game, from actual RTP, calculated from recorded wins and turnover over a defined operating period. Its guidance also explains why observed results fluctuate around the theoretical figure, particularly with smaller samples. These are UK regulatory explanations; requirements for a particular game depend on its market and licence.
 
-## 2. Theoretical, actual and displayed RTP
+### 2. Theoretical, actual and displayed RTP
 
 These terms are not interchangeable:
 
@@ -43,13 +43,13 @@ If £90,420 in prizes is recorded from £100,000 in stakes, actual RTP for that 
 
 A comparison should identify which kind of RTP is being shown. If the source does not say, do not present the figure as a verified live return.
 
-## 3. Why the same title can have different RTP values
+### 3. Why the same title can have different RTP values
 
 A title does not always identify one universal mathematical configuration. Providers may release multiple RTP settings, while an operator or jurisdiction may offer only selected versions. Updates, game versions and local requirements can also affect what is displayed.
 
 Before relying on a figure, check the help screen, rules or paytable of the game actually loaded; whether the figure covers the base game or includes a feature or jackpot contribution; the version, configuration or market named by the source; and the date the source was checked. A number from an older review, another casino or a general marketing page does not automatically apply to every current instance of a title.
 
-## 4. Volatility, variance and standard deviation
+### 4. Volatility, variance and standard deviation
 
 RTP describes the long-run average. Volatility describes how widely individual results can vary around that average. Mathematically, variance measures the spread of possible outcomes around their expected value; standard deviation is the square root of variance. Gambling regulators commonly use standard deviation as a measure of game volatility.
 
@@ -57,13 +57,13 @@ In broad terms, a higher-volatility game may have a distribution with larger but
 
 Volatility does **not** tell you whether the next spin will win, when a bonus will trigger, how much an individual will lose, whether a game is safer, or whether a large win is overdue. Labels such as low, medium and high are not a universal scale shared by every provider. Without a published numerical measure and consistent method, treat them as qualitative descriptions rather than precise cross-provider measurements.
 
-## 5. Hit frequency is a different metric
+### 5. Hit frequency is a different metric
 
 Hit frequency generally describes how often a game produces an outcome classified as a win. Definitions vary: some sources count any return, while others distinguish wins that exceed the stake. A small return can count as a hit without creating a net gain.
 
 Compare hit frequency only when its definition is known and consistent. It does not reveal average win size, the distribution of losses or the probability of triggering a particular bonus. RTP, volatility and hit frequency answer different questions and should not be used as substitutes for one another.
 
-## 6. Read mechanics as rules, not promises
+### 6. Read mechanics as rules, not promises
 
 Feature names describe how a game works, not a guaranteed outcome:
 
@@ -77,11 +77,11 @@ Feature names describe how a game works, not a guaranteed outcome:
 
 A feature can change the prize distribution, but its name alone does not reveal its trigger probability or expected contribution. Consult the actual rules and paytable.
 
-## 7. Stake range and maximum win
+### 7. Stake range and maximum win
 
 Minimum and maximum stakes are configuration details, not measures of a game's value. Available stakes may differ by operator, currency, jurisdiction, device or version. A maximum-win headline is not a typical result or a forecast. Compare stake ranges only when the currency and configuration match; otherwise mark the data unconfirmed or omit it.
 
-## 8. A consistent comparison method
+### 8. A consistent comparison method
 
 For each game, use the same checklist:
 
@@ -96,7 +96,7 @@ For each game, use the same checklist:
 
 This makes comparisons more reproducible and avoids treating data from different versions or sources as if they shared the same measurement basis.
 
-## 9. Beef Casino comparison methodology
+### 9. Beef Casino comparison methodology
 
 The comparison tool brings together each game's title and provider with RTP, volatility and stake details documented in the corresponding game profile and comparison dataset. Missing values remain unpublished; they are not inferred from another title, a provider's general reputation or a similar game in a series.
 
@@ -104,13 +104,13 @@ The linked profile is the reference for information currently recorded on this s
 
 This is an editorial reference, not an independent statistical test. We do not claim to have simulated millions of spins, audited operator transaction data or certified a random number generator. Such claims require evidence and qualified testing that this page does not provide.
 
-## 10. RTP does not remove gambling risk
+### 10. RTP does not remove gambling risk
 
 No RTP or volatility figure removes the financial risk of gambling. Theoretical return is calculated over a very large number of plays; it does not protect an individual session or set a personal budget. A higher RTP does not guarantee a better short-term result, and a low-volatility label does not mean losses cannot occur.
 
 Set limits before play, never use money needed for essentials, and do not chase losses. If gambling stops feeling like entertainment or becomes difficult to control, stop and seek support from an appropriate local service. Available support and legal protections vary by country.
 
-## Frequently asked questions
+### Frequently asked questions
 
 ### Is 96% RTP good?
 A theoretical RTP of 96% means the mathematical model returns 96% of stakes as prizes over a sufficiently large number of plays under that configuration. It is not a promise to an individual. Compare only the same type of RTP and exact version.
@@ -130,7 +130,7 @@ The source used for that game profile does not document the value. Showing that 
 ### Where should I verify a game's RTP?
 Start with the rules, help screen and paytable of the game actually loaded. Consult the regulator for the relevant jurisdiction for guidance on RTP definitions and monitoring.
 
-## Sources and further reading
+### Sources and further reading
 
 - [UK Gambling Commission: Theoretical RTP, actual RTP and volatility](https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/page/key-terms-relating-to-live-return-to-player-performance-monitoring-of-games)
 - [UK Gambling Commission: How to calculate RTP](https://www.gamblingcommission.gov.uk/authorities/codes-of-practice/guide/page/how-to-calculate-return-to-player-rtp)
