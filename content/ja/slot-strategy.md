@@ -16,7 +16,7 @@ aliases:
 - /ja/catalog/slots/rich-wilde-book-of-dead/
 slug: slot-strategy
 screenshots:
-- /images/guides/slot-strategy.svg
+- /images/guides/slots-casino.webp
 screenshots_note: '編集用のイラストです。実際の運営画面のスクリーンショットではありません。'
 ---
 ## スロットガイド：機能とゲームの仕組み
