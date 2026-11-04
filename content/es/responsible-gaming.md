@@ -11,7 +11,7 @@ build:
 aliases: []
 slug: responsible-gaming
 screenshots:
-- /images/guides/responsible-gaming.svg
+- /images/responsible-play-landscape.webp
 screenshots_note: 'Ilustración editorial, no es una captura de una interfaz real del operador.'
 ---
 ## Juego responsable
