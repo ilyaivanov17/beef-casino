@@ -17,7 +17,7 @@ aliases:
 - /es/catalog/slots/wolf-gold/
 slug: slot-features
 screenshots:
-- /images/guides/slot-features.svg
+- /images/mega-fortune-editorial.webp
 screenshots_note: 'Ilustración editorial, no es una captura de una interfaz real del operador.'
 ---
 ## Guía de tragamonedas: temas, volatilidad y comparación
