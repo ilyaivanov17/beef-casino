@@ -4,8 +4,30 @@
   {{ $src := strings.TrimSpace $srcValue }}
   {{ $parsedSrc := urls.Parse $src }}
   {{ $imageSrc := cond $parsedSrc.IsAbs $src ($src | absURL) }}
-  {{ $name := path.Base $src | replaceRE "[-_]" " " | replaceRE "\\.(svg|webp|jpg|jpeg|png)$" "" }}
-  {{ $alt := $.Params.screenshots_alt | default (printf "%s — %s" $.Title $name) }}
+  {{ $imageKey := path.Base $src | replaceRE "\\.(svg|webp|jpg|jpeg|png)$" "" }}
+  {{ $name := $imageKey | replaceRE "[-_]" " " }}
+  {{ $altByImage := dict
+    "de|bonuses-casino" "Roulettetisch mit Spielkarten und Casino-Chips als Symbolbild zu Bonusbedingungen"
+    "en|bonuses-casino" "Roulette table with playing cards and casino chips, illustrating bonus terms"
+    "pl|bonuses-casino" "Stół do ruletki z kartami i żetonami jako ilustracja warunków bonusowych"
+    "es|bonuses-casino" "Mesa de ruleta con cartas y fichas como imagen ilustrativa de los bonos"
+    "pt|bonuses-casino" "Mesa de roleta com cartas e fichas como imagem ilustrativa das condições de bónus"
+    "ja|bonuses-casino" "ボーナス条件をイメージしたルーレット台、トランプ、カジノチップ"
+    "de|mega-fortune-editorial" "Spielautomat in einer luxuriösen Casino-Umgebung als redaktionelles Symbolbild"
+    "en|mega-fortune-editorial" "Slot machine in a luxurious casino setting, used as editorial illustration"
+    "pl|mega-fortune-editorial" "Automat do gry w luksusowym otoczeniu kasyna jako ilustracja redakcyjna"
+    "es|mega-fortune-editorial" "Máquina tragamonedas en un entorno de casino elegante como imagen editorial"
+    "pt|mega-fortune-editorial" "Slot machine num ambiente de casino sofisticado como imagem editorial"
+    "ja|mega-fortune-editorial" "高級感のあるカジノ空間に置かれたスロットマシンの編集用イメージ"
+    "de|slots-casino" "Casino-Spielbereich mit beleuchteten Spielautomaten"
+    "en|slots-casino" "Casino gaming floor with illuminated slot machines"
+    "pl|slots-casino" "Sala kasyna z podświetlonymi automatami do gier"
+    "es|slots-casino" "Sala de casino con máquinas tragamonedas iluminadas"
+    "pt|slots-casino" "Sala de casino com máquinas de jogo iluminadas"
+    "ja|slots-casino" "照明のあるスロットマシンが並ぶカジノフロア"
+  }}
+  {{ $imageAlt := index $altByImage (printf "%s|%s" $.Site.Language.Lang $imageKey) }}
+  {{ $alt := $.Params.screenshots_alt | default $imageAlt | default (printf "%s — %s" $.Title $name) }}
   {{ $caption := $.Params.screenshots_caption | default (printf "%s — %s" $.Title $name) }}
   <figure class="article-image-card">
     <img src="{{ $imageSrc }}" alt="{{ $alt }}" loading="{{ if eq $index 0 }}eager{{ else }}lazy{{ end }}" decoding="async" fetchpriority="{{ if eq $index 0 }}high{{ else }}auto{{ end }}">
