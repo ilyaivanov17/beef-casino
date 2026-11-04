@@ -378,6 +378,7 @@ games:
       pt: Arte de Fruit Party com frutas coloridas e o título multicolorido do jogo
       ja: カラフルなフルーツと多色のタイトルを描いたFruit Partyのゲームアート
   - name: "Starburst"
+    provider: "NetEnt"
     anchor: starburst
     author: arthur-mustoe
     author_name: "Arthur Mustoe"
@@ -448,6 +449,7 @@ games:
       pt: "Arte do jogo Starburst com o espaço e as gemas coloridas."
       ja: "Starburstのゲームアート。宇宙と色鮮やかな宝石を描いています。"
   - name: "The Dog House"
+    provider: "Pragmatic Play"
     anchor: the-dog-house
     author: corey-levitan
     author_name: "Corey Levitan"
@@ -518,6 +520,7 @@ games:
       pt: "Arte do jogo The Dog House com cães e uma casota divertida."
       ja: "The Dog Houseのゲームアート。犬たちとカラフルな犬小屋を描いています。"
   - name: "Legacy of Dead"
+    provider: "Play'n GO"
     anchor: legacy-of-dead
     author: dominic-field
     author_name: "Dominic Field"
@@ -588,6 +591,7 @@ games:
       pt: "Arte do jogo Legacy of Dead com templos do antigo Egito e escaravelhos dourados."
       ja: "Legacy of Deadのゲームアート。古代エジプトの神殿と黄金のスカラベを描いています。"
   - name: "Reactoonz"
+    provider: "Play'n GO"
     anchor: reactoonz
     author: marco-ibarra
     author_name: "Marco Ibarra"
@@ -658,6 +662,7 @@ games:
       pt: "Arte do jogo Reactoonz com alienígenas coloridos num cenário espacial."
       ja: "Reactoonzのゲームアート。宇宙を舞台にしたカラフルなエイリアンを描いています。"
   - name: "Wild West Gold"
+    provider: "Pragmatic Play"
     anchor: wild-west-gold
     author: dominic-field
     author_name: "Dominic Field"
