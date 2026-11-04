@@ -981,3 +981,9 @@ footer.site-footer .footer-bottom p { color:#f1f2f4; }
   .lobby-tool-feature-copy strong { font-size:.92rem; }
   .tool-promo-card { padding:14px; }
 }
+
+
+/* Keep footer contact labels and links visually separated. */
+.site-footer .footer-contact li.footer-contact-item { display:grid; justify-items:start; gap:5px; }
+.site-footer .footer-contact .footer-contact-label { display:block; color:#f0f4f7; font-weight:700; line-height:1.4; }
+.site-footer .footer-contact li > a { display:inline-block; width:max-content; max-width:100%; overflow-wrap:anywhere; line-height:1.5; }
