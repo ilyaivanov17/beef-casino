@@ -987,3 +987,9 @@ footer.site-footer .footer-bottom p { color:#f1f2f4; }
 .site-footer .footer-contact li.footer-contact-item { display:grid; justify-items:start; gap:5px; }
 .site-footer .footer-contact .footer-contact-label { display:block; color:#f0f4f7; font-weight:700; line-height:1.4; }
 .site-footer .footer-contact li > a { display:inline-block; width:max-content; max-width:100%; overflow-wrap:anywhere; line-height:1.5; }
+
+/* Explicit two-line footer contact layout: label first, email link below. */
+.site-footer ul.footer-contact > li.footer-contact-item { display:flex !important; flex-direction:column !important; align-items:flex-start !important; justify-content:flex-start !important; gap:6px !important; }
+.site-footer ul.footer-contact > li.footer-contact-item > .footer-contact-label { display:block !important; width:100%; }
+.site-footer ul.footer-contact > li.footer-contact-item > .footer-contact-email { display:block !important; margin:0 !important; }
+.site-footer ul.footer-contact > li.footer-contact-item > .footer-contact-break { display:none !important; }
