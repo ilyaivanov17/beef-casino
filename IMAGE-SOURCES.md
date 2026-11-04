@@ -61,3 +61,19 @@ The following 21 local WebP assets were added for the expanded game cards. The l
 Four other games in the 30-item list reuse images already present in the repository before this expansion: Gonzo's Quest, Sweet Bonanza, Wolf Gold and Mega Moolah. Their original provenance was not re-established as part of this change.
 
 All 21 new files are converted to 1440 × 810 WebP. A soft blurred background fills the landscape frame while the foreground source artwork is contained without cropping.
+
+## Current 35-game catalogue — external artwork and rights status
+
+The current catalogue contains 35 distinct image paths: 30 local files under `static/images/slots/` and five images loaded directly from third-party hosts. These five URLs match the named games, but the source page or CDN URL is provenance only; it is **not** a licence or permission to republish the artwork.
+
+| Game | Current image source | Rights status |
+|---|---|---|
+| Pirots 4 | ELK Studios official game asset: https://www.elk-studios.com/app/uploads/2025/06/pirots4_lostinspace.png | Publisher artwork; redistribution permission not verified |
+| Fire in the Hole 3 | Nolimit City press CDN: https://fan-cdn.nolimitcity.com/Press_IMG_Fire_in_The_Hole_3_d2ed4e8c57_7db71b0cf6.png | Publisher artwork; redistribution permission not verified |
+| Razor Shark | Medium Rare image CDN: https://mediumrare.imgix.net/4840bfd5ae610faa311fc61cc6a2f453e291369cce0ad63a17491d8fd95a0bea?auto=format&dpr=2&format=auto&q=50 | Rights holder and redistribution permission not verified |
+| Pink Elephants 2 – Reborn | Thunderkick official game asset: https://www.thunderkick.com/wp-content/uploads/2023/04/BANNER_1920x1080_pink-elephants2.jpg | Publisher artwork; redistribution permission not verified |
+| Temple Tumble | Relax Gaming game-asset CDN: https://clientarea.relax-gaming.com/gameassets/templetumble/thumbnail2x/WH6ZbZZczeFSfeb75huV/thumbnail_Temple_Tumble_600x600.png | Publisher artwork; redistribution permission not verified |
+
+**Release gate:** do not treat any of the game-cover assets above (including the 30 local publisher/game artworks documented earlier in this file) as cleared for commercial redistribution until the relevant publisher, rights holder, or existing operator agreement confirms the permitted use. A public game page, press CDN, hotlink, or search result does not grant those rights. The five external images also remain dependent on third-party URL availability and are not yet self-hosted or WebP-optimized.
+
+The Pexels guide photography listed above has a separate, documented Pexels licence basis. That does not extend to slot logos, game covers, or publisher promotional artwork.
