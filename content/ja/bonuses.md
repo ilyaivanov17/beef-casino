@@ -22,7 +22,7 @@ aliases:
 - /ja/catalog/bonuses/welcome-package/
 slug: bonuses
 screenshots:
-- /images/guides/bonuses.svg
+- /images/guides/bonuses-casino.webp
 screenshots_note: '編集用のイラストです。実際の運営画面のスクリーンショットではありません。'
 ---
 
