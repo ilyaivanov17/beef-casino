@@ -7,6 +7,15 @@ bigger-bass-bonanza:
   max_stake: 125
   source: /slots/bigger-bass-bonanza/
   checked: "2026-11-01"
+  provider_source_url: "https://www.bigtimegaming.com/games/bonanza/"
+  provider_source_checked: "2026-11-04"
+  provider_rtp: 96.00
+  rtp_review_status: "conflict"
+  rtp_review_note: "The provider page lists 96.00%; the existing game-profile record lists 96.10%. Confirm the exact game configuration before changing the comparison value."
+  provider_source_url: "https://www.pragmaticplay.com/en/news/pragmatic-play-heads-out-to-deep-waters-in-bigger-bass-bonanza/"
+  provider_source_checked: "2026-11-04"
+  provider_source_scope: "mechanics_only"
+  rtp_review_status: "not_published_on_provider_source"
 bonanza:
   rtp: 96.1
   volatility: medium
@@ -21,11 +30,20 @@ book-of-dead:
   max_stake: 50
   source: /slots/book-of-dead/
   checked: "2026-11-01"
+  provider_source_url: "https://www.playngo.com/games/rich-wilde-and-the-book-of-dead"
+  provider_source_checked: "2026-11-04"
+  provider_source_scope: "mechanics_only"
+  rtp_review_status: "not_published_on_provider_source"
 dragons-luck:
   rtp: 94.71
   volatility: high
   source: /slots/dragons-luck/
   checked: "2026-11-01"
+  provider_source_url: "https://games.evolution.com/slots/dragons-luck/"
+  provider_source_checked: "2026-11-04"
+  provider_rtp: 94.71
+  provider_volatility: high
+  rtp_review_status: "confirmed_on_provider_page"
 fruit-party:
   rtp: 96.47
   volatility: high
@@ -33,3 +51,7 @@ fruit-party:
   max_stake: 100
   source: /slots/fruit-party/
   checked: "2026-11-01"
+  provider_source_url: "https://www.pragmaticplay.com/en/news/pragmatic-play-gets-summer-started-with-fruit-party/"
+  provider_source_checked: "2026-11-04"
+  provider_source_scope: "mechanics_only"
+  rtp_review_status: "not_published_on_provider_source"
