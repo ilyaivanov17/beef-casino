@@ -655,6 +655,7 @@
         rtp: option.dataset.rtp || '',
         providerSource: option.dataset.providerSource || '',
         providerSourceChecked: option.dataset.providerSourceChecked || '',
+        rtpSourceUrl: option.dataset.rtpSourceUrl || '',
         rtpStatus: option.dataset.rtpStatus || '',
         volatility: option.dataset.volatility || '',
         minStake: option.dataset.minStake || '',
@@ -802,6 +803,37 @@
         sourceRow.appendChild(cell);
       });
       tbody.appendChild(sourceRow);
+
+      var rtpSourceRow = document.createElement('tr');
+      var rtpSourceHeading = document.createElement('th');
+      rtpSourceHeading.scope = 'row';
+      rtpSourceHeading.textContent = root.getAttribute('data-lang') === 'de' ? 'RTP-Referenz' :
+        root.getAttribute('data-lang') === 'pl' ? 'Źródło wartości RTP' :
+        root.getAttribute('data-lang') === 'es' ? 'Referencia del RTP' :
+        root.getAttribute('data-lang') === 'pt' ? 'Referência do RTP' :
+        root.getAttribute('data-lang') === 'ja' ? 'RTPの参照元' : 'RTP reference';
+      rtpSourceRow.appendChild(rtpSourceHeading);
+      selected.forEach(function (game) {
+        var cell = document.createElement('td');
+        if (game.rtpSourceUrl) {
+          var sourceLink = document.createElement('a');
+          sourceLink.href = game.rtpSourceUrl;
+          sourceLink.target = '_blank';
+          sourceLink.rel = 'noopener noreferrer';
+          sourceLink.className = 'compare-profile-link';
+          sourceLink.textContent = root.getAttribute('data-lang') === 'de' ? 'Sekundärquelle ↗' :
+            root.getAttribute('data-lang') === 'pl' ? 'Źródło wtórne ↗' :
+            root.getAttribute('data-lang') === 'es' ? 'Fuente secundaria ↗' :
+            root.getAttribute('data-lang') === 'pt' ? 'Fonte secundária ↗' :
+            root.getAttribute('data-lang') === 'ja' ? '二次資料 ↗' : 'Secondary source ↗';
+          cell.appendChild(sourceLink);
+        } else {
+          cell.textContent = missing;
+          cell.classList.add('compare-missing-value');
+        }
+        rtpSourceRow.appendChild(cell);
+      });
+      tbody.appendChild(rtpSourceRow);
 
       var profileRow = document.createElement('tr');
       var profileHeading = document.createElement('th');
