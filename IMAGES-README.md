@@ -14,3 +14,12 @@
 - `guides/casino-bonus.webp`, `guides/casino-payments.webp`, `guides/casino-account.webp`, and `guides/casino-editorial.webp` are focused crops of the same original scene for compact editorial cards.
 - The homepage uses game-art files already bundled under `static/images/slots/` for its game-profile cards.
 - Image paths are configured centrally in `hugo.toml`; the homepage template handles layout and responsive presentation.
+## Localized guide image pass (November 2026)
+
+The legacy SVG gallery illustrations have been replaced across all six locales with relevant local WebP artwork:
+
+- Bonus conditions: `/images/guides/bonuses-casino.webp`
+- Slot features: `/images/mega-fortune-editorial.webp`
+- Slot strategy: `/images/guides/slots-casino.webp`
+
+The small SVGs still used in the homepage quick-link tiles are interface icons (23 px), not full-size guide illustrations; they are intentionally retained. Author portraits are unchanged.
