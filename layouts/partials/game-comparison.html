@@ -1,6 +1,8 @@
 {{ $lang := .Site.Language.Lang }}
 {{ $catalog := site.Data.slot_catalog }}
 {{ $metrics := site.Data.slot_comparison }}
+{{ $missing := "Not published" }}
+{{ if eq $lang "de" }}{{ $missing = "Nicht veröffentlicht" }}{{ else if eq $lang "pl" }}{{ $missing = "Nieopublikowano" }}{{ else if eq $lang "es" }}{{ $missing = "No publicado" }}{{ else if eq $lang "pt" }}{{ $missing = "Não publicado" }}{{ else if eq $lang "ja" }}{{ $missing = "未掲載" }}{{ end }}
 <section class="interactive-tool game-comparison-tool" data-game-comparison
   data-lang="{{ $lang }}"
   data-default-games="bigger-bass-bonanza,book-of-dead"
