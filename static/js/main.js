@@ -657,6 +657,7 @@
         providerSourceChecked: option.dataset.providerSourceChecked || '',
         rtpSourceUrl: option.dataset.rtpSourceUrl || '',
         rtpStatus: option.dataset.rtpStatus || '',
+        rtpSourceChecked: option.dataset.providerSourceChecked || '',
         volatility: option.dataset.volatility || '',
         minStake: option.dataset.minStake || '',
         maxStake: option.dataset.maxStake || '',
@@ -807,26 +808,41 @@
       var rtpSourceRow = document.createElement('tr');
       var rtpSourceHeading = document.createElement('th');
       rtpSourceHeading.scope = 'row';
-      rtpSourceHeading.textContent = root.getAttribute('data-lang') === 'de' ? 'RTP-Referenz' :
-        root.getAttribute('data-lang') === 'pl' ? 'Źródło wartości RTP' :
-        root.getAttribute('data-lang') === 'es' ? 'Referencia del RTP' :
-        root.getAttribute('data-lang') === 'pt' ? 'Referência do RTP' :
-        root.getAttribute('data-lang') === 'ja' ? 'RTPの参照元' : 'RTP reference';
+      rtpSourceHeading.textContent = root.getAttribute('data-lang') === 'de' ? 'RTP-Nachweis' :
+        root.getAttribute('data-lang') === 'pl' ? 'Status źródła RTP' :
+        root.getAttribute('data-lang') === 'es' ? 'Estado de la fuente RTP' :
+        root.getAttribute('data-lang') === 'pt' ? 'Estado da fonte RTP' :
+        root.getAttribute('data-lang') === 'ja' ? 'RTP情報の根拠' : 'RTP evidence';
       rtpSourceRow.appendChild(rtpSourceHeading);
       selected.forEach(function (game) {
         var cell = document.createElement('td');
+        var lang = root.getAttribute('data-lang') || 'en';
+        var statusLabels = {
+          confirmed_on_provider_page: { de: 'Beim Anbieter bestätigt', en: 'Confirmed on provider page', pl: 'Potwierdzono u dostawcy', es: 'Confirmado en la página del proveedor', pt: 'Confirmado na página do fornecedor', ja: 'プロバイダー公式ページで確認' },
+          secondary_reference_only: { de: 'Nur Sekundärquelle', en: 'Secondary reference only', pl: 'Tylko źródło wtórne', es: 'Solo fuente secundaria', pt: 'Apenas fonte secundária', ja: '二次資料のみ' },
+          conflict: { de: 'Abweichung – Version prüfen', en: 'Discrepancy — verify version', pl: 'Rozbieżność — sprawdź wersję', es: 'Discrepancia: verifica la versión', pt: 'Divergência — confirme a versão', ja: '相違あり — バージョンを確認' },
+          not_published_on_provider_source: { de: 'Beim Anbieter nicht veröffentlicht', en: 'Not published by provider', pl: 'Dostawca nie publikuje tej wartości', es: 'El proveedor no publica este dato', pt: 'O fornecedor não publica este dado', ja: 'プロバイダー未掲載' }
+        };
+        var statusText = statusLabels[game.rtpStatus];
         if (game.rtpSourceUrl) {
           var sourceLink = document.createElement('a');
           sourceLink.href = game.rtpSourceUrl;
           sourceLink.target = '_blank';
           sourceLink.rel = 'noopener noreferrer';
           sourceLink.className = 'compare-profile-link';
-          sourceLink.textContent = root.getAttribute('data-lang') === 'de' ? 'Sekundärquelle ↗' :
-            root.getAttribute('data-lang') === 'pl' ? 'Źródło wtórne ↗' :
-            root.getAttribute('data-lang') === 'es' ? 'Fuente secundaria ↗' :
-            root.getAttribute('data-lang') === 'pt' ? 'Fonte secundária ↗' :
-            root.getAttribute('data-lang') === 'ja' ? '二次資料 ↗' : 'Secondary source ↗';
+          sourceLink.textContent = game.rtpStatus === 'secondary_reference_only'
+            ? ({ de: 'Sekundärquelle ↗', en: 'Secondary source ↗', pl: 'Źródło wtórne ↗', es: 'Fuente secundaria ↗', pt: 'Fonte secundária ↗', ja: '二次資料 ↗' }[lang] || 'Secondary source ↗')
+            : ({ de: 'Offizielle Quelle ↗', en: 'Official source ↗', pl: 'Oficjalne źródło ↗', es: 'Fuente oficial ↗', pt: 'Fonte oficial ↗', ja: '公式情報 ↗' }[lang] || 'Official source ↗');
           cell.appendChild(sourceLink);
+          if (statusText) {
+            var status = document.createElement('small');
+            status.className = 'compare-source-date';
+            status.textContent = statusText[lang] || statusText.en;
+            cell.appendChild(status);
+          }
+        } else if (statusText) {
+          cell.textContent = statusText[lang] || statusText.en;
+          cell.classList.add('compare-missing-value');
         } else {
           cell.textContent = missing;
           cell.classList.add('compare-missing-value');
