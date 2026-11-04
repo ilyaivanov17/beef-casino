@@ -6,7 +6,7 @@ type: page
 slug: bonus-calculator
 translationKey: "beef-bonus-calculator"
 tool: bonus-calculator
-image: /images/guides/bonuses.svg
+image: /images/guides/casino-bonus.webp
 image_alt: "Bonus calculator: estimate wagering and stake volume"
 ogImage: "/images/guides/bonuses-casino.webp"
 lastmod: "2026-11-03"
