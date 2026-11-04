@@ -785,11 +785,23 @@
       scroll.appendChild(table);
       tableWrap.appendChild(scroll);
     }
+    function syncAddButton() {
+      var current = optionFor(select.value);
+      var currentAlreadySelected = current && selected.some(function (game) { return game.slug === current.value; });
+      if (!current || current.hidden || currentAlreadySelected) {
+        var nextOption = Array.prototype.find.call(select.options, function (option) {
+          return !option.hidden && !selected.some(function (game) { return game.slug === option.value; });
+        });
+        if (nextOption) select.value = nextOption.value;
+        else select.selectedIndex = -1;
+      }
+      if (add) add.disabled = selected.length >= maxGames || !select.value;
+    }
     function render() {
       renderCards();
       buildTable();
       if (count) count.textContent = selected.length + ' / ' + maxGames;
-      if (add) add.disabled = selected.length >= maxGames || !select.value;
+      syncAddButton();
     }
     if (search) {
       search.addEventListener('input', function () {
@@ -798,12 +810,7 @@
           var matches = !query || option.textContent.toLocaleLowerCase().indexOf(query) !== -1;
           option.hidden = !matches;
         });
-        var current = optionFor(select.value);
-        if (current && current.hidden) {
-          var firstVisible = Array.prototype.find.call(select.options, function (option) { return !option.hidden; });
-          if (firstVisible) select.value = firstVisible.value;
-        }
-        if (add) add.disabled = selected.length >= maxGames || !select.value;
+        syncAddButton();
       });
     }
     if (add) {
