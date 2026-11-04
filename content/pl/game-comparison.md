@@ -6,7 +6,7 @@ type: page
 slug: game-comparison
 translationKey: "beef-game-comparison"
 tool: game-comparison
-image: /images/guides/slot-strategy.svg
+image: /images/guides/slots-casino.webp
 image_alt: "Porównanie slotów: RTP, zmienność i funkcje"
 ogImage: "/images/guides/slots-casino.webp"
 lastmod: "2026-11-03"
