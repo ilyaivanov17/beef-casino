@@ -15,7 +15,7 @@ build:
   list: always
 ---
 
-# Como comparar slots: RTP, volatilidade e mecânicas
+## Como comparar slots: RTP, volatilidade e mecânicas
 
 Uma comparação útil vai além do RTP ou do nome do fornecedor. Dois jogos com RTP teórico semelhante podem diferir na distribuição dos prémios, frequência de acertos, funcionalidades e configurações disponíveis. Este guia explica os indicadores e os seus limites. É informação educativa, não uma previsão de resultados.
 
