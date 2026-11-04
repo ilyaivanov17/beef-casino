@@ -15,7 +15,7 @@ build:
   list: always
 ---
 
-### Spielautomaten vergleichen: Fachleitfaden zu RTP, Volatilität und Spielmechanik
+#### Spielautomaten vergleichen: Fachleitfaden zu RTP, Volatilität und Spielmechanik
 
 Ein sinnvoller Vergleich geht über einen einzelnen RTP-Wert oder den Namen des Anbieters hinaus. Zwei Spiele können einen ähnlichen theoretischen RTP haben und sich dennoch durch Gewinnverteilung, Trefferhäufigkeit, Bonusstruktur, Gewinnbedingungen und Einsatzkonfiguration deutlich unterscheiden. Dieser Leitfaden erklärt die wichtigsten Kennzahlen, ihre Grenzen und wie du prüfst, ob Angaben zur tatsächlich geladenen Spielversion gehören. Er dient der Information und ist weder eine Gewinnprognose noch eine Aufforderung zum Glücksspiel.
 
