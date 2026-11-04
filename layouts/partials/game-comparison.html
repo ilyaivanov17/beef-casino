@@ -53,7 +53,7 @@
               data-rtp="{{ $metric.rtp | default "" }}"
               data-provider-source="{{ $metric.provider_source_url | default "" }}"
               data-provider-source-checked="{{ $metric.provider_source_checked | default "" }}"
-              data-rtp-source-url="{{ $metric.rtp_source_url | default "" }}"
+              data-rtp-source-url="{{ if $metric.rtp_source_url }}{{ $metric.rtp_source_url }}{{ else if or (eq $metric.rtp_review_status "confirmed_on_provider_page") (eq $metric.rtp_review_status "conflict") }}{{ $metric.provider_source_url }}{{ end }}"
               data-rtp-status="{{ $metric.rtp_review_status | default "" }}"
               data-volatility="{{ $metric.volatility | default $metric.provider_volatility_label | default "" }}"
               data-min-stake="{{ $metric.min_stake | default "" }}"
