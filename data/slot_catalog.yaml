@@ -75,7 +75,7 @@ games:
         - "Bigger Bass Bonanza ボラティリティ"
         - "Pragmatic Play スロット"
         - "Bigger Bass Bonanza ゲーム分析"
-    image: /images/home/game-art.svg
+    image: /images/slots/bigger-bass-bonanza-cover.webp
     label:
       de: "Angeln · Fischsymbole · Freispiele"
       en: "Fishing · Free spins"
@@ -145,7 +145,7 @@ games:
         - "Bonanza ボラティリティ"
         - "Big Time Gaming スロット"
         - "Bonanza ゲーム分析"
-    image: /images/home/game-art.svg
+    image: /images/slots/bonanza-cover.webp
     label:
       de: "Megaways · Kaskaden · Freispiele"
       en: "Megaways · Cascades"
@@ -215,7 +215,7 @@ games:
         - "Book of Dead ボラティリティ"
         - "Play'n GO スロット"
         - "Book of Dead ゲーム分析"
-    image: /images/home/game-art.svg
+    image: /images/slots/book-of-dead-cover.webp
     label:
       de: "Altes Ägypten · Expandierendes Symbol"
       en: "Ancient Egypt · Expanding symbols"
@@ -285,7 +285,7 @@ games:
         - "Dragon's Luck ボラティリティ"
         - "Red Tiger スロット"
         - "Dragon's Luck ゲーム分析"
-    image: /images/home/game-art.svg
+    image: /images/slots/dragons-luck-cover.webp
     label:
       de: "Drache · Münzfunktionen"
       en: "Dragon · Coin features"
@@ -355,7 +355,7 @@ games:
         - "Fruit Party ボラティリティ"
         - "Pragmatic Play スロット"
         - "Fruit Party ゲーム分析"
-    image: /images/home/game-art.svg
+    image: /images/slots/fruit-party-cover.webp
     label:
       de: "7×7-Cluster · Kaskaden · Multiplikatoren"
       en: "Fruit clusters · Multipliers"
@@ -424,7 +424,7 @@ games:
         - "Starburst ボラティリティ"
         - "NetEnt スロット"
         - "Starburst ゲーム分析"
-    image: /images/home/game-art.svg
+    image: /images/slots/starburst.webp
     provider: "NetEnt"
     label:
       de: "Edelsteine · Expandierende Wilds · Respins"
@@ -494,7 +494,7 @@ games:
         - "The Dog House ボラティリティ"
         - "Pragmatic Play スロット"
         - "The Dog House ゲーム分析"
-    image: /images/home/game-art.svg
+    image: /images/slots/the-dog-house.jpg
     provider: "Pragmatic Play"
     label:
       de: "Hunde · Sticky Wilds · Freispiele"
@@ -564,7 +564,7 @@ games:
         - "Legacy of Dead ボラティリティ"
         - "Play'n GO スロット"
         - "Legacy of Dead ゲーム分析"
-    image: /images/home/game-art.svg
+    image: /images/slots/catalog-legacy-of-dead.webp
     provider: "Play'n GO"
     label:
       de: "Altes Ägypten · Freispiele"
