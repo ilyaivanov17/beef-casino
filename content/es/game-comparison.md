@@ -15,7 +15,7 @@ build:
   list: always
 ---
 
-### Cómo comparar tragaperras: guía técnica sobre RTP, volatilidad y mecánicas
+## Cómo comparar tragaperras: guía técnica sobre RTP, volatilidad y mecánicas
 
 Una comparación rigurosa va más allá de un porcentaje RTP o del nombre del proveedor. Dos juegos con un RTP teórico parecido pueden diferir en la distribución de premios, frecuencia de aciertos, estructura de bonos, condiciones de premio y configuración de apuestas. Esta guía explica qué significan las métricas principales, cuáles son sus límites y cómo comprobar si los datos corresponden a la versión exacta que se ha cargado. Es información educativa, no una predicción de resultados ni una recomendación para jugar.
 
