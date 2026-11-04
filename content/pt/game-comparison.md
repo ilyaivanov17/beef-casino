@@ -10,6 +10,16 @@ image: /images/guides/slots-casino.webp
 image_alt: "Guia para comparar slots, RTP e volatilidade"
 ogImage: "/images/guides/slots-casino.webp"
 lastmod: "2026-11-04"
+author: marco-ibarra
+author_name: "Marco Ibarra"
+game_analyst: jon-pill
+game_analyst_name: "Jon Pill"
+compliance_editor: arthur-mustoe
+compliance_editor_name: "Arthur Mustoe"
+editorial_researcher: corey-levitan
+editorial_researcher_name: "Corey Levitan"
+localization_editor: cristina-tudose
+localization_editor_name: "Cristina Tudose"
 build:
   render: always
   list: always
