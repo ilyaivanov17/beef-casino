@@ -16,6 +16,8 @@
   data-label-stake="{{ if eq $lang "de" }}Einsatzbereich{{ else if eq $lang "en" }}Stake range{{ else if eq $lang "pl" }}Zakres stawek{{ else if eq $lang "es" }}Rango de apuesta{{ else if eq $lang "pt" }}Intervalo de aposta{{ else }}ベット範囲{{ end }}"
   data-label-mechanics="{{ if eq $lang "de" }}Mechanik & Funktionen{{ else if eq $lang "en" }}Mechanics & features{{ else if eq $lang "pl" }}Mechanika i funkcje{{ else if eq $lang "es" }}Mecánicas y funciones{{ else if eq $lang "pt" }}Mecânicas e funcionalidades{{ else }}仕組みと機能{{ end }}"
   data-label-profile="{{ if eq $lang "de" }}Spielprofil{{ else if eq $lang "en" }}Game profile{{ else if eq $lang "pl" }}Profil gry{{ else if eq $lang "es" }}Perfil del juego{{ else if eq $lang "pt" }}Perfil do jogo{{ else }}ゲームプロフィール{{ end }}"
+  data-label-source="{{ if eq $lang "de" }}Anbieterquelle{{ else if eq $lang "pl" }}Źródło dostawcy{{ else if eq $lang "es" }}Fuente del proveedor{{ else if eq $lang "pt" }}Fonte do fornecedor{{ else if eq $lang "ja" }}プロバイダー情報{{ else }}Provider information{{ end }}"
+  data-rtp-conflict="{{ if eq $lang "de" }}Abweichung zwischen Anbieterquelle und Profilwert – Konfiguration prüfen.{{ else if eq $lang "pl" }}Rozbieżność między źródłem dostawcy a profilem — sprawdź konfigurację.{{ else if eq $lang "es" }}Diferencia entre la fuente del proveedor y el perfil; verifica la configuración.{{ else if eq $lang "pt" }}Diferença entre a fonte do fornecedor e o perfil; confirme a configuração.{{ else if eq $lang "ja" }}プロバイダー情報とプロフィール値に相違があります。設定を確認してください。{{ else }}Provider and profile values differ; verify the game configuration.{{ end }}"
   data-remove-label="{{ if eq $lang "de" }}Entfernen{{ else if eq $lang "en" }}Remove{{ else if eq $lang "pl" }}Usuń{{ else if eq $lang "es" }}Quitar{{ else if eq $lang "pt" }}Remover{{ else }}削除{{ end }}"
   data-at-least-two="{{ if eq $lang "de" }}Wähle mindestens zwei Spiele, um sie zu vergleichen.{{ else if eq $lang "en" }}Choose at least two games to compare.{{ else if eq $lang "pl" }}Wybierz co najmniej dwie gry do porównania.{{ else if eq $lang "es" }}Elige al menos dos juegos para compararlos.{{ else if eq $lang "pt" }}Escolha pelo menos dois jogos para comparar.{{ else }}比較するゲームを2つ以上選択してください。{{ end }}"
   data-already-added="{{ if eq $lang "de" }}Dieses Spiel ist bereits ausgewählt.{{ else if eq $lang "en" }}This game is already selected.{{ else if eq $lang "pl" }}Ta gra jest już wybrana.{{ else if eq $lang "es" }}Este juego ya está seleccionado.{{ else if eq $lang "pt" }}Este jogo já está selecionado.{{ else }}このゲームはすでに選択されています。{{ end }}"
@@ -49,6 +51,9 @@
               data-image="{{ $imageSrc }}"
               data-alt="{{ $alt }}"
               data-rtp="{{ $metric.rtp | default "" }}"
+              data-provider-source="{{ $metric.provider_source_url | default "" }}"
+              data-provider-source-checked="{{ $metric.provider_source_checked | default "" }}"
+              data-rtp-status="{{ $metric.rtp_review_status | default "" }}"
               data-volatility="{{ $metric.volatility | default "" }}"
               data-min-stake="{{ $metric.min_stake | default "" }}"
               data-max-stake="{{ $metric.max_stake | default "" }}"
@@ -88,6 +93,9 @@
           </tr>
           <tr><th scope="row">{{ if eq $lang "de" }}Mechanik & Funktionen{{ else if eq $lang "pl" }}Mechanika i funkcje{{ else if eq $lang "es" }}Mecánicas y funciones{{ else if eq $lang "pt" }}Mecânicas e funcionalidades{{ else if eq $lang "ja" }}仕組みと機能{{ else }}Mechanics & features{{ end }}</th>
             {{ range $catalog.games }}{{ if in $defaultSlugs .anchor }}<td>{{ index .label $lang | default (index .label "en") }}</td>{{ end }}{{ end }}
+          </tr>
+          <tr><th scope="row">{{ if eq $lang "de" }}Anbieterquelle{{ else if eq $lang "pl" }}Źródło dostawcy{{ else if eq $lang "es" }}Fuente del proveedor{{ else if eq $lang "pt" }}Fonte do fornecedor{{ else if eq $lang "ja" }}プロバイダー情報{{ else }}Provider information{{ end }}</th>
+            {{ range $catalog.games }}{{ if in $defaultSlugs .anchor }}{{ $metric := index $metrics .anchor | default dict }}<td>{{ with $metric.provider_source_url }}<a class="compare-profile-link" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ if eq $lang "de" }}Offizielle Seite ↗{{ else if eq $lang "pl" }}Oficjalna strona ↗{{ else if eq $lang "es" }}Página oficial ↗{{ else if eq $lang "pt" }}Página oficial ↗{{ else if eq $lang "ja" }}公式ページ ↗{{ else }}Provider page ↗{{ end }}</a>{{ with $metric.provider_source_checked }}<small class="compare-source-date">{{ . }}</small>{{ end }}{{ else }}{{ $missing }}{{ end }}</td>{{ end }}{{ end }}
           </tr>
           <tr><th scope="row">{{ if eq $lang "de" }}Spielprofil{{ else if eq $lang "pl" }}Profil gry{{ else if eq $lang "es" }}Perfil del juego{{ else if eq $lang "pt" }}Perfil do jogo{{ else if eq $lang "ja" }}ゲームプロフィール{{ else }}Game profile{{ end }}</th>
             {{ range $catalog.games }}{{ if in $defaultSlugs .anchor }}<td><a class="compare-profile-link" href="{{ printf "slots/%s/" .anchor | relLangURL }}">{{ if eq $lang "de" }}Profil öffnen →{{ else if eq $lang "pl" }}Otwórz profil →{{ else if eq $lang "es" }}Ver perfil →{{ else if eq $lang "pt" }}Ver perfil →{{ else if eq $lang "ja" }}プロフィールを見る →{{ else }}View profile →{{ end }}</a></td>{{ end }}{{ end }}
