@@ -15,7 +15,7 @@ build:
   list: always
 ---
 
-### Jak porównywać sloty: przewodnik po RTP, zmienności i mechanice
+## Jak porównywać sloty: przewodnik po RTP, zmienności i mechanice
 
 Dobre porównanie slotów nie kończy się na jednym wskaźniku RTP ani nazwie dostawcy. Dwie gry o podobnym teoretycznym RTP mogą różnić się rozkładem nagród, częstotliwością trafień, funkcjami bonusowymi, zasadami wypłat i konfiguracją stawek. Poniżej wyjaśniamy, co oznaczają te parametry, czego nie można z nich wywnioskować i jak sprawdzić, czy dane dotyczą uruchomionej wersji gry. To materiał informacyjny, a nie prognoza wyników.
 
