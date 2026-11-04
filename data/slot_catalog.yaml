@@ -426,7 +426,6 @@ games:
         - "NetEnt スロット"
         - "Starburst ゲーム分析"
     image: /images/slots/starburst.webp
-    provider: "NetEnt"
     label:
       de: "Edelsteine · Expandierende Wilds · Respins"
       en: "Space · Expanding Wilds"
@@ -497,7 +496,6 @@ games:
         - "Pragmatic Play スロット"
         - "The Dog House ゲーム分析"
     image: /images/slots/catalog-the-dog-house.webp
-    provider: "Pragmatic Play"
     label:
       de: "Hunde · Sticky Wilds · Freispiele"
       en: "Dogs · Sticky Wilds"
@@ -568,7 +566,6 @@ games:
         - "Play'n GO スロット"
         - "Legacy of Dead ゲーム分析"
     image: /images/slots/catalog-legacy-of-dead.webp
-    provider: "Play'n GO"
     label:
       de: "Altes Ägypten · Freispiele"
       en: "Ancient Egypt · Free spins"
@@ -639,7 +636,6 @@ games:
         - "Play'n GO スロット"
         - "Reactoonz ゲーム分析"
     image: /images/slots/catalog-reactoonz.webp
-    provider: "Play'n GO"
     label:
       de: "Aliens · Cluster · Quantum Leap"
       en: "Aliens · Cluster wins"
@@ -710,7 +706,6 @@ games:
         - "Pragmatic Play スロット"
         - "Wild West Gold ゲーム分析"
     image: /images/slots/catalog-wild-west-gold.webp
-    provider: "Pragmatic Play"
     label:
       de: "Western · Sticky Wilds · Respins"
       en: "Wild West · Sticky Wilds"
