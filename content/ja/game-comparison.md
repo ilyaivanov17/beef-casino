@@ -6,7 +6,7 @@ type: page
 slug: game-comparison
 translationKey: "beef-game-comparison"
 tool: game-comparison
-image: /images/guides/slot-strategy.svg
+image: /images/guides/slots-casino.webp
 image_alt: "スロット比較：RTP・ボラティリティ・機能"
 ogImage: "/images/guides/slots-casino.webp"
 lastmod: "2026-11-03"
