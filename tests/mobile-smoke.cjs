@@ -530,9 +530,13 @@ async function inspectPage(page, path, expectedCards = null) {
     return row && gameHeading > 0 ? row.cells[gameHeading].textContent.trim() : '';
   });
   const missingDataOk = missingRtpText === 'Not recorded in comparison data';
+  const providerAbsenceEvidence = await readEvidence();
+  const providerAbsenceOk = providerAbsenceEvidence?.some(item =>
+    item.text.includes('Not listed on checked provider page') && !item.href
+  );
   const comparisonOk = secondaryEvidenceOk && providerEvidenceOk && sugarOfficialOk && sugarPrecisionOk &&
-    conflictStatusOk && conflictCellCount === 1 && missingDataOk && comparisonErrors.length === 0;
-  console.log(`${comparisonOk ? 'OK' : 'FAIL'} interactive RTP evidence secondary=${Boolean(secondaryEvidenceOk)} official=${Boolean(providerEvidenceOk)} SugarRush=${Boolean(sugarOfficialOk)} exact2dp=${sugarPrecisionOk} (${sugarRtp}) conflict=${Boolean(conflictStatusOk)} conflictCells=${conflictCellCount} missingData=${missingDataOk} jsErrors=${comparisonErrors.length}`);
+    conflictStatusOk && conflictCellCount === 1 && missingDataOk && providerAbsenceOk && comparisonErrors.length === 0;
+  console.log(`${comparisonOk ? 'OK' : 'FAIL'} interactive RTP evidence secondary=${Boolean(secondaryEvidenceOk)} official=${Boolean(providerEvidenceOk)} SugarRush=${Boolean(sugarOfficialOk)} exact2dp=${sugarPrecisionOk} (${sugarRtp}) conflict=${Boolean(conflictStatusOk)} conflictCells=${conflictCellCount} missingData=${missingDataOk} providerAbsence=${Boolean(providerAbsenceOk)} jsErrors=${comparisonErrors.length}`);
   if (!comparisonOk) failed = true;
   await comparisonPage.close();
 
