@@ -60,6 +60,7 @@ VALID_NON_RTP_PROVIDER_SCOPES = {
     "mechanics_only",
     "mechanics_and_stakes_only",
     "release_announcement_mechanics_only",
+    "portfolio_listing_only",
 }
 
 
@@ -200,6 +201,15 @@ def main() -> int:
                 error(errors, slug, "secondary reference status requires rtp_source_checked")
             if not str(metric.get("rtp_review_note", "")).strip():
                 error(errors, slug, "secondary reference status requires an explanatory rtp_review_note")
+            # A secondary RTP reference can coexist with a provider-owned source
+            # for game identity or mechanics. Never imply that it confirms RTP.
+            if metric.get("provider_source_url"):
+                if not https_url(metric.get("provider_source_url")):
+                    error(errors, slug, "secondary record provider_source_url must be HTTPS")
+                if not valid_date(metric.get("provider_source_checked")):
+                    error(errors, slug, "secondary record provider source requires provider_source_checked")
+                if metric.get("provider_source_scope") not in VALID_NON_RTP_PROVIDER_SCOPES:
+                    error(errors, slug, "secondary record provider source must declare its non-RTP scope")
 
         elif status == "legacy_value_unverified":
             if rtp is None:
