@@ -181,11 +181,11 @@ sugar-rush:
 
 immortal-romance:
   rtp: 96.86
-  rtp_source_type: "secondary_database"
-  rtp_source_url: "https://luggo25.com/tools/rtp-database/"
-  rtp_source_checked: "2026-11-04"
-  rtp_review_status: "secondary_reference_only"
-  rtp_review_note: "A secondary RTP database lists 96.86%. Stormcraft Studios' official page for the original Immortal Romance documents the game and its free-spins features but does not state RTP; the secondary figure is not confirmed by the provider and may not match every operator configuration."
+  rtp_source_type: "operator_game_rules"
+  rtp_source_url: "https://help.danskespil.dk/en/casino-help/slots/mgsimmortalromancehtml"
+  rtp_source_checked: "2026-11-05"
+  rtp_review_status: "operator_rules_only"
+  rtp_review_note: "Danske Spil's official game rules state 96.86% RTP for its Immortal Romance game. This is an operator-published game-rules value, not a universal provider setting; another casino may load a different configuration."
   provider_source_url: "https://stormcraftstudios.com/immortal-romance-1/"
   provider_source_checked: "2026-11-05"
   provider_source_scope: "mechanics_only"
@@ -244,11 +244,11 @@ money-train-3:
 
 thunderstruck-ii:
   rtp: 96.65
-  rtp_source_type: "secondary_database"
-  rtp_source_url: "https://gulsahonen.com/pages/games"
-  rtp_source_checked: "2026-11-04"
-  rtp_review_status: "secondary_reference_only"
-  rtp_review_note: "SlotInsight secondary database; operator configuration may differ."
+  rtp_source_type: "operator_game_rules"
+  rtp_source_url: "https://help.danskespil.dk/en/casino-help/slots/mgsthunderstruck2html"
+  rtp_source_checked: "2026-11-05"
+  rtp_review_status: "operator_rules_only"
+  rtp_review_note: "Danske Spil's official game rules state 96.65% RTP for its Thunderstruck II game. This is an operator-published game-rules value, not a universal provider setting; another casino may load a different configuration."
 
 fruit-party-2:
   rtp: 96.53
@@ -292,14 +292,11 @@ wolf-gold:
   rtp_review_note: "Pragmatic Play's official Wolf Gold page lists RTP at 96.01%; confirm the exact configuration in the loaded operator version."
 mega-moolah:
   rtp: 88.12
-  rtp_source_type: "secondary_database"
-  rtp_source_url: "https://gulsahonen.com/pages/games"
-  rtp_source_checked: "2026-11-04"
-  rtp_review_status: "secondary_reference_only"
-  rtp_review_note: "SlotInsight secondary database lists 88.12%. Games Global's official portfolio lists Mega Moolah as a progressive-jackpot title but does not publish RTP, jackpot contribution or the operator's loaded configuration on that page; the secondary figure is not provider-confirmed."
-  provider_source_url: "https://www.gamesglobal.com/Products"
-  provider_source_checked: "2026-11-05"
-  provider_source_scope: "portfolio_listing_only"
+  rtp_source_type: "operator_game_listing"
+  rtp_source_url: "https://www.grosvenorcasinos.com/games/mega-moolah"
+  rtp_source_checked: "2026-11-05"
+  rtp_review_status: "operator_listing_only"
+  rtp_review_note: "Grosvenor Casinos lists Mega Moolah at 88.12% RTP on its game page. This is the operator's published listing for its offering, not a provider-wide specification; other operators may load a different configuration."
 
 dead-or-alive-2:
   rtp: 96.80

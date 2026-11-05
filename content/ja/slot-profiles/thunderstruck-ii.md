@@ -6,7 +6,7 @@ type: slots
 translationKey: "slot-profile-thunderstruck-ii"
 url: "/ja/slots/thunderstruck-ii/"
 ogImage: "/images/slots/catalog-thunderstruck-ii.webp"
-lastmod: "2026-11-03"
+lastmod: "2026-11-05"
 article_review_status: editorial-review-pending
 
 build:

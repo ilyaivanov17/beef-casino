@@ -47,6 +47,8 @@ VALID_STATUSES = {
     "confirmed_on_provider_page",
     "conflict",
     "secondary_reference_only",
+    "operator_rules_only",
+    "operator_listing_only",
     "not_published_on_provider_source",
     "legacy_value_unverified",
     "multiple_provider_configurations",
@@ -201,6 +203,33 @@ def main() -> int:
                 error(errors, slug, "conflict status requires provider_source_checked")
             if not str(metric.get("rtp_review_note", "")).strip():
                 error(errors, slug, "conflict status requires an explanatory rtp_review_note")
+
+        elif status in {"operator_rules_only", "operator_listing_only"}:
+            if rtp is None:
+                error(errors, slug, "operator-published RTP status requires an RTP value")
+            if provider_rtp is not None:
+                error(errors, slug, "operator-published RTP must not be labelled as provider_rtp")
+            expected_source_type = (
+                "operator_game_rules" if status == "operator_rules_only"
+                else "operator_game_listing"
+            )
+            if metric.get("rtp_source_type") != expected_source_type:
+                error(errors, slug, f"{status} requires rtp_source_type={expected_source_type}")
+            if not https_url(metric.get("rtp_source_url")):
+                error(errors, slug, f"{status} requires rtp_source_url")
+            if not valid_date(metric.get("rtp_source_checked")):
+                error(errors, slug, f"{status} requires rtp_source_checked")
+            if not str(metric.get("rtp_review_note", "")).strip():
+                error(errors, slug, f"{status} requires an explanatory rtp_review_note")
+            # Operator game rules/listings are primary evidence for that
+            # operator's offering, not a manufacturer-wide configuration.
+            if metric.get("provider_source_url"):
+                if not https_url(metric.get("provider_source_url")):
+                    error(errors, slug, "operator record provider_source_url must be HTTPS")
+                if not valid_date(metric.get("provider_source_checked")):
+                    error(errors, slug, "operator record provider source requires provider_source_checked")
+                if metric.get("provider_source_scope") not in VALID_NON_RTP_PROVIDER_SCOPES:
+                    error(errors, slug, "operator record provider source must declare its non-RTP scope")
 
         elif status == "secondary_reference_only":
             if rtp is None:

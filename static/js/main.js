@@ -775,7 +775,7 @@
           if (g.rtpStatus === 'multiple_provider_configurations' && g.rtpOptions) {
             return g.rtpOptions.split(',').map(Number).map(numberFormat).join(' / ') + ' %';
           }
-          if (['confirmed_on_provider_page', 'conflict', 'market_specific_provider_value'].indexOf(g.rtpStatus) !== -1 && g.rtp) {
+          if (['confirmed_on_provider_page', 'conflict', 'market_specific_provider_value', 'operator_rules_only', 'operator_listing_only'].indexOf(g.rtpStatus) !== -1 && g.rtp) {
             return numberFormat(Number(g.rtp)) + ' %';
           }
           return missing;
@@ -858,6 +858,8 @@
         var lang = root.getAttribute('data-lang') || 'en';
         var statusLabels = {
           confirmed_on_provider_page: { de: 'Beim Anbieter bestätigt', en: 'Confirmed on provider page', pl: 'Potwierdzono u dostawcy', es: 'Confirmado en la página del proveedor', pt: 'Confirmado na página do fornecedor', ja: 'プロバイダー公式ページで確認' },
+          operator_rules_only: { de: 'In den Spielregeln des Betreibers angegeben', en: 'Listed in operator game rules', pl: 'Podano w regulaminie operatora', es: 'Indicado en las reglas del operador', pt: 'Indicado nas regras do operador', ja: '運営事業者のゲームルールに記載' },
+          operator_listing_only: { de: 'In der Spielseite des Betreibers angegeben', en: 'Listed on operator game page', pl: 'Podano na stronie gry operatora', es: 'Indicado en la página del operador', pt: 'Indicado na página do operador', ja: '運営事業者のゲームページに記載' },
           secondary_reference_only: { de: 'Nur Sekundärquelle', en: 'Secondary reference only', pl: 'Tylko źródło wtórne', es: 'Solo fuente secundaria', pt: 'Apenas fonte secundária', ja: '二次資料のみ' },
           conflict: { de: 'Abweichung – Version prüfen', en: 'Discrepancy — verify version', pl: 'Rozbieżność — sprawdź wersję', es: 'Discrepancia: verifica la versión', pt: 'Divergência — confirme a versão', ja: '相違あり — バージョンを確認' },
           not_published_on_provider_source: { de: 'Auf der geprüften Anbieterseite nicht angegeben', en: 'Not listed on checked provider page', pl: 'Nie podano na sprawdzonej stronie dostawcy', es: 'No figura en la página del proveedor consultada', pt: 'Não consta da página do fornecedor consultada', ja: '確認したプロバイダーのページには記載なし' },
@@ -873,6 +875,8 @@
           sourceLink.rel = 'noopener noreferrer';
           sourceLink.className = 'compare-profile-link';
           var sourceLabels = {
+            operator_rules_only: { de: 'Spielregeln des Betreibers ↗', en: 'Operator game rules ↗', pl: 'Regulamin operatora ↗', es: 'Reglas del operador ↗', pt: 'Regras do operador ↗', ja: '運営事業者のゲームルール ↗' },
+            operator_listing_only: { de: 'Spielseite des Betreibers ↗', en: 'Operator game page ↗', pl: 'Strona gry operatora ↗', es: 'Página del operador ↗', pt: 'Página do operador ↗', ja: '運営事業者のゲームページ ↗' },
             secondary_reference_only: { de: 'Sekundärquelle ↗', en: 'Secondary source ↗', pl: 'Źródło wtórne ↗', es: 'Fuente secundaria ↗', pt: 'Fonte secundária ↗', ja: '二次資料 ↗' },
             legacy_value_unverified: { de: 'Anbieterseite – RTP nicht bestätigt ↗', en: 'Provider page — RTP not verified ↗', pl: 'Strona dostawcy — RTP niepotwierdzone ↗', es: 'Página del proveedor: RTP sin confirmar ↗', pt: 'Página do fornecedor — RTP não confirmado ↗', ja: 'プロバイダーのページ — RTP未確認 ↗' },
             not_published_on_provider_source: { de: 'Anbieterseite – RTP nicht angegeben ↗', en: 'Provider page — RTP not listed ↗', pl: 'Strona dostawcy — brak RTP ↗', es: 'Página del proveedor: RTP no indicado ↗', pt: 'Página do fornecedor — RTP não indicado ↗', ja: 'プロバイダーのページ — RTP記載なし ↗' }

@@ -639,22 +639,25 @@ async function inspectPage(page, path, expectedCards = null) {
   await compareSelect.selectOption('immortal-romance');
   await compareAdd.click();
   const immortalRows = await readGameRows('Immortal Romance');
-  const immortalRtpHiddenOk = immortalRows?.rtp?.text === 'Not provider-confirmed' &&
-    !immortalRows?.rtp?.text.includes('96.86');
+  const immortalOperatorRulesOk = immortalRows?.rtp?.text.includes('96.86') &&
+    immortalRows?.evidence?.text.includes('Listed in operator game rules') &&
+    immortalRows?.evidence?.href === 'https://help.danskespil.dk/en/casino-help/slots/mgsimmortalromancehtml';
 
   await compareReset.click();
   await compareSelect.selectOption('thunderstruck-ii');
   await compareAdd.click();
   const thunderstruckRows = await readGameRows('Thunderstruck II');
-  const thunderstruckRtpHiddenOk = thunderstruckRows?.rtp?.text === 'Not provider-confirmed' &&
-    !thunderstruckRows?.rtp?.text.includes('96.65');
+  const thunderstruckOperatorRulesOk = thunderstruckRows?.rtp?.text.includes('96.65') &&
+    thunderstruckRows?.evidence?.text.includes('Listed in operator game rules') &&
+    thunderstruckRows?.evidence?.href === 'https://help.danskespil.dk/en/casino-help/slots/mgsthunderstruck2html';
 
   await compareReset.click();
   await compareSelect.selectOption('mega-moolah');
   await compareAdd.click();
   const megaMoolahRows = await readGameRows('Mega Moolah');
-  const megaMoolahRtpHiddenOk = megaMoolahRows?.rtp?.text === 'Not provider-confirmed' &&
-    !megaMoolahRows?.rtp?.text.includes('88.12');
+  const megaMoolahOperatorListingOk = megaMoolahRows?.rtp?.text.includes('88.12') &&
+    megaMoolahRows?.evidence?.text.includes('Listed on operator game page') &&
+    megaMoolahRows?.evidence?.href === 'https://www.grosvenorcasinos.com/games/mega-moolah';
 
   await compareReset.click();
   await compareSelect.selectOption('bonanza');
@@ -712,9 +715,9 @@ async function inspectPage(page, path, expectedCards = null) {
     fiveLionsOk && wantedOptionsOk && moneyTrainOptionsOk && megaFortuneConfirmedOk &&
     biggerBassConfirmedOk && fruitPartyConfirmedOk && dogHouseConfirmedOk &&
     wildWestConfirmedOk && buffaloKingConfirmedOk && bookOfDeadNoRtpOk &&
-    immortalRtpHiddenOk && thunderstruckRtpHiddenOk && megaMoolahRtpHiddenOk &&
+    immortalOperatorRulesOk && thunderstruckOperatorRulesOk && megaMoolahOperatorListingOk &&
     verifiedStakeCurrencyOk && legacyStakeHiddenOk && comparisonErrors.length === 0;
-  console.log(`${comparisonOk ? 'OK' : 'FAIL'} interactive RTP/stake evidence secondary=${Boolean(secondaryEvidenceOk)} official=${Boolean(providerEvidenceOk)} SugarRush=${Boolean(sugarOfficialOk)} exact2dp=${sugarPrecisionOk} (${sugarRtp}) conflict=${Boolean(conflictStatusOk)} conflictCells=${conflictCellCount} missingData=${missingDataOk} providerAbsence=${Boolean(providerAbsenceOk)} BiggerBass=${Boolean(biggerBassConfirmedOk)} FruitParty=${Boolean(fruitPartyConfirmedOk)} DogHouse=${Boolean(dogHouseConfirmedOk)} WildWest=${Boolean(wildWestConfirmedOk)} BuffaloKing=${Boolean(buffaloKingConfirmedOk)} BookOfDead=${Boolean(bookOfDeadNoRtpOk)} secondaryHidden=${Boolean(immortalRtpHiddenOk && thunderstruckRtpHiddenOk && megaMoolahRtpHiddenOk)} 5Lions=${Boolean(fiveLionsOk)} Wanted=${Boolean(wantedOptionsOk)} MoneyTrain3=${Boolean(moneyTrainOptionsOk)} MegaFortune=${Boolean(megaFortuneConfirmedOk)} verifiedCurrency=${verifiedStakeCurrencyOk} legacyHidden=${legacyStakeHiddenOk} jsErrors=${comparisonErrors.length}`);
+  console.log(`${comparisonOk ? 'OK' : 'FAIL'} interactive RTP/stake evidence secondary=${Boolean(secondaryEvidenceOk)} official=${Boolean(providerEvidenceOk)} SugarRush=${Boolean(sugarOfficialOk)} exact2dp=${sugarPrecisionOk} (${sugarRtp}) conflict=${Boolean(conflictStatusOk)} conflictCells=${conflictCellCount} missingData=${missingDataOk} providerAbsence=${Boolean(providerAbsenceOk)} BiggerBass=${Boolean(biggerBassConfirmedOk)} FruitParty=${Boolean(fruitPartyConfirmedOk)} DogHouse=${Boolean(dogHouseConfirmedOk)} WildWest=${Boolean(wildWestConfirmedOk)} BuffaloKing=${Boolean(buffaloKingConfirmedOk)} BookOfDead=${Boolean(bookOfDeadNoRtpOk)} ImmortalOperatorRules=${Boolean(immortalOperatorRulesOk)} ThunderstruckOperatorRules=${Boolean(thunderstruckOperatorRulesOk)} MegaMoolahOperatorListing=${Boolean(megaMoolahOperatorListingOk)} 5Lions=${Boolean(fiveLionsOk)} Wanted=${Boolean(wantedOptionsOk)} MoneyTrain3=${Boolean(moneyTrainOptionsOk)} MegaFortune=${Boolean(megaFortuneConfirmedOk)} verifiedCurrency=${verifiedStakeCurrencyOk} legacyHidden=${legacyStakeHiddenOk} jsErrors=${comparisonErrors.length}`);
   if (!comparisonOk) failed = true;
   await comparisonPage.close();
 
@@ -726,7 +729,13 @@ async function inspectPage(page, path, expectedCards = null) {
     { path: '/pl/slots/sugar-rush/', heading: 'RTP: wartość, źródło i wersja gry', value: '96,50' },
     { path: '/es/slots/sugar-rush/', heading: 'RTP: valor, fuente y versión del juego', value: '96,50' },
     { path: '/pt/slots/sugar-rush/', heading: 'RTP: valor, fonte e versão do jogo', value: '96,50' },
-    { path: '/ja/slots/sugar-rush/', heading: 'RTP：数値・出典・ゲームバージョン', value: '96.50' }
+    { path: '/ja/slots/sugar-rush/', heading: 'RTP：数値・出典・ゲームバージョン', value: '96.50' },
+    { path: '/slots/immortal-romance/', heading: 'RTP: Wert, Quelle und Versionsstand', value: '96,86', status: 'operator_rules_only', source: 'mgsimmortalromancehtml', evidence: 'Spielregeln des Casino-Betreibers' },
+    { path: '/en/slots/immortal-romance/', heading: 'RTP: figure, source and version scope', value: '96.86', status: 'operator_rules_only', source: 'mgsimmortalromancehtml', evidence: 'Operator game rules' },
+    { path: '/pl/slots/immortal-romance/', heading: 'RTP: wartość, źródło i wersja gry', value: '96,86', status: 'operator_rules_only', source: 'mgsimmortalromancehtml', evidence: 'regulamin gry operatora' },
+    { path: '/es/slots/immortal-romance/', heading: 'RTP: valor, fuente y versión del juego', value: '96,86', status: 'operator_rules_only', source: 'mgsimmortalromancehtml', evidence: 'reglas del operador' },
+    { path: '/pt/slots/immortal-romance/', heading: 'RTP: valor, fonte e versão do jogo', value: '96,86', status: 'operator_rules_only', source: 'mgsimmortalromancehtml', evidence: 'regras do operador' },
+    { path: '/ja/slots/immortal-romance/', heading: 'RTP：数値・出典・ゲームバージョン', value: '96.86', status: 'operator_rules_only', source: 'mgsimmortalromancehtml', evidence: '運営事業者のゲームルール' }
   ];
   let localizedEvidenceOk = true;
   for (const item of localizedEvidenceCases) {
@@ -735,8 +744,11 @@ async function inspectPage(page, path, expectedCards = null) {
     const status = await evidence.getAttribute('data-rtp-status');
     const text = await evidence.innerText();
     const source = await evidence.locator('a').getAttribute('href');
-    const ok = response?.status() === 200 && status === 'confirmed_on_provider_page' &&
-      text.includes(item.heading) && text.includes(item.value) && source?.includes('/sugar-rush/');
+    const expectedStatus = item.status || 'confirmed_on_provider_page';
+    const expectedSource = item.source || '/sugar-rush/';
+    const ok = response?.status() === 200 && status === expectedStatus &&
+      text.includes(item.heading) && text.includes(item.value) && source?.includes(expectedSource) &&
+      (!item.evidence || text.toLowerCase().includes(item.evidence.toLowerCase()));
     console.log(`${ok ? 'OK' : 'FAIL'} localized RTP evidence ${item.path} status=${status} source=${Boolean(source)}`);
     if (!ok) localizedEvidenceOk = false;
   }
@@ -791,9 +803,9 @@ async function inspectPage(page, path, expectedCards = null) {
   const evidenceProfiles = [
     { path: '/en/slots/bonanza/', status: 'conflict', first: '96.10', second: '96.00', source: 'bigtimegaming.com/games/bonanza' },
     { path: '/en/slots/mega-fortune/', status: 'confirmed_on_provider_page', first: '96.60', second: '', source: 'netent.com/games/mega-fortune' },
-    { path: '/en/slots/immortal-romance/', status: 'secondary_reference_only', first: '96.86', second: '', source: 'luggo25.com/tools/rtp-database', additionalSource: 'stormcraftstudios.com/immortal-romance-1', linkText: 'secondary reference', additionalLinkText: 'does not verify RTP' },
-    { path: '/en/slots/thunderstruck-ii/', status: 'secondary_reference_only', first: '96.65', second: '', source: 'gulsahonen.com/pages/games', linkText: 'secondary reference' },
-    { path: '/en/slots/mega-moolah/', status: 'secondary_reference_only', first: '88.12', second: '', source: 'gulsahonen.com/pages/games', additionalSource: 'gamesglobal.com/Products', additionalLinkText: 'does not verify RTP' },
+    { path: '/en/slots/immortal-romance/', status: 'operator_rules_only', first: '96.86', second: '', source: 'help.danskespil.dk/en/casino-help/slots/mgsimmortalromancehtml', additionalSource: 'stormcraftstudios.com/immortal-romance-1', linkText: 'operator game rules', additionalLinkText: 'official provider game information' },
+    { path: '/en/slots/thunderstruck-ii/', status: 'operator_rules_only', first: '96.65', second: '', source: 'help.danskespil.dk/en/casino-help/slots/mgsthunderstruck2html', linkText: 'operator game rules' },
+    { path: '/en/slots/mega-moolah/', status: 'operator_listing_only', first: '88.12', second: '', source: 'grosvenorcasinos.com/games/mega-moolah', linkText: 'casino operator game page' },
     { path: '/en/slots/5-lions-megaways/', status: 'multiple_provider_configurations', first: '96.50', second: '95.52', source: 'pragmaticplay.com/br/jogos/5-lions-megaways', additionalSource: 'pragmaticplay.com/id/permainan/5-lions-megaways', context: 'Brazil page lists 96.50%; its Indonesian page lists 95.52%' },
     { path: '/en/slots/wanted-dead-or-a-wild/', status: 'multiple_provider_configurations', first: '96.38', second: '94.55', source: 'hacksawgaming.com/games/wanted-dead-or-a-wild' },
     { path: '/en/slots/money-train-3/', status: 'multiple_provider_configurations', first: '90.00', second: '94.00', source: 'relax-gaming.com/products/casino/moneytrain3', context: 'German RTP of 90.00%' },

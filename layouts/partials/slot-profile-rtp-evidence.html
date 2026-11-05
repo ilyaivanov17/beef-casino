@@ -10,7 +10,7 @@
       {{- $decimalSeparator = "," -}}
     {{- end -}}
     {{- $sourceURL := "" -}}
-    {{- if eq $status "secondary_reference_only" -}}
+    {{- if or (eq $status "secondary_reference_only") (eq $status "operator_rules_only") (eq $status "operator_listing_only") -}}
       {{- $sourceURL = $metric.rtp_source_url -}}
     {{- else if or (eq $status "confirmed_on_provider_page") (eq $status "conflict") (eq $status "not_published_on_provider_source") (eq $status "multiple_provider_configurations") (eq $status "market_specific_provider_value") (eq $status "legacy_value_unverified") -}}
       {{- $sourceURL = $metric.provider_source_url | default $metric.rtp_source_url -}}
@@ -20,7 +20,7 @@
     {{- $additionalSourceChecked := $metric.rtp_source_checked -}}
     {{- if and (eq $status "multiple_provider_configurations") $metric.rtp_source_url (ne $metric.rtp_source_url $sourceURL) -}}
       {{- $additionalSourceURL = $metric.rtp_source_url -}}
-    {{- else if and (eq $status "secondary_reference_only") $metric.provider_source_url (ne $metric.provider_source_url $sourceURL) -}}
+    {{- else if and (or (eq $status "secondary_reference_only") (eq $status "operator_rules_only")) $metric.provider_source_url (ne $metric.provider_source_url $sourceURL) -}}
       {{- $additionalSourceURL = $metric.provider_source_url -}}
       {{- $additionalSourceChecked = $metric.provider_source_checked -}}
     {{- end -}}
@@ -40,6 +40,20 @@
     {{ else if eq $lang "pt" }}<p>O valor comparativo é de <strong>{{ replace (printf "%.2f" $metric.rtp) "." $decimalSeparator }}%</strong> e provém de uma fonte secundária. Não foi confirmado na página oficial do fornecedor e não deve ser interpretado como o RTP universal de todas as versões do casino.</p>
     {{ else if eq $lang "ja" }}<p>比較データの値は<strong>{{ replace (printf "%.2f" $metric.rtp) "." $decimalSeparator }}%</strong>で、二次資料に基づいています。プロバイダーの公式ゲームページでは確認できていないため、すべてのカジノ版に共通するRTPとはみなせません。</p>
     {{ else }}<p>The comparison figure is <strong>{{ replace (printf "%.2f" $metric.rtp) "." $decimalSeparator }}%</strong> and comes from a secondary reference. It has not been confirmed on the provider's official game page and should not be treated as the universal RTP for every casino version.</p>{{ end }}
+  {{ else if eq $status "operator_rules_only" }}
+    {{ if eq $lang "de" }}<p>Die verlinkten Spielregeln des Casino-Betreibers nennen für dessen Version einen RTP von <strong>{{ replace (printf "%.2f" $metric.rtp) "." $decimalSeparator }} %</strong>. Dies ist eine betreiberbezogene Angabe und keine universelle Herstellerspezifikation; andere Casinos können eine andere Konfiguration laden.</p>
+    {{ else if eq $lang "pl" }}<p>Podlinkowany regulamin gry operatora podaje RTP <strong>{{ replace (printf "%.2f" $metric.rtp) "." $decimalSeparator }}%</strong> dla oferowanej przez niego wersji. Jest to wartość opublikowana przez operatora, a nie uniwersalna specyfikacja producenta; inne kasyna mogą ładować inną konfigurację.</p>
+    {{ else if eq $lang "es" }}<p>Las reglas del operador enlazadas indican un RTP del <strong>{{ replace (printf "%.2f" $metric.rtp) "." $decimalSeparator }}%</strong> para la versión que ofrece. Es un dato publicado por ese operador, no una especificación universal del fabricante; otros casinos pueden cargar una configuración distinta.</p>
+    {{ else if eq $lang "pt" }}<p>As regras do operador ligadas indicam um RTP de <strong>{{ replace (printf "%.2f" $metric.rtp) "." $decimalSeparator }}%</strong> para a versão que disponibiliza. É um valor publicado pelo operador, não uma especificação universal do fabricante; outros casinos podem carregar uma configuração diferente.</p>
+    {{ else if eq $lang "ja" }}<p>リンク先の運営事業者のゲームルールには、その事業者が提供するバージョンのRTPが<strong>{{ replace (printf "%.2f" $metric.rtp) "." $decimalSeparator }}%</strong>と記載されています。これは運営事業者が公表した値であり、メーカー共通の仕様ではありません。他のカジノでは異なる設定が読み込まれる場合があります。</p>
+    {{ else }}<p>The linked casino operator's game rules state an RTP of <strong>{{ replace (printf "%.2f" $metric.rtp) "." $decimalSeparator }}%</strong> for its version of the game. This is an operator-published value, not a universal manufacturer specification; other casinos may load a different configuration.</p>{{ end }}
+  {{ else if eq $status "operator_listing_only" }}
+    {{ if eq $lang "de" }}<p>Die Spielseite von Grosvenor Casinos führt Mega Moolah mit einem RTP von <strong>{{ replace (printf "%.2f" $metric.rtp) "." $decimalSeparator }} %</strong>. Das ist der Wert des dortigen Angebots und keine herstellerweite Spezifikation; andere Betreiber können eine andere Spielkonfiguration verwenden.</p>
+    {{ else if eq $lang "pl" }}<p>Strona gry Grosvenor Casinos podaje RTP Mega Moolah na poziomie <strong>{{ replace (printf "%.2f" $metric.rtp) "." $decimalSeparator }}%</strong>. Jest to wartość dla oferty tego operatora, a nie specyfikacja producenta obowiązująca wszędzie; inni operatorzy mogą korzystać z innej konfiguracji.</p>
+    {{ else if eq $lang "es" }}<p>La página de Grosvenor Casinos indica un RTP del <strong>{{ replace (printf "%.2f" $metric.rtp) "." $decimalSeparator }}%</strong> para Mega Moolah. Es el dato de la oferta de ese operador, no una especificación universal del fabricante; otros operadores pueden utilizar otra configuración.</p>
+    {{ else if eq $lang "pt" }}<p>A página da Grosvenor Casinos indica um RTP de <strong>{{ replace (printf "%.2f" $metric.rtp) "." $decimalSeparator }}%</strong> para Mega Moolah. É o valor da oferta desse operador, não uma especificação universal do fabricante; outros operadores podem usar outra configuração.</p>
+    {{ else if eq $lang "ja" }}<p>Grosvenor Casinosのゲームページには、Mega MoolahのRTPが<strong>{{ replace (printf "%.2f" $metric.rtp) "." $decimalSeparator }}%</strong>と記載されています。これは同社の提供内容に関する値であり、メーカー共通の仕様ではありません。他の事業者では異なる設定が使われる場合があります。</p>
+    {{ else }}<p>Grosvenor Casinos lists Mega Moolah at <strong>{{ replace (printf "%.2f" $metric.rtp) "." $decimalSeparator }}%</strong> RTP on its game page. This is the value for that operator's offering, not a manufacturer-wide specification; other operators may use a different configuration.</p>{{ end }}
   {{ else if eq $status "conflict" }}
     {{ if eq $lang "de" }}<p>Die vorhandene Vergleichsangabe beträgt <strong>{{ replace (printf "%.2f" $metric.rtp) "." $decimalSeparator }} %</strong>; die geprüfte Anbieterseite nennt <strong>{{ printf "%.2f" $metric.provider_rtp }} %</strong>. Die Werte weichen ab. Ohne Nachweis der konkreten Spielkonfiguration sollte keiner der beiden Werte pauschal auf jede Casino-Version übertragen werden.</p>
     {{ else if eq $lang "pl" }}<p>Dotychczasowa wartość porównawcza wynosi <strong>{{ replace (printf "%.2f" $metric.rtp) "." $decimalSeparator }}%</strong>, a sprawdzona strona dostawcy podaje <strong>{{ printf "%.2f" $metric.provider_rtp }}%</strong>. Wartości są różne. Bez potwierdzenia konkretnej konfiguracji nie należy przypisywać żadnej z nich wszystkim wersjom gry.</p>
@@ -85,6 +99,10 @@
     <p><a href="{{ $sourceURL }}" target="_blank" rel="noopener noreferrer">
       {{- if eq $status "secondary_reference_only" -}}
         {{- if eq $lang "de" }}Sekundärquelle öffnen ↗{{ else if eq $lang "pl" }}Otwórz źródło wtórne ↗{{ else if eq $lang "es" }}Abrir fuente secundaria ↗{{ else if eq $lang "pt" }}Abrir fonte secundária ↗{{ else if eq $lang "ja" }}二次資料を開く ↗{{ else }}Open secondary reference ↗{{ end -}}
+      {{- else if eq $status "operator_rules_only" -}}
+        {{- if eq $lang "de" }}Spielregeln des Casino-Betreibers öffnen ↗{{ else if eq $lang "pl" }}Otwórz regulamin gry operatora ↗{{ else if eq $lang "es" }}Abrir las reglas del operador ↗{{ else if eq $lang "pt" }}Abrir as regras do operador ↗{{ else if eq $lang "ja" }}運営事業者のゲームルールを開く ↗{{ else }}Open operator game rules ↗{{ end -}}
+      {{- else if eq $status "operator_listing_only" -}}
+        {{- if eq $lang "de" }}Spielseite des Casino-Betreibers öffnen ↗{{ else if eq $lang "pl" }}Otwórz stronę gry operatora ↗{{ else if eq $lang "es" }}Abrir la página del operador ↗{{ else if eq $lang "pt" }}Abrir a página do operador ↗{{ else if eq $lang "ja" }}運営事業者のゲームページを開く ↗{{ else }}Open casino operator game page ↗{{ end -}}
       {{- else if eq $status "legacy_value_unverified" -}}
         {{- if eq $lang "de" }}Anbieter-Spielseite öffnen (bestätigt RTP nicht) ↗{{ else if eq $lang "pl" }}Otwórz stronę gry dostawcy (nie potwierdza RTP) ↗{{ else if eq $lang "es" }}Abrir página del juego del proveedor (no confirma el RTP) ↗{{ else if eq $lang "pt" }}Abrir página do jogo do fornecedor (não confirma o RTP) ↗{{ else if eq $lang "ja" }}プロバイダーのゲームページを開く（RTPの確認ではありません）↗{{ else }}Open provider game page (does not verify RTP) ↗{{ end -}}
       {{- else if eq $status "not_published_on_provider_source" -}}
@@ -95,7 +113,9 @@
     </a>{{ with $checked }} <small>{{ if eq $lang "de" }}Geprüft am{{ else if eq $lang "pl" }}Sprawdzono{{ else if eq $lang "es" }}Consultado{{ else if eq $lang "pt" }}Consultado{{ else if eq $lang "ja" }}確認日{{ else }}Checked{{ end }} {{ . }}</small>{{ end }}</p>
   {{ end }}
   {{ if $additionalSourceURL }}
-    <p><a href="{{ $additionalSourceURL }}" target="_blank" rel="noopener noreferrer">{{- if eq $status "secondary_reference_only" -}}
+    <p><a href="{{ $additionalSourceURL }}" target="_blank" rel="noopener noreferrer">{{- if eq $status "operator_rules_only" -}}
+      {{- if eq $lang "de" }}Offizielle Hersteller-Spielinfo öffnen (RTP dort nicht angegeben) ↗{{ else if eq $lang "pl" }}Otwórz oficjalne informacje producenta o grze (bez wartości RTP) ↗{{ else if eq $lang "es" }}Abrir la información oficial del fabricante (no indica RTP) ↗{{ else if eq $lang "pt" }}Abrir informações oficiais do fabricante (sem indicação de RTP) ↗{{ else if eq $lang "ja" }}メーカー公式ゲーム情報を開く（RTPの記載なし）↗{{ else }}Open official provider game information (RTP not listed there) ↗{{ end -}}
+    {{- else if eq $status "secondary_reference_only" -}}
       {{- if eq $metric.provider_source_scope "portfolio_listing_only" -}}
         {{- if eq $lang "de" }}Offiziellen Portfolio-Eintrag öffnen (bestätigt den RTP nicht) ↗{{ else if eq $lang "pl" }}Otwórz oficjalny wpis w portfolio (nie potwierdza RTP) ↗{{ else if eq $lang "es" }}Abrir ficha oficial del catálogo (no confirma el RTP) ↗{{ else if eq $lang "pt" }}Abrir entrada oficial do catálogo (não confirma o RTP) ↗{{ else if eq $lang "ja" }}公式ポートフォリオ掲載を開く（RTPの確認ではありません）↗{{ else }}Open official portfolio listing (does not verify RTP) ↗{{ end -}}
       {{- else -}}
