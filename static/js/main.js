@@ -821,7 +821,8 @@
           confirmed_on_provider_page: { de: 'Beim Anbieter bestätigt', en: 'Confirmed on provider page', pl: 'Potwierdzono u dostawcy', es: 'Confirmado en la página del proveedor', pt: 'Confirmado na página do fornecedor', ja: 'プロバイダー公式ページで確認' },
           secondary_reference_only: { de: 'Nur Sekundärquelle', en: 'Secondary reference only', pl: 'Tylko źródło wtórne', es: 'Solo fuente secundaria', pt: 'Apenas fonte secundária', ja: '二次資料のみ' },
           conflict: { de: 'Abweichung – Version prüfen', en: 'Discrepancy — verify version', pl: 'Rozbieżność — sprawdź wersję', es: 'Discrepancia: verifica la versión', pt: 'Divergência — confirme a versão', ja: '相違あり — バージョンを確認' },
-          not_published_on_provider_source: { de: 'Beim Anbieter nicht veröffentlicht', en: 'Not published by provider', pl: 'Dostawca nie publikuje tej wartości', es: 'El proveedor no publica este dato', pt: 'O fornecedor não publica este dado', ja: 'プロバイダー未掲載' }
+          not_published_on_provider_source: { de: 'Beim Anbieter nicht veröffentlicht', en: 'Not published by provider', pl: 'Dostawca nie publikuje tej wartości', es: 'El proveedor no publica este dato', pt: 'O fornecedor não publica este dado', ja: 'プロバイダー未掲載' },
+          legacy_value_unverified: { de: 'Übernommener Profilwert – Quelle nicht verifiziert', en: 'Legacy profile value — source unverified', pl: 'Starsza wartość profilu — źródło niezweryfikowane', es: 'Valor heredado del perfil: fuente sin verificar', pt: 'Valor legado do perfil — fonte não verificada', ja: '既存プロフィール値 — 出典未確認' }
         };
         var statusText = statusLabels[game.rtpStatus];
         if (game.rtpSourceUrl) {
