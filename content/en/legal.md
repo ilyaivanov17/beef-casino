@@ -133,14 +133,6 @@ External websites are linked as additional sources or offers. Their operators ar
 
 Texts, images and other materials are protected by applicable intellectual-property laws. Reuse beyond legally permitted exceptions requires permission from the relevant rights holder.
 
-## Publisher details and MGA licence
-
-- **Publisher name:** Beef Gaming plc
-- **Licence:** Malta Gaming Authority (MGA), **MGA/CRP/237/2013**
-- **Status in the MGA register:** `Licensed` — active
-- **Official MGA register:** [Open licence record](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN)
-
-The linked register entry identifies **LeoVegas Gaming plc** as the licensee and lists domains including leovegas.com, expekt.com, royalpanda.com and gogocasino.com. It does not list Beef Gaming plc or beef.casino. The `Licensed` status applies to that register entry; an MGA licence held by Beef Gaming plc or covering beef.casino is not established by this record.
 
 # Casino operator details — BEEF Casino
 
@@ -156,8 +148,6 @@ The following details describe the casino brand covered by this guide. They do *
 - **Products shown on the official site:** slots, live casino, instant games, table games, sports and esports
 - **Minimum age in the terms:** 18+
 - **Territorial restrictions:** the operator’s terms list countries and territories where account creation, deposits or real-money play are prohibited. Read the full current list in the [official terms](https://beef.casino/terms-and-conditions) before registering.
-
-The MGA register entry above does not establish German gambling authorisation for Beef Casino. For Germany, consult the [official GGL whitelist](https://www.gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) for the specific provider, domain and gambling product.
 
 This independent website is an informational and comparison portal. It does not accept bets, manage player accounts or process casino deposits and withdrawals. Casino support contacts above are for player-account matters, not editorial or privacy requests to this website.
 
