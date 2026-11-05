@@ -61,7 +61,7 @@ Los datos deben conservarse solo durante el tiempo necesario para la finalidad c
 
 ## 9. Derechos de privacidad
 
-Según la normativa aplicable, puedes tener derecho a acceder, rectificar o suprimir datos personales, limitar u oponerte al tratamiento y solicitar la portabilidad. Cuando el consentimiento sea la base, puedes retirarlo para el futuro. Actualmente no se publica un canal de contacto verificado para solicitudes de privacidad; antes del lanzamiento deben añadirse la entidad responsable y sus datos de contacto. También puedes reclamar ante una autoridad competente de protección de datos.
+Según la normativa aplicable, puedes tener derecho a acceder, rectificar o suprimir datos personales, limitar u oponerte al tratamiento y solicitar la portabilidad. Cuando el consentimiento sea la base, puedes retirarlo para el futuro. La dirección oficial confirmada para solicitudes de privacidad es [info@beef-casino.com](mailto:info@beef-casino.com). No se ha facilitado una dirección independiente para privacidad o para el DPO. También puedes reclamar ante una autoridad competente de protección de datos.
 
 ## 10. Actualizaciones
 
