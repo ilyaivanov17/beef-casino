@@ -696,12 +696,12 @@ async function inspectPage(page, path, expectedCards = null) {
   // Every localized slot profile should expose the same evidence model as the comparison tool.
   const profileEvidencePage = await browser.newPage({ viewport: { width: 1280, height: 900 } });
   const localizedEvidenceCases = [
-    { path: '/slots/sugar-rush/', heading: 'RTP: Wert, Quelle und Versionsstand' },
-    { path: '/en/slots/sugar-rush/', heading: 'RTP: figure, source and version scope' },
-    { path: '/pl/slots/sugar-rush/', heading: 'RTP: wartość, źródło i wersja gry' },
-    { path: '/es/slots/sugar-rush/', heading: 'RTP: valor, fuente y versión del juego' },
-    { path: '/pt/slots/sugar-rush/', heading: 'RTP: valor, fonte e versão do jogo' },
-    { path: '/ja/slots/sugar-rush/', heading: 'RTP：数値・出典・ゲームバージョン' }
+    { path: '/slots/sugar-rush/', heading: 'RTP: Wert, Quelle und Versionsstand', value: '96,50' },
+    { path: '/en/slots/sugar-rush/', heading: 'RTP: figure, source and version scope', value: '96.50' },
+    { path: '/pl/slots/sugar-rush/', heading: 'RTP: wartość, źródło i wersja gry', value: '96,50' },
+    { path: '/es/slots/sugar-rush/', heading: 'RTP: valor, fuente y versión del juego', value: '96,50' },
+    { path: '/pt/slots/sugar-rush/', heading: 'RTP: valor, fonte e versão do jogo', value: '96,50' },
+    { path: '/ja/slots/sugar-rush/', heading: 'RTP：数値・出典・ゲームバージョン', value: '96.50' }
   ];
   let localizedEvidenceOk = true;
   for (const item of localizedEvidenceCases) {
@@ -711,7 +711,7 @@ async function inspectPage(page, path, expectedCards = null) {
     const text = await evidence.innerText();
     const source = await evidence.locator('a').getAttribute('href');
     const ok = response?.status() === 200 && status === 'confirmed_on_provider_page' &&
-      text.includes(item.heading) && text.includes('96.50') && source?.includes('/sugar-rush/');
+      text.includes(item.heading) && text.includes(item.value) && source?.includes('/sugar-rush/');
     console.log(`${ok ? 'OK' : 'FAIL'} localized RTP evidence ${item.path} status=${status} source=${Boolean(source)}`);
     if (!ok) localizedEvidenceOk = false;
   }
