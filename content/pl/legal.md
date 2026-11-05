@@ -146,14 +146,6 @@ Linki do zewnętrznych stron służą jako dodatkowe źródła lub oferty. Za ic
 
 Teksty, obrazy i inne materiały podlegają właściwym przepisom o prawach własności intelektualnej. Wykorzystanie wykraczające poza dozwolone prawem wyjątki wymaga zgody właściwego uprawnionego.
 
-## Dane wydawcy i licencja MGA
-
-- **Nazwa wydawcy:** Beef Gaming plc
-- **Licencja:** Malta Gaming Authority (MGA), **MGA/CRP/237/2013**
-- **Status w rejestrze MGA:** `Licensed` — aktywna
-- **Oficjalny rejestr MGA:** [Otwórz wpis licencji](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN)
-
-Wskazany wpis rejestru wymienia **LeoVegas Gaming plc** jako licencjobiorcę oraz domeny m.in. leovegas.com, expekt.com, royalpanda.com i gogocasino.com. Nie wymienia Beef Gaming plc ani beef.casino. Status `Licensed` odnosi się do tego wpisu; sam wpis nie potwierdza posiadania licencji MGA przez Beef Gaming plc ani objęcia nią domeny beef.casino.
 
 # Dane operatora kasyna — BEEF Casino
 
@@ -169,8 +161,6 @@ Poniższe informacje opisują markę kasyna omawianą w tym poradniku. Nie ident
 - **Oferta pokazana na oficjalnej stronie:** automaty, kasyno na żywo, gry instant, gry stołowe, zakłady sportowe i e-sport
 - **Minimalny wiek według regulaminu:** 18 lat
 - **Ograniczenia terytorialne:** regulamin wymienia kraje i terytoria, w których zabronione są rejestracja, wpłaty lub gra na prawdziwe pieniądze. Przed rejestracją przeczytaj pełną, aktualną listę w [oficjalnym regulaminie](https://beef.casino/terms-and-conditions).
-
-Wpis MGA powyżej nie stanowi polskiego zezwolenia na prowadzenie kasyna online. Ministerstwo Finansów wskazuje, że kasyno online w Polsce działa w ramach monopolu państwa, a legalne kasyno online prowadzi Totalizator Sportowy pod domeną totalcasino.pl. Nie przedstawiamy Beef Casino jako legalnie dostępnego operatora w Polsce. Sprawdź [oficjalne informacje Ministerstwa Finansów](https://www.gov.pl/web/finanse/legalny-hazard) i [system gier hazardowych w Polsce](https://www.gov.pl/web/finanse/legalne-gry-hazardowe-przez-internet).
 
 Ta niezależna witryna jest portalem informacyjnym i porównawczym. Nie przyjmuje zakładów, nie prowadzi kont graczy i nie przetwarza wpłat ani wypłat w kasynie. Podane wyżej kontakty wsparcia służą sprawom kont graczy, a nie zapytaniom redakcyjnym lub dotyczącym prywatności tego portalu.
 
