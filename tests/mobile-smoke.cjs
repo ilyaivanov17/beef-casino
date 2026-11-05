@@ -495,6 +495,22 @@ async function inspectPage(page, path, expectedCards = null) {
     item.href === 'https://games.evolution.com/slots/starburst/'
   );
   await compareReset.click();
+  await compareSelect.selectOption('sugar-rush');
+  await compareAdd.click();
+  const sugarEvidence = await readEvidence();
+  const sugarOfficialOk = sugarEvidence?.some(item =>
+    item.text.includes('Confirmed on provider page') &&
+    item.href === 'https://www.pragmaticplay.com/ru/%D0%B8%D0%B3%D1%80%D1%8B/sugar-rush/?curr=BYN&gamelang=ru'
+  );
+  const sugarRtp = await comparisonPage.evaluate(() => {
+    const row = [...document.querySelectorAll('.compare-data-table tbody tr')]
+      .find(item => item.querySelector('th')?.textContent.trim() === 'RTP');
+    const gameHeading = [...document.querySelectorAll('.compare-data-table thead th')]
+      .findIndex(item => item.textContent.trim() === 'Sugar Rush');
+    return row && gameHeading > 0 ? row.cells[gameHeading].textContent.trim() : '';
+  });
+  const sugarPrecisionOk = /96\.50\s*%/.test(sugarRtp);
+  await compareReset.click();
   await compareSelect.selectOption('bonanza');
   await compareAdd.click();
   const conflictEvidence = await readEvidence();
@@ -514,9 +530,9 @@ async function inspectPage(page, path, expectedCards = null) {
     return row && gameHeading > 0 ? row.cells[gameHeading].textContent.trim() : '';
   });
   const missingDataOk = missingRtpText === 'Not recorded in comparison data';
-  const comparisonOk = secondaryEvidenceOk && providerEvidenceOk &&
+  const comparisonOk = secondaryEvidenceOk && providerEvidenceOk && sugarOfficialOk && sugarPrecisionOk &&
     conflictStatusOk && conflictCellCount === 1 && missingDataOk && comparisonErrors.length === 0;
-  console.log(`${comparisonOk ? 'OK' : 'FAIL'} interactive RTP evidence secondary=${Boolean(secondaryEvidenceOk)} official=${Boolean(providerEvidenceOk)} conflict=${Boolean(conflictStatusOk)} conflictCells=${conflictCellCount} missingData=${missingDataOk} jsErrors=${comparisonErrors.length}`);
+  console.log(`${comparisonOk ? 'OK' : 'FAIL'} interactive RTP evidence secondary=${Boolean(secondaryEvidenceOk)} official=${Boolean(providerEvidenceOk)} SugarRush=${Boolean(sugarOfficialOk)} exact2dp=${sugarPrecisionOk} (${sugarRtp}) conflict=${Boolean(conflictStatusOk)} conflictCells=${conflictCellCount} missingData=${missingDataOk} jsErrors=${comparisonErrors.length}`);
   if (!comparisonOk) failed = true;
   await comparisonPage.close();
 
