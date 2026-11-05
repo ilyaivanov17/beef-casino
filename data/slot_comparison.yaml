@@ -127,11 +127,18 @@ starlight-princess:
   rtp_review_note: "Pragmatic Play's official Starlight Princess page lists RTP at 96.50%; confirm the exact configuration in the loaded operator version."
 mega-fortune:
   rtp: 96.60
-  rtp_source_type: "secondary_database"
-  rtp_source_url: "https://gulsahonen.com/pages/games"
-  rtp_source_checked: "2026-11-04"
-  rtp_review_status: "secondary_reference_only"
-  rtp_review_note: "SlotInsight secondary database; operator configuration may differ."
+  provider_rtp: 96.60
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://netent.com/games/mega-fortune"
+  rtp_source_checked: "2026-11-05"
+  provider_source_url: "https://netent.com/games/mega-fortune"
+  provider_source_checked: "2026-11-05"
+  rtp_review_status: "confirmed_on_provider_page"
+  rtp_review_note: "NetEnt's official game page lists 96.60% RTP, 53.00% hit frequency and a €0.25–€50.00 stake range. The operator may supply a different configuration."
+  min_stake: 0.25
+  max_stake: 50
+  stake_currency: "EUR"
+  stake_review_status: "confirmed_on_provider_page"
 
 sugar-rush:
   rtp: 96.50
@@ -153,28 +160,42 @@ immortal-romance:
   rtp_review_note: "Secondary RTP database; operator configuration may differ."
 
 5-lions-megaways:
-  rtp: 96.50
-  rtp_source_type: "secondary_database"
-  rtp_source_url: "https://gulsahonen.com/pages/games"
-  rtp_source_checked: "2026-11-04"
-  rtp_review_status: "secondary_reference_only"
-  rtp_review_note: "SlotInsight secondary database; operator configuration may differ."
+  provider_rtp_options:
+    - 96.50
+    - 95.52
+  rtp_source_type: "provider_page"
+  provider_source_url: "https://www.pragmaticplay.com/br/jogos/5-lions-megaways/"
+  provider_source_checked: "2026-11-05"
+  rtp_source_url: "https://www.pragmaticplay.com/id/permainan/5-lions-megaways/"
+  rtp_source_checked: "2026-11-05"
+  rtp_review_status: "multiple_provider_configurations"
+  rtp_review_note: "Pragmatic Play's official Brazil page lists 96.50%, while its Indonesian page lists 95.52% for the same named game. These are locale-specific provider page values; neither should be assumed to match every operator or market configuration."
 
 wanted-dead-or-a-wild:
-  rtp: 96.38
-  rtp_source_type: "secondary_database"
-  rtp_source_url: "https://gulsahonen.com/pages/games"
-  rtp_source_checked: "2026-11-04"
-  rtp_review_status: "secondary_reference_only"
-  rtp_review_note: "SlotInsight secondary database; operator configuration may differ."
+  provider_rtp_options:
+    - 96.38
+    - 94.55
+    - 92.33
+    - 88.42
+  rtp_source_type: "provider_page"
+  provider_source_url: "https://www.hacksawgaming.com/games/wanted-dead-or-a-wild"
+  provider_source_checked: "2026-11-05"
+  rtp_source_url: "https://www.hacksawgaming.com/games/wanted-dead-or-a-wild"
+  rtp_source_checked: "2026-11-05"
+  rtp_review_status: "multiple_provider_configurations"
+  rtp_review_note: "Hacksaw Gaming's official game page lists four RTP configurations: 96.38%, 94.55%, 92.33% and 88.42%. It does not identify which setting a particular operator loads."
 
 money-train-3:
-  rtp: 96.10
-  rtp_source_type: "secondary_database"
-  rtp_source_url: "https://slotfactsheet.co.uk/slots/"
-  rtp_source_checked: "2026-11-04"
-  rtp_review_status: "secondary_reference_only"
-  rtp_review_note: "Secondary fact sheet; operator configuration may differ."
+  provider_rtp_options:
+    - 90.00
+    - 94.00
+  rtp_source_type: "provider_page"
+  provider_source_url: "https://www.relax-gaming.com/products/casino/moneytrain3"
+  provider_source_checked: "2026-11-05"
+  rtp_source_url: "https://www.relax-gaming.com/products/casino/moneytrain3"
+  rtp_source_checked: "2026-11-05"
+  rtp_review_status: "multiple_provider_configurations"
+  rtp_review_note: "Relax Gaming lists German RTP 90.00% and an alternative RTP of 94.00%. It also names UK Game ID moneytrain3_92 without explicitly stating the RTP for that ID on the page; do not infer a value from the ID."
 
 thunderstruck-ii:
   rtp: 96.65
