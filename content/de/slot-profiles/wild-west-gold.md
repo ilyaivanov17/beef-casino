@@ -6,7 +6,7 @@ type: slots
 translationKey: "slot-profile-wild-west-gold"
 url: "/slots/wild-west-gold/"
 ogImage: "/images/slots/catalog-wild-west-gold.webp"
-lastmod: "2026-11-03"
+lastmod: "2026-11-05"
 article_review_status: editorial-review-pending
 
 build:
