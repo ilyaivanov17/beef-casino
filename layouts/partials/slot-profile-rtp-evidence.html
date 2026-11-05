@@ -8,7 +8,7 @@
     {{- $sourceURL := "" -}}
     {{- if eq $status "secondary_reference_only" -}}
       {{- $sourceURL = $metric.rtp_source_url -}}
-    {{- else if or (eq $status "confirmed_on_provider_page") (eq $status "conflict") (eq $status "not_published_on_provider_source") (eq $status "multiple_provider_configurations") (eq $status "market_specific_provider_value") -}}
+    {{- else if or (eq $status "confirmed_on_provider_page") (eq $status "conflict") (eq $status "not_published_on_provider_source") (eq $status "multiple_provider_configurations") (eq $status "market_specific_provider_value") (eq $status "legacy_value_unverified") -}}
       {{- $sourceURL = $metric.provider_source_url | default $metric.rtp_source_url -}}
     {{- end -}}
     {{- $checked := $metric.rtp_source_checked | default $metric.provider_source_checked | default $metric.checked -}}
@@ -65,7 +65,17 @@
     {{ else }}<p>Relax Gaming lists <strong>{{ printf "%.2f" $metric.rtp }}%</strong> for the German configuration with Game ID <code>{{ $metric.rtp_game_id }}</code>. It also lists a different UK Game ID (<code>templetumble_92</code>) but does not publish an RTP for that ID on this page. Do not apply the German figure to the UK version or another configuration.</p>{{ end }}
   {{ end }}
   {{ if $sourceURL }}
-    <p><a href="{{ $sourceURL }}" target="_blank" rel="noopener noreferrer">{{ if eq $status "secondary_reference_only" }}{{ if eq $lang "de" }}Sekundärquelle öffnen ↗{{ else if eq $lang "pl" }}Otwórz źródło wtórne ↗{{ else if eq $lang "es" }}Abrir fuente secundaria ↗{{ else if eq $lang "pt" }}Abrir fonte secundária ↗{{ else if eq $lang "ja" }}二次資料を開く ↗{{ else }}Open secondary reference ↗{{ end }}{{ else }}{{ if eq $lang "de" }}Geprüfte Anbieterseite öffnen ↗{{ else if eq $lang "pl" }}Otwórz sprawdzoną stronę dostawcy ↗{{ else if eq $lang "es" }}Abrir la página del proveedor consultada ↗{{ else if eq $lang "pt" }}Abrir a página do fornecedor consultada ↗{{ else if eq $lang "ja" }}確認したプロバイダーのページを開く ↗{{ else }}Open checked provider page ↗{{ end }}{{ end }}</a>{{ with $checked }} <small>{{ if eq $lang "de" }}Geprüft am{{ else if eq $lang "pl" }}Sprawdzono{{ else if eq $lang "es" }}Consultado{{ else if eq $lang "pt" }}Consultado{{ else if eq $lang "ja" }}確認日{{ else }}Checked{{ end }} {{ . }}</small>{{ end }}</p>
+    <p><a href="{{ $sourceURL }}" target="_blank" rel="noopener noreferrer">
+      {{- if eq $status "secondary_reference_only" -}}
+        {{- if eq $lang "de" }}Sekundärquelle öffnen ↗{{ else if eq $lang "pl" }}Otwórz źródło wtórne ↗{{ else if eq $lang "es" }}Abrir fuente secundaria ↗{{ else if eq $lang "pt" }}Abrir fonte secundária ↗{{ else if eq $lang "ja" }}二次資料を開く ↗{{ else }}Open secondary reference ↗{{ end -}}
+      {{- else if eq $status "legacy_value_unverified" -}}
+        {{- if eq $lang "de" }}Anbieter-Spielseite öffnen (bestätigt RTP nicht) ↗{{ else if eq $lang "pl" }}Otwórz stronę gry dostawcy (nie potwierdza RTP) ↗{{ else if eq $lang "es" }}Abrir página del juego del proveedor (no confirma el RTP) ↗{{ else if eq $lang "pt" }}Abrir página do jogo do fornecedor (não confirma o RTP) ↗{{ else if eq $lang "ja" }}プロバイダーのゲームページを開く（RTPの確認ではありません）↗{{ else }}Open provider game page (does not verify RTP) ↗{{ end -}}
+      {{- else if eq $status "not_published_on_provider_source" -}}
+        {{- if eq $lang "de" }}Geprüfte Anbieterseite öffnen (RTP nicht angegeben) ↗{{ else if eq $lang "pl" }}Otwórz sprawdzoną stronę dostawcy (RTP nie podano) ↗{{ else if eq $lang "es" }}Abrir página consultada del proveedor (no indica RTP) ↗{{ else if eq $lang "pt" }}Abrir página consultada do fornecedor (RTP não indicado) ↗{{ else if eq $lang "ja" }}確認したプロバイダーページを開く（RTPの記載なし）↗{{ else }}Open checked provider page (RTP not listed) ↗{{ end -}}
+      {{- else -}}
+        {{- if eq $lang "de" }}Geprüfte Anbieterseite öffnen ↗{{ else if eq $lang "pl" }}Otwórz sprawdzoną stronę dostawcy ↗{{ else if eq $lang "es" }}Abrir la página del proveedor consultada ↗{{ else if eq $lang "pt" }}Abrir a página do fornecedor consultada ↗{{ else if eq $lang "ja" }}確認したプロバイダーのページを開く ↗{{ else }}Open checked provider page ↗{{ end -}}
+      {{- end -}}
+    </a>{{ with $checked }} <small>{{ if eq $lang "de" }}Geprüft am{{ else if eq $lang "pl" }}Sprawdzono{{ else if eq $lang "es" }}Consultado{{ else if eq $lang "pt" }}Consultado{{ else if eq $lang "ja" }}確認日{{ else }}Checked{{ end }} {{ . }}</small>{{ end }}</p>
   {{ end }}
   <p>{{ if eq $lang "de" }}RTP ist ein theoretischer Langzeitwert und keine Prognose für eine einzelne Sitzung. Maßgeblich bleibt die tatsächlich geladene Spielversion.{{ else if eq $lang "pl" }}RTP to teoretyczna wartość długoterminowa, a nie prognoza pojedynczej sesji. Decydująca jest wersja gry faktycznie uruchomiona u operatora.{{ else if eq $lang "es" }}El RTP es un valor teórico a largo plazo, no una predicción para una sesión. La referencia decisiva es la versión del juego que el operador carga realmente.{{ else if eq $lang "pt" }}O RTP é um valor teórico de longo prazo, não uma previsão para uma sessão. A referência decisiva é a versão do jogo efetivamente carregada pelo operador.{{ else if eq $lang "ja" }}RTPは長期的な理論値であり、個々のセッションの結果を予測するものではありません。最終的には運営事業者が実際に読み込むゲームバージョンを確認してください。{{ else }}RTP is a theoretical long-run measure, not a prediction for an individual session. The version actually loaded by the operator remains decisive.{{ end }}</p>
 </section>
