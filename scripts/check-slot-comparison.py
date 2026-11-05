@@ -49,6 +49,8 @@ VALID_STATUSES = {
     "secondary_reference_only",
     "not_published_on_provider_source",
     "legacy_value_unverified",
+    "multiple_provider_configurations",
+    "market_specific_provider_value",
 }
 
 # A provider page can support mechanics, stake limits or release details without
@@ -222,6 +224,40 @@ def main() -> int:
                     slug,
                     "not-published status must declare a supported non-RTP provider source scope",
                 )
+
+        elif status == "multiple_provider_configurations":
+            options = metric.get("provider_rtp_options")
+            if has_rtp or metric.get("provider_rtp") is not None:
+                error(errors, slug, "multiple-configuration status must not select one RTP value")
+            if not isinstance(options, list) or len(options) < 2:
+                error(errors, slug, "multiple-configuration status requires at least two provider_rtp_options")
+            else:
+                for option in options:
+                    value = decimal_value(option)
+                    if value is None or not (Decimal("0") < value <= Decimal("100")):
+                        error(errors, slug, "each provider_rtp_options item must be a percentage greater than 0 and at most 100")
+            if metric.get("rtp_source_type") != "provider_page":
+                error(errors, slug, "multiple-configuration status requires rtp_source_type=provider_page")
+            if not https_url(metric.get("provider_source_url")) or not https_url(metric.get("rtp_source_url")):
+                error(errors, slug, "multiple-configuration status requires provider_source_url and rtp_source_url")
+            if not valid_date(metric.get("provider_source_checked")) or not valid_date(metric.get("rtp_source_checked")):
+                error(errors, slug, "multiple-configuration status requires provider_source_checked and rtp_source_checked")
+            if not str(metric.get("rtp_review_note", "")).strip():
+                error(errors, slug, "multiple-configuration status requires an explanatory rtp_review_note")
+
+        elif status == "market_specific_provider_value":
+            if rtp is None or provider_rtp is None or rtp != provider_rtp:
+                error(errors, slug, "market-specific status requires matching rtp and provider_rtp values")
+            if not str(metric.get("rtp_market", "")).strip() or not str(metric.get("rtp_game_id", "")).strip():
+                error(errors, slug, "market-specific status requires rtp_market and rtp_game_id")
+            if metric.get("rtp_source_type") != "provider_page":
+                error(errors, slug, "market-specific status requires rtp_source_type=provider_page")
+            if not https_url(metric.get("provider_source_url")) or not https_url(metric.get("rtp_source_url")):
+                error(errors, slug, "market-specific status requires provider_source_url and rtp_source_url")
+            if not valid_date(metric.get("provider_source_checked")) or not valid_date(metric.get("rtp_source_checked")):
+                error(errors, slug, "market-specific status requires provider_source_checked and rtp_source_checked")
+            if not str(metric.get("rtp_review_note", "")).strip():
+                error(errors, slug, "market-specific status requires an explanatory rtp_review_note")
 
         min_stake = decimal_value(metric.get("min_stake"))
         max_stake = decimal_value(metric.get("max_stake"))
