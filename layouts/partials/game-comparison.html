@@ -47,6 +47,8 @@
             {{ $parsedImage := urls.Parse .image }}
             {{ $imageSrc := cond $parsedImage.IsAbs .image (.image | relURL) }}
             {{ $label := index .label $lang | default (index .label "en") }}
+            {{ $rtpVariantContext := "" }}
+            {{ with $metric.rtp_variant_context }}{{ $rtpVariantContext = index . $lang | default "" }}{{ end }}
             <option value="{{ .anchor }}"
               data-name="{{ .name }}"
               data-provider="{{ .provider }}"
@@ -55,6 +57,7 @@
               data-rtp="{{ $metric.rtp | default "" }}"
               {{ $providerRtpOptions := $metric.provider_rtp_options | default (slice) }}
               data-rtp-options="{{ delimit $providerRtpOptions "," }}"
+              data-rtp-variant-context="{{ $rtpVariantContext }}"
               data-rtp-market="{{ $metric.rtp_market | default "" }}"
               data-rtp-game-id="{{ $metric.rtp_game_id | default "" }}"
               data-provider-source="{{ $metric.provider_source_url | default "" }}"
