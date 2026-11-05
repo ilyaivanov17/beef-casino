@@ -64,17 +64,13 @@
   {{ else if eq $status "legacy_value_unverified" }}{{/* Historical profile values without a current source are omitted from public text. */}}
   {{ else if eq $status "not_published_on_provider_source" }}{{/* The provider source remains linked below. */}}
   {{ else if eq $status "multiple_provider_configurations" }}
-    {{ if $metric.rtp_variant_context }}
-      <p>{{ index $metric.rtp_variant_context $lang }}</p>
-    {{ else }}
-      {{ if eq $lang "de" }}<p>Die offizielle Anbieterseite führt mehrere RTP-Einstellungen: {{ range $index, $value := $metric.provider_rtp_options }}{{ if gt $index 0 }} / {{ end }}<strong>{{ replace (printf "%.2f" $value) "." $decimalSeparator }} %</strong>{{ end }}.</p>
-      {{ else if eq $lang "pl" }}<p>Oficjalna strona dostawcy podaje kilka wartości RTP: {{ range $index, $value := $metric.provider_rtp_options }}{{ if gt $index 0 }} / {{ end }}<strong>{{ replace (printf "%.2f" $value) "." $decimalSeparator }}%</strong>{{ end }}.</p>
-      {{ else if eq $lang "es" }}<p>La página oficial del proveedor publica varios valores de RTP: {{ range $index, $value := $metric.provider_rtp_options }}{{ if gt $index 0 }} / {{ end }}<strong>{{ replace (printf "%.2f" $value) "." $decimalSeparator }}%</strong>{{ end }}.</p>
-      {{ else if eq $lang "pt" }}<p>A página oficial do fornecedor apresenta vários valores de RTP: {{ range $index, $value := $metric.provider_rtp_options }}{{ if gt $index 0 }} / {{ end }}<strong>{{ replace (printf "%.2f" $value) "." $decimalSeparator }}%</strong>{{ end }}.</p>
-      {{ else if eq $lang "ja" }}<p>プロバイダーの公式ページには複数のRTP設定が掲載されています：{{ range $index, $value := $metric.provider_rtp_options }}{{ if gt $index 0 }} / {{ end }}<strong>{{ replace (printf "%.2f" $value) "." $decimalSeparator }}%</strong>{{ end }}。</p>
-      {{ else }}<p>The provider's official page lists multiple RTP settings: {{ range $index, $value := $metric.provider_rtp_options }}{{ if gt $index 0 }} / {{ end }}<strong>{{ replace (printf "%.2f" $value) "." $decimalSeparator }}%</strong>{{ end }}.</p>{{ end }}
-    {{ end }}
-  {{ else if eq $status "market_specific_provider_value" }}
+    {{ if eq $lang "de" }}<p>Die offizielle Anbieterseite führt mehrere RTP-Einstellungen: {{ range $index, $value := $metric.provider_rtp_options }}{{ if gt $index 0 }} / {{ end }}<strong>{{ replace (printf "%.2f" $value) "." $decimalSeparator }} %</strong>{{ end }}.</p>
+    {{ else if eq $lang "pl" }}<p>Oficjalna strona dostawcy podaje kilka wartości RTP: {{ range $index, $value := $metric.provider_rtp_options }}{{ if gt $index 0 }} / {{ end }}<strong>{{ replace (printf "%.2f" $value) "." $decimalSeparator }}%</strong>{{ end }}.</p>
+    {{ else if eq $lang "es" }}<p>La página oficial del proveedor publica varios valores de RTP: {{ range $index, $value := $metric.provider_rtp_options }}{{ if gt $index 0 }} / {{ end }}<strong>{{ replace (printf "%.2f" $value) "." $decimalSeparator }}%</strong>{{ end }}.</p>
+    {{ else if eq $lang "pt" }}<p>A página oficial do fornecedor apresenta vários valores de RTP: {{ range $index, $value := $metric.provider_rtp_options }}{{ if gt $index 0 }} / {{ end }}<strong>{{ replace (printf "%.2f" $value) "." $decimalSeparator }}%</strong>{{ end }}.</p>
+    {{ else if eq $lang "ja" }}<p>プロバイダーの公式ページには複数のRTP設定が掲載されています：{{ range $index, $value := $metric.provider_rtp_options }}{{ if gt $index 0 }} / {{ end }}<strong>{{ replace (printf "%.2f" $value) "." $decimalSeparator }}%</strong>{{ end }}。</p>
+    {{ else }}<p>The provider's official page lists multiple RTP settings: {{ range $index, $value := $metric.provider_rtp_options }}{{ if gt $index 0 }} / {{ end }}<strong>{{ replace (printf "%.2f" $value) "." $decimalSeparator }}%</strong>{{ end }}.</p>{{ end }}
+    {{ else if eq $status "market_specific_provider_value" }}
     {{ if eq $lang "de" }}<p>Relax Gaming nennt <strong>{{ replace (printf "%.2f" $metric.rtp) "." $decimalSeparator }} %</strong> für die deutsche Konfiguration mit der Game-ID <code>{{ $metric.rtp_game_id }}</code>. Die britische Konfiguration führt die Game-ID <code>templetumble_92</code>.</p>
     {{ else if eq $lang "pl" }}<p>Relax Gaming podaje <strong>{{ replace (printf "%.2f" $metric.rtp) "." $decimalSeparator }}%</strong> dla konfiguracji niemieckiej o identyfikatorze <code>{{ $metric.rtp_game_id }}</code>. Konfiguracja brytyjska ma identyfikator <code>templetumble_92</code>.</p>
     {{ else if eq $lang "es" }}<p>Relax Gaming indica un RTP del <strong>{{ replace (printf "%.2f" $metric.rtp) "." $decimalSeparator }}%</strong> para la configuración alemana con Game ID <code>{{ $metric.rtp_game_id }}</code>. La configuración del Reino Unido figura con el Game ID <code>templetumble_92</code>.</p>
