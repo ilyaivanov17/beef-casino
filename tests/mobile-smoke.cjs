@@ -540,6 +540,52 @@ async function inspectPage(page, path, expectedCards = null) {
   if (!comparisonOk) failed = true;
   await comparisonPage.close();
 
+  // Every localized slot profile should expose the same evidence model as the comparison tool.
+  const profileEvidencePage = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  const localizedEvidenceCases = [
+    { path: '/slots/sugar-rush/', heading: 'RTP: Wert, Quelle und Versionsstand' },
+    { path: '/en/slots/sugar-rush/', heading: 'RTP: figure, source and version scope' },
+    { path: '/pl/slots/sugar-rush/', heading: 'RTP: wartość, źródło i wersja gry' },
+    { path: '/es/slots/sugar-rush/', heading: 'RTP: valor, fuente y versión del juego' },
+    { path: '/pt/slots/sugar-rush/', heading: 'RTP: valor, fonte e versão do jogo' },
+    { path: '/ja/slots/sugar-rush/', heading: 'RTP：数値・出典・ゲームバージョン' }
+  ];
+  let localizedEvidenceOk = true;
+  for (const item of localizedEvidenceCases) {
+    const response = await profileEvidencePage.goto('http://127.0.0.1:4173' + item.path, { waitUntil: 'networkidle' });
+    const evidence = profileEvidencePage.locator('[data-slot-rtp-evidence]');
+    const status = await evidence.getAttribute('data-rtp-status');
+    const text = await evidence.innerText();
+    const source = await evidence.locator('a').getAttribute('href');
+    const ok = response?.status() === 200 && status === 'confirmed_on_provider_page' &&
+      text.includes(item.heading) && text.includes('96.50') && source?.includes('/sugar-rush/');
+    console.log(`${ok ? 'OK' : 'FAIL'} localized RTP evidence ${item.path} status=${status} source=${Boolean(source)}`);
+    if (!ok) localizedEvidenceOk = false;
+  }
+  if (!localizedEvidenceOk) failed = true;
+
+  const evidenceProfiles = [
+    { path: '/en/slots/bonanza/', status: 'conflict', first: '96.10', second: '96.00', source: 'bigtimegaming.com/games/bonanza' },
+    { path: '/en/slots/mega-fortune/', status: 'secondary_reference_only', first: '96.60', second: '', source: 'gulsahonen.com/pages/games' },
+    { path: '/en/slots/bigger-bass-bonanza/', status: 'legacy_value_unverified', first: '96.71', second: '', source: '' },
+    { path: '/en/slots/the-dog-house/', status: 'not_published_on_provider_source', first: '', second: '', source: 'pragmaticplay.com/pl/gry/the-dog-house' }
+  ];
+  let evidenceProfileStatesOk = true;
+  for (const item of evidenceProfiles) {
+    const response = await profileEvidencePage.goto('http://127.0.0.1:4173' + item.path, { waitUntil: 'networkidle' });
+    const evidence = profileEvidencePage.locator('[data-slot-rtp-evidence]');
+    const status = await evidence.getAttribute('data-rtp-status');
+    const text = await evidence.innerText();
+    const links = await evidence.locator('a').evaluateAll(nodes => nodes.map(node => node.href));
+    const ok = response?.status() === 200 && status === item.status &&
+      (!item.first || text.includes(item.first)) && (!item.second || text.includes(item.second)) &&
+      (item.source ? links.some(url => url.includes(item.source)) : links.length === 0);
+    console.log(`${ok ? 'OK' : 'FAIL'} RTP profile evidence ${item.path} status=${status} links=${links.length}`);
+    if (!ok) evidenceProfileStatesOk = false;
+  }
+  if (!evidenceProfileStatesOk) failed = true;
+  await profileEvidencePage.close();
+
   await browser.close();
   if (failed) process.exit(1);
 })().catch(error => { console.error(error); process.exit(1); });
