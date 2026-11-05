@@ -5,7 +5,12 @@
   {{- $status := $metric.rtp_review_status | default "" -}}
   {{- if $status -}}
     {{- $lang := .Site.Language.Lang -}}
-    {{- $sourceURL := $metric.rtp_source_url | default $metric.provider_source_url -}}
+    {{- $sourceURL := "" -}}
+    {{- if eq $status "secondary_reference_only" -}}
+      {{- $sourceURL = $metric.rtp_source_url -}}
+    {{- else if or (eq $status "confirmed_on_provider_page") (eq $status "conflict") (eq $status "not_published_on_provider_source") -}}
+      {{- $sourceURL = $metric.provider_source_url | default $metric.rtp_source_url -}}
+    {{- end -}}
     {{- $checked := $metric.rtp_source_checked | default $metric.provider_source_checked | default $metric.checked -}}
 <section class="slot-rtp-evidence prose prose-invert prose-lg max-w-none mt-8" data-slot-rtp-evidence data-rtp-status="{{ $status }}" aria-labelledby="slot-rtp-evidence-title">
   <h2 id="slot-rtp-evidence-title">{{ if eq $lang "de" }}RTP: Wert, Quelle und Versionsstand{{ else if eq $lang "pl" }}RTP: wartość, źródło i wersja gry{{ else if eq $lang "es" }}RTP: valor, fuente y versión del juego{{ else if eq $lang "pt" }}RTP: valor, fonte e versão do jogo{{ else if eq $lang "ja" }}RTP：数値・出典・ゲームバージョン{{ else }}RTP: figure, source and version scope{{ end }}</h2>
