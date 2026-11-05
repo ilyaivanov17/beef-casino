@@ -54,7 +54,7 @@
               data-provider-source="{{ $metric.provider_source_url | default "" }}"
               data-provider-source-checked="{{ $metric.provider_source_checked | default "" }}"
               data-rtp-source-url="{{ if $metric.rtp_source_url }}{{ $metric.rtp_source_url }}{{ else if or (eq $metric.rtp_review_status "confirmed_on_provider_page") (eq $metric.rtp_review_status "conflict") }}{{ $metric.provider_source_url }}{{ end }}"
-              data-rtp-source-checked="{{ if eq $metric.rtp_review_status "secondary_reference_only" }}{{ $metric.rtp_source_checked }}{{ end }}"
+              data-rtp-source-checked="{{ $metric.rtp_source_checked | default $metric.provider_source_checked | default "" }}"
               data-rtp-status="{{ $metric.rtp_review_status | default "" }}"
               data-volatility="{{ $metric.volatility | default $metric.provider_volatility_label | default "" }}"
               data-min-stake="{{ $metric.min_stake | default "" }}"
