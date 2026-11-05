@@ -5,6 +5,8 @@ bigger-bass-bonanza:
   volatility: high
   min_stake: 0.2
   max_stake: 125
+  stake_review_status: "currency_unverified"
+  stake_review_note: "Legacy profile limits are retained for reference, but their currency is not documented by the recorded source. The comparison tool will not display an assumed currency."
   source: /slots/bigger-bass-bonanza/
   checked: "2026-11-01"
   provider_source_url: "https://www.pragmaticplay.com/en/news/pragmatic-play-heads-out-to-deep-waters-in-bigger-bass-bonanza/"
@@ -18,6 +20,8 @@ bonanza:
   volatility: medium
   min_stake: 0.1
   max_stake: 50
+  stake_review_status: "currency_unverified"
+  stake_review_note: "Legacy profile limits are retained for reference, but their currency is not documented by the recorded source. The comparison tool will not display an assumed currency."
   source: /slots/bonanza/
   checked: "2026-11-01"
   provider_source_url: "https://www.bigtimegaming.com/games/bonanza/"
@@ -30,6 +34,8 @@ book-of-dead:
   volatility: high
   min_stake: 0.1
   max_stake: 50
+  stake_review_status: "currency_unverified"
+  stake_review_note: "Legacy profile limits are retained for reference, but their currency is not documented by the recorded source. The comparison tool will not display an assumed currency."
   source: /slots/book-of-dead/
   checked: "2026-11-01"
   provider_source_url: "https://www.playngo.com/games/rich-wilde-and-the-book-of-dead"
@@ -53,6 +59,8 @@ fruit-party:
   volatility: high
   min_stake: 0.2
   max_stake: 100
+  stake_review_status: "currency_unverified"
+  stake_review_note: "Legacy profile limits are retained for reference, but their currency is not documented by the recorded source. The comparison tool will not display an assumed currency."
   source: /slots/fruit-party/
   checked: "2026-11-01"
   provider_source_url: "https://www.pragmaticplay.com/en/news/pragmatic-play-gets-summer-started-with-fruit-party/"
@@ -230,6 +238,8 @@ dead-or-alive-2:
   volatility: high
   min_stake: 0.09
   max_stake: 9.00
+  stake_currency: "EUR"
+  stake_review_status: "confirmed_on_provider_page"
   source: /slots/dead-or-alive-2/
   checked: "2026-11-05"
   provider_source_url: "https://netent.com/games/dead-or-alive-2"
@@ -246,6 +256,8 @@ twin-spin:
   provider_rtp: 96.55
   min_stake: 0.25
   max_stake: 125.00
+  stake_currency: "EUR"
+  stake_review_status: "confirmed_on_provider_page"
   source: /slots/twin-spin/
   checked: "2026-11-05"
   provider_source_url: "https://beta.netent.com/games/twin-spin"
@@ -262,6 +274,8 @@ gonzos-quest:
   provider_rtp: 95.97
   min_stake: 0.20
   max_stake: 50.00
+  stake_currency: "EUR"
+  stake_review_status: "confirmed_on_provider_page"
   source: /slots/gonzos-quest/
   checked: "2026-11-05"
   provider_source_url: "https://netent.com/games/gonzos-quest"
@@ -278,6 +292,8 @@ fire-in-the-hole-3:
   provider_rtp: 96.05
   min_stake: 0.20
   max_stake: 100.00
+  stake_currency: "EUR"
+  stake_review_status: "confirmed_on_provider_page"
   source: /slots/fire-in-the-hole-3/
   checked: "2026-11-05"
   provider_source_url: "https://nolimitcity.com/games/fire-in-the-hole-3"
@@ -326,6 +342,8 @@ hand-of-anubis:
 money-train-4:
   min_stake: 0.10
   max_stake: 6.00
+  stake_currency: "EUR"
+  stake_review_status: "confirmed_on_provider_page"
   source: /slots/money-train-4/
   checked: "2026-11-05"
   provider_source_url: "https://www.relax-gaming.com/products/casino/moneytrain4"
