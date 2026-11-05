@@ -20,6 +20,9 @@ bigger-bass-bonanza:
 
 bonanza:
   rtp: 96.1
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://www.bigtimegaming.com/games/bonanza/"
+  rtp_source_checked: "2026-11-05"
   volatility: medium
   min_stake: 0.1
   max_stake: 50
@@ -28,7 +31,7 @@ bonanza:
   source: /slots/bonanza/
   checked: "2026-11-01"
   provider_source_url: "https://www.bigtimegaming.com/games/bonanza/"
-  provider_source_checked: "2026-11-04"
+  provider_source_checked: "2026-11-05"
   provider_rtp: 96.00
   rtp_review_status: "conflict"
   rtp_review_note: "The provider page lists 96.00%; the existing game-profile record lists 96.10%. Confirm the exact game configuration before changing the comparison value."
