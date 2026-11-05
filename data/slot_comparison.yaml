@@ -72,7 +72,7 @@ fruit-party:
   provider_source_url: "https://www.pragmaticplay.com/en/games/fruit-party-slot/"
   provider_source_checked: "2026-11-05"
   rtp_review_status: "confirmed_on_provider_page"
-  rtp_review_note: "Pragmatic Play's official game page lists RTP 96.50%. This replaces the older unverified 96.47% profile value."
+  rtp_review_note: "Pragmatic Play's official game page lists RTP 96.50%, replacing the older unverified 96.47% profile value. The loaded casino configuration may differ."
 
 starburst:
   rtp: 96.09
