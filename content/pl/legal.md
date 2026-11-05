@@ -147,6 +147,10 @@ Linki do zewnętrznych stron służą jako dodatkowe źródła lub oferty. Za ic
 Teksty, obrazy i inne materiały podlegają właściwym przepisom o prawach własności intelektualnej. Wykorzystanie wykraczające poza dozwolone prawem wyjątki wymaga zgody właściwego uprawnionego.
 
 
+## Dane wydawcy
+
+- **Nazwa wydawcy:** Beef Gaming plc
+
 # Dane operatora kasyna — BEEF Casino
 
 Poniższe informacje opisują markę kasyna omawianą w tym poradniku. Nie identyfikują ani nie licencjonują **wydawcy** tego niezależnego portalu informacyjnego.
