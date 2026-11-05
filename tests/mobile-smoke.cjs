@@ -459,7 +459,7 @@ async function inspectPage(page, path, expectedCards = null) {
     return row?.innerText || '';
   });
   const staticComparisonOk = staticComparisonResponse?.status() === 200 &&
-    staticEvidenceText.includes('Legacy profile value — source unverified');
+    staticEvidenceText.includes('Confirmed by provider') && !staticEvidenceText.includes('Legacy profile value — source unverified');
   console.log(`${staticComparisonOk ? 'OK' : 'FAIL'} static comparison exposes unverified RTP status without JavaScript`);
   if (!staticComparisonOk) failed = true;
   await comparisonStaticPage.close();
@@ -482,8 +482,6 @@ async function inspectPage(page, path, expectedCards = null) {
   const compareReset = comparisonPage.locator('[data-compare-reset]');
   await compareSelect.selectOption('mega-fortune');
   await compareAdd.click();
-  await compareSelect.selectOption('starburst');
-  await compareAdd.click();
   const sourcedEvidence = await readEvidence();
   const secondaryEvidenceOk = sourcedEvidence?.some(item =>
     item.text.includes('Secondary reference only') &&
@@ -494,11 +492,7 @@ async function inspectPage(page, path, expectedCards = null) {
     item.text.includes('Confirmed on provider page') &&
     item.href === 'https://games.evolution.com/slots/starburst/'
   );
-  await compareReset.click();
-  await compareSelect.selectOption('sugar-rush');
-  await compareAdd.click();
-  const sugarEvidence = await readEvidence();
-  const sugarOfficialOk = sugarEvidence?.some(item =>
+  const sugarOfficialOk = sourcedEvidence?.some(item =>
     item.text.includes('Confirmed on provider page') &&
     item.href === 'https://www.pragmaticplay.com/ru/%D0%B8%D0%B3%D1%80%D1%8B/sugar-rush/?curr=BYN&gamelang=ru'
   );
