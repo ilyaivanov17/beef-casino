@@ -30,7 +30,7 @@
   {{ $alt := $.Params.screenshots_alt | default $imageAlt | default (printf "%s — %s" $.Title $name) }}
   {{ $caption := $.Params.screenshots_caption | default (printf "%s — %s" $.Title $name) }}
   <figure class="article-image-card">
-    <img src="{{ $imageSrc }}" alt="{{ $alt }}" loading="{{ if eq $index 0 }}eager{{ else }}lazy{{ end }}" decoding="async" fetchpriority="{{ if eq $index 0 }}high{{ else }}auto{{ end }}">
+    <img src="{{ $imageSrc }}" alt="{{ $alt }}" width="960" height="540" loading="{{ if eq $index 0 }}eager{{ else }}lazy{{ end }}" decoding="async" fetchpriority="{{ if eq $index 0 }}high{{ else }}auto{{ end }}">
     <figcaption>{{ $caption }}</figcaption>
   </figure>
   {{ end }}
