@@ -618,7 +618,7 @@
 
     var maxGames = 4;
     var selected = [];
-    var missing = root.getAttribute('data-missing') || 'Not published';
+    var missing = root.getAttribute('data-missing') || '—';
     var labels = {
       provider: root.getAttribute('data-label-provider') || 'Provider',
       rtp: root.getAttribute('data-label-rtp') || 'RTP',
@@ -634,16 +634,8 @@
       low: root.getAttribute('data-vol-low') || 'Low'
     };
     var rtpEvidenceValueLabels = {
-      secondary_reference_only: {
-        de: 'Nicht beim Anbieter bestätigt', en: 'Not provider-confirmed',
-        pl: 'Niepotwierdzone przez dostawcę', es: 'No confirmado por el proveedor',
-        pt: 'Não confirmado pelo fornecedor', ja: 'プロバイダー未確認'
-      },
-      legacy_value_unverified: {
-        de: 'Nicht verifizierter Profilwert', en: 'Unverified legacy value',
-        pl: 'Niezweryfikowana starsza wartość', es: 'Valor heredado sin verificar',
-        pt: 'Valor legado não verificado', ja: '未検証の旧プロフィール値'
-      }
+      secondary_reference_only: { de: '—', en: '—', pl: '—', es: '—', pt: '—', ja: '—' },
+      legacy_value_unverified: { de: '—', en: '—', pl: '—', es: '—', pt: '—', ja: '—' }
     };
     var messages = {
       minimum: root.getAttribute('data-at-least-two') || 'Choose at least two games to compare.',
@@ -804,11 +796,7 @@
             qualifier.textContent = (marketLabels[root.getAttribute('data-lang') || 'en'] || 'Germany') + ' · ' + game.rtpGameId;
             cell.appendChild(qualifier);
           }
-          if (definition.key === 'rtp' && game.rtpStatus === 'conflict') {
-            cell.classList.add('compare-source-conflict');
-            cell.title = root.getAttribute('data-rtp-conflict') || 'Provider and profile values differ; verify the game configuration.';
-          }
-        });
+  });
         tbody.appendChild(row);
       });
       var sourceRow = document.createElement('tr');
@@ -847,11 +835,11 @@
       var rtpSourceRow = document.createElement('tr');
       var rtpSourceHeading = document.createElement('th');
       rtpSourceHeading.scope = 'row';
-      rtpSourceHeading.textContent = root.getAttribute('data-lang') === 'de' ? 'RTP-Nachweis' :
-        root.getAttribute('data-lang') === 'pl' ? 'Status źródła RTP' :
-        root.getAttribute('data-lang') === 'es' ? 'Estado de la fuente RTP' :
-        root.getAttribute('data-lang') === 'pt' ? 'Estado da fonte RTP' :
-        root.getAttribute('data-lang') === 'ja' ? 'RTP情報の根拠' : 'RTP evidence';
+      rtpSourceHeading.textContent = root.getAttribute('data-lang') === 'de' ? 'RTP-Quelle' :
+        root.getAttribute('data-lang') === 'pl' ? 'Źródło RTP' :
+        root.getAttribute('data-lang') === 'es' ? 'Fuente RTP' :
+        root.getAttribute('data-lang') === 'pt' ? 'Fonte RTP' :
+        root.getAttribute('data-lang') === 'ja' ? 'RTPの出典' : 'RTP source';
       rtpSourceRow.appendChild(rtpSourceHeading);
       selected.forEach(function (game) {
         var cell = document.createElement('td');
@@ -860,12 +848,12 @@
           confirmed_on_provider_page: { de: 'Beim Anbieter bestätigt', en: 'Confirmed on provider page', pl: 'Potwierdzono u dostawcy', es: 'Confirmado en la página del proveedor', pt: 'Confirmado na página do fornecedor', ja: 'プロバイダー公式ページで確認' },
           operator_rules_only: { de: 'In den Spielregeln des Betreibers angegeben', en: 'Listed in operator game rules', pl: 'Podano w regulaminie operatora', es: 'Indicado en las reglas del operador', pt: 'Indicado nas regras do operador', ja: '運営事業者のゲームルールに記載' },
           operator_listing_only: { de: 'In der Spielseite des Betreibers angegeben', en: 'Listed on operator game page', pl: 'Podano na stronie gry operatora', es: 'Indicado en la página del operador', pt: 'Indicado na página do operador', ja: '運営事業者のゲームページに記載' },
-          secondary_reference_only: { de: 'Nur Sekundärquelle', en: 'Secondary reference only', pl: 'Tylko źródło wtórne', es: 'Solo fuente secundaria', pt: 'Apenas fonte secundária', ja: '二次資料のみ' },
-          conflict: { de: 'Abweichung – Version prüfen', en: 'Discrepancy — verify version', pl: 'Rozbieżność — sprawdź wersję', es: 'Discrepancia: verifica la versión', pt: 'Divergência — confirme a versão', ja: '相違あり — バージョンを確認' },
-          not_published_on_provider_source: { de: 'Auf der geprüften Anbieterseite nicht angegeben', en: 'Not listed on checked provider page', pl: 'Nie podano na sprawdzonej stronie dostawcy', es: 'No figura en la página del proveedor consultada', pt: 'Não consta da página do fornecedor consultada', ja: '確認したプロバイダーのページには記載なし' },
-          legacy_value_unverified: { de: 'Übernommener Profilwert – Quelle nicht verifiziert', en: 'Legacy profile value — source unverified', pl: 'Starsza wartość profilu — źródło niezweryfikowane', es: 'Valor heredado del perfil: fuente sin verificar', pt: 'Valor legado do perfil — fonte não verificada', ja: '既存プロフィール値 — 出典未確認' },
-          multiple_provider_configurations: { de: 'Mehrere RTP-Einstellungen — geladene Version prüfen', en: 'Multiple RTP settings — verify loaded version', pl: 'Kilka wartości RTP — sprawdź uruchomioną wersję', es: 'Varios valores RTP — verifica la versión cargada', pt: 'Vários valores RTP — confirme a versão carregada', ja: '複数のRTP設定 — 起動中のバージョンを確認' },
-          market_specific_provider_value: { de: 'RTP-Wert nur für deutsche Game-ID — Version prüfen', en: 'RTP value for German game ID only — verify version', pl: 'Wartość RTP tylko dla niemieckiego Game ID — sprawdź wersję', es: 'Valor RTP solo para el Game ID alemán — verifica la versión', pt: 'Valor RTP apenas para o Game ID alemão — confirme a versão', ja: 'ドイツ向けGame IDのRTP — バージョンを確認' }
+          secondary_reference_only: { de: 'Referenzquelle', en: 'Reference source', pl: 'Źródło referencyjne', es: 'Fuente de referencia', pt: 'Fonte de referência', ja: '参考資料' },
+          conflict: { de: 'Quelleneinträge', en: 'Source entries', pl: 'Dane źródłowe', es: 'Datos de las fuentes', pt: 'Dados das fontes', ja: '出典データ' },
+          not_published_on_provider_source: { de: 'Anbieterseite', en: 'Provider page', pl: 'Strona dostawcy', es: 'Página del proveedor', pt: 'Página do fornecedor', ja: 'プロバイダーのページ' },
+          legacy_value_unverified: { de: 'Profilquelle', en: 'Profile source', pl: 'Źródło profilu', es: 'Fuente del perfil', pt: 'Fonte do perfil', ja: 'プロフィール出典' },
+          multiple_provider_configurations: { de: 'Mehrere RTP-Einstellungen', en: 'Multiple RTP settings', pl: 'Kilka wartości RTP', es: 'Varios valores RTP', pt: 'Vários valores RTP', ja: '複数のRTP設定' },
+          market_specific_provider_value: { de: 'Deutsche Konfiguration', en: 'German configuration', pl: 'Konfiguracja niemiecka', es: 'Configuración alemana', pt: 'Configuração alemã', ja: 'ドイツ向け設定' }
         };
         var statusText = statusLabels[game.rtpStatus];
         if (game.rtpSourceUrl) {
@@ -877,9 +865,9 @@
           var sourceLabels = {
             operator_rules_only: { de: 'Spielregeln des Betreibers ↗', en: 'Operator game rules ↗', pl: 'Regulamin operatora ↗', es: 'Reglas del operador ↗', pt: 'Regras do operador ↗', ja: '運営事業者のゲームルール ↗' },
             operator_listing_only: { de: 'Spielseite des Betreibers ↗', en: 'Operator game page ↗', pl: 'Strona gry operatora ↗', es: 'Página del operador ↗', pt: 'Página do operador ↗', ja: '運営事業者のゲームページ ↗' },
-            secondary_reference_only: { de: 'Sekundärquelle ↗', en: 'Secondary source ↗', pl: 'Źródło wtórne ↗', es: 'Fuente secundaria ↗', pt: 'Fonte secundária ↗', ja: '二次資料 ↗' },
-            legacy_value_unverified: { de: 'Anbieterseite – RTP nicht bestätigt ↗', en: 'Provider page — RTP not verified ↗', pl: 'Strona dostawcy — RTP niepotwierdzone ↗', es: 'Página del proveedor: RTP sin confirmar ↗', pt: 'Página do fornecedor — RTP não confirmado ↗', ja: 'プロバイダーのページ — RTP未確認 ↗' },
-            not_published_on_provider_source: { de: 'Anbieterseite – RTP nicht angegeben ↗', en: 'Provider page — RTP not listed ↗', pl: 'Strona dostawcy — brak RTP ↗', es: 'Página del proveedor: RTP no indicado ↗', pt: 'Página do fornecedor — RTP não indicado ↗', ja: 'プロバイダーのページ — RTP記載なし ↗' }
+            secondary_reference_only: { de: 'Referenzquelle ↗', en: 'Reference source ↗', pl: 'Źródło referencyjne ↗', es: 'Fuente de referencia ↗', pt: 'Fonte de referência ↗', ja: '参考資料 ↗' },
+            legacy_value_unverified: { de: 'Profilquelle ↗', en: 'Profile source ↗', pl: 'Źródło profilu ↗', es: 'Fuente del perfil ↗', pt: 'Fonte do perfil ↗', ja: 'プロフィール出典 ↗' },
+            not_published_on_provider_source: { de: 'Anbieterseite ↗', en: 'Provider page ↗', pl: 'Strona dostawcy ↗', es: 'Página del proveedor ↗', pt: 'Página do fornecedor ↗', ja: 'プロバイダーのページ ↗' }
           };
           sourceLink.textContent = sourceLabels[game.rtpStatus]
             ? (sourceLabels[game.rtpStatus][lang] || sourceLabels[game.rtpStatus].en)

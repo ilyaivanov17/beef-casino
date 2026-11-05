@@ -455,14 +455,14 @@ async function inspectPage(page, path, expectedCards = null) {
   );
   const staticEvidenceText = await comparisonStaticPage.evaluate(() => {
     const row = [...document.querySelectorAll('.compare-data-table tbody tr')]
-      .find(item => item.querySelector('th')?.textContent.trim() === 'RTP evidence');
+      .find(item => item.querySelector('th')?.textContent.trim() === 'RTP source');
     return row?.innerText || '';
   });
   const staticComparisonOk = staticComparisonResponse?.status() === 200 &&
     staticEvidenceText.includes('Confirmed by provider') &&
     (staticEvidenceText.includes('Checked 2026-11-04') || staticEvidenceText.includes('Checked 2026-11-05')) &&
-    !staticEvidenceText.includes('Legacy profile value — source unverified');
-  console.log(`${staticComparisonOk ? 'OK' : 'FAIL'} static comparison exposes RTP evidence status and review date without JavaScript`);
+    !staticEvidenceText.includes('source unverified') && !staticEvidenceText.includes('not provider-confirmed');
+  console.log(`${staticComparisonOk ? 'OK' : 'FAIL'} static comparison exposes RTP source links and review date without JavaScript`);
   if (!staticComparisonOk) failed = true;
   await comparisonStaticPage.close();
 
@@ -497,7 +497,7 @@ async function inspectPage(page, path, expectedCards = null) {
   await comparisonPage.goto('http://127.0.0.1:4173/en/game-comparison/', { waitUntil: 'networkidle' });
   const readEvidence = () => comparisonPage.evaluate(() => {
     const row = [...document.querySelectorAll('.compare-data-table tbody tr')]
-      .find(item => item.querySelector('th')?.textContent.trim() === 'RTP evidence');
+      .find(item => item.querySelector('th')?.textContent.trim() === 'RTP source');
     if (!row) return null;
     return [...row.cells].slice(1).map(cell => ({
       text: cell.innerText,
@@ -545,7 +545,7 @@ async function inspectPage(page, path, expectedCards = null) {
     return {
       rtp: readRow('RTP'),
       provider: readRow('Provider information'),
-      evidence: readRow('RTP evidence')
+      evidence: readRow('RTP source')
     };
   }, gameName);
 
@@ -632,7 +632,7 @@ async function inspectPage(page, path, expectedCards = null) {
   await compareAdd.click();
   const bookOfDeadRows = await readGameRows('Book of Dead');
   const bookOfDeadNoRtpOk = bookOfDeadRows?.rtp?.text === 'Not recorded in comparison data' &&
-    bookOfDeadRows?.evidence?.text.includes('Not listed on checked provider page') &&
+    bookOfDeadRows?.evidence?.text.includes('Provider page') &&
     bookOfDeadRows?.evidence?.href === 'https://www.playngo.com/games/book-of-dead';
 
   await compareReset.click();
@@ -664,7 +664,7 @@ async function inspectPage(page, path, expectedCards = null) {
   await compareAdd.click();
   const conflictEvidence = await readEvidence();
   const conflictStatusOk = conflictEvidence?.some(item =>
-    item.text.includes('Discrepancy — verify version') &&
+    item.text.includes('Source entries') &&
     item.href === 'https://www.bigtimegaming.com/games/bonanza/'
   );
   const conflictCellCount = await comparisonPage.locator('.compare-source-conflict').count();
@@ -681,8 +681,8 @@ async function inspectPage(page, path, expectedCards = null) {
   const missingDataOk = missingRtpText === 'Not recorded in comparison data';
   const providerAbsenceEvidence = await readEvidence();
   const providerAbsenceOk = providerAbsenceEvidence?.some(item =>
-    item.text.includes('Not listed on checked provider page') &&
-    item.text.includes('Provider page — RTP not listed') &&
+    item.text.includes('Provider page') &&
+    !/not confirmed|not listed|unverified/i.test(item.text) &&
     item.href === 'https://www.playngo.com/games/book-of-dead'
   );
   await compareReset.click();
@@ -711,7 +711,7 @@ async function inspectPage(page, path, expectedCards = null) {
   const legacyStakeHiddenOk = legacyStakeText === 'Not recorded in comparison data';
 
   const comparisonOk = secondaryEvidenceOk && providerEvidenceOk && sugarOfficialOk && sugarPrecisionOk &&
-    conflictStatusOk && conflictCellCount === 1 && missingDataOk && providerAbsenceOk &&
+    conflictStatusOk && conflictCellCount === 0 && missingDataOk && providerAbsenceOk &&
     fiveLionsOk && wantedOptionsOk && moneyTrainOptionsOk && megaFortuneConfirmedOk &&
     biggerBassConfirmedOk && fruitPartyConfirmedOk && dogHouseConfirmedOk &&
     wildWestConfirmedOk && buffaloKingConfirmedOk && bookOfDeadNoRtpOk &&
@@ -810,7 +810,7 @@ async function inspectPage(page, path, expectedCards = null) {
     { path: '/en/slots/wanted-dead-or-a-wild/', status: 'multiple_provider_configurations', first: '96.38', second: '94.55', source: 'hacksawgaming.com/games/wanted-dead-or-a-wild' },
     { path: '/en/slots/money-train-3/', status: 'multiple_provider_configurations', first: '90.00', second: '94.00', source: 'relax-gaming.com/products/casino/moneytrain3', context: 'German RTP of 90.00%' },
     { path: '/en/slots/bigger-bass-bonanza/', status: 'confirmed_on_provider_page', first: '96.71', second: '', source: 'pragmaticplay.com/en/games/bigger-bass-bonanza' },
-    { path: '/en/slots/book-of-dead/', status: 'not_published_on_provider_source', first: '', second: '', source: 'playngo.com/games/book-of-dead', linkText: 'RTP not listed' },
+    { path: '/en/slots/book-of-dead/', status: 'not_published_on_provider_source', first: '', second: '', source: 'playngo.com/games/book-of-dead', linkText: 'Open provider page' },
     { path: '/en/slots/fruit-party/', status: 'confirmed_on_provider_page', first: '96.50', second: '', source: 'pragmaticplay.com/en/games/fruit-party-slot' },
     { path: '/en/slots/the-dog-house/', status: 'confirmed_on_provider_page', first: '96.51', second: '', source: 'pragmaticplay.com/pl/gry/the-dog-house' },
     { path: '/en/slots/wild-west-gold/', status: 'confirmed_on_provider_page', first: '96.51', second: '', source: 'pragmaticplay.com/en/games/wild-west-gold-slot' },
