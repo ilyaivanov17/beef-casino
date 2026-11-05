@@ -553,8 +553,20 @@ async function inspectPage(page, path, expectedCards = null) {
   const missingDataOk = missingRtpText === 'Not recorded in comparison data';
   const providerAbsenceEvidence = await readEvidence();
   const providerAbsenceOk = providerAbsenceEvidence?.some(item =>
-    item.text.includes('Not listed on checked provider page') && !item.href
+    item.text.includes('Not listed on checked provider page') &&
+    item.text.includes('Provider page — RTP not listed') &&
+    item.href === 'https://www.pragmaticplay.com/pl/gry/the-dog-house/'
   );
+  await compareReset.click();
+  await compareSelect.selectOption('bigger-bass-bonanza');
+  await compareAdd.click();
+  const legacyRtpEvidence = await readEvidence();
+  const legacyRtpEvidenceOk = legacyRtpEvidence?.some(item =>
+    item.text.includes('Legacy profile value — source unverified') &&
+    item.text.includes('Provider page — RTP not verified') &&
+    item.href === 'https://www.pragmaticplay.com/en/news/pragmatic-play-heads-out-to-deep-waters-in-bigger-bass-bonanza/'
+  );
+
   await compareReset.click();
   await compareSelect.selectOption('dead-or-alive-2');
   await compareAdd.click();
@@ -582,8 +594,8 @@ async function inspectPage(page, path, expectedCards = null) {
 
   const comparisonOk = secondaryEvidenceOk && providerEvidenceOk && sugarOfficialOk && sugarPrecisionOk &&
     conflictStatusOk && conflictCellCount === 1 && missingDataOk && providerAbsenceOk &&
-    verifiedStakeCurrencyOk && legacyStakeHiddenOk && comparisonErrors.length === 0;
-  console.log(`${comparisonOk ? 'OK' : 'FAIL'} interactive RTP/stake evidence secondary=${Boolean(secondaryEvidenceOk)} official=${Boolean(providerEvidenceOk)} SugarRush=${Boolean(sugarOfficialOk)} exact2dp=${sugarPrecisionOk} (${sugarRtp}) conflict=${Boolean(conflictStatusOk)} conflictCells=${conflictCellCount} missingData=${missingDataOk} providerAbsence=${Boolean(providerAbsenceOk)} verifiedCurrency=${verifiedStakeCurrencyOk} legacyHidden=${legacyStakeHiddenOk} jsErrors=${comparisonErrors.length}`);
+    legacyRtpEvidenceOk && verifiedStakeCurrencyOk && legacyStakeHiddenOk && comparisonErrors.length === 0;
+  console.log(`${comparisonOk ? 'OK' : 'FAIL'} interactive RTP/stake evidence secondary=${Boolean(secondaryEvidenceOk)} official=${Boolean(providerEvidenceOk)} SugarRush=${Boolean(sugarOfficialOk)} exact2dp=${sugarPrecisionOk} (${sugarRtp}) conflict=${Boolean(conflictStatusOk)} conflictCells=${conflictCellCount} missingData=${missingDataOk} providerAbsence=${Boolean(providerAbsenceOk)} legacyRtpLink=${Boolean(legacyRtpEvidenceOk)} verifiedCurrency=${verifiedStakeCurrencyOk} legacyHidden=${legacyStakeHiddenOk} jsErrors=${comparisonErrors.length}`);
   if (!comparisonOk) failed = true;
   await comparisonPage.close();
 
@@ -614,8 +626,10 @@ async function inspectPage(page, path, expectedCards = null) {
   const evidenceProfiles = [
     { path: '/en/slots/bonanza/', status: 'conflict', first: '96.10', second: '96.00', source: 'bigtimegaming.com/games/bonanza' },
     { path: '/en/slots/mega-fortune/', status: 'secondary_reference_only', first: '96.60', second: '', source: 'gulsahonen.com/pages/games' },
-    { path: '/en/slots/bigger-bass-bonanza/', status: 'legacy_value_unverified', first: '96.71', second: '', source: '' },
-    { path: '/en/slots/the-dog-house/', status: 'not_published_on_provider_source', first: '', second: '', source: 'pragmaticplay.com/pl/gry/the-dog-house' }
+    { path: '/en/slots/bigger-bass-bonanza/', status: 'legacy_value_unverified', first: '96.71', second: '', source: 'pragmaticplay.com/en/news/pragmatic-play-heads-out-to-deep-waters-in-bigger-bass-bonanza', linkText: 'does not verify RTP' },
+    { path: '/en/slots/book-of-dead/', status: 'legacy_value_unverified', first: '96.21', second: '', source: 'playngo.com/games/book-of-dead', linkText: 'does not verify RTP' },
+    { path: '/en/slots/fruit-party/', status: 'legacy_value_unverified', first: '96.47', second: '', source: 'pragmaticplay.com/en/games/fruit-party-slot', linkText: 'does not verify RTP' },
+    { path: '/en/slots/the-dog-house/', status: 'not_published_on_provider_source', first: '', second: '', source: 'pragmaticplay.com/pl/gry/the-dog-house', linkText: 'RTP not listed' }
   ];
   let evidenceProfileStatesOk = true;
   for (const item of evidenceProfiles) {
@@ -624,9 +638,11 @@ async function inspectPage(page, path, expectedCards = null) {
     const status = await evidence.getAttribute('data-rtp-status');
     const text = await evidence.innerText();
     const links = await evidence.locator('a').evaluateAll(nodes => nodes.map(node => node.href));
+    const linkTexts = await evidence.locator('a').evaluateAll(nodes => nodes.map(node => node.textContent.trim()));
     const ok = response?.status() === 200 && status === item.status &&
       (!item.first || text.includes(item.first)) && (!item.second || text.includes(item.second)) &&
-      (item.source ? links.some(url => url.includes(item.source)) : links.length === 0);
+      (item.source ? links.some(url => url.includes(item.source)) : links.length === 0) &&
+      (!item.linkText || linkTexts.some(label => label.includes(item.linkText)));
     console.log(`${ok ? 'OK' : 'FAIL'} RTP profile evidence ${item.path} status=${status} links=${links.length}`);
     if (!ok) evidenceProfileStatesOk = false;
   }
