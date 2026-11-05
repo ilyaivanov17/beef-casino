@@ -8,7 +8,7 @@
       <div class="author-detail-cover"><span class="author-detail-monogram" aria-hidden="true">BC</span></div>
       <div class="author-detail-content">
         <div class="author-detail-heading">
-          <div class="author-detail-avatar">{{ with $author.photo }}<img src="{{ . | relURL }}" alt="{{ $author.name }}" loading="eager" decoding="async">{{ else }}<span>{{ substr $.Title 0 1 }}</span>{{ end }}</div>
+          <div class="author-detail-avatar">{{ with $author.photo }}<img src="{{ . | relURL }}" alt="{{ $author.name }}" width="400" height="400" loading="eager" decoding="async">{{ else }}<span>{{ substr $.Title 0 1 }}</span>{{ end }}</div>
           <div><div class="lobby-section-kicker">{{ partial "t.html" "author_profile" }}</div><h1>{{ $author.name }}</h1><p class="author-detail-role">{{ $author.role }}</p><p class="author-detail-label">{{ $author.label }}</p></div>
           {{ if $author.verified }}<span class="verified-badge">✓ {{ partial "t.html" "public_profile" }}</span>{{ end }}
         </div>
