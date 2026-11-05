@@ -2,6 +2,22 @@
 # Missing values stay blank in the comparison UI; they are never inferred.
 bigger-bass-bonanza:
   rtp: 96.71
+  provider_rtp: 96.71
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://www.pragmaticplay.com/en/games/bigger-bass-bonanza/"
+  rtp_source_checked: "2026-11-05"
+  volatility: high
+  min_stake: 0.2
+  max_stake: 125
+  stake_review_status: "currency_unverified"
+  stake_review_note: "Legacy profile limits are retained for reference, but their currency is not documented by the recorded source. The comparison tool will not display an assumed currency."
+  source: /slots/bigger-bass-bonanza/
+  checked: "2026-11-05"
+  provider_source_url: "https://www.pragmaticplay.com/en/games/bigger-bass-bonanza/"
+  provider_source_checked: "2026-11-05"
+  rtp_review_status: "confirmed_on_provider_page"
+  rtp_review_note: "Pragmatic Play's official game page lists RTP 96.71%. The loaded casino configuration may differ."
+
   volatility: high
   min_stake: 0.2
   max_stake: 125
@@ -30,7 +46,19 @@ bonanza:
   rtp_review_status: "conflict"
   rtp_review_note: "The provider page lists 96.00%; the existing game-profile record lists 96.10%. Confirm the exact game configuration before changing the comparison value."
 book-of-dead:
-  rtp: 96.21
+  volatility: high
+  min_stake: 0.1
+  max_stake: 50
+  stake_review_status: "currency_unverified"
+  stake_review_note: "Legacy profile limits are retained for reference, but their currency is not documented by the recorded source. The comparison tool will not display an assumed currency."
+  source: /slots/book-of-dead/
+  checked: "2026-11-05"
+  provider_source_url: "https://www.playngo.com/games/book-of-dead"
+  provider_source_checked: "2026-11-05"
+  provider_source_scope: "mechanics_only"
+  rtp_review_status: "not_published_on_provider_source"
+  rtp_review_note: "The checked Play'n GO game page and official walkthrough describe game mechanics but do not publish an RTP value. No legacy figure is carried into the comparison."
+
   volatility: high
   min_stake: 0.1
   max_stake: 50
@@ -55,7 +83,23 @@ dragons-luck:
   provider_volatility: high
   rtp_review_status: "confirmed_on_provider_page"
 fruit-party:
-  rtp: 96.47
+  rtp: 96.50
+  provider_rtp: 96.50
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://www.pragmaticplay.com/en/games/fruit-party-slot/"
+  rtp_source_checked: "2026-11-05"
+  volatility: high
+  min_stake: 0.2
+  max_stake: 100
+  stake_review_status: "currency_unverified"
+  stake_review_note: "Legacy profile limits are retained for reference, but their currency is not documented by the recorded source. The comparison tool will not display an assumed currency."
+  source: /slots/fruit-party/
+  checked: "2026-11-05"
+  provider_source_url: "https://www.pragmaticplay.com/en/games/fruit-party-slot/"
+  provider_source_checked: "2026-11-05"
+  rtp_review_status: "confirmed_on_provider_page"
+  rtp_review_note: "Pragmatic Play's official game page lists RTP 96.50%. This replaces the older unverified 96.47% profile value."
+
   volatility: high
   min_stake: 0.2
   max_stake: 100
