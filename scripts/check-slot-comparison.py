@@ -51,6 +51,15 @@ VALID_STATUSES = {
     "legacy_value_unverified",
 }
 
+# A provider page can support mechanics, stake limits or release details without
+# publishing an RTP. Keep the scope precise while allowing all valid non-RTP
+# evidence types.
+VALID_NON_RTP_PROVIDER_SCOPES = {
+    "mechanics_only",
+    "mechanics_and_stakes_only",
+    "release_announcement_mechanics_only",
+}
+
 
 def error(errors: list[str], slug: str, message: str) -> None:
     errors.append(f"{slug}: {message}")
@@ -207,8 +216,12 @@ def main() -> int:
                 error(errors, slug, "not-published status requires provider_source_url")
             if not valid_date(metric.get("provider_source_checked")):
                 error(errors, slug, "not-published status requires provider_source_checked")
-            if metric.get("provider_source_scope") != "mechanics_only":
-                error(errors, slug, "not-published status must declare provider_source_scope=mechanics_only")
+            if metric.get("provider_source_scope") not in VALID_NON_RTP_PROVIDER_SCOPES:
+                error(
+                    errors,
+                    slug,
+                    "not-published status must declare a supported non-RTP provider source scope",
+                )
 
         min_stake = decimal_value(metric.get("min_stake"))
         max_stake = decimal_value(metric.get("max_stake"))
