@@ -11,6 +11,8 @@ for tool in python3 hugo; do
 done
 
 echo skip
+python3 scripts/check-slot-profiles.py
+python3 scripts/check-slot-comparison.py
 python3 scripts/check-bonuses.py
 python3 scripts/seo-audit.py
 python3 scripts/language-coverage.py
