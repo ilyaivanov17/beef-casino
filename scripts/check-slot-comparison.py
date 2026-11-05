@@ -1,0 +1,209 @@
+#!/usr/bin/env python3
+"""Validate slot comparison data and enforce traceable RTP evidence."""
+from __future__ import annotations
+
+from datetime import date
+from decimal import Decimal, InvalidOperation
+from pathlib import Path
+from urllib.parse import urlparse
+
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+CATALOG_PATH = ROOT / "data" / "slot_catalog.yaml"
+COMPARISON_PATH = ROOT / "data" / "slot_comparison.yaml"
+
+VALID_STATUSES = {
+    "confirmed_on_provider_page",
+    "conflict",
+    "secondary_reference_only",
+    "not_published_on_provider_source",
+    "legacy_value_unverified",
+}
+
+
+def error(errors: list[str], slug: str, message: str) -> None:
+    errors.append(f"{slug}: {message}")
+
+
+def https_url(value: object) -> bool:
+    if not isinstance(value, str) or not value.strip():
+        return False
+    parsed = urlparse(value.strip())
+    return parsed.scheme == "https" and bool(parsed.netloc)
+
+
+def valid_date(value: object) -> bool:
+    if not isinstance(value, str):
+        return False
+    try:
+        date.fromisoformat(value)
+        return True
+    except ValueError:
+        return False
+
+
+def decimal_value(value: object) -> Decimal | None:
+    if isinstance(value, bool) or value is None:
+        return None
+    try:
+        number = Decimal(str(value))
+    except (InvalidOperation, ValueError):
+        return None
+    return number if number.is_finite() else None
+
+
+def main() -> int:
+    try:
+        catalog = yaml.safe_load(CATALOG_PATH.read_text(encoding="utf-8")) or {}
+        comparison = yaml.safe_load(COMPARISON_PATH.read_text(encoding="utf-8")) or {}
+    except (OSError, yaml.YAMLError) as exc:
+        print(f"ERROR: could not read slot comparison data: {exc}")
+        return 1
+
+    games = catalog.get("games", [])
+    if not isinstance(games, list):
+        print("ERROR: slot_catalog.yaml: games must be a list")
+        return 1
+    if not isinstance(comparison, dict):
+        print("ERROR: slot_comparison.yaml must be a mapping")
+        return 1
+
+    errors: list[str] = []
+    anchors: list[str] = []
+    for index, game in enumerate(games):
+        if not isinstance(game, dict):
+            errors.append(f"catalogue entry {index + 1}: expected a mapping")
+            continue
+        anchor = game.get("anchor")
+        if not isinstance(anchor, str) or not anchor.strip():
+            errors.append(f"catalogue entry {index + 1}: missing anchor")
+        else:
+            anchors.append(anchor)
+
+    if len(anchors) != len(set(anchors)):
+        errors.append("slot_catalog.yaml: duplicate game anchors found")
+    anchor_set = set(anchors)
+
+    for slug in sorted(set(comparison) - anchor_set):
+        error(errors, slug, "comparison record does not match a catalogue anchor")
+
+    counts = {status: 0 for status in VALID_STATUSES}
+    for slug, metric in comparison.items():
+        if slug not in anchor_set:
+            continue
+        if not isinstance(metric, dict):
+            error(errors, slug, "comparison record must be a mapping")
+            continue
+
+        status = metric.get("rtp_review_status")
+        rtp = decimal_value(metric.get("rtp"))
+        provider_rtp = decimal_value(metric.get("provider_rtp"))
+        has_rtp = metric.get("rtp") is not None
+
+        for field in ("provider_source_url", "rtp_source_url"):
+            value = metric.get(field)
+            if value and not https_url(value):
+                error(errors, slug, f"{field} must be an absolute HTTPS URL")
+
+        for field in ("checked", "provider_source_checked", "rtp_source_checked"):
+            value = metric.get(field)
+            if value and not valid_date(value):
+                error(errors, slug, f"{field} must use YYYY-MM-DD")
+
+        if has_rtp and (rtp is None or not (Decimal("0") < rtp <= Decimal("100"))):
+            error(errors, slug, "rtp must be a numeric percentage greater than 0 and at most 100")
+        if metric.get("provider_rtp") is not None and (
+            provider_rtp is None or not (Decimal("0") < provider_rtp <= Decimal("100"))
+        ):
+            error(errors, slug, "provider_rtp must be a numeric percentage greater than 0 and at most 100")
+
+        if has_rtp and not status:
+            error(errors, slug, "RTP value has no rtp_review_status")
+            continue
+        if not status:
+            continue
+        if status not in VALID_STATUSES:
+            error(errors, slug, f"unsupported rtp_review_status {status!r}")
+            continue
+        counts[status] += 1
+
+        if status == "confirmed_on_provider_page":
+            if rtp is None or provider_rtp is None:
+                error(errors, slug, "provider-confirmed RTP requires both rtp and provider_rtp")
+            elif rtp != provider_rtp:
+                error(errors, slug, "confirmed provider_rtp must exactly match the displayed rtp")
+            if not https_url(metric.get("provider_source_url")):
+                error(errors, slug, "provider-confirmed RTP requires provider_source_url")
+            if not valid_date(metric.get("provider_source_checked")):
+                error(errors, slug, "provider-confirmed RTP requires provider_source_checked")
+
+        elif status == "conflict":
+            if rtp is None or provider_rtp is None or rtp == provider_rtp:
+                error(errors, slug, "conflict status requires two different numeric RTP values")
+            if not https_url(metric.get("provider_source_url")):
+                error(errors, slug, "conflict status requires provider_source_url")
+            if not valid_date(metric.get("provider_source_checked")):
+                error(errors, slug, "conflict status requires provider_source_checked")
+            if not str(metric.get("rtp_review_note", "")).strip():
+                error(errors, slug, "conflict status requires an explanatory rtp_review_note")
+
+        elif status == "secondary_reference_only":
+            if rtp is None:
+                error(errors, slug, "secondary reference status requires an RTP value")
+            if metric.get("rtp_source_type") != "secondary_database":
+                error(errors, slug, "secondary reference status requires rtp_source_type=secondary_database")
+            if not https_url(metric.get("rtp_source_url")):
+                error(errors, slug, "secondary reference status requires rtp_source_url")
+            if not valid_date(metric.get("rtp_source_checked")):
+                error(errors, slug, "secondary reference status requires rtp_source_checked")
+            if not str(metric.get("rtp_review_note", "")).strip():
+                error(errors, slug, "secondary reference status requires an explanatory rtp_review_note")
+
+        elif status == "legacy_value_unverified":
+            if rtp is None:
+                error(errors, slug, "legacy unverified status requires an RTP value")
+            if metric.get("rtp_source_type") != "legacy_profile_record":
+                error(errors, slug, "legacy unverified status requires rtp_source_type=legacy_profile_record")
+            if not valid_date(metric.get("checked")):
+                error(errors, slug, "legacy unverified status requires a checked date")
+            if not str(metric.get("rtp_review_note", "")).strip():
+                error(errors, slug, "legacy unverified status requires an explanatory rtp_review_note")
+
+        elif status == "not_published_on_provider_source":
+            if has_rtp or metric.get("provider_rtp") is not None:
+                error(errors, slug, "not-published status must not carry an RTP value")
+            if not https_url(metric.get("provider_source_url")):
+                error(errors, slug, "not-published status requires provider_source_url")
+            if not valid_date(metric.get("provider_source_checked")):
+                error(errors, slug, "not-published status requires provider_source_checked")
+            if metric.get("provider_source_scope") != "mechanics_only":
+                error(errors, slug, "not-published status must declare provider_source_scope=mechanics_only")
+
+        min_stake = decimal_value(metric.get("min_stake"))
+        max_stake = decimal_value(metric.get("max_stake"))
+        if metric.get("min_stake") is not None and min_stake is None:
+            error(errors, slug, "min_stake must be numeric")
+        if metric.get("max_stake") is not None and max_stake is None:
+            error(errors, slug, "max_stake must be numeric")
+        if min_stake is not None and max_stake is not None and min_stake > max_stake:
+            error(errors, slug, "min_stake cannot exceed max_stake")
+
+    if errors:
+        print("ERROR: slot comparison evidence checks failed:")
+        for item in errors:
+            print(f" - {item}")
+        return 1
+
+    populated = sum(1 for record in comparison.values() if isinstance(record, dict) and record.get("rtp") is not None)
+    print(
+        "OK: slot comparison evidence checks passed — "
+        f"{len(anchors)} catalogue games, {len(comparison)} comparison records, "
+        f"{populated} RTP values; "
+        + ", ".join(f"{status}={count}" for status, count in sorted(counts.items()))
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
