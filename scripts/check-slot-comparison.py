@@ -175,6 +175,12 @@ def main() -> int:
                 error(errors, slug, "provider-confirmed RTP requires both rtp and provider_rtp")
             elif rtp != provider_rtp:
                 error(errors, slug, "confirmed provider_rtp must exactly match the displayed rtp")
+            if metric.get("rtp_source_type") != "provider_page":
+                error(errors, slug, "provider-confirmed RTP requires rtp_source_type=provider_page")
+            if not https_url(metric.get("rtp_source_url")):
+                error(errors, slug, "provider-confirmed RTP requires rtp_source_url")
+            if not valid_date(metric.get("rtp_source_checked")):
+                error(errors, slug, "provider-confirmed RTP requires rtp_source_checked")
             if not https_url(metric.get("provider_source_url")):
                 error(errors, slug, "provider-confirmed RTP requires provider_source_url")
             if not valid_date(metric.get("provider_source_checked")):
