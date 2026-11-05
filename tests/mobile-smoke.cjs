@@ -480,7 +480,7 @@ async function inspectPage(page, path, expectedCards = null) {
   const compareSelect = comparisonPage.locator('[data-compare-select]');
   const compareAdd = comparisonPage.locator('[data-compare-add]');
   const compareReset = comparisonPage.locator('[data-compare-reset]');
-  await compareSelect.selectOption('starlight-princess');
+  await compareSelect.selectOption('mega-fortune');
   await compareAdd.click();
   await compareSelect.selectOption('starburst');
   await compareAdd.click();
