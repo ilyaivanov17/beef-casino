@@ -66,7 +66,7 @@ def main() -> int:
             errors.append(f"{locale}: missing UK Gambling Commission reference")
         if not re.search(r"\]\(https://developers\.google\.com/search/docs/fundamentals/creating-helpful-content", body):
             errors.append(f"{locale}: missing Google Search Central people-first content reference")
-        if re.search(r"(?m)^\\s*(?:[-*]\\s*)?(?:TODO|TBD|Lorem ipsum)\\b", body):
+        if re.search(r"(?m)^\s*(?:[-*]\s*)?(?:TODO|TBD|Lorem ipsum)\b", body):
             errors.append(f"{locale}: unresolved editorial placeholder found")
 
         print(f"{locale}: {len(numbered)} numbered sections; " +
