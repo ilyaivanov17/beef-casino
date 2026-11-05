@@ -6,7 +6,7 @@ type: slots
 translationKey: "slot-profile-immortal-romance"
 url: "/slots/immortal-romance/"
 ogImage: "/images/slots/catalog-immortal-romance.webp"
-lastmod: "2026-11-03"
+lastmod: "2026-11-05"
 article_review_status: editorial-review-pending
 
 build:

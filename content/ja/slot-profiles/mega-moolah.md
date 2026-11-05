@@ -6,7 +6,7 @@ type: slots
 translationKey: "slot-profile-mega-moolah"
 url: "/ja/slots/mega-moolah/"
 ogImage: "/images/slots/mega-moolah.jpg"
-lastmod: "2026-11-03"
+lastmod: "2026-11-05"
 article_review_status: editorial-review-pending
 
 build:
