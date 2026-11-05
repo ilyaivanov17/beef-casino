@@ -13,6 +13,36 @@ ROOT = Path(__file__).resolve().parents[1]
 CATALOG_PATH = ROOT / "data" / "slot_catalog.yaml"
 COMPARISON_PATH = ROOT / "data" / "slot_comparison.yaml"
 
+class UniqueKeyLoader(yaml.SafeLoader):
+    """Safe YAML loader that rejects duplicate keys instead of silently overwriting them."""
+
+
+def construct_unique_mapping(loader, node, deep=False):
+    loader.flatten_mapping(node)
+    mapping = {}
+    for key_node, value_node in node.value:
+        key = loader.construct_object(key_node, deep=deep)
+        try:
+            duplicate = key in mapping
+        except TypeError as exc:
+            raise yaml.constructor.ConstructorError(
+                "while constructing a mapping", node.start_mark,
+                "found an unhashable mapping key", key_node.start_mark
+            ) from exc
+        if duplicate:
+            raise yaml.constructor.ConstructorError(
+                "while constructing a mapping", node.start_mark,
+                f"found duplicate key ({key!r})", key_node.start_mark
+            )
+        mapping[key] = loader.construct_object(value_node, deep=deep)
+    return mapping
+
+
+UniqueKeyLoader.add_constructor(
+    yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, construct_unique_mapping
+)
+
+
 VALID_STATUSES = {
     "confirmed_on_provider_page",
     "conflict",
@@ -55,8 +85,8 @@ def decimal_value(value: object) -> Decimal | None:
 
 def main() -> int:
     try:
-        catalog = yaml.safe_load(CATALOG_PATH.read_text(encoding="utf-8")) or {}
-        comparison = yaml.safe_load(COMPARISON_PATH.read_text(encoding="utf-8")) or {}
+        catalog = yaml.load(CATALOG_PATH.read_text(encoding="utf-8"), Loader=UniqueKeyLoader) or {}
+        comparison = yaml.load(COMPARISON_PATH.read_text(encoding="utf-8"), Loader=UniqueKeyLoader) or {}
     except (OSError, yaml.YAMLError) as exc:
         print(f"ERROR: could not read slot comparison data: {exc}")
         return 1
