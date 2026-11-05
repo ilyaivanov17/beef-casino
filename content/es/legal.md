@@ -142,14 +142,6 @@ Los enlaces a sitios de terceros se ofrecen como fuentes o recursos adicionales.
 
 Los textos, imágenes y demás materiales están protegidos por las normas de propiedad intelectual aplicables. Su reutilización fuera de las excepciones legales requiere autorización del titular correspondiente.
 
-## Datos del editor y licencia MGA
-
-- **Nombre del editor:** Beef Gaming plc
-- **Licencia:** Malta Gaming Authority (MGA), **MGA/CRP/237/2013**
-- **Estado en el registro de la MGA:** `Licensed` — vigente
-- **Registro oficial de la MGA:** [Abrir el registro de la licencia](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN)
-
-El registro enlazado identifica a **LeoVegas Gaming plc** como titular e incluye dominios como leovegas.com, expekt.com, royalpanda.com y gogocasino.com. No incluye Beef Gaming plc ni beef.casino. El estado `Licensed` corresponde a esa entrada del registro; este dato no acredita que Beef Gaming plc sea titular de la licencia ni que cubra beef.casino.
 
 # Datos del operador del casino — BEEF Casino
 
