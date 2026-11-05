@@ -61,7 +61,7 @@ Dane należy przechowywać tylko tak długo, jak wymaga tego cel lub prawo. Okre
 
 ## 9. Prawa dotyczące danych
 
-Zależnie od właściwych przepisów możesz mieć prawo dostępu do danych, ich sprostowania lub usunięcia, ograniczenia albo sprzeciwu wobec przetwarzania oraz przenoszenia danych. Zgodę można wycofać na przyszłość, jeśli stanowi podstawę przetwarzania. Zweryfikowany kanał kontaktu w sprawach prywatności nie jest obecnie opublikowany; przed uruchomieniem serwisu należy podać dane podmiotu odpowiedzialnego i dane kontaktowe. Możesz też złożyć skargę do właściwego organu ochrony danych.
+Zależnie od właściwych przepisów możesz mieć prawo dostępu do danych, ich sprostowania lub usunięcia, ograniczenia albo sprzeciwu wobec przetwarzania oraz przenoszenia danych. Zgodę można wycofać na przyszłość, jeśli stanowi podstawę przetwarzania. Potwierdzonym oficjalnym adresem do spraw prywatności jest [info@beef-casino.com](mailto:info@beef-casino.com). Nie podano osobnego adresu e-mail ds. prywatności ani DPO. Możesz też złożyć skargę do właściwego organu ochrony danych.
 
 ## 10. Aktualizacje
 
