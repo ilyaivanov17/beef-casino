@@ -557,14 +557,14 @@ async function inspectPage(page, path, expectedCards = null) {
     fiveLionsRows?.rtp?.text.includes('95.52') &&
     fiveLionsRows?.provider?.href === 'https://www.pragmaticplay.com/br/jogos/5-lions-megaways/' &&
     fiveLionsRows?.evidence?.href === 'https://www.pragmaticplay.com/id/permainan/5-lions-megaways/' &&
-    fiveLionsRows?.evidence?.text.includes('Brazil page lists 96.50%; its Indonesian page lists 95.52%');
+    fiveLionsRows?.evidence?.text.includes('Multiple RTP settings') && fiveLionsRows?.evidence?.text.includes('Brazil page lists 96.50%; its Indonesian page lists 95.52%');
 
   await compareReset.click();
   await compareSelect.selectOption('wanted-dead-or-a-wild');
   await compareAdd.click();
   const wantedRows = await readGameRows('Wanted Dead or a Wild');
   const wantedOptionsOk = ['96.38', '94.55', '92.33', '88.42'].every(value => wantedRows?.rtp?.text.includes(value)) &&
-    wantedRows?.evidence?.text.includes('Multiple RTP settings — verify loaded version');
+    wantedRows?.evidence?.text.includes('Multiple RTP settings');
 
   await compareReset.click();
   await compareSelect.selectOption('money-train-3');
@@ -631,7 +631,7 @@ async function inspectPage(page, path, expectedCards = null) {
   await compareSelect.selectOption('book-of-dead');
   await compareAdd.click();
   const bookOfDeadRows = await readGameRows('Book of Dead');
-  const bookOfDeadNoRtpOk = bookOfDeadRows?.rtp?.text === 'Not recorded in comparison data' &&
+  const bookOfDeadNoRtpOk = bookOfDeadRows?.rtp?.text === '—' &&
     bookOfDeadRows?.evidence?.text.includes('Provider page') &&
     bookOfDeadRows?.evidence?.href === 'https://www.playngo.com/games/book-of-dead';
 
@@ -678,7 +678,7 @@ async function inspectPage(page, path, expectedCards = null) {
       .findIndex(item => item.textContent.trim() === 'Book of Dead');
     return row && gameHeading > 0 ? row.cells[gameHeading].textContent.trim() : '';
   });
-  const missingDataOk = missingRtpText === 'Not recorded in comparison data';
+  const missingDataOk = missingRtpText === '—';
   const providerAbsenceEvidence = await readEvidence();
   const providerAbsenceOk = providerAbsenceEvidence?.some(item =>
     item.text.includes('Provider page') &&
@@ -708,7 +708,7 @@ async function inspectPage(page, path, expectedCards = null) {
       .findIndex(item => item.textContent.trim() === 'Bigger Bass Bonanza');
     return row && gameHeading > 0 ? row.cells[gameHeading].textContent.trim() : '';
   });
-  const legacyStakeHiddenOk = legacyStakeText === 'Not recorded in comparison data';
+  const legacyStakeHiddenOk = legacyStakeText === '—';
 
   const comparisonOk = secondaryEvidenceOk && providerEvidenceOk && sugarOfficialOk && sugarPrecisionOk &&
     conflictStatusOk && conflictCellCount === 0 && missingDataOk && providerAbsenceOk &&

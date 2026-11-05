@@ -202,12 +202,12 @@ immortal-romance:
   rtp_review_status: "multiple_provider_configurations"
   rtp_review_note: "Pragmatic Play's official Brazil page lists 96.50%, while its Indonesian page lists 95.52% for the same named game. These are locale-specific provider page values; neither should be assumed to match every operator or market configuration."
   rtp_variant_context:
-    de: "Die brasilianische Pragmatic-Play-Seite nennt 96,50 %, die indonesische Seite 95,52 %. Beide Werte stammen von offiziellen Länderseiten; welche Version ein Casino lädt, ist damit nicht geklärt."
-    en: "Pragmatic Play's Brazil page lists 96.50%; its Indonesian page lists 95.52%. Both are official locale pages, but they do not show which configuration a casino loads."
-    pl: "Brazylijska strona Pragmatic Play podaje 96,50%, a indonezyjska 95,52%. Obie wartości pochodzą z oficjalnych stron regionalnych; nie wskazują jednak konfiguracji ładowanej przez konkretne kasyno."
-    es: "La página brasileña de Pragmatic Play indica un 96,50%; la indonesia, un 95,52%. Ambas son páginas regionales oficiales, pero no muestran qué configuración carga cada casino."
-    pt: "A página brasileira da Pragmatic Play indica 96,50%; a indonésia, 95,52%. Ambas são páginas regionais oficiais, mas não mostram qual configuração é carregada por cada casino."
-    ja: "Pragmatic Playのブラジル向けページには96.50%、インドネシア向けページには95.52%と記載されています。どちらも公式の地域別ページですが、各カジノで読み込まれる設定までは示していません。"
+    de: "Die brasilianische Pragmatic-Play-Seite nennt 96,50 %, die indonesische Seite 95,52 %."
+    en: "Pragmatic Play's Brazil page lists 96.50%; its Indonesian page lists 95.52%."
+    pl: "Brazylijska strona Pragmatic Play podaje 96,50%, a indonezyjska 95,52%."
+    es: "La página brasileña de Pragmatic Play indica un 96,50%; la indonesia, un 95,52%."
+    pt: "A página brasileira da Pragmatic Play indica 96,50%; a indonésia, 95,52%."
+    ja: "Pragmatic Playのブラジル向けページには96.50%、インドネシア向けページには95.52%と記載されています。"
 
 wanted-dead-or-a-wild:
   provider_rtp_options:
@@ -235,12 +235,12 @@ money-train-3:
   rtp_review_status: "multiple_provider_configurations"
   rtp_review_note: "Relax Gaming lists German RTP 90.00% and an alternative RTP of 94.00%. It also names UK Game ID moneytrain3_92 without explicitly stating the RTP for that ID on the page; do not infer a value from the ID."
   rtp_variant_context:
-    de: "Relax Gaming nennt 90,00 % als deutschen RTP und 94,00 % als alternativen RTP. Für das Vereinigte Königreich wird die Game-ID moneytrain3_92 genannt, jedoch ohne numerischen RTP-Wert für diese ID. Leite keine 92,00 % aus der ID ab."
-    en: "Relax Gaming lists a German RTP of 90.00% and an alternative RTP of 94.00%. It also names UK Game ID moneytrain3_92 without publishing a numeric RTP for that ID; do not infer 92.00% from the identifier."
-    pl: "Relax Gaming podaje 90,00% jako niemieckie RTP i 94,00% jako wartość alternatywną. Dla Wielkiej Brytanii wymienia Game ID moneytrain3_92, ale bez liczbowej wartości RTP dla tego identyfikatora. Nie należy wyciągać 92,00% z samego ID."
-    es: "Relax Gaming indica un RTP alemán del 90,00% y un RTP alternativo del 94,00%. También menciona el Game ID británico moneytrain3_92, pero no publica un RTP numérico para ese identificador; no debe inferirse un 92,00% a partir del ID."
-    pt: "A Relax Gaming indica um RTP alemão de 90,00% e um RTP alternativo de 94,00%. Também menciona o Game ID britânico moneytrain3_92, mas não publica um RTP numérico para esse identificador; não se deve inferir 92,00% a partir do ID."
-    ja: "Relax Gamingはドイツ向けRTPを90.00%、代替RTPを94.00%と記載しています。また英国向けGame ID moneytrain3_92も掲載されていますが、そのIDに対応する数値RTPは公開されていません。IDから92.00%と推測しないでください。"
+    de: "Relax Gaming nennt 90,00 % als deutschen RTP und 94,00 % als alternativen RTP. Die britische Game-ID lautet moneytrain3_92."
+    en: "Relax Gaming lists a German RTP of 90.00% and an alternative RTP of 94.00%. The UK Game ID is moneytrain3_92."
+    pl: "Relax Gaming podaje 90,00% jako niemieckie RTP i 94,00% jako wartość alternatywną. Brytyjski Game ID to moneytrain3_92."
+    es: "Relax Gaming indica un RTP alemán del 90,00% y un RTP alternativo del 94,00%. El Game ID británico es moneytrain3_92."
+    pt: "A Relax Gaming indica um RTP alemão de 90,00% e um RTP alternativo de 94,00%. O Game ID britânico é moneytrain3_92."
+    ja: "Relax Gamingはドイツ向けRTPを90.00%、代替RTPを94.00%と記載しています。英国向けGame IDはmoneytrain3_92です。"
 
 thunderstruck-ii:
   rtp: 96.65
