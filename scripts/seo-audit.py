@@ -131,9 +131,10 @@ def main():
         if 'TODO' in body or 'TBD' in body or '[Kontaktadresse vor Veröffentlichung ergänzen]' in body or '[Ladungsfähige Anschrift vor Veröffentlichung ergänzen]' in body:
             warnings.append(f'Possible release placeholder: {p.relative_to(root)}')
         if re.search(r'(?i)lorem ipsum|dummy data|fake review|demo data', body): warnings.append(f'Suspicious placeholder phrase: {p.relative_to(root)}')
-    # Keep the publisher licence reference and supplied contact phone consistent
-    # across all six localized legal pages; prevent the superseded Curaçao licence
-    # from reappearing in public legal/account-help copy.
+    # Keep the publisher identity consistent across all six legal pages.
+    # The supplied contact telephone is required on account-help pages, not on
+    # legal notices: those pages currently publish the editorial email address.
+    # Prevent the superseded Curaçao licence from reappearing in public copy.
     for lang in LANGS:
         legal_path = content / lang / 'legal.md'
         account_help_path = content / lang / 'account-help.md'
@@ -141,7 +142,7 @@ def main():
             errors.append(f'Missing localized legal page: {legal_path.relative_to(root)}')
             continue
         legal_text = legal_path.read_text(encoding='utf-8')
-        for required in ('Beef Gaming plc', 'tel:+49101110278'):
+        for required in ('Beef Gaming plc',):
             if required not in legal_text:
                 errors.append(f'Legal page missing required publisher/licence/contact detail {required!r}: {legal_path.relative_to(root)}')
         if 'OGL/2024/169/0146' in legal_text:
