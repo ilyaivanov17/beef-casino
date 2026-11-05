@@ -61,7 +61,7 @@ Os dados devem ser conservados apenas durante o tempo necessário para a finalid
 
 ## 9. Direitos de privacidade
 
-Consoante a legislação aplicável, pode ter direito de acesso, retificação ou eliminação, limitação ou oposição ao tratamento e portabilidade dos dados. Quando o consentimento for a base, pode retirá-lo para o futuro. Atualmente não está publicado um canal de contacto verificado para pedidos de privacidade; antes do lançamento, devem ser indicados a entidade responsável e os respetivos contactos. Também pode reclamar junto de uma autoridade competente de proteção de dados.
+Consoante a legislação aplicável, pode ter direito de acesso, retificação ou eliminação, limitação ou oposição ao tratamento e portabilidade dos dados. Quando o consentimento for a base, pode retirá-lo para o futuro. O endereço oficial confirmado para pedidos de privacidade é [info@beef-casino.com](mailto:info@beef-casino.com). Não foi indicado um endereço separado para privacidade ou para o DPO. Também pode reclamar junto de uma autoridade competente de proteção de dados.
 
 ## 10. Atualizações
 
