@@ -61,6 +61,7 @@
               data-volatility="{{ $displayVolatility | default "" }}"
               data-min-stake="{{ $metric.min_stake | default "" }}"
               data-max-stake="{{ $metric.max_stake | default "" }}"
+              data-stake-currency="{{ $metric.stake_currency | default "" }}"
               data-label="{{ $label }}"
               data-profile="{{ printf "slots/%s/" .anchor | relLangURL }}">{{ .name }} — {{ .provider }}</option>
           {{ end }}
@@ -93,7 +94,7 @@
             {{ range $catalog.games }}{{ if in $defaultSlugs .anchor }}{{ $metric := index $metrics .anchor | default dict }}{{ $providerVolatilityLabels := $metric.provider_volatility_label_localized | default dict }}{{ $displayVolatility := $metric.volatility | default (index $providerVolatilityLabels $lang) | default $metric.provider_volatility_label }}<td>{{ if eq $metric.volatility "high" }}{{ if eq $lang "de" }}Hoch{{ else if eq $lang "pl" }}Wysoka{{ else if eq $lang "es" }}Alta{{ else if eq $lang "pt" }}Alta{{ else if eq $lang "ja" }}高{{ else }}High{{ end }}{{ else if eq $metric.volatility "medium" }}{{ if eq $lang "de" }}Mittel{{ else if eq $lang "pl" }}Średnia{{ else if eq $lang "es" }}Media{{ else if eq $lang "pt" }}Média{{ else if eq $lang "ja" }}中{{ else }}Medium{{ end }}{{ else if eq $metric.volatility "low" }}{{ if eq $lang "de" }}Niedrig{{ else if eq $lang "pl" }}Niska{{ else if eq $lang "es" }}Baja{{ else if eq $lang "pt" }}Baixa{{ else if eq $lang "ja" }}低{{ else }}Low{{ end }}{{ else }}{{ $displayVolatility | default $missing }}{{ end }}</td>{{ end }}{{ end }}
           </tr>
           <tr><th scope="row">{{ if eq $lang "de" }}Einsatzbereich{{ else if eq $lang "pl" }}Zakres stawek{{ else if eq $lang "es" }}Rango de apuesta{{ else if eq $lang "pt" }}Intervalo de aposta{{ else if eq $lang "ja" }}ベット範囲{{ else }}Stake range{{ end }}</th>
-            {{ range $catalog.games }}{{ if in $defaultSlugs .anchor }}{{ $metric := index $metrics .anchor | default dict }}<td>{{ if and (ne $metric.min_stake nil) (ne $metric.max_stake nil) }}{{ printf "%v € – %v €" $metric.min_stake $metric.max_stake }}{{ else }}{{ $missing }}{{ end }}</td>{{ end }}{{ end }}
+            {{ range $catalog.games }}{{ if in $defaultSlugs .anchor }}{{ $metric := index $metrics .anchor | default dict }}<td>{{ if and (ne $metric.min_stake nil) (ne $metric.max_stake nil) $metric.stake_currency }}{{ printf "%v – %v %s" $metric.min_stake $metric.max_stake $metric.stake_currency }}{{ else }}{{ $missing }}{{ end }}</td>{{ end }}{{ end }}
           </tr>
           <tr><th scope="row">{{ if eq $lang "de" }}Mechanik & Funktionen{{ else if eq $lang "pl" }}Mechanika i funkcje{{ else if eq $lang "es" }}Mecánicas y funciones{{ else if eq $lang "pt" }}Mecânicas e funcionalidades{{ else if eq $lang "ja" }}仕組みと機能{{ else }}Mechanics & features{{ end }}</th>
             {{ range $catalog.games }}{{ if in $defaultSlugs .anchor }}<td>{{ index .label $lang | default (index .label "en") }}</td>{{ end }}{{ end }}
