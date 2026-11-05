@@ -147,6 +147,10 @@ As ligações para sites de terceiros são disponibilizadas como fontes ou recur
 Textos, imagens e outros materiais estão protegidos pelas normas aplicáveis de propriedade intelectual. A reutilização fora das exceções legais requer autorização do titular dos direitos.
 
 
+## Dados do editor
+
+- **Nome do editor:** Beef Gaming plc
+
 # Dados do operador do casino — BEEF Casino
 
 Os dados seguintes descrevem a marca de casino analisada neste guia. Não identificam nem licenciam o **editor** deste portal informativo independente.
