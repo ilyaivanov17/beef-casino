@@ -6,7 +6,7 @@ type: slots
 translationKey: "slot-profile-bonanza"
 url: "/en/slots/bonanza/"
 ogImage: "/images/slots/bonanza-cover.webp"
-lastmod: "2026-11-03"
+lastmod: "2026-11-05"
 article_review_status: editorial-review-pending
 aliases:
   - "/en/catalog/slots/bonanza/"

@@ -6,7 +6,7 @@ type: slots
 translationKey: "slot-profile-starburst"
 url: "/ja/slots/starburst/"
 ogImage: "/images/slots/catalog-starburst.webp"
-lastmod: "2026-11-03"
+lastmod: "2026-11-05"
 article_review_status: editorial-review-pending
 
 build:
