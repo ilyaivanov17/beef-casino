@@ -566,7 +566,7 @@ async function inspectPage(page, path, expectedCards = null) {
     return row && gameHeading > 0 ? row.cells[gameHeading].textContent.trim() : '';
   });
   const verifiedStakeCurrencyOk = verifiedStakeText.includes('€') &&
-    verifiedStakeText.includes('0.09') && /9(?:\\.00)?/.test(verifiedStakeText);
+    verifiedStakeText.includes('0.09') && /9(?:\.00)?/.test(verifiedStakeText);
 
   await compareReset.click();
   await compareSelect.selectOption('bigger-bass-bonanza');
