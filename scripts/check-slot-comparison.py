@@ -232,6 +232,32 @@ def main() -> int:
         if min_stake is not None and max_stake is not None and min_stake > max_stake:
             error(errors, slug, "min_stake cannot exceed max_stake")
 
+        has_min_stake = metric.get("min_stake") is not None
+        has_max_stake = metric.get("max_stake") is not None
+        stake_currency = metric.get("stake_currency")
+        stake_review_status = metric.get("stake_review_status")
+        if has_min_stake != has_max_stake:
+            error(errors, slug, "min_stake and max_stake must be supplied together")
+        if has_min_stake and has_max_stake:
+            if stake_currency:
+                if not (
+                    isinstance(stake_currency, str)
+                    and len(stake_currency) == 3
+                    and stake_currency.isalpha()
+                    and stake_currency.isupper()
+                ):
+                    error(errors, slug, "stake_currency must be a 3-letter uppercase currency code")
+                if stake_review_status != "confirmed_on_provider_page":
+                    error(errors, slug, "a documented stake currency requires stake_review_status=confirmed_on_provider_page")
+                if not https_url(metric.get("provider_source_url")):
+                    error(errors, slug, "a documented stake currency requires provider_source_url")
+                if not valid_date(metric.get("provider_source_checked")):
+                    error(errors, slug, "a documented stake currency requires provider_source_checked")
+            elif stake_review_status != "currency_unverified" or not str(metric.get("stake_review_note", "")).strip():
+                error(errors, slug, "stake values without a documented currency must be marked currency_unverified with an explanatory note")
+        elif stake_currency or stake_review_status:
+            error(errors, slug, "stake currency metadata requires both min_stake and max_stake")
+
     if errors:
         print("ERROR: slot comparison evidence checks failed:")
         for item in errors:
