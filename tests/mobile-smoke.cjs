@@ -530,7 +530,7 @@ async function inspectPage(page, path, expectedCards = null) {
       .findIndex(item => item.textContent.trim() === 'Sugar Rush');
     return row && gameHeading > 0 ? row.cells[gameHeading].textContent.trim() : '';
   });
-  const sugarPrecisionOk = /96\\.50\\s*%/.test(sugarRtp);
+  const sugarPrecisionOk = /96\.50\s*%/.test(sugarRtp);
 
   const readGameRows = gameName => comparisonPage.evaluate(name => {
     const headerIndex = [...document.querySelectorAll('.compare-data-table thead th')]
