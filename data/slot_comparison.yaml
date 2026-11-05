@@ -104,12 +104,18 @@ starburst:
   rtp_review_note: "Evolution's official Starburst page lists Return to Player at 96.09% and labels volatility Low / Mid. Starburst is a NetEnt title; the operator's loaded configuration should still be checked."
 
 the-dog-house:
+  rtp: 96.51
+  provider_rtp: 96.51
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://www.pragmaticplay.com/pl/gry/the-dog-house/"
+  rtp_source_checked: "2026-11-05"
   source: "https://www.pragmaticplay.com/pl/gry/the-dog-house/"
-  checked: "2026-11-04"
+  checked: "2026-11-05"
   provider_source_url: "https://www.pragmaticplay.com/pl/gry/the-dog-house/"
-  provider_source_checked: "2026-11-04"
-  provider_source_scope: "mechanics_only"
-  rtp_review_status: "not_published_on_provider_source"
+  provider_source_checked: "2026-11-05"
+  rtp_review_status: "confirmed_on_provider_page"
+  rtp_review_note: "Pragmatic Play's official Polish game page lists RTP at 96.51%. The operator's loaded game configuration may differ."
+
 legacy-of-dead:
   source: "https://www.playngo.com/games/legacy-of-dead"
   checked: "2026-11-04"
@@ -125,12 +131,17 @@ reactoonz:
   provider_source_scope: "mechanics_only"
   rtp_review_status: "not_published_on_provider_source"
 wild-west-gold:
+  rtp: 96.51
+  provider_rtp: 96.51
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://www.pragmaticplay.com/en/games/wild-west-gold-slot/"
+  rtp_source_checked: "2026-11-05"
   source: "https://www.pragmaticplay.com/en/games/wild-west-gold-slot/"
-  checked: "2026-11-04"
+  checked: "2026-11-05"
   provider_source_url: "https://www.pragmaticplay.com/en/games/wild-west-gold-slot/"
-  provider_source_checked: "2026-11-04"
-  provider_source_scope: "mechanics_only"
-  rtp_review_status: "not_published_on_provider_source"
+  provider_source_checked: "2026-11-05"
+  rtp_review_status: "confirmed_on_provider_page"
+  rtp_review_note: "Pragmatic Play's official game page lists RTP at 96.51%. The operator's loaded game configuration may differ."
 
 starlight-princess:
   rtp: 96.50
@@ -379,13 +390,17 @@ pink-elephants-2-reborn:
   rtp_review_note: "Thunderkick's official game page lists RTP 96.13% and High volatility. Confirm the exact configuration in the loaded operator version."
 
 buffalo-king-megaways:
+  rtp: 96.52
+  provider_rtp: 96.52
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://www.pragmaticplay.com/en/games/buffalo-king-megaways/"
+  rtp_source_checked: "2026-11-05"
   source: /slots/buffalo-king-megaways/
   checked: "2026-11-05"
   provider_source_url: "https://www.pragmaticplay.com/en/games/buffalo-king-megaways/"
   provider_source_checked: "2026-11-05"
-  provider_source_scope: "mechanics_only"
-  rtp_review_status: "not_published_on_provider_source"
-  rtp_review_note: "Pragmatic Play's checked game page documents the six tumbling reels, Megaways mechanic, bonus symbols and free-spin feature, but does not publish an RTP value on that page."
+  rtp_review_status: "confirmed_on_provider_page"
+  rtp_review_note: "Pragmatic Play's official game page lists RTP at 96.52%. The operator's loaded game configuration may differ."
 
 hand-of-anubis:
   volatility: high
