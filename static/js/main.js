@@ -853,8 +853,13 @@
           sourceLink.target = '_blank';
           sourceLink.rel = 'noopener noreferrer';
           sourceLink.className = 'compare-profile-link';
-          sourceLink.textContent = game.rtpStatus === 'secondary_reference_only'
-            ? ({ de: 'Sekundärquelle ↗', en: 'Secondary source ↗', pl: 'Źródło wtórne ↗', es: 'Fuente secundaria ↗', pt: 'Fonte secundária ↗', ja: '二次資料 ↗' }[lang] || 'Secondary source ↗')
+          var sourceLabels = {
+            secondary_reference_only: { de: 'Sekundärquelle ↗', en: 'Secondary source ↗', pl: 'Źródło wtórne ↗', es: 'Fuente secundaria ↗', pt: 'Fonte secundária ↗', ja: '二次資料 ↗' },
+            legacy_value_unverified: { de: 'Anbieterseite – RTP nicht bestätigt ↗', en: 'Provider page — RTP not verified ↗', pl: 'Strona dostawcy — RTP niepotwierdzone ↗', es: 'Página del proveedor: RTP sin confirmar ↗', pt: 'Página do fornecedor — RTP não confirmado ↗', ja: 'プロバイダーのページ — RTP未確認 ↗' },
+            not_published_on_provider_source: { de: 'Anbieterseite – RTP nicht angegeben ↗', en: 'Provider page — RTP not listed ↗', pl: 'Strona dostawcy — brak RTP ↗', es: 'Página del proveedor: RTP no indicado ↗', pt: 'Página do fornecedor — RTP não indicado ↗', ja: 'プロバイダーのページ — RTP記載なし ↗' }
+          };
+          sourceLink.textContent = sourceLabels[game.rtpStatus]
+            ? (sourceLabels[game.rtpStatus][lang] || sourceLabels[game.rtpStatus].en)
             : ({ de: 'Offizielle Quelle ↗', en: 'Official source ↗', pl: 'Oficjalne źródło ↗', es: 'Fuente oficial ↗', pt: 'Fonte oficial ↗', ja: '公式情報 ↗' }[lang] || 'Official source ↗');
           cell.appendChild(sourceLink);
           if (statusText) {
