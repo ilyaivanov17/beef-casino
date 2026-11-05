@@ -146,14 +146,6 @@ As ligações para sites de terceiros são disponibilizadas como fontes ou recur
 
 Textos, imagens e outros materiais estão protegidos pelas normas aplicáveis de propriedade intelectual. A reutilização fora das exceções legais requer autorização do titular dos direitos.
 
-## Dados do editor e licença MGA
-
-- **Nome do editor:** Beef Gaming plc
-- **Licença:** Malta Gaming Authority (MGA), **MGA/CRP/237/2013**
-- **Estado no registo da MGA:** `Licensed` — ativa
-- **Registo oficial da MGA:** [Abrir o registo da licença](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN)
-
-O registo indicado identifica **LeoVegas Gaming plc** como titular da licença e apresenta domínios como leovegas.com, expekt.com, royalpanda.com e gogocasino.com. Não indica Beef Gaming plc nem beef.casino. O estado `Licensed` aplica-se a essa entrada do registo; este registo não comprova que a Beef Gaming plc seja titular da licença nem que esta abranja beef.casino.
 
 # Dados do operador do casino — BEEF Casino
 
@@ -169,8 +161,6 @@ Os dados seguintes descrevem a marca de casino analisada neste guia. Não identi
 - **Produtos apresentados no site oficial:** slots, casino ao vivo, jogos instantâneos, jogos de mesa, apostas desportivas e eSports
 - **Idade mínima nos termos:** 18 anos
 - **Restrições territoriais:** os termos enumeram países e territórios onde o registo, os depósitos ou o jogo a dinheiro real são proibidos. Leia a lista completa e atual nos [termos oficiais](https://beef.casino/terms-and-conditions) antes de se registar.
-
-O registo da MGA acima não constitui uma licença portuguesa para explorar jogos e apostas online. Em Portugal, apenas entidades licenciadas pelo SRIJ podem explorar jogos e apostas online. O Beef Casino não foi identificado na lista oficial de entidades licenciadas consultada para esta revisão; por isso, não o apresentamos como operador autorizado em Portugal. Consulte a [lista oficial do SRIJ](https://www.srij.turismodeportugal.pt/pt/jogos-e-apostas-online/entidades-licenciadas).
 
 Este site independente é um portal informativo e comparativo. Não aceita apostas, não gere contas de jogadores nem processa depósitos ou levantamentos do casino. Os contactos de apoio acima destinam-se a assuntos de contas de jogadores, não a pedidos editoriais ou de privacidade deste site.
 
