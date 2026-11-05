@@ -48,14 +48,19 @@ book-of-dead:
 
 dragons-luck:
   rtp: 94.71
+  provider_rtp: 94.71
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://games.evolution.com/slots/dragons-luck/"
+  rtp_source_checked: "2026-11-05"
   volatility: high
   source: /slots/dragons-luck/
-  checked: "2026-11-01"
+  checked: "2026-11-05"
   provider_source_url: "https://games.evolution.com/slots/dragons-luck/"
-  provider_source_checked: "2026-11-04"
-  provider_rtp: 94.71
+  provider_source_checked: "2026-11-05"
   provider_volatility: high
   rtp_review_status: "confirmed_on_provider_page"
+  rtp_review_note: "Evolution's official Dragon's Luck page identifies Red Tiger as the game provider and lists Return to Player at 94.71%. The operator's loaded configuration should still be checked."
+
 fruit-party:
   rtp: 96.50
   provider_rtp: 96.50
@@ -77,10 +82,13 @@ fruit-party:
 starburst:
   rtp: 96.09
   provider_rtp: 96.09
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://games.evolution.com/slots/starburst/"
+  rtp_source_checked: "2026-11-05"
   source: "https://games.evolution.com/slots/starburst/"
-  checked: "2026-11-04"
+  checked: "2026-11-05"
   provider_source_url: "https://games.evolution.com/slots/starburst/"
-  provider_source_checked: "2026-11-04"
+  provider_source_checked: "2026-11-05"
   provider_volatility_label: "Low / Mid"
   provider_volatility_label_localized:
     de: "Niedrig bis mittel"
@@ -90,6 +98,8 @@ starburst:
     pt: "Baixa / média"
     ja: "低〜中"
   rtp_review_status: "confirmed_on_provider_page"
+  rtp_review_note: "Evolution's official Starburst page lists Return to Player at 96.09% and labels volatility Low / Mid. Starburst is a NetEnt title; the operator's loaded configuration should still be checked."
+
 the-dog-house:
   source: "https://www.pragmaticplay.com/pl/gry/the-dog-house/"
   checked: "2026-11-04"
