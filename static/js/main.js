@@ -753,7 +753,7 @@
         { key: 'mechanics', label: labels.mechanics, value: function (g) { return g.label || missing; } }
       ];
       function numberFormat(value) {
-        return new Intl.NumberFormat(locale, { maximumFractionDigits: 2 }).format(value);
+        return new Intl.NumberFormat(locale, { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(value);
       }
       var tbody = document.createElement('tbody');
       rows.forEach(function (definition) {
