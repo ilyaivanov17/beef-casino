@@ -134,6 +134,10 @@ External websites are linked as additional sources or offers. Their operators ar
 Texts, images and other materials are protected by applicable intellectual-property laws. Reuse beyond legally permitted exceptions requires permission from the relevant rights holder.
 
 
+## Publisher details
+
+- **Publisher name:** Beef Gaming plc
+
 # Casino operator details — BEEF Casino
 
 The following details describe the casino brand covered by this guide. They do **not** identify or license the publisher of this independent information website.
