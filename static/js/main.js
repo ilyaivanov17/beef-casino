@@ -848,7 +848,7 @@
           cell.textContent = missing;
           cell.classList.add('compare-missing-value');
         }
-        if (game.rtpStatus === 'secondary_reference_only' && game.rtpSourceChecked) {
+        if (game.rtpSourceChecked) {
           var reviewed = document.createElement('small');
           reviewed.className = 'compare-source-date';
           var checkedLabels = { de: 'Geprüft am', en: 'Checked', pl: 'Sprawdzono', es: 'Consultado', pt: 'Consultado', ja: '確認日' };
