@@ -446,6 +446,69 @@ async function inspectPage(page, path, expectedCards = null) {
     await page.close();
   }
 
+  // Compare RTP figures together with their evidence grade, source URL and review date.
+  const comparisonStaticPage = await browser.newPage({
+    viewport: { width: 1280, height: 900 }, javaScriptEnabled: false
+  });
+  const staticComparisonResponse = await comparisonStaticPage.goto(
+    'http://127.0.0.1:4173/en/game-comparison/', { waitUntil: 'networkidle' }
+  );
+  const staticEvidenceText = await comparisonStaticPage.evaluate(() => {
+    const row = [...document.querySelectorAll('.compare-data-table tbody tr')]
+      .find(item => item.querySelector('th')?.textContent.trim() === 'RTP evidence');
+    return row?.innerText || '';
+  });
+  const staticComparisonOk = staticComparisonResponse?.status() === 200 &&
+    staticEvidenceText.includes('Legacy profile value — source unverified');
+  console.log(`${staticComparisonOk ? 'OK' : 'FAIL'} static comparison exposes unverified RTP status without JavaScript`);
+  if (!staticComparisonOk) failed = true;
+  await comparisonStaticPage.close();
+
+  const comparisonPage = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  const comparisonErrors = [];
+  comparisonPage.on('pageerror', error => comparisonErrors.push(error.message));
+  await comparisonPage.goto('http://127.0.0.1:4173/en/game-comparison/', { waitUntil: 'networkidle' });
+  const readEvidence = () => comparisonPage.evaluate(() => {
+    const row = [...document.querySelectorAll('.compare-data-table tbody tr')]
+      .find(item => item.querySelector('th')?.textContent.trim() === 'RTP evidence');
+    if (!row) return null;
+    return [...row.cells].slice(1).map(cell => ({
+      text: cell.innerText,
+      href: cell.querySelector('a')?.href || ''
+    }));
+  });
+  const compareSelect = comparisonPage.locator('[data-compare-select]');
+  const compareAdd = comparisonPage.locator('[data-compare-add]');
+  const compareReset = comparisonPage.locator('[data-compare-reset]');
+  await compareSelect.selectOption('starlight-princess');
+  await compareAdd.click();
+  await compareSelect.selectOption('starburst');
+  await compareAdd.click();
+  const sourcedEvidence = await readEvidence();
+  const secondaryEvidenceOk = sourcedEvidence?.some(item =>
+    item.text.includes('Secondary reference only') &&
+    item.text.includes('Checked 2026-11-04') &&
+    item.href === 'https://gulsahonen.com/pages/games'
+  );
+  const providerEvidenceOk = sourcedEvidence?.some(item =>
+    item.text.includes('Confirmed on provider page') &&
+    item.href === 'https://games.evolution.com/slots/starburst/'
+  );
+  await compareReset.click();
+  await compareSelect.selectOption('bonanza');
+  await compareAdd.click();
+  const conflictEvidence = await readEvidence();
+  const conflictStatusOk = conflictEvidence?.some(item =>
+    item.text.includes('Discrepancy — verify version') &&
+    item.href === 'https://www.bigtimegaming.com/games/bonanza/'
+  );
+  const conflictCellCount = await comparisonPage.locator('.compare-source-conflict').count();
+  const comparisonOk = secondaryEvidenceOk && providerEvidenceOk &&
+    conflictStatusOk && conflictCellCount === 1 && comparisonErrors.length === 0;
+  console.log(`${comparisonOk ? 'OK' : 'FAIL'} interactive RTP evidence secondary=${Boolean(secondaryEvidenceOk)} official=${Boolean(providerEvidenceOk)} conflict=${Boolean(conflictStatusOk)} conflictCells=${conflictCellCount} jsErrors=${comparisonErrors.length}`);
+  if (!comparisonOk) failed = true;
+  await comparisonPage.close();
+
   await browser.close();
   if (failed) process.exit(1);
 })().catch(error => { console.error(error); process.exit(1); });
