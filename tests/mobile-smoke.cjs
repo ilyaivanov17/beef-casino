@@ -511,9 +511,9 @@ async function inspectPage(page, path, expectedCards = null) {
   await compareAdd.click();
   const sourcedEvidence = await readEvidence();
   const secondaryEvidenceOk = sourcedEvidence?.some(item =>
-    item.text.includes('Secondary reference only') &&
-    item.text.includes('Checked 2026-11-04') &&
-    item.href === 'https://luggo25.com/tools/rtp-database/'
+    item.text.includes('Operator game rules') &&
+    item.text.includes('Listed in operator game rules') &&
+    item.href === 'https://help.danskespil.dk/en/casino-help/slots/mgsimmortalromancehtml'
   );
   const providerEvidenceOk = sourcedEvidence?.some(item =>
     item.text.includes('Confirmed on provider page') &&
