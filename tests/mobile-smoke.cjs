@@ -743,7 +743,7 @@ async function inspectPage(page, path, expectedCards = null) {
     const evidence = profileEvidencePage.locator('[data-slot-rtp-evidence]');
     const status = await evidence.getAttribute('data-rtp-status');
     const text = await evidence.innerText();
-    const source = await evidence.locator('a').getAttribute('href');
+    const source = await evidence.locator('a').first().getAttribute('href');
     const expectedStatus = item.status || 'confirmed_on_provider_page';
     const expectedSource = item.source || '/sugar-rush/';
     const ok = response?.status() === 200 && status === expectedStatus &&
