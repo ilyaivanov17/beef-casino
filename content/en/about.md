@@ -33,9 +33,9 @@ This is an information and comparison website, not a gambling operator. For play
 
 
 
-**Contact status:** The responsible entity and a working editorial contact channel have not yet been verified, so no contact details are published.
+**Contact:** The official editorial and privacy contact is [info@beef-casino.com](mailto:info@beef-casino.com). There is no separate privacy or DPO email address.
 
-This page cannot currently receive enquiries. Do not send personal or confidential information. The responsible entity and valid contact details must be confirmed and added before publication.
+You can send editorial and privacy enquiries to [info@beef-casino.com](mailto:info@beef-casino.com). Please do not include passwords, recovery codes or full payment-card details.
 
 This is an information and comparison website, not a gambling operator. For casino account, deposit, withdrawal or bonus issues, contact the operator through its official support channel.
 
