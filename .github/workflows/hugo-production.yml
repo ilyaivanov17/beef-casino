@@ -35,6 +35,7 @@ jobs:
         run: |
           echo skip
           python scripts/check-slot-profiles.py
+          python scripts/check-slot-comparison.py
           python scripts/check-bonuses.py
           python scripts/seo-audit.py
           python scripts/language-coverage.py
