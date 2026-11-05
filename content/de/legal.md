@@ -186,6 +186,5 @@ Genehmigte Dienstleister:
 
 **Approved vertical:** Peer-to-Peer Bingo or Games
 
-[Offizieller MGA-Registereintrag](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN)
 
 **Licence details updated: 5 November 2026**
