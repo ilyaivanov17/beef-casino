@@ -575,7 +575,7 @@ async function inspectPage(page, path, expectedCards = null) {
     moneyTrainRows?.evidence?.href === 'https://www.relax-gaming.com/products/casino/moneytrain3' &&
     moneyTrainRows?.evidence?.text.includes('German RTP of 90.00%') &&
     moneyTrainRows?.evidence?.text.includes('moneytrain3_92') &&
-    !moneyTrainRows?.evidence?.text.includes('92.00%');
+    !moneyTrainRows?.rtp?.text.includes('92.00');
 
   await compareReset.click();
   await compareSelect.selectOption('mega-fortune');
@@ -680,12 +680,12 @@ async function inspectPage(page, path, expectedCards = null) {
   if (!localizedEvidenceOk) failed = true;
 
   const localizedVariantCases = [
-    { path: '/slots/5-lions-megaways/', context: 'brasilianische Pragmatic-Play-Seite' },
-    { path: '/en/slots/5-lions-megaways/', context: 'Brazil page lists 96.50%' },
-    { path: '/pl/slots/5-lions-megaways/', context: 'Brazylijska strona' },
-    { path: '/es/slots/5-lions-megaways/', context: 'página brasileña' },
-    { path: '/pt/slots/5-lions-megaways/', context: 'página brasileira' },
-    { path: '/ja/slots/5-lions-megaways/', context: 'ブラジル向けページ' }
+    { path: '/slots/5-lions-megaways/', context: 'brasilianische Pragmatic-Play-Seite', first: '96,50', second: '95,52' },
+    { path: '/en/slots/5-lions-megaways/', context: 'Brazil page lists 96.50%', first: '96.50', second: '95.52' },
+    { path: '/pl/slots/5-lions-megaways/', context: 'Brazylijska strona', first: '96,50', second: '95,52' },
+    { path: '/es/slots/5-lions-megaways/', context: 'página brasileña', first: '96,50', second: '95,52' },
+    { path: '/pt/slots/5-lions-megaways/', context: 'página brasileira', first: '96,50', second: '95,52' },
+    { path: '/ja/slots/5-lions-megaways/', context: 'ブラジル向けページ', first: '96.50', second: '95.52' }
   ];
   let localizedVariantOk = true;
   for (const item of localizedVariantCases) {
@@ -694,11 +694,14 @@ async function inspectPage(page, path, expectedCards = null) {
     const text = await evidence.innerText();
     const status = await evidence.getAttribute('data-rtp-status');
     const links = await evidence.locator('a').evaluateAll(nodes => nodes.map(node => node.href));
+    const firstValueOk = text.includes(item.first);
+    const secondValueOk = text.includes(item.second);
+    const contextOk = text.includes(item.context);
+    const brazilSourceOk = links.some(url => url.includes('pragmaticplay.com/br/jogos/5-lions-megaways'));
+    const indonesiaSourceOk = links.some(url => url.includes('pragmaticplay.com/id/permainan/5-lions-megaways'));
     const ok = response?.status() === 200 && status === 'multiple_provider_configurations' &&
-      text.includes('96.50') && text.includes('95.52') && text.includes(item.context) &&
-      links.some(url => url.includes('pragmaticplay.com/br/jogos/5-lions-megaways')) &&
-      links.some(url => url.includes('pragmaticplay.com/id/permainan/5-lions-megaways'));
-    console.log(`${ok ? 'OK' : 'FAIL'} localized RTP variant context ${item.path} context=${Boolean(item.context)} links=${links.length}`);
+      firstValueOk && secondValueOk && contextOk && brazilSourceOk && indonesiaSourceOk;
+    console.log(`${ok ? 'OK' : 'FAIL'} localized RTP variant context ${item.path} values=${firstValueOk && secondValueOk} context=${contextOk} sources=${brazilSourceOk && indonesiaSourceOk}`);
     if (!ok) localizedVariantOk = false;
   }
   if (!localizedVariantOk) failed = true;
