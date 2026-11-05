@@ -633,6 +633,18 @@
       medium: root.getAttribute('data-vol-medium') || 'Medium',
       low: root.getAttribute('data-vol-low') || 'Low'
     };
+    var rtpEvidenceValueLabels = {
+      secondary_reference_only: {
+        de: 'Nicht beim Anbieter bestätigt', en: 'Not provider-confirmed',
+        pl: 'Niepotwierdzone przez dostawcę', es: 'No confirmado por el proveedor',
+        pt: 'Não confirmado pelo fornecedor', ja: 'プロバイダー未確認'
+      },
+      legacy_value_unverified: {
+        de: 'Nicht verifizierter Profilwert', en: 'Unverified legacy value',
+        pl: 'Niezweryfikowana starsza wartość', es: 'Valor heredado sin verificar',
+        pt: 'Valor legado não verificado', ja: '未検証の旧プロフィール値'
+      }
+    };
     var messages = {
       minimum: root.getAttribute('data-at-least-two') || 'Choose at least two games to compare.',
       duplicate: root.getAttribute('data-already-added') || 'This game is already selected.',
@@ -758,8 +770,14 @@
       var rows = [
         { key: 'provider', label: labels.provider, value: function (g) { return g.provider || missing; } },
         { key: 'rtp', label: labels.rtp, value: function (g) {
-          if (g.rtp) return numberFormat(Number(g.rtp)) + ' %';
-          if (g.rtpOptions) return g.rtpOptions.split(',').map(Number).map(numberFormat).join(' / ') + ' %';
+          var evidenceLabel = rtpEvidenceValueLabels[g.rtpStatus];
+          if (evidenceLabel) return evidenceLabel[root.getAttribute('data-lang')] || evidenceLabel.en;
+          if (g.rtpStatus === 'multiple_provider_configurations' && g.rtpOptions) {
+            return g.rtpOptions.split(',').map(Number).map(numberFormat).join(' / ') + ' %';
+          }
+          if (['confirmed_on_provider_page', 'conflict', 'market_specific_provider_value'].indexOf(g.rtpStatus) !== -1 && g.rtp) {
+            return numberFormat(Number(g.rtp)) + ' %';
+          }
           return missing;
         } },
         { key: 'volatility', label: labels.volatility, value: function (g) { return g.volatility ? (volatilityLabels[g.volatility] || g.volatility) : missing; } },
