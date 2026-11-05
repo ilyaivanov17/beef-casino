@@ -555,9 +555,35 @@ async function inspectPage(page, path, expectedCards = null) {
   const providerAbsenceOk = providerAbsenceEvidence?.some(item =>
     item.text.includes('Not listed on checked provider page') && !item.href
   );
+  await compareReset.click();
+  await compareSelect.selectOption('dead-or-alive-2');
+  await compareAdd.click();
+  const verifiedStakeText = await comparisonPage.evaluate(() => {
+    const row = [...document.querySelectorAll('.compare-data-table tbody tr')]
+      .find(item => item.querySelector('th')?.textContent.trim() === 'Stake range');
+    const gameHeading = [...document.querySelectorAll('.compare-data-table thead th')]
+      .findIndex(item => item.textContent.trim() === 'Dead or Alive 2');
+    return row && gameHeading > 0 ? row.cells[gameHeading].textContent.trim() : '';
+  });
+  const verifiedStakeCurrencyOk = verifiedStakeText.includes('€') &&
+    verifiedStakeText.includes('0.09') && /9(?:\\.00)?/.test(verifiedStakeText);
+
+  await compareReset.click();
+  await compareSelect.selectOption('bigger-bass-bonanza');
+  await compareAdd.click();
+  const legacyStakeText = await comparisonPage.evaluate(() => {
+    const row = [...document.querySelectorAll('.compare-data-table tbody tr')]
+      .find(item => item.querySelector('th')?.textContent.trim() === 'Stake range');
+    const gameHeading = [...document.querySelectorAll('.compare-data-table thead th')]
+      .findIndex(item => item.textContent.trim() === 'Bigger Bass Bonanza');
+    return row && gameHeading > 0 ? row.cells[gameHeading].textContent.trim() : '';
+  });
+  const legacyStakeHiddenOk = legacyStakeText === 'Not recorded in comparison data';
+
   const comparisonOk = secondaryEvidenceOk && providerEvidenceOk && sugarOfficialOk && sugarPrecisionOk &&
-    conflictStatusOk && conflictCellCount === 1 && missingDataOk && providerAbsenceOk && comparisonErrors.length === 0;
-  console.log(`${comparisonOk ? 'OK' : 'FAIL'} interactive RTP evidence secondary=${Boolean(secondaryEvidenceOk)} official=${Boolean(providerEvidenceOk)} SugarRush=${Boolean(sugarOfficialOk)} exact2dp=${sugarPrecisionOk} (${sugarRtp}) conflict=${Boolean(conflictStatusOk)} conflictCells=${conflictCellCount} missingData=${missingDataOk} providerAbsence=${Boolean(providerAbsenceOk)} jsErrors=${comparisonErrors.length}`);
+    conflictStatusOk && conflictCellCount === 1 && missingDataOk && providerAbsenceOk &&
+    verifiedStakeCurrencyOk && legacyStakeHiddenOk && comparisonErrors.length === 0;
+  console.log(`${comparisonOk ? 'OK' : 'FAIL'} interactive RTP/stake evidence secondary=${Boolean(secondaryEvidenceOk)} official=${Boolean(providerEvidenceOk)} SugarRush=${Boolean(sugarOfficialOk)} exact2dp=${sugarPrecisionOk} (${sugarRtp}) conflict=${Boolean(conflictStatusOk)} conflictCells=${conflictCellCount} missingData=${missingDataOk} providerAbsence=${Boolean(providerAbsenceOk)} verifiedCurrency=${verifiedStakeCurrencyOk} legacyHidden=${legacyStakeHiddenOk} jsErrors=${comparisonErrors.length}`);
   if (!comparisonOk) failed = true;
   await comparisonPage.close();
 
