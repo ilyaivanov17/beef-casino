@@ -39,6 +39,7 @@ jobs:
           python scripts/check-bonuses.py
           python scripts/seo-audit.py
           python scripts/language-coverage.py
+          python scripts/check-expert-guide-coverage.py
           python scripts/check-locales.py
 
       - name: Build production site
