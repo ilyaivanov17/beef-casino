@@ -136,6 +136,10 @@ Links zu externen Websites werden als weiterführende Quellen oder Angebote bere
 Texte, Bilder und sonstige Inhalte unterliegen den jeweils anwendbaren Schutzrechten. Eine Nutzung außerhalb der gesetzlich erlaubten Grenzen bedarf der Zustimmung der zuständigen Rechteinhaber.
 
 
+## Angaben zum Herausgeber
+
+- **Name des Herausgebers:** Beef Gaming plc
+
 # Angaben zum Casino-Betreiber — BEEF Casino
 
 Die folgenden Angaben beschreiben die in diesem Leitfaden behandelte Casinomarke. Sie identifizieren oder lizenzieren **nicht** den Herausgeber dieses unabhängigen Informationsportals.
