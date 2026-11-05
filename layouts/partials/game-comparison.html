@@ -1,12 +1,12 @@
 {{ $lang := .Site.Language.Lang }}
 {{ $catalog := site.Data.slot_catalog }}
 {{ $metrics := site.Data.slot_comparison }}
-{{ $missing := "Not published" }}
-{{ if eq $lang "de" }}{{ $missing = "Nicht veröffentlicht" }}{{ else if eq $lang "pl" }}{{ $missing = "Nieopublikowano" }}{{ else if eq $lang "es" }}{{ $missing = "No publicado" }}{{ else if eq $lang "pt" }}{{ $missing = "Não publicado" }}{{ else if eq $lang "ja" }}{{ $missing = "未掲載" }}{{ end }}
+{{ $missing := "Not recorded in comparison data" }}
+{{ if eq $lang "de" }}{{ $missing = "Nicht in den Vergleichsdaten erfasst" }}{{ else if eq $lang "pl" }}{{ $missing = "Nie ujęto w danych porównawczych" }}{{ else if eq $lang "es" }}{{ $missing = "No registrado en los datos comparativos" }}{{ else if eq $lang "pt" }}{{ $missing = "Não registado nos dados comparativos" }}{{ else if eq $lang "ja" }}{{ $missing = "比較データに未記録" }}{{ end }}
 <section class="interactive-tool game-comparison-tool" data-game-comparison
   data-lang="{{ $lang }}"
   data-default-games="bigger-bass-bonanza,book-of-dead"
-  data-missing="{{ if eq $lang "de" }}Nicht veröffentlicht{{ else if eq $lang "en" }}Not published{{ else if eq $lang "pl" }}Nieopublikowano{{ else if eq $lang "es" }}No publicado{{ else if eq $lang "pt" }}Não publicado{{ else }}未掲載{{ end }}"
+  data-missing="{{ if eq $lang "de" }}Nicht in den Vergleichsdaten erfasst{{ else if eq $lang "en" }}Not recorded in comparison data{{ else if eq $lang "pl" }}Nie ujęto w danych porównawczych{{ else if eq $lang "es" }}No registrado en los datos comparativos{{ else if eq $lang "pt" }}Não registado nos dados comparativos{{ else }}比較データに未記録{{ end }}"
   data-vol-high="{{ if eq $lang "de" }}Hoch{{ else if eq $lang "en" }}High{{ else if eq $lang "pl" }}Wysoka{{ else if eq $lang "es" }}Alta{{ else if eq $lang "pt" }}Alta{{ else }}高{{ end }}"
   data-vol-medium="{{ if eq $lang "de" }}Mittel{{ else if eq $lang "en" }}Medium{{ else if eq $lang "pl" }}Średnia{{ else if eq $lang "es" }}Media{{ else if eq $lang "pt" }}Média{{ else }}中{{ end }}"
   data-vol-low="{{ if eq $lang "de" }}Niedrig{{ else if eq $lang "en" }}Low{{ else if eq $lang "pl" }}Niska{{ else if eq $lang "es" }}Baja{{ else if eq $lang "pt" }}Baixa{{ else }}低{{ end }}"
