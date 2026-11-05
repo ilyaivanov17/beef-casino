@@ -459,8 +459,10 @@ async function inspectPage(page, path, expectedCards = null) {
     return row?.innerText || '';
   });
   const staticComparisonOk = staticComparisonResponse?.status() === 200 &&
-    staticEvidenceText.includes('Confirmed by provider') && !staticEvidenceText.includes('Legacy profile value — source unverified');
-  console.log(`${staticComparisonOk ? 'OK' : 'FAIL'} static comparison exposes unverified RTP status without JavaScript`);
+    staticEvidenceText.includes('Confirmed by provider') &&
+    (staticEvidenceText.includes('Checked 2026-11-04') || staticEvidenceText.includes('Checked 2026-11-05')) &&
+    !staticEvidenceText.includes('Legacy profile value — source unverified');
+  console.log(`${staticComparisonOk ? 'OK' : 'FAIL'} static comparison exposes RTP evidence status and review date without JavaScript`);
   if (!staticComparisonOk) failed = true;
   await comparisonStaticPage.close();
 
