@@ -653,6 +653,9 @@
         image: option.dataset.image || '',
         alt: option.dataset.alt || option.dataset.name || '',
         rtp: option.dataset.rtp || '',
+        rtpOptions: option.dataset.rtpOptions || '',
+        rtpMarket: option.dataset.rtpMarket || '',
+        rtpGameId: option.dataset.rtpGameId || '',
         providerSource: option.dataset.providerSource || '',
         providerSourceChecked: option.dataset.providerSourceChecked || '',
         rtpSourceUrl: option.dataset.rtpSourceUrl || '',
@@ -753,7 +756,11 @@
 
       var rows = [
         { key: 'provider', label: labels.provider, value: function (g) { return g.provider || missing; } },
-        { key: 'rtp', label: labels.rtp, value: function (g) { return g.rtp ? numberFormat(Number(g.rtp)) + ' %' : missing; } },
+        { key: 'rtp', label: labels.rtp, value: function (g) {
+          if (g.rtp) return numberFormat(Number(g.rtp)) + ' %';
+          if (g.rtpOptions) return g.rtpOptions.split(',').map(Number).map(numberFormat).join(' / ') + ' %';
+          return missing;
+        } },
         { key: 'volatility', label: labels.volatility, value: function (g) { return g.volatility ? (volatilityLabels[g.volatility] || g.volatility) : missing; } },
         { key: 'stake', label: labels.stake, value: function (g) { return g.minStake !== '' && g.maxStake !== '' && g.stakeCurrency ? currencyAmount(Number(g.minStake), g.stakeCurrency) + ' – ' + currencyAmount(Number(g.maxStake), g.stakeCurrency) : missing; } },
         { key: 'mechanics', label: labels.mechanics, value: function (g) { return g.label || missing; } }
@@ -771,6 +778,13 @@
         selected.forEach(function (game) {
           var cell = appendCell(row, definition.value(game), definition.key === 'rtp' ? 'compare-numeric-cell' : '');
           if (cell.textContent === missing) cell.classList.add('compare-missing-value');
+          if (definition.key === 'rtp' && game.rtpMarket && game.rtpGameId) {
+            var marketLabels = { de: 'Deutschland', en: 'Germany', pl: 'Niemcy', es: 'Alemania', pt: 'Alemanha', ja: 'ドイツ' };
+            var qualifier = document.createElement('small');
+            qualifier.className = 'compare-source-date';
+            qualifier.textContent = (marketLabels[root.getAttribute('data-lang') || 'en'] || 'Germany') + ' · ' + game.rtpGameId;
+            cell.appendChild(qualifier);
+          }
           if (definition.key === 'rtp' && game.rtpStatus === 'conflict') {
             cell.classList.add('compare-source-conflict');
             cell.title = root.getAttribute('data-rtp-conflict') || 'Provider and profile values differ; verify the game configuration.';
@@ -828,7 +842,9 @@
           secondary_reference_only: { de: 'Nur Sekundärquelle', en: 'Secondary reference only', pl: 'Tylko źródło wtórne', es: 'Solo fuente secundaria', pt: 'Apenas fonte secundária', ja: '二次資料のみ' },
           conflict: { de: 'Abweichung – Version prüfen', en: 'Discrepancy — verify version', pl: 'Rozbieżność — sprawdź wersję', es: 'Discrepancia: verifica la versión', pt: 'Divergência — confirme a versão', ja: '相違あり — バージョンを確認' },
           not_published_on_provider_source: { de: 'Auf der geprüften Anbieterseite nicht angegeben', en: 'Not listed on checked provider page', pl: 'Nie podano na sprawdzonej stronie dostawcy', es: 'No figura en la página del proveedor consultada', pt: 'Não consta da página do fornecedor consultada', ja: '確認したプロバイダーのページには記載なし' },
-          legacy_value_unverified: { de: 'Übernommener Profilwert – Quelle nicht verifiziert', en: 'Legacy profile value — source unverified', pl: 'Starsza wartość profilu — źródło niezweryfikowane', es: 'Valor heredado del perfil: fuente sin verificar', pt: 'Valor legado do perfil — fonte não verificada', ja: '既存プロフィール値 — 出典未確認' }
+          legacy_value_unverified: { de: 'Übernommener Profilwert – Quelle nicht verifiziert', en: 'Legacy profile value — source unverified', pl: 'Starsza wartość profilu — źródło niezweryfikowane', es: 'Valor heredado del perfil: fuente sin verificar', pt: 'Valor legado do perfil — fonte não verificada', ja: '既存プロフィール値 — 出典未確認' },
+          multiple_provider_configurations: { de: 'Mehrere RTP-Einstellungen — geladene Version prüfen', en: 'Multiple RTP settings — verify loaded version', pl: 'Kilka wartości RTP — sprawdź uruchomioną wersję', es: 'Varios valores RTP — verifica la versión cargada', pt: 'Vários valores RTP — confirme a versão carregada', ja: '複数のRTP設定 — 起動中のバージョンを確認' },
+          market_specific_provider_value: { de: 'RTP-Wert nur für deutsche Game-ID — Version prüfen', en: 'RTP value for German game ID only — verify version', pl: 'Wartość RTP tylko dla niemieckiego Game ID — sprawdź wersję', es: 'Valor RTP solo para el Game ID alemán — verifica la versión', pt: 'Valor RTP apenas para o Game ID alemão — confirme a versão', ja: 'ドイツ向けGame IDのRTP — バージョンを確認' }
         };
         var statusText = statusLabels[game.rtpStatus];
         if (game.rtpSourceUrl) {
