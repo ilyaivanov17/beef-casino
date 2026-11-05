@@ -53,7 +53,8 @@
               data-image="{{ $imageSrc }}"
               data-alt="{{ $alt }}"
               data-rtp="{{ $metric.rtp | default "" }}"
-              data-rtp-options="{{ delimit $metric.provider_rtp_options "," }}"
+              {{ $providerRtpOptions := $metric.provider_rtp_options | default (slice) }}
+              data-rtp-options="{{ delimit $providerRtpOptions "," }}"
               data-rtp-market="{{ $metric.rtp_market | default "" }}"
               data-rtp-game-id="{{ $metric.rtp_game_id | default "" }}"
               data-provider-source="{{ $metric.provider_source_url | default "" }}"
