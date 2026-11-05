@@ -3,7 +3,7 @@ title: 'Beef Casino: guias de slots, bónus e pagamentos'
 description: 'Informação prática sobre mecânicas de jogo, regras das promoções, pagamentos e segurança da conta.'
 type: page
 seo_title: 'Beef Casino: jogos, condições de bónus e pagamentos | Beef Casino'
-lastmod: '2026-11-03'
+lastmod: '2026-11-05'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -18,7 +18,7 @@ A Beef Casino reúne informação sobre jogos de casino online, slots, ofertas p
 
 ### Perfis profissionais e responsabilidade editorial
 
-Os perfis profissionais públicos são apresentados apenas como referências complementares. Não confirmámos de forma independente se as pessoas mencionadas colaboram atualmente com a Beef Casino ou produzem conteúdos para este site. Também não existe registo de autorização para publicar as respetivas biografias. A presença de um perfil não comprova uma relação profissional, não representa uma recomendação e não significa que a pessoa tenha revisto uma página específica. Os perfis permanecerão fora dos resultados de pesquisa até estas questões serem esclarecidas.
+Os perfis apresentados pertencem a colaboradores editoriais cuja ligação à publicação foi confirmada pela entidade editora e cuja divulgação foi autorizada. A informação resume dados profissionais disponíveis publicamente; não constitui uma auditoria independente de qualificações ou trabalhos anteriores. A inclusão não representa uma recomendação de qualquer operador de jogo, nem comprova testes pessoais de jogos ou a revisão de cada página.
 
 ### O que analisamos nos conteúdos sobre jogos, bónus e pagamentos
 

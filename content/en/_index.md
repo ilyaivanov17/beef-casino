@@ -3,7 +3,7 @@ title: 'Beef Casino: slot guides, bonuses and payment information'
 description: 'Practical context on slot mechanics, promotion rules, payment processes and account safety, with attention to sources and risk.'
 type: page
 seo_title: 'Beef Casino: slot guides, bonus terms and payments | Beef Casino'
-lastmod: '2026-11-03'
+lastmod: '2026-11-05'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -16,7 +16,7 @@ Beef Casino publishes explainers about online casino games, slot mechanics, prom
 
 ### Public profiles and editorial responsibility
 
-Some publicly available professional profiles appear as background references. We have not independently established whether the people named currently work with Beef Casino or contribute to this website, and documented permission to publish their biographies is not on file. Their inclusion should not be read as proof of affiliation, an endorsement or evidence that a particular page has been reviewed by them. The profiles will remain excluded from search indexing until those points have been resolved.
+The profiles presented here belong to editorial contributors whose affiliation has been confirmed by the publisher and whose profile publication has been approved. The information summarises publicly available professional details; it is not an independent audit of qualifications or previous work. Inclusion is not an endorsement of a gambling operator, and it does not establish personal game testing or review of every individual page.
 
 ### What our guides examine
 
