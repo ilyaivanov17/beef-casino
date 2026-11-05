@@ -6,7 +6,7 @@ type: slots
 translationKey: "slot-profile-5-lions-megaways"
 url: "/pt/slots/5-lions-megaways/"
 ogImage: "/images/slots/catalog-5-lions-megaways.webp"
-lastmod: "2026-11-03"
+lastmod: "2026-11-05"
 article_review_status: editorial-review-pending
 
 build:

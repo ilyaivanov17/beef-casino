@@ -6,7 +6,7 @@ type: slots
 translationKey: "slot-profile-wanted-dead-or-a-wild"
 url: "/ja/slots/wanted-dead-or-a-wild/"
 ogImage: "/images/slots/catalog-wanted-dead-or-a-wild.webp"
-lastmod: "2026-11-03"
+lastmod: "2026-11-05"
 article_review_status: editorial-review-pending
 
 build:

@@ -6,7 +6,7 @@ type: slots
 translationKey: "slot-profile-money-train-3"
 url: "/es/slots/money-train-3/"
 ogImage: "/images/slots/catalog-money-train-3.webp"
-lastmod: "2026-11-03"
+lastmod: "2026-11-05"
 article_review_status: editorial-review-pending
 build:
   render: always

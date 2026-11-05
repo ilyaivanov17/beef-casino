@@ -6,7 +6,7 @@ type: slots
 translationKey: "slot-profile-mega-fortune"
 url: "/ja/slots/mega-fortune/"
 ogImage: "/images/slots/catalog-mega-fortune.webp"
-lastmod: "2026-11-03"
+lastmod: "2026-11-05"
 article_review_status: editorial-review-pending
 
 build:
