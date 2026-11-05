@@ -706,6 +706,25 @@ async function inspectPage(page, path, expectedCards = null) {
   }
   if (!localizedVariantOk) failed = true;
 
+  const localizedDecimalCases = [
+    { path: '/slots/immortal-romance/', value: '96,86' },
+    { path: '/pl/slots/immortal-romance/', value: '96,86' },
+    { path: '/es/slots/mega-moolah/', value: '88,12' },
+    { path: '/pt/slots/mega-moolah/', value: '88,12' },
+    { path: '/en/slots/mega-moolah/', value: '88.12' },
+    { path: '/ja/slots/mega-moolah/', value: '88.12' }
+  ];
+  let localizedDecimalOk = true;
+  for (const item of localizedDecimalCases) {
+    const response = await profileEvidencePage.goto('http://127.0.0.1:4173' + item.path, { waitUntil: 'networkidle' });
+    const evidence = profileEvidencePage.locator('[data-slot-rtp-evidence]');
+    const text = await evidence.innerText();
+    const ok = response?.status() === 200 && text.includes(item.value);
+    console.log(`${ok ? 'OK' : 'FAIL'} localized RTP decimal ${item.path} value=${item.value}`);
+    if (!ok) localizedDecimalOk = false;
+  }
+  if (!localizedDecimalOk) failed = true;
+
   const evidenceProfiles = [
     { path: '/en/slots/bonanza/', status: 'conflict', first: '96.10', second: '96.00', source: 'bigtimegaming.com/games/bonanza' },
     { path: '/en/slots/mega-fortune/', status: 'confirmed_on_provider_page', first: '96.60', second: '', source: 'netent.com/games/mega-fortune' },
