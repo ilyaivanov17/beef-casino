@@ -95,7 +95,20 @@
             {{ range $catalog.games }}{{ if in $defaultSlugs .anchor }}<td>{{ .provider | default "—" }}</td>{{ end }}{{ end }}
           </tr>
           <tr><th scope="row">RTP</th>
-            {{ range $catalog.games }}{{ if in $defaultSlugs .anchor }}{{ $metric := index $metrics .anchor | default dict }}<td class="compare-numeric-cell">{{ if $metric.rtp }}{{ printf "%.2f" $metric.rtp }} %{{ else if $metric.provider_rtp_options }}{{ delimit $metric.provider_rtp_options " / " }} %{{ else }}{{ $missing }}{{ end }}{{ if $metric.rtp_market }}<small class="compare-source-date">{{ $metric.rtp_market }} · {{ $metric.rtp_game_id }}</small>{{ end }}</td>{{ end }}{{ end }}
+            {{ range $catalog.games }}{{ if in $defaultSlugs .anchor }}{{ $metric := index $metrics .anchor | default dict }}<td class="compare-numeric-cell">
+              {{- if and $metric.rtp (or (eq $metric.rtp_review_status "confirmed_on_provider_page") (eq $metric.rtp_review_status "conflict") (eq $metric.rtp_review_status "market_specific_provider_value")) -}}
+                {{ printf "%.2f" $metric.rtp }} %
+              {{- else if and $metric.provider_rtp_options (eq $metric.rtp_review_status "multiple_provider_configurations") -}}
+                {{ delimit $metric.provider_rtp_options " / " }} %
+              {{- else if eq $metric.rtp_review_status "secondary_reference_only" -}}
+                <span class="compare-missing-value">{{ if eq $lang "de" }}Nicht beim Anbieter bestätigt{{ else if eq $lang "pl" }}Niepotwierdzone przez dostawcę{{ else if eq $lang "es" }}No confirmado por el proveedor{{ else if eq $lang "pt" }}Não confirmado pelo fornecedor{{ else if eq $lang "ja" }}プロバイダー未確認{{ else }}Not provider-confirmed{{ end }}</span>
+              {{- else if eq $metric.rtp_review_status "legacy_value_unverified" -}}
+                <span class="compare-missing-value">{{ if eq $lang "de" }}Nicht verifizierter Profilwert{{ else if eq $lang "pl" }}Niezweryfikowana starsza wartość{{ else if eq $lang "es" }}Valor heredado sin verificar{{ else if eq $lang "pt" }}Valor legado não verificado{{ else if eq $lang "ja" }}未検証の旧プロフィール値{{ else }}Unverified legacy value{{ end }}</span>
+              {{- else -}}
+                {{ $missing }}
+              {{- end -}}
+              {{ if $metric.rtp_market }}<small class="compare-source-date">{{ $metric.rtp_market }} · {{ $metric.rtp_game_id }}</small>{{ end }}
+            </td>{{ end }}{{ end }}
           </tr>
           <tr><th scope="row">{{ if eq $lang "de" }}Volatilität{{ else if eq $lang "pl" }}Zmienność{{ else if eq $lang "es" }}Volatilidad{{ else if eq $lang "pt" }}Volatilidade{{ else if eq $lang "ja" }}ボラティリティ{{ else }}Volatility{{ end }}</th>
             {{ range $catalog.games }}{{ if in $defaultSlugs .anchor }}{{ $metric := index $metrics .anchor | default dict }}{{ $providerVolatilityLabels := $metric.provider_volatility_label_localized | default dict }}{{ $displayVolatility := $metric.volatility | default (index $providerVolatilityLabels $lang) | default $metric.provider_volatility_label }}<td>{{ if eq $metric.volatility "high" }}{{ if eq $lang "de" }}Hoch{{ else if eq $lang "pl" }}Wysoka{{ else if eq $lang "es" }}Alta{{ else if eq $lang "pt" }}Alta{{ else if eq $lang "ja" }}高{{ else }}High{{ end }}{{ else if eq $metric.volatility "medium" }}{{ if eq $lang "de" }}Mittel{{ else if eq $lang "pl" }}Średnia{{ else if eq $lang "es" }}Media{{ else if eq $lang "pt" }}Média{{ else if eq $lang "ja" }}中{{ else }}Medium{{ end }}{{ else if eq $metric.volatility "low" }}{{ if eq $lang "de" }}Niedrig{{ else if eq $lang "pl" }}Niska{{ else if eq $lang "es" }}Baja{{ else if eq $lang "pt" }}Baixa{{ else if eq $lang "ja" }}低{{ else }}Low{{ end }}{{ else }}{{ $displayVolatility | default $missing }}{{ end }}</td>{{ end }}{{ end }}
