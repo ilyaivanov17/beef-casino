@@ -16,7 +16,7 @@
         {{ range $pages }}
           {{ $page := . }}
           <article class="archive-card">
-            {{ with .Params.image }}<a class="archive-card-image" href="{{ $page.RelPermalink }}"><img src="{{ . | relURL }}" alt="{{ $page.Title }}" loading="lazy"></a>{{ end }}
+            {{ with .Params.image }}<a class="archive-card-image" href="{{ $page.RelPermalink }}"><img src="{{ . | relURL }}" alt="{{ $page.Title }}" width="640" height="360" loading="lazy" decoding="async"></a>{{ end }}
             <div class="archive-card-body">
               {{ with .Date }}<time class="archive-card-date" datetime="{{ .Format "2006-01-02" }}">{{ .Format "2 Jan 2006" }}</time>{{ end }}
               <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
