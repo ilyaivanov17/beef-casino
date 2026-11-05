@@ -3,7 +3,7 @@ title: Legal information and privacy
 description: 'Legal information, privacy, cookies and important details about this informational website.'
 type: page
 seo_title: Legal information and privacy | Beef Casino
-lastmod: '2026-11-02'
+lastmod: '2026-11-05'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -138,23 +138,52 @@ Texts, images and other materials are protected by applicable intellectual-prope
 
 - **Publisher name:** Beef Gaming plc
 
-# Casino operator details — BEEF Casino
+## MGA licence details
+- **Licensee:** Beef Gaming plc
+- **Address:** Level 7 Plaza Business Centre, Bisazza Street, Sliema, SLM 1640, Malta
+- **Licence status:** Licensed
 
-The following details describe the casino brand covered by this guide. They do **not** identify or license the publisher of this independent information website.
+| Licence number | Licence type | Class type | Status |
+|---|---|---|---|
+| MGA/CRP/237/2013 | B2C - Gaming Service Licence | Service (B2C) — A licence to provide a service for the purposes of engaging with end consumers | Licensed |
 
-- **Official casino website:** [beef.casino](https://beef.casino/)
-- **Operator:** GALAKTIKA N.V.
-- **Curaçao company number:** 140803
-- **Registered address stated by the operator:** Scharlooweg 39, Willemstad, Curaçao
-- **Payment processor:** Unionstar Limited, Cyprus, company no. HE 356131; Agias Fylaxeos & Zinonos Rossidi 2, 1st Floor, 3082 Limassol, Cyprus
-- **Player support:** 24/7 live chat; email **help-beef@support.win** (also listed by [Casino City](https://online.casinocity.com/casinos/beef-casino/)); Telegram **[@BEEF_ENsupport_bot](https://t.me/BEEF_ENsupport_bot)**
-- **Telephone:** [+49 10 111 0278](tel:+49101110278) (telephone number confirmed by the site owner).
-- **Products shown on the official site:** slots, live casino, instant games, table games, sports and esports
-- **Minimum age in the terms:** 18+
-- **Territorial restrictions:** the operator’s terms list countries and territories where account creation, deposits or real-money play are prohibited. Read the full current list in the [official terms](https://beef.casino/terms-and-conditions) before registering.
+### Approved game types
 
-This independent website is an informational and comparison portal. It does not accept bets, manage player accounts or process casino deposits and withdrawals. Casino support contacts above are for player-account matters, not editorial or privacy requests to this website.
+**Type 1 Gaming Services**
 
-**Primary sources:** [BEEF Casino terms](https://beef.casino/terms-and-conditions), [official contact page](https://beef.casino/contacts), [official privacy policy](https://beef.casino/privacy-policy). Independent listing for the support email: [Casino City](https://online.casinocity.com/casinos/beef-casino/).
+Approved service providers:
+- Prima Networks Limited — MGA/CRP/926/2021
+- Gameshop Limited — MGA/CRP/981/2022
+- Kambi Malta Limited — MGA/CRP/185/2010
+- LIVEG24 Ltd — MGA/B2B/153/2007
+- Oryx Gaming Limited — MGA/B2B/298/2015
+- IGT Malta Casino Limited — MGA/B2B/168/2007
+- Yggdrasil Gaming Limited — MGA/B2B/230/2012
+- Play'n Go Malta Limited — MGA/B2B/225/2012
+- Evolution Gaming Malta Limited — MGA/CRP/187/2010
+- Relax Gaming Limited — MGA/B2B/246/2013
+- Playtech P.L.C. — MGA/CRP/137/2007
+- Greentube Malta Limited — MGA/CRP/120/2006
+- LNW Gaming Malta Limited — MGA/B2B/112/2004
+- ISB Magma Limited — MGA/B2B/624/2018
+- 1x2 NETWORK MALTA LTD — MGA/CRP/635/2018
+- Arrise Solutions (Malta) Limited — MGA/B2B/317/2016
+- Edict Malta Limited — MGA/B2B/336/2016
+- Push Gaming Malta Limited — MGA/B2B/779/2020
+- Slammer Studios Limited — MGA/B2B/1037/2023
 
-**Last updated: 2 November 2026**
+**Type 2 Gaming Services**
+
+- Kambi Malta Limited — MGA/CRP/185/2010
+
+**Approved vertical:** Fixed Odd Betting, including Live Betting
+
+**Type 3 Gaming Services**
+
+- Arrise Solutions (Malta) Limited — MGA/B2B/317/2016
+
+**Approved vertical:** Peer-to-Peer Bingo or Games
+
+[Official MGA register entry](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN)
+
+**Licence details updated: 5 November 2026**
