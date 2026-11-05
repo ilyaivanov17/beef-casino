@@ -654,6 +654,7 @@
         alt: option.dataset.alt || option.dataset.name || '',
         rtp: option.dataset.rtp || '',
         rtpOptions: option.dataset.rtpOptions || '',
+        rtpVariantContext: option.dataset.rtpVariantContext || '',
         rtpMarket: option.dataset.rtpMarket || '',
         rtpGameId: option.dataset.rtpGameId || '',
         providerSource: option.dataset.providerSource || '',
@@ -874,6 +875,12 @@
         } else {
           cell.textContent = missing;
           cell.classList.add('compare-missing-value');
+        }
+        if (game.rtpVariantContext) {
+          var variantContext = document.createElement('small');
+          variantContext.className = 'compare-source-date';
+          variantContext.textContent = game.rtpVariantContext;
+          cell.appendChild(variantContext);
         }
         if (game.rtpSourceChecked) {
           var reviewed = document.createElement('small');
