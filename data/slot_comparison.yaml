@@ -118,11 +118,14 @@ mega-fortune:
 
 sugar-rush:
   rtp: 96.50
-  rtp_source_type: "secondary_database"
-  rtp_source_url: "https://gulsahonen.com/pages/games"
-  rtp_source_checked: "2026-11-04"
-  rtp_review_status: "secondary_reference_only"
-  rtp_review_note: "SlotInsight secondary database; operator configuration may differ."
+  provider_rtp: 96.50
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://www.pragmaticplay.com/ru/%D0%B8%D0%B3%D1%80%D1%8B/sugar-rush/?curr=BYN&gamelang=ru"
+  rtp_source_checked: "2026-11-05"
+  provider_source_url: "https://www.pragmaticplay.com/ru/%D0%B8%D0%B3%D1%80%D1%8B/sugar-rush/?curr=BYN&gamelang=ru"
+  provider_source_checked: "2026-11-05"
+  rtp_review_status: "confirmed_on_provider_page"
+  rtp_review_note: "Pragmatic Play's official Sugar Rush game page lists RTP at 96.50%; the loaded operator configuration should still be checked because configured versions may differ."
 
 immortal-romance:
   rtp: 96.86
