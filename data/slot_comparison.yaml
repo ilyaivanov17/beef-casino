@@ -70,6 +70,13 @@ starburst:
   provider_source_url: "https://games.evolution.com/slots/starburst/"
   provider_source_checked: "2026-11-04"
   provider_volatility_label: "Low / Mid"
+  provider_volatility_label_localized:
+    de: "Niedrig bis mittel"
+    en: "Low / Mid"
+    pl: "Niska / średnia"
+    es: "Baja / media"
+    pt: "Baixa / média"
+    ja: "低〜中"
   rtp_review_status: "confirmed_on_provider_page"
 the-dog-house:
   source: "https://www.pragmaticplay.com/pl/gry/the-dog-house/"
