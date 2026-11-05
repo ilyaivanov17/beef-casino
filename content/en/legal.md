@@ -61,7 +61,7 @@ Data should be retained only for as long as needed for the purpose or as require
 
 ## 9. Privacy rights
 
-Depending on the law that applies, you may have rights to access, rectify or erase personal data, restrict or object to processing, and request data portability. Where processing is based on consent, it may be withdrawn for the future. No verified contact channel for privacy requests is currently published; the responsible entity and contact details must be added before launch. You may also complain to a competent data-protection authority.
+Depending on the law that applies, you may have rights to access, rectify or erase personal data, restrict or object to processing, and request data portability. Where processing is based on consent, it may be withdrawn for the future. The confirmed official contact address for privacy requests is [info@beef-casino.com](mailto:info@beef-casino.com). No separate privacy or DPO email address is provided. You may also complain to a competent data-protection authority.
 
 ## 10. Updates
 
