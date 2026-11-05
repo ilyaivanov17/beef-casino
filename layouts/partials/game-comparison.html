@@ -5,7 +5,7 @@
 {{ if eq $lang "de" }}{{ $missing = "Nicht in den Vergleichsdaten erfasst" }}{{ else if eq $lang "pl" }}{{ $missing = "Nie ujęto w danych porównawczych" }}{{ else if eq $lang "es" }}{{ $missing = "No registrado en los datos comparativos" }}{{ else if eq $lang "pt" }}{{ $missing = "Não registado nos dados comparativos" }}{{ else if eq $lang "ja" }}{{ $missing = "比較データに未記録" }}{{ end }}
 <section class="interactive-tool game-comparison-tool" data-game-comparison
   data-lang="{{ $lang }}"
-  data-default-games="bigger-bass-bonanza,book-of-dead"
+  data-default-games="starburst,sugar-rush"
   data-missing="{{ if eq $lang "de" }}Nicht in den Vergleichsdaten erfasst{{ else if eq $lang "en" }}Not recorded in comparison data{{ else if eq $lang "pl" }}Nie ujęto w danych porównawczych{{ else if eq $lang "es" }}No registrado en los datos comparativos{{ else if eq $lang "pt" }}Não registado nos dados comparativos{{ else }}比較データに未記録{{ end }}"
   data-vol-high="{{ if eq $lang "de" }}Hoch{{ else if eq $lang "en" }}High{{ else if eq $lang "pl" }}Wysoka{{ else if eq $lang "es" }}Alta{{ else if eq $lang "pt" }}Alta{{ else }}高{{ end }}"
   data-vol-medium="{{ if eq $lang "de" }}Mittel{{ else if eq $lang "en" }}Medium{{ else if eq $lang "pl" }}Średnia{{ else if eq $lang "es" }}Media{{ else if eq $lang "pt" }}Média{{ else }}中{{ end }}"
@@ -77,7 +77,7 @@
     <div class="compare-table-scroll-inner">
       <table class="compare-data-table" aria-label="{{ if eq $lang "de" }}Spielvergleich{{ else if eq $lang "pl" }}Porównanie gier{{ else if eq $lang "es" }}Comparación de juegos{{ else if eq $lang "pt" }}Comparação de jogos{{ else if eq $lang "ja" }}ゲーム比較{{ else }}Game comparison{{ end }}">
         <thead><tr><th scope="col"></th>
-          {{ $defaultSlugs := slice "bigger-bass-bonanza" "book-of-dead" }}
+          {{ $defaultSlugs := slice "starburst" "sugar-rush" }}
           {{ range $catalog.games }}{{ if in $defaultSlugs .anchor }}<th scope="col"><span class="compare-table-game-title">{{ .name }}</span></th>{{ end }}{{ end }}
         </tr></thead>
         <tbody>
