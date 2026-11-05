@@ -604,6 +604,30 @@ async function inspectPage(page, path, expectedCards = null) {
     fruitPartyRows?.evidence?.href === 'https://www.pragmaticplay.com/en/games/fruit-party-slot/';
 
   await compareReset.click();
+  await compareSelect.selectOption('the-dog-house');
+  await compareAdd.click();
+  const dogHouseRows = await readGameRows('The Dog House');
+  const dogHouseConfirmedOk = dogHouseRows?.rtp?.text.includes('96.51') &&
+    dogHouseRows?.evidence?.text.includes('Confirmed on provider page') &&
+    dogHouseRows?.evidence?.href === 'https://www.pragmaticplay.com/pl/gry/the-dog-house/';
+
+  await compareReset.click();
+  await compareSelect.selectOption('wild-west-gold');
+  await compareAdd.click();
+  const wildWestRows = await readGameRows('Wild West Gold');
+  const wildWestConfirmedOk = wildWestRows?.rtp?.text.includes('96.51') &&
+    wildWestRows?.evidence?.text.includes('Confirmed on provider page') &&
+    wildWestRows?.evidence?.href === 'https://www.pragmaticplay.com/en/games/wild-west-gold-slot/';
+
+  await compareReset.click();
+  await compareSelect.selectOption('buffalo-king-megaways');
+  await compareAdd.click();
+  const buffaloKingRows = await readGameRows('Buffalo King Megaways');
+  const buffaloKingConfirmedOk = buffaloKingRows?.rtp?.text.includes('96.52') &&
+    buffaloKingRows?.evidence?.text.includes('Confirmed on provider page') &&
+    buffaloKingRows?.evidence?.href === 'https://www.pragmaticplay.com/en/games/buffalo-king-megaways/';
+
+  await compareReset.click();
   await compareSelect.selectOption('book-of-dead');
   await compareAdd.click();
   const bookOfDeadRows = await readGameRows('Book of Dead');
@@ -642,13 +666,13 @@ async function inspectPage(page, path, expectedCards = null) {
   );
   const conflictCellCount = await comparisonPage.locator('.compare-source-conflict').count();
   await compareReset.click();
-  await compareSelect.selectOption('the-dog-house');
+  await compareSelect.selectOption('book-of-dead');
   await compareAdd.click();
   const missingRtpText = await comparisonPage.evaluate(() => {
     const row = [...document.querySelectorAll('.compare-data-table tbody tr')]
       .find(item => item.querySelector('th')?.textContent.trim() === 'RTP');
     const gameHeading = [...document.querySelectorAll('.compare-data-table thead th')]
-      .findIndex(item => item.textContent.trim() === 'The Dog House');
+      .findIndex(item => item.textContent.trim() === 'Book of Dead');
     return row && gameHeading > 0 ? row.cells[gameHeading].textContent.trim() : '';
   });
   const missingDataOk = missingRtpText === 'Not recorded in comparison data';
@@ -656,7 +680,7 @@ async function inspectPage(page, path, expectedCards = null) {
   const providerAbsenceOk = providerAbsenceEvidence?.some(item =>
     item.text.includes('Not listed on checked provider page') &&
     item.text.includes('Provider page — RTP not listed') &&
-    item.href === 'https://www.pragmaticplay.com/pl/gry/the-dog-house/'
+    item.href === 'https://www.playngo.com/games/book-of-dead'
   );
   await compareReset.click();
   await compareSelect.selectOption('dead-or-alive-2');
@@ -686,10 +710,11 @@ async function inspectPage(page, path, expectedCards = null) {
   const comparisonOk = secondaryEvidenceOk && providerEvidenceOk && sugarOfficialOk && sugarPrecisionOk &&
     conflictStatusOk && conflictCellCount === 1 && missingDataOk && providerAbsenceOk &&
     fiveLionsOk && wantedOptionsOk && moneyTrainOptionsOk && megaFortuneConfirmedOk &&
-    biggerBassConfirmedOk && fruitPartyConfirmedOk && bookOfDeadNoRtpOk &&
+    biggerBassConfirmedOk && fruitPartyConfirmedOk && dogHouseConfirmedOk &&
+    wildWestConfirmedOk && buffaloKingConfirmedOk && bookOfDeadNoRtpOk &&
     immortalRtpHiddenOk && thunderstruckRtpHiddenOk && megaMoolahRtpHiddenOk &&
     verifiedStakeCurrencyOk && legacyStakeHiddenOk && comparisonErrors.length === 0;
-  console.log(`${comparisonOk ? 'OK' : 'FAIL'} interactive RTP/stake evidence secondary=${Boolean(secondaryEvidenceOk)} official=${Boolean(providerEvidenceOk)} SugarRush=${Boolean(sugarOfficialOk)} exact2dp=${sugarPrecisionOk} (${sugarRtp}) conflict=${Boolean(conflictStatusOk)} conflictCells=${conflictCellCount} missingData=${missingDataOk} providerAbsence=${Boolean(providerAbsenceOk)} BiggerBass=${Boolean(biggerBassConfirmedOk)} FruitParty=${Boolean(fruitPartyConfirmedOk)} BookOfDead=${Boolean(bookOfDeadNoRtpOk)} secondaryHidden=${Boolean(immortalRtpHiddenOk && thunderstruckRtpHiddenOk && megaMoolahRtpHiddenOk)} 5Lions=${Boolean(fiveLionsOk)} Wanted=${Boolean(wantedOptionsOk)} MoneyTrain3=${Boolean(moneyTrainOptionsOk)} MegaFortune=${Boolean(megaFortuneConfirmedOk)} verifiedCurrency=${verifiedStakeCurrencyOk} legacyHidden=${legacyStakeHiddenOk} jsErrors=${comparisonErrors.length}`);
+  console.log(`${comparisonOk ? 'OK' : 'FAIL'} interactive RTP/stake evidence secondary=${Boolean(secondaryEvidenceOk)} official=${Boolean(providerEvidenceOk)} SugarRush=${Boolean(sugarOfficialOk)} exact2dp=${sugarPrecisionOk} (${sugarRtp}) conflict=${Boolean(conflictStatusOk)} conflictCells=${conflictCellCount} missingData=${missingDataOk} providerAbsence=${Boolean(providerAbsenceOk)} BiggerBass=${Boolean(biggerBassConfirmedOk)} FruitParty=${Boolean(fruitPartyConfirmedOk)} DogHouse=${Boolean(dogHouseConfirmedOk)} WildWest=${Boolean(wildWestConfirmedOk)} BuffaloKing=${Boolean(buffaloKingConfirmedOk)} BookOfDead=${Boolean(bookOfDeadNoRtpOk)} secondaryHidden=${Boolean(immortalRtpHiddenOk && thunderstruckRtpHiddenOk && megaMoolahRtpHiddenOk)} 5Lions=${Boolean(fiveLionsOk)} Wanted=${Boolean(wantedOptionsOk)} MoneyTrain3=${Boolean(moneyTrainOptionsOk)} MegaFortune=${Boolean(megaFortuneConfirmedOk)} verifiedCurrency=${verifiedStakeCurrencyOk} legacyHidden=${legacyStakeHiddenOk} jsErrors=${comparisonErrors.length}`);
   if (!comparisonOk) failed = true;
   await comparisonPage.close();
 
@@ -775,7 +800,9 @@ async function inspectPage(page, path, expectedCards = null) {
     { path: '/en/slots/bigger-bass-bonanza/', status: 'confirmed_on_provider_page', first: '96.71', second: '', source: 'pragmaticplay.com/en/games/bigger-bass-bonanza' },
     { path: '/en/slots/book-of-dead/', status: 'not_published_on_provider_source', first: '', second: '', source: 'playngo.com/games/book-of-dead', linkText: 'RTP not listed' },
     { path: '/en/slots/fruit-party/', status: 'confirmed_on_provider_page', first: '96.50', second: '', source: 'pragmaticplay.com/en/games/fruit-party-slot' },
-    { path: '/en/slots/the-dog-house/', status: 'not_published_on_provider_source', first: '', second: '', source: 'pragmaticplay.com/pl/gry/the-dog-house', linkText: 'RTP not listed' }
+    { path: '/en/slots/the-dog-house/', status: 'confirmed_on_provider_page', first: '96.51', second: '', source: 'pragmaticplay.com/pl/gry/the-dog-house' },
+    { path: '/en/slots/wild-west-gold/', status: 'confirmed_on_provider_page', first: '96.51', second: '', source: 'pragmaticplay.com/en/games/wild-west-gold-slot' },
+    { path: '/en/slots/buffalo-king-megaways/', status: 'confirmed_on_provider_page', first: '96.52', second: '', source: 'pragmaticplay.com/en/games/buffalo-king-megaways' }
   ];
   let evidenceProfileStatesOk = true;
   for (const item of evidenceProfiles) {
