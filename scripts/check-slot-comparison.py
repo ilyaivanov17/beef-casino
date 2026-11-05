@@ -210,6 +210,13 @@ def main() -> int:
                 error(errors, slug, "legacy unverified status requires a checked date")
             if not str(metric.get("rtp_review_note", "")).strip():
                 error(errors, slug, "legacy unverified status requires an explanatory rtp_review_note")
+            # A provider page may support game identification or mechanics without
+            # supporting the legacy RTP figure. Require that scope to be explicit.
+            if metric.get("provider_source_url"):
+                if not valid_date(metric.get("provider_source_checked")):
+                    error(errors, slug, "legacy provider source requires provider_source_checked")
+                if metric.get("provider_source_scope") not in VALID_NON_RTP_PROVIDER_SCOPES:
+                    error(errors, slug, "legacy provider source must declare a non-RTP evidence scope")
 
         elif status == "not_published_on_provider_source":
             if has_rtp or metric.get("provider_rtp") is not None:
