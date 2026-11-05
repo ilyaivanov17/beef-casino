@@ -38,8 +38,8 @@ book-of-dead:
   stake_review_note: "Legacy profile limits are retained for reference, but their currency is not documented by the recorded source. The comparison tool will not display an assumed currency."
   source: /slots/book-of-dead/
   checked: "2026-11-01"
-  provider_source_url: "https://www.playngo.com/games/rich-wilde-and-the-book-of-dead"
-  provider_source_checked: "2026-11-04"
+  provider_source_url: "https://www.playngo.com/games/book-of-dead"
+  provider_source_checked: "2026-11-05"
   provider_source_scope: "mechanics_only"
   rtp_source_type: "legacy_profile_record"
   rtp_review_status: "legacy_value_unverified"
@@ -63,8 +63,8 @@ fruit-party:
   stake_review_note: "Legacy profile limits are retained for reference, but their currency is not documented by the recorded source. The comparison tool will not display an assumed currency."
   source: /slots/fruit-party/
   checked: "2026-11-01"
-  provider_source_url: "https://www.pragmaticplay.com/en/news/pragmatic-play-gets-summer-started-with-fruit-party/"
-  provider_source_checked: "2026-11-04"
+  provider_source_url: "https://www.pragmaticplay.com/en/games/fruit-party-slot/"
+  provider_source_checked: "2026-11-05"
   provider_source_scope: "mechanics_only"
   rtp_source_type: "legacy_profile_record"
   rtp_review_status: "legacy_value_unverified"
