@@ -157,7 +157,10 @@ immortal-romance:
   rtp_source_url: "https://luggo25.com/tools/rtp-database/"
   rtp_source_checked: "2026-11-04"
   rtp_review_status: "secondary_reference_only"
-  rtp_review_note: "Secondary RTP database; operator configuration may differ."
+  rtp_review_note: "A secondary RTP database lists 96.86%. Stormcraft Studios' official page for the original Immortal Romance documents the game and its free-spins features but does not state RTP; the secondary figure is not confirmed by the provider and may not match every operator configuration."
+  provider_source_url: "https://stormcraftstudios.com/immortal-romance-1/"
+  provider_source_checked: "2026-11-05"
+  provider_source_scope: "mechanics_only"
 
 5-lions-megaways:
   provider_rtp_options:
@@ -265,7 +268,10 @@ mega-moolah:
   rtp_source_url: "https://gulsahonen.com/pages/games"
   rtp_source_checked: "2026-11-04"
   rtp_review_status: "secondary_reference_only"
-  rtp_review_note: "SlotInsight secondary database; progressive jackpot configuration may affect displayed return."
+  rtp_review_note: "SlotInsight secondary database lists 88.12%. Games Global's official portfolio lists Mega Moolah as a progressive-jackpot title but does not publish RTP, jackpot contribution or the operator's loaded configuration on that page; the secondary figure is not provider-confirmed."
+  provider_source_url: "https://www.gamesglobal.com/Products"
+  provider_source_checked: "2026-11-05"
+  provider_source_scope: "portfolio_listing_only"
 
 dead-or-alive-2:
   rtp: 96.80
