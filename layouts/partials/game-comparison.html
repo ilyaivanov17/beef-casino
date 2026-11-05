@@ -59,7 +59,7 @@
               data-rtp-game-id="{{ $metric.rtp_game_id | default "" }}"
               data-provider-source="{{ $metric.provider_source_url | default "" }}"
               data-provider-source-checked="{{ $metric.provider_source_checked | default "" }}"
-              data-rtp-source-url="{{ if $metric.rtp_source_url }}{{ $metric.rtp_source_url }}{{ else if or (eq $metric.rtp_review_status "confirmed_on_provider_page") (eq $metric.rtp_review_status "conflict") (eq $metric.rtp_review_status "multiple_provider_configurations") (eq $metric.rtp_review_status "market_specific_provider_value") }}{{ $metric.provider_source_url }}{{ end }}"
+              data-rtp-source-url="{{ if $metric.rtp_source_url }}{{ $metric.rtp_source_url }}{{ else if or (eq $metric.rtp_review_status "confirmed_on_provider_page") (eq $metric.rtp_review_status "conflict") (eq $metric.rtp_review_status "not_published_on_provider_source") (eq $metric.rtp_review_status "multiple_provider_configurations") (eq $metric.rtp_review_status "market_specific_provider_value") (eq $metric.rtp_review_status "legacy_value_unverified") }}{{ $metric.provider_source_url }}{{ end }}"
               data-rtp-source-checked="{{ $metric.rtp_source_checked | default $metric.provider_source_checked | default "" }}"
               data-rtp-status="{{ $metric.rtp_review_status | default "" }}"
               data-volatility="{{ $displayVolatility | default "" }}"
