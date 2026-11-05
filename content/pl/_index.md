@@ -2,7 +2,7 @@
 title: 'Beef Casino: przewodniki po slotach, bonusach i płatnościach'
 description: 'Wyjaśniamy mechanikę gier, zasady promocji, przebieg płatności i kwestie bezpieczeństwa konta.'
 type: page
-seo_title: Beef Casino — informacje o grach, bonusach i płatnościach | Beef Casino
+seo_title: 'Beef Casino: sloty, bonusy i płatności'
 lastmod: '2026-11-05'
 article_review_status: editorial-review-pending
 build:

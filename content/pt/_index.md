@@ -2,7 +2,7 @@
 title: 'Beef Casino: guias de slots, bónus e pagamentos'
 description: 'Informação prática sobre mecânicas de jogo, regras das promoções, pagamentos e segurança da conta.'
 type: page
-seo_title: 'Beef Casino: jogos, condições de bónus e pagamentos | Beef Casino'
+seo_title: 'Beef Casino: slots, bónus e pagamentos'
 lastmod: '2026-11-05'
 article_review_status: editorial-review-pending
 build:

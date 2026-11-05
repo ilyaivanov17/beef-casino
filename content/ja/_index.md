@@ -2,7 +2,7 @@
 title: 'Beef Casino：スロット・ボーナス・決済情報ガイド'
 description: 'ゲームの仕組み、プロモーション条件、入出金の流れ、アカウント保護について整理して解説します。'
 type: page
-seo_title: 'Beef Casino：ゲーム・ボーナス条件・決済情報 | Beef Casino'
+seo_title: 'Beef Casino：スロット・ボーナス・支払いガイド'
 lastmod: '2026-11-05'
 article_review_status: editorial-review-pending
 build:

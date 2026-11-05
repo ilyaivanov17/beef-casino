@@ -2,7 +2,7 @@
 title: 'Beef Casino: Informationen zu Slots, Boni und Zahlungen'
 description: 'Einordnung von Spielautomaten, Bonusbedingungen und Zahlungsmethoden – mit Hinweisen zu Quellen, Risiken und Kontosicherheit.'
 type: page
-seo_title: 'Beef Casino: Slot-Guides, Bonusbedingungen und Zahlungen | Beef Casino'
+seo_title: 'Beef Casino: Slot-Guides, Boni & Zahlungen'
 lastmod: '2026-11-05'
 article_review_status: editorial-review-pending
 build:
