@@ -102,12 +102,14 @@ wild-west-gold:
 
 starlight-princess:
   rtp: 96.50
-  rtp_source_type: "secondary_database"
-  rtp_source_url: "https://gulsahonen.com/pages/games"
-  rtp_source_checked: "2026-11-04"
-  rtp_review_status: "secondary_reference_only"
-  rtp_review_note: "SlotInsight secondary database; provider-specific configuration not independently confirmed."
-
+  provider_rtp: 96.50
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://www.pragmaticplay.com/en/games/starlight-princess/"
+  rtp_source_checked: "2026-11-05"
+  provider_source_url: "https://www.pragmaticplay.com/en/games/starlight-princess/"
+  provider_source_checked: "2026-11-05"
+  rtp_review_status: "confirmed_on_provider_page"
+  rtp_review_note: "Pragmatic Play's official Starlight Princess page lists RTP at 96.50%; confirm the exact configuration in the loaded operator version."
 mega-fortune:
   rtp: 96.60
   rtp_source_type: "secondary_database"
@@ -168,37 +170,45 @@ thunderstruck-ii:
   rtp_review_note: "SlotInsight secondary database; operator configuration may differ."
 
 fruit-party-2:
-  rtp: 96.50
-  rtp_source_type: "secondary_database"
-  rtp_source_url: "https://gulsahonen.com/pages/games"
-  rtp_source_checked: "2026-11-04"
-  rtp_review_status: "secondary_reference_only"
-  rtp_review_note: "SlotInsight secondary database; operator configuration may differ."
-
+  rtp: 96.53
+  provider_rtp: 96.53
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://www.pragmaticplay.com/en/games/fruit-party-2/"
+  rtp_source_checked: "2026-11-05"
+  provider_source_url: "https://www.pragmaticplay.com/en/games/fruit-party-2/"
+  provider_source_checked: "2026-11-05"
+  rtp_review_status: "confirmed_on_provider_page"
+  rtp_review_note: "Pragmatic Play's official Fruit Party 2 page lists RTP at 96.53%. This primary source supersedes an older secondary-database reference of 96.50%; verify the loaded operator configuration."
 gates-of-olympus:
   rtp: 96.50
-  rtp_source_type: "secondary_database"
-  rtp_source_url: "https://slotfactsheet.co.uk/slots/"
-  rtp_source_checked: "2026-11-04"
-  rtp_review_status: "secondary_reference_only"
-  rtp_review_note: "Secondary fact sheet; operator configuration may differ."
-
+  provider_rtp: 96.50
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://www.pragmaticplay.com/en/games/gates-of-olympus/"
+  rtp_source_checked: "2026-11-05"
+  provider_source_url: "https://www.pragmaticplay.com/en/games/gates-of-olympus/"
+  provider_source_checked: "2026-11-05"
+  rtp_review_status: "confirmed_on_provider_page"
+  rtp_review_note: "Pragmatic Play's original Gates of Olympus page lists RTP at 96.50%; this record is not Gates of Olympus 2500 or Fortune of Olympus. Confirm the loaded operator configuration."
 sweet-bonanza:
   rtp: 96.48
-  rtp_source_type: "secondary_database"
-  rtp_source_url: "https://gulsahonen.com/pages/games"
-  rtp_source_checked: "2026-11-04"
-  rtp_review_status: "secondary_reference_only"
-  rtp_review_note: "SlotInsight secondary database; operator configuration may differ."
-
+  provider_rtp: 96.48
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://www.pragmaticplay.com/en/games/sweet-bonanza-slot/"
+  rtp_source_checked: "2026-11-05"
+  provider_source_url: "https://www.pragmaticplay.com/en/games/sweet-bonanza-slot/"
+  provider_source_checked: "2026-11-05"
+  rtp_review_status: "confirmed_on_provider_page"
+  rtp_review_note: "Pragmatic Play's official Sweet Bonanza page lists RTP at 96.48%; confirm the exact configuration in the loaded operator version."
 wolf-gold:
   rtp: 96.01
-  rtp_source_type: "secondary_database"
-  rtp_source_url: "https://slotfactsheet.co.uk/slots/"
-  rtp_source_checked: "2026-11-04"
-  rtp_review_status: "secondary_reference_only"
-  rtp_review_note: "Secondary fact sheet; operator configuration may differ."
-
+  provider_rtp: 96.01
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://www.pragmaticplay.com/en/games/wolf-gold-slot/"
+  rtp_source_checked: "2026-11-05"
+  provider_source_url: "https://www.pragmaticplay.com/en/games/wolf-gold-slot/"
+  provider_source_checked: "2026-11-05"
+  rtp_review_status: "confirmed_on_provider_page"
+  rtp_review_note: "Pragmatic Play's official Wolf Gold page lists RTP at 96.01%; confirm the exact configuration in the loaded operator version."
 mega-moolah:
   rtp: 88.12
   rtp_source_type: "secondary_database"
