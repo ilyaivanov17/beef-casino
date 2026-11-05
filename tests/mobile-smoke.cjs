@@ -709,7 +709,7 @@ async function inspectPage(page, path, expectedCards = null) {
   const evidenceProfiles = [
     { path: '/en/slots/bonanza/', status: 'conflict', first: '96.10', second: '96.00', source: 'bigtimegaming.com/games/bonanza' },
     { path: '/en/slots/mega-fortune/', status: 'confirmed_on_provider_page', first: '96.60', second: '', source: 'netent.com/games/mega-fortune' },
-    { path: '/en/slots/immortal-romance/', status: 'secondary_reference_only', first: '96.86', second: '', source: 'luggo25.com/tools/rtp-database', additionalSource: 'stormcraftstudios.com/immortal-romance-1', linkText: 'Secondary reference', additionalLinkText: 'does not verify RTP' },
+    { path: '/en/slots/immortal-romance/', status: 'secondary_reference_only', first: '96.86', second: '', source: 'luggo25.com/tools/rtp-database', additionalSource: 'stormcraftstudios.com/immortal-romance-1', linkText: 'secondary reference', additionalLinkText: 'does not verify RTP' },
     { path: '/en/slots/mega-moolah/', status: 'secondary_reference_only', first: '88.12', second: '', source: 'gulsahonen.com/pages/games', additionalSource: 'gamesglobal.com/Products', additionalLinkText: 'does not verify RTP' },
     { path: '/en/slots/5-lions-megaways/', status: 'multiple_provider_configurations', first: '96.50', second: '95.52', source: 'pragmaticplay.com/br/jogos/5-lions-megaways', additionalSource: 'pragmaticplay.com/id/permainan/5-lions-megaways', context: 'Brazil page lists 96.50%; its Indonesian page lists 95.52%' },
     { path: '/en/slots/wanted-dead-or-a-wild/', status: 'multiple_provider_configurations', first: '96.38', second: '94.55', source: 'hacksawgaming.com/games/wanted-dead-or-a-wild' },
