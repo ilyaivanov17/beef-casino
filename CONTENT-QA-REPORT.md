@@ -6,12 +6,16 @@ Last reconciled: 2026-11-05
 
 - Six configured locales: de, en, pl, es, pt and ja.
 - The catalogue contains 35 games, and all 35 have a provider name recorded. This does not mean every game has a complete or independently verified comparison record.
-- The comparison dataset contains 23 game records as of this review: 8 RTP values marked as confirmed on a provider page, 7 secondary-source references, 1 unresolved source/profile conflict, 3 legacy profile values without a traceable RTP source, and 4 records whose checked provider page does not publish RTP.
-- Twelve catalogue titles currently have no dedicated record in the comparison dataset. Missing values must remain blank until a source supports them; do not infer RTP, volatility or stake limits from similar games.
+- The comparison dataset contains 32 game records as of this review: 13 RTP values marked as confirmed on a provider page, 7 secondary-source references, 1 unresolved source/profile conflict, 3 legacy profile values without a traceable RTP source, and 8 records whose checked provider source does not publish a single RTP value.
+- Three titles are not yet represented in the comparison dataset: Le Bandit, Razor Shark and Temple Tumble. Their provider pages expose multiple or market-specific RTP configurations; do not collapse those into a universal scalar until the tool can represent the configuration scope accurately.
+- The dataset contains 24 displayed RTP values. All 35 games have provider names, but that must not be confused with complete or verified game data.
+- Nine comparison records contain numeric stake limits. Five have a provider-confirmed EUR currency. Four legacy ranges have no documented currency and are deliberately withheld from the user-facing comparison until their units are verified.
+- Missing values must remain blank until a source supports them; do not infer RTP, volatility, currency or stake limits from similar games.
 - The Portuguese and Japanese game-comparison guides were expanded on 2026-11-05 to cover the same core technical topics as the other localized guides.
 - A structural coverage check now runs in production CI for all six guide locales. It checks numbered-section coverage, FAQ presence and core references. It does not assess factual correctness, translation fluency, originality or expert approval.
 - The Starburst provider volatility label is retained as the source's original "Low / Mid" value and rendered in the user's selected site language.
 - The comparison table exposes RTP evidence status and its review date in static HTML as well as in the interactive table.
+- Stake ranges are displayed only when the source-backed currency is explicit. The automated comparison check rejects ranges without either a verified currency and source date or an explicit currency-unverified status.
 - File presence and valid front matter do not establish factual accuracy, translation quality, author approval or publication readiness.
 - Expert-guide content retains `editorial-review-pending` status where specified. Native-language review is still required.
 - The editorial verification checklist is a review aid, not evidence that underlying claims have been checked against primary sources.
@@ -19,10 +23,11 @@ Last reconciled: 2026-11-05
 
 ## Technical checks
 
-The latest GitHub Actions run [41992209816](https://github.com/ilyaivanov17/beef-casino/actions/runs/41992209816) passed for commit `bc040cca21402926b4699f94171e059dc545995c`:
+The latest GitHub Actions run [41993657276](https://github.com/ilyaivanov17/beef-casino/actions/runs/41993657276) passed for commit `126937988ee48ce3fd113dc64c3696cbe574fb6c`:
 
 - Content and SEO validation.
 - Localized expert-guide structural coverage check.
+- RTP evidence, provider-source scope and stake-currency validation.
 - Hugo production build.
 - Generated sitemap validation.
 - Canonical, hreflang and public-indexing tag validation.
