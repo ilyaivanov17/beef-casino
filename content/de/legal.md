@@ -97,13 +97,6 @@ Die Cookie-Hinweise werden aktualisiert, wenn weitere Technologien eingebunden w
 
 Cookies können erforderlich sein, damit eine Website Sitzungen verwaltet, Einstellungen speichert oder misst, welche Bereiche genutzt werden. Nicht notwendige Analyse- oder Marketingtechnologien sollten entsprechend der geltenden Einwilligungsregeln behandelt werden. Die konkreten Kategorien hängen von der tatsächlichen Implementierung ab; die Cookie-Einstellungen der Website sollten die eingesetzten Kategorien korrekt benennen.
 
-| Kategorie | Typischer Zweck | Umgang |
-|---|---|---|
-| Notwendig | Anmeldung, Sicherheit und Grundfunktionen | Können für den Dienst erforderlich sein |
-| Präferenzen | Sprache und Darstellung merken | Nur gemäß angezeigter Auswahl |
-| Analyse | Nutzung und Fehler besser verstehen | Einwilligung beachten, soweit erforderlich |
-| Marketing | Kampagnen oder Werbung zuordnen | Nur nach geltenden Einwilligungsregeln |
-
 Du kannst Cookies meist im Browser löschen oder blockieren; dadurch funktionieren manche Funktionen möglicherweise nicht mehr. Die aktuelle Cookie-Erklärung und das Einwilligungsfenster sollten gemeinsam erklären, welche Technologien eingesetzt werden und wie sich eine Auswahl ändern lässt.
 
 ---
@@ -142,14 +135,6 @@ Links zu externen Websites werden als weiterführende Quellen oder Angebote bere
 
 Texte, Bilder und sonstige Inhalte unterliegen den jeweils anwendbaren Schutzrechten. Eine Nutzung außerhalb der gesetzlich erlaubten Grenzen bedarf der Zustimmung der zuständigen Rechteinhaber.
 
-## Angaben zum Herausgeber und zur MGA-Lizenz
-
-- **Name des Herausgebers:** Beef Gaming plc
-- **Lizenz:** Malta Gaming Authority (MGA), **MGA/CRP/237/2013**
-- **Status im MGA-Register:** `Licensed` — aktiv
-- **Offizielles MGA-Register:** [Lizenzdatensatz öffnen](https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN)
-
-Der verlinkte Registereintrag führt als Lizenznehmer **LeoVegas Gaming plc** und nennt unter anderem leovegas.com, expekt.com, royalpanda.com und gogocasino.com. Beef Gaming plc und beef.casino sind dort nicht aufgeführt. Der Status `Licensed` bezieht sich auf den Registereintrag; eine Lizenzzuordnung zu Beef Gaming plc oder beef.casino ist damit nicht bestätigt.
 
 # Angaben zum Casino-Betreiber — BEEF Casino
 
@@ -165,8 +150,6 @@ Die folgenden Angaben beschreiben die in diesem Leitfaden behandelte Casinomarke
 - **Angebot laut offizieller Website:** Slots, Live-Casino, Instant Games, Tischspiele, Sport und E-Sport
 - **Mindestalter laut Bedingungen:** 18 Jahre
 - **Gebietsbeschränkungen:** Die Bedingungen nennen Länder und Gebiete, in denen Registrierung, Einzahlungen oder Echtgeldspiel untersagt sind. Lies vor einer Registrierung die vollständige aktuelle Liste in den [offiziellen Bedingungen](https://beef.casino/terms-and-conditions).
-
-Die oben aufgeführte MGA-Registerangabe bestätigt keine deutsche Glücksspielerlaubnis für Beef Casino. Für Deutschland ist die [offizielle Whitelist der GGL](https://www.gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) maßgeblich. Prüfe dort den konkreten Anbieter, die Domain und das jeweilige Glücksspielangebot.
 
 Diese unabhängige Website ist ein Informations- und Vergleichsportal. Sie nimmt keine Einsätze an, führt keine Spielerkonten und verarbeitet keine Casino-Ein- oder Auszahlungen. Die oben genannten Support-Kontakte sind für Spieler-Kontoanliegen gedacht, nicht für redaktionelle oder datenschutzbezogene Anfragen an diese Website.
 
