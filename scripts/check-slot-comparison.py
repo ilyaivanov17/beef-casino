@@ -251,6 +251,16 @@ def main() -> int:
                 error(errors, slug, "multiple-configuration status requires provider_source_checked and rtp_source_checked")
             if not str(metric.get("rtp_review_note", "")).strip():
                 error(errors, slug, "multiple-configuration status requires an explanatory rtp_review_note")
+            variant_context = metric.get("rtp_variant_context")
+            if metric.get("provider_source_url") != metric.get("rtp_source_url") and not isinstance(variant_context, dict):
+                error(errors, slug, "different provider RTP source URLs require localized rtp_variant_context")
+            if variant_context is not None:
+                if not isinstance(variant_context, dict):
+                    error(errors, slug, "rtp_variant_context must be a localized mapping")
+                else:
+                    for language in ("de", "en", "pl", "es", "pt", "ja"):
+                        if not str(variant_context.get(language, "")).strip():
+                            error(errors, slug, f"rtp_variant_context requires non-empty {language} text")
 
         elif status == "market_specific_provider_value":
             if rtp is None or provider_rtp is None or rtp != provider_rtp:
