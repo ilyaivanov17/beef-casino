@@ -360,3 +360,57 @@ pirots-4:
   provider_source_scope: "mechanics_only"
   rtp_review_status: "not_published_on_provider_source"
   rtp_review_note: "ELK Studios' checked Pirots 4 page documents the grid, CollectR mechanic and bonus features, but does not publish an RTP value on that page."
+
+le-bandit:
+  provider_rtp_options:
+    - 96.34
+    - 94.23
+    - 92.17
+    - 88.36
+  provider_volatility_label: "3 / 5"
+  source: /slots/le-bandit/
+  checked: "2026-11-05"
+  provider_source_url: "https://www.hacksawgaming.com/games/le-bandit"
+  provider_source_checked: "2026-11-05"
+  provider_source_scope: "game_details_and_multiple_rtp_values"
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://www.hacksawgaming.com/games/le-bandit"
+  rtp_source_checked: "2026-11-05"
+  rtp_review_status: "multiple_provider_configurations"
+  rtp_review_note: "Hacksaw Gaming's official page lists four RTP values (96.34%, 94.23%, 92.17% and 88.36%) and volatility 3/5. The page does not identify which RTP is loaded by a specific operator; check the game's own help or loading screen."
+
+razor-shark:
+  provider_rtp_options:
+    - 96.70
+    - 94.06
+  volatility: high
+  source: /slots/razor-shark/
+  checked: "2026-11-05"
+  provider_source_url: "https://www.pushgaming.com/games/razor-shark.html"
+  provider_source_checked: "2026-11-05"
+  provider_source_scope: "game_details_and_multiple_rtp_values"
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://www.pushgaming.com/games/razor-shark.html"
+  rtp_source_checked: "2026-11-05"
+  rtp_review_status: "multiple_provider_configurations"
+  rtp_review_note: "Push Gaming explicitly states that Razor Shark RTP may vary by casino and lists 96.70% and 94.06%. The operator's user panel or the game's loading screen identifies the active setting."
+
+temple-tumble:
+  rtp: 90.00
+  provider_rtp: 90.00
+  rtp_market: "Germany"
+  rtp_game_id: "templetumble_90"
+  min_stake: 0.20
+  max_stake: 100.00
+  stake_currency: "EUR"
+  stake_review_status: "confirmed_on_provider_page"
+  source: /slots/temple-tumble/
+  checked: "2026-11-05"
+  provider_source_url: "https://www.relax-gaming.com/products/casino/templetumble"
+  provider_source_checked: "2026-11-05"
+  provider_source_scope: "market_specific_game_details"
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://www.relax-gaming.com/products/casino/templetumble"
+  rtp_source_checked: "2026-11-05"
+  rtp_review_status: "market_specific_provider_value"
+  rtp_review_note: "Relax Gaming lists 90% for the German Game ID templetumble_90 and also lists an alternative UK Game ID templetumble_92 without publishing an RTP for that UK ID on the page. Do not apply the German 90% value to the UK version or another configuration."
