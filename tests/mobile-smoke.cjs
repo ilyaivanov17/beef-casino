@@ -507,13 +507,13 @@ async function inspectPage(page, path, expectedCards = null) {
   const compareSelect = comparisonPage.locator('[data-compare-select]');
   const compareAdd = comparisonPage.locator('[data-compare-add]');
   const compareReset = comparisonPage.locator('[data-compare-reset]');
-  await compareSelect.selectOption('mega-fortune');
+  await compareSelect.selectOption('immortal-romance');
   await compareAdd.click();
   const sourcedEvidence = await readEvidence();
   const secondaryEvidenceOk = sourcedEvidence?.some(item =>
     item.text.includes('Secondary reference only') &&
     item.text.includes('Checked 2026-11-04') &&
-    item.href === 'https://gulsahonen.com/pages/games'
+    item.href === 'https://luggo25.com/tools/rtp-database/'
   );
   const providerEvidenceOk = sourcedEvidence?.some(item =>
     item.text.includes('Confirmed on provider page') &&
@@ -530,7 +530,59 @@ async function inspectPage(page, path, expectedCards = null) {
       .findIndex(item => item.textContent.trim() === 'Sugar Rush');
     return row && gameHeading > 0 ? row.cells[gameHeading].textContent.trim() : '';
   });
-  const sugarPrecisionOk = /96\.50\s*%/.test(sugarRtp);
+  const sugarPrecisionOk = /96\\.50\\s*%/.test(sugarRtp);
+
+  const readGameRows = gameName => comparisonPage.evaluate(name => {
+    const headerIndex = [...document.querySelectorAll('.compare-data-table thead th')]
+      .findIndex(item => item.textContent.trim() === name);
+    if (headerIndex < 1) return null;
+    const readRow = label => {
+      const row = [...document.querySelectorAll('.compare-data-table tbody tr')]
+        .find(item => item.querySelector('th')?.textContent.trim() === label);
+      const cell = row?.cells[headerIndex];
+      return cell ? { text: cell.innerText, href: cell.querySelector('a')?.href || '' } : null;
+    };
+    return {
+      rtp: readRow('RTP'),
+      provider: readRow('Provider information'),
+      evidence: readRow('RTP evidence')
+    };
+  }, gameName);
+
+  await compareReset.click();
+  await compareSelect.selectOption('5-lions-megaways');
+  await compareAdd.click();
+  const fiveLionsRows = await readGameRows('5 Lions Megaways');
+  const fiveLionsOk = fiveLionsRows?.rtp?.text.includes('96.50') &&
+    fiveLionsRows?.rtp?.text.includes('95.52') &&
+    fiveLionsRows?.provider?.href === 'https://www.pragmaticplay.com/br/jogos/5-lions-megaways/' &&
+    fiveLionsRows?.evidence?.href === 'https://www.pragmaticplay.com/id/permainan/5-lions-megaways/' &&
+    fiveLionsRows?.evidence?.text.includes('Multiple RTP settings — verify loaded version');
+
+  await compareReset.click();
+  await compareSelect.selectOption('wanted-dead-or-a-wild');
+  await compareAdd.click();
+  const wantedRows = await readGameRows('Wanted Dead or a Wild');
+  const wantedOptionsOk = ['96.38', '94.55', '92.33', '88.42'].every(value => wantedRows?.rtp?.text.includes(value)) &&
+    wantedRows?.evidence?.text.includes('Multiple RTP settings — verify loaded version');
+
+  await compareReset.click();
+  await compareSelect.selectOption('money-train-3');
+  await compareAdd.click();
+  const moneyTrainRows = await readGameRows('Money Train 3');
+  const moneyTrainOptionsOk = moneyTrainRows?.rtp?.text.includes('90.00') &&
+    moneyTrainRows?.rtp?.text.includes('94.00') &&
+    moneyTrainRows?.evidence?.href === 'https://www.relax-gaming.com/products/casino/moneytrain3';
+
+  await compareReset.click();
+  await compareSelect.selectOption('mega-fortune');
+  await compareAdd.click();
+  const megaFortuneRows = await readGameRows('Mega Fortune');
+  const megaFortuneConfirmedOk = megaFortuneRows?.rtp?.text.includes('96.60') &&
+    megaFortuneRows?.evidence?.text.includes('Confirmed on provider page') &&
+    megaFortuneRows?.evidence?.href === 'https://netent.com/games/mega-fortune' &&
+    megaFortuneRows?.provider?.href === 'https://netent.com/games/mega-fortune';
+
   await compareReset.click();
   await compareSelect.selectOption('bonanza');
   await compareAdd.click();
@@ -594,8 +646,9 @@ async function inspectPage(page, path, expectedCards = null) {
 
   const comparisonOk = secondaryEvidenceOk && providerEvidenceOk && sugarOfficialOk && sugarPrecisionOk &&
     conflictStatusOk && conflictCellCount === 1 && missingDataOk && providerAbsenceOk &&
-    legacyRtpEvidenceOk && verifiedStakeCurrencyOk && legacyStakeHiddenOk && comparisonErrors.length === 0;
-  console.log(`${comparisonOk ? 'OK' : 'FAIL'} interactive RTP/stake evidence secondary=${Boolean(secondaryEvidenceOk)} official=${Boolean(providerEvidenceOk)} SugarRush=${Boolean(sugarOfficialOk)} exact2dp=${sugarPrecisionOk} (${sugarRtp}) conflict=${Boolean(conflictStatusOk)} conflictCells=${conflictCellCount} missingData=${missingDataOk} providerAbsence=${Boolean(providerAbsenceOk)} legacyRtpLink=${Boolean(legacyRtpEvidenceOk)} verifiedCurrency=${verifiedStakeCurrencyOk} legacyHidden=${legacyStakeHiddenOk} jsErrors=${comparisonErrors.length}`);
+    legacyRtpEvidenceOk && fiveLionsOk && wantedOptionsOk && moneyTrainOptionsOk &&
+    megaFortuneConfirmedOk && verifiedStakeCurrencyOk && legacyStakeHiddenOk && comparisonErrors.length === 0;
+  console.log(`${comparisonOk ? 'OK' : 'FAIL'} interactive RTP/stake evidence secondary=${Boolean(secondaryEvidenceOk)} official=${Boolean(providerEvidenceOk)} SugarRush=${Boolean(sugarOfficialOk)} exact2dp=${sugarPrecisionOk} (${sugarRtp}) conflict=${Boolean(conflictStatusOk)} conflictCells=${conflictCellCount} missingData=${missingDataOk} providerAbsence=${Boolean(providerAbsenceOk)} legacyRtpLink=${Boolean(legacyRtpEvidenceOk)} 5Lions=${Boolean(fiveLionsOk)} Wanted=${Boolean(wantedOptionsOk)} MoneyTrain3=${Boolean(moneyTrainOptionsOk)} MegaFortune=${Boolean(megaFortuneConfirmedOk)} verifiedCurrency=${verifiedStakeCurrencyOk} legacyHidden=${legacyStakeHiddenOk} jsErrors=${comparisonErrors.length}`);
   if (!comparisonOk) failed = true;
   await comparisonPage.close();
 
@@ -625,7 +678,10 @@ async function inspectPage(page, path, expectedCards = null) {
 
   const evidenceProfiles = [
     { path: '/en/slots/bonanza/', status: 'conflict', first: '96.10', second: '96.00', source: 'bigtimegaming.com/games/bonanza' },
-    { path: '/en/slots/mega-fortune/', status: 'secondary_reference_only', first: '96.60', second: '', source: 'gulsahonen.com/pages/games' },
+    { path: '/en/slots/mega-fortune/', status: 'confirmed_on_provider_page', first: '96.60', second: '', source: 'netent.com/games/mega-fortune' },
+    { path: '/en/slots/5-lions-megaways/', status: 'multiple_provider_configurations', first: '96.50', second: '95.52', source: 'pragmaticplay.com/br/jogos/5-lions-megaways', additionalSource: 'pragmaticplay.com/id/permainan/5-lions-megaways' },
+    { path: '/en/slots/wanted-dead-or-a-wild/', status: 'multiple_provider_configurations', first: '96.38', second: '94.55', source: 'hacksawgaming.com/games/wanted-dead-or-a-wild' },
+    { path: '/en/slots/money-train-3/', status: 'multiple_provider_configurations', first: '90.00', second: '94.00', source: 'relax-gaming.com/products/casino/moneytrain3' },
     { path: '/en/slots/bigger-bass-bonanza/', status: 'legacy_value_unverified', first: '96.71', second: '', source: 'pragmaticplay.com/en/news/pragmatic-play-heads-out-to-deep-waters-in-bigger-bass-bonanza', linkText: 'does not verify RTP' },
     { path: '/en/slots/book-of-dead/', status: 'legacy_value_unverified', first: '96.21', second: '', source: 'playngo.com/games/book-of-dead', linkText: 'does not verify RTP' },
     { path: '/en/slots/fruit-party/', status: 'legacy_value_unverified', first: '96.47', second: '', source: 'pragmaticplay.com/en/games/fruit-party-slot', linkText: 'does not verify RTP' },
@@ -642,6 +698,7 @@ async function inspectPage(page, path, expectedCards = null) {
     const ok = response?.status() === 200 && status === item.status &&
       (!item.first || text.includes(item.first)) && (!item.second || text.includes(item.second)) &&
       (item.source ? links.some(url => url.includes(item.source)) : links.length === 0) &&
+      (!item.additionalSource || links.some(url => url.includes(item.additionalSource))) &&
       (!item.linkText || linkTexts.some(label => label.includes(item.linkText)));
     console.log(`${ok ? 'OK' : 'FAIL'} RTP profile evidence ${item.path} status=${status} links=${links.length}`);
     if (!ok) evidenceProfileStatesOk = false;
