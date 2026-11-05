@@ -587,6 +587,52 @@ async function inspectPage(page, path, expectedCards = null) {
     megaFortuneRows?.provider?.href === 'https://netent.com/games/mega-fortune';
 
   await compareReset.click();
+  await compareSelect.selectOption('bigger-bass-bonanza');
+  await compareAdd.click();
+  const biggerBassRows = await readGameRows('Bigger Bass Bonanza');
+  const biggerBassConfirmedOk = biggerBassRows?.rtp?.text.includes('96.71') &&
+    biggerBassRows?.evidence?.text.includes('Confirmed on provider page') &&
+    biggerBassRows?.evidence?.href === 'https://www.pragmaticplay.com/en/games/bigger-bass-bonanza/';
+
+  await compareReset.click();
+  await compareSelect.selectOption('fruit-party');
+  await compareAdd.click();
+  const fruitPartyRows = await readGameRows('Fruit Party');
+  const fruitPartyConfirmedOk = fruitPartyRows?.rtp?.text.includes('96.50') &&
+    !fruitPartyRows?.rtp?.text.includes('96.47') &&
+    fruitPartyRows?.evidence?.text.includes('Confirmed on provider page') &&
+    fruitPartyRows?.evidence?.href === 'https://www.pragmaticplay.com/en/games/fruit-party-slot/';
+
+  await compareReset.click();
+  await compareSelect.selectOption('book-of-dead');
+  await compareAdd.click();
+  const bookOfDeadRows = await readGameRows('Book of Dead');
+  const bookOfDeadNoRtpOk = bookOfDeadRows?.rtp?.text === 'Not recorded in comparison data' &&
+    bookOfDeadRows?.evidence?.text.includes('Not listed on checked provider page') &&
+    bookOfDeadRows?.evidence?.href === 'https://www.playngo.com/games/book-of-dead';
+
+  await compareReset.click();
+  await compareSelect.selectOption('immortal-romance');
+  await compareAdd.click();
+  const immortalRows = await readGameRows('Immortal Romance');
+  const immortalRtpHiddenOk = immortalRows?.rtp?.text === 'Not provider-confirmed' &&
+    !immortalRows?.rtp?.text.includes('96.86');
+
+  await compareReset.click();
+  await compareSelect.selectOption('thunderstruck-ii');
+  await compareAdd.click();
+  const thunderstruckRows = await readGameRows('Thunderstruck II');
+  const thunderstruckRtpHiddenOk = thunderstruckRows?.rtp?.text === 'Not provider-confirmed' &&
+    !thunderstruckRows?.rtp?.text.includes('96.65');
+
+  await compareReset.click();
+  await compareSelect.selectOption('mega-moolah');
+  await compareAdd.click();
+  const megaMoolahRows = await readGameRows('Mega Moolah');
+  const megaMoolahRtpHiddenOk = megaMoolahRows?.rtp?.text === 'Not provider-confirmed' &&
+    !megaMoolahRows?.rtp?.text.includes('88.12');
+
+  await compareReset.click();
   await compareSelect.selectOption('bonanza');
   await compareAdd.click();
   const conflictEvidence = await readEvidence();
@@ -612,16 +658,6 @@ async function inspectPage(page, path, expectedCards = null) {
     item.text.includes('Provider page — RTP not listed') &&
     item.href === 'https://www.pragmaticplay.com/pl/gry/the-dog-house/'
   );
-  await compareReset.click();
-  await compareSelect.selectOption('bigger-bass-bonanza');
-  await compareAdd.click();
-  const legacyRtpEvidence = await readEvidence();
-  const legacyRtpEvidenceOk = legacyRtpEvidence?.some(item =>
-    item.text.includes('Legacy profile value — source unverified') &&
-    item.text.includes('Provider page — RTP not verified') &&
-    item.href === 'https://www.pragmaticplay.com/en/news/pragmatic-play-heads-out-to-deep-waters-in-bigger-bass-bonanza/'
-  );
-
   await compareReset.click();
   await compareSelect.selectOption('dead-or-alive-2');
   await compareAdd.click();
@@ -649,9 +685,11 @@ async function inspectPage(page, path, expectedCards = null) {
 
   const comparisonOk = secondaryEvidenceOk && providerEvidenceOk && sugarOfficialOk && sugarPrecisionOk &&
     conflictStatusOk && conflictCellCount === 1 && missingDataOk && providerAbsenceOk &&
-    legacyRtpEvidenceOk && fiveLionsOk && wantedOptionsOk && moneyTrainOptionsOk &&
-    megaFortuneConfirmedOk && verifiedStakeCurrencyOk && legacyStakeHiddenOk && comparisonErrors.length === 0;
-  console.log(`${comparisonOk ? 'OK' : 'FAIL'} interactive RTP/stake evidence secondary=${Boolean(secondaryEvidenceOk)} official=${Boolean(providerEvidenceOk)} SugarRush=${Boolean(sugarOfficialOk)} exact2dp=${sugarPrecisionOk} (${sugarRtp}) conflict=${Boolean(conflictStatusOk)} conflictCells=${conflictCellCount} missingData=${missingDataOk} providerAbsence=${Boolean(providerAbsenceOk)} legacyRtpLink=${Boolean(legacyRtpEvidenceOk)} 5Lions=${Boolean(fiveLionsOk)} Wanted=${Boolean(wantedOptionsOk)} MoneyTrain3=${Boolean(moneyTrainOptionsOk)} MegaFortune=${Boolean(megaFortuneConfirmedOk)} verifiedCurrency=${verifiedStakeCurrencyOk} legacyHidden=${legacyStakeHiddenOk} jsErrors=${comparisonErrors.length}`);
+    fiveLionsOk && wantedOptionsOk && moneyTrainOptionsOk && megaFortuneConfirmedOk &&
+    biggerBassConfirmedOk && fruitPartyConfirmedOk && bookOfDeadNoRtpOk &&
+    immortalRtpHiddenOk && thunderstruckRtpHiddenOk && megaMoolahRtpHiddenOk &&
+    verifiedStakeCurrencyOk && legacyStakeHiddenOk && comparisonErrors.length === 0;
+  console.log(`${comparisonOk ? 'OK' : 'FAIL'} interactive RTP/stake evidence secondary=${Boolean(secondaryEvidenceOk)} official=${Boolean(providerEvidenceOk)} SugarRush=${Boolean(sugarOfficialOk)} exact2dp=${sugarPrecisionOk} (${sugarRtp}) conflict=${Boolean(conflictStatusOk)} conflictCells=${conflictCellCount} missingData=${missingDataOk} providerAbsence=${Boolean(providerAbsenceOk)} BiggerBass=${Boolean(biggerBassConfirmedOk)} FruitParty=${Boolean(fruitPartyConfirmedOk)} BookOfDead=${Boolean(bookOfDeadNoRtpOk)} secondaryHidden=${Boolean(immortalRtpHiddenOk && thunderstruckRtpHiddenOk && megaMoolahRtpHiddenOk)} 5Lions=${Boolean(fiveLionsOk)} Wanted=${Boolean(wantedOptionsOk)} MoneyTrain3=${Boolean(moneyTrainOptionsOk)} MegaFortune=${Boolean(megaFortuneConfirmedOk)} verifiedCurrency=${verifiedStakeCurrencyOk} legacyHidden=${legacyStakeHiddenOk} jsErrors=${comparisonErrors.length}`);
   if (!comparisonOk) failed = true;
   await comparisonPage.close();
 
@@ -729,13 +767,14 @@ async function inspectPage(page, path, expectedCards = null) {
     { path: '/en/slots/bonanza/', status: 'conflict', first: '96.10', second: '96.00', source: 'bigtimegaming.com/games/bonanza' },
     { path: '/en/slots/mega-fortune/', status: 'confirmed_on_provider_page', first: '96.60', second: '', source: 'netent.com/games/mega-fortune' },
     { path: '/en/slots/immortal-romance/', status: 'secondary_reference_only', first: '96.86', second: '', source: 'luggo25.com/tools/rtp-database', additionalSource: 'stormcraftstudios.com/immortal-romance-1', linkText: 'secondary reference', additionalLinkText: 'does not verify RTP' },
+    { path: '/en/slots/thunderstruck-ii/', status: 'secondary_reference_only', first: '96.65', second: '', source: 'gulsahonen.com/pages/games', linkText: 'secondary reference' },
     { path: '/en/slots/mega-moolah/', status: 'secondary_reference_only', first: '88.12', second: '', source: 'gulsahonen.com/pages/games', additionalSource: 'gamesglobal.com/Products', additionalLinkText: 'does not verify RTP' },
     { path: '/en/slots/5-lions-megaways/', status: 'multiple_provider_configurations', first: '96.50', second: '95.52', source: 'pragmaticplay.com/br/jogos/5-lions-megaways', additionalSource: 'pragmaticplay.com/id/permainan/5-lions-megaways', context: 'Brazil page lists 96.50%; its Indonesian page lists 95.52%' },
     { path: '/en/slots/wanted-dead-or-a-wild/', status: 'multiple_provider_configurations', first: '96.38', second: '94.55', source: 'hacksawgaming.com/games/wanted-dead-or-a-wild' },
     { path: '/en/slots/money-train-3/', status: 'multiple_provider_configurations', first: '90.00', second: '94.00', source: 'relax-gaming.com/products/casino/moneytrain3', context: 'German RTP of 90.00%' },
-    { path: '/en/slots/bigger-bass-bonanza/', status: 'legacy_value_unverified', first: '96.71', second: '', source: 'pragmaticplay.com/en/news/pragmatic-play-heads-out-to-deep-waters-in-bigger-bass-bonanza', linkText: 'does not verify RTP' },
-    { path: '/en/slots/book-of-dead/', status: 'legacy_value_unverified', first: '96.21', second: '', source: 'playngo.com/games/book-of-dead', linkText: 'does not verify RTP' },
-    { path: '/en/slots/fruit-party/', status: 'legacy_value_unverified', first: '96.47', second: '', source: 'pragmaticplay.com/en/games/fruit-party-slot', linkText: 'does not verify RTP' },
+    { path: '/en/slots/bigger-bass-bonanza/', status: 'confirmed_on_provider_page', first: '96.71', second: '', source: 'pragmaticplay.com/en/games/bigger-bass-bonanza' },
+    { path: '/en/slots/book-of-dead/', status: 'not_published_on_provider_source', first: '', second: '', source: 'playngo.com/games/book-of-dead', linkText: 'RTP not listed' },
+    { path: '/en/slots/fruit-party/', status: 'confirmed_on_provider_page', first: '96.50', second: '', source: 'pragmaticplay.com/en/games/fruit-party-slot' },
     { path: '/en/slots/the-dog-house/', status: 'not_published_on_provider_source', first: '', second: '', source: 'pragmaticplay.com/pl/gry/the-dog-house', linkText: 'RTP not listed' }
   ];
   let evidenceProfileStatesOk = true;
