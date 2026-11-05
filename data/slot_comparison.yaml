@@ -223,3 +223,122 @@ mega-moolah:
   rtp_source_checked: "2026-11-04"
   rtp_review_status: "secondary_reference_only"
   rtp_review_note: "SlotInsight secondary database; progressive jackpot configuration may affect displayed return."
+
+dead-or-alive-2:
+  rtp: 96.80
+  provider_rtp: 96.80
+  volatility: high
+  min_stake: 0.09
+  max_stake: 9.00
+  source: /slots/dead-or-alive-2/
+  checked: "2026-11-05"
+  provider_source_url: "https://netent.com/games/dead-or-alive-2"
+  provider_source_checked: "2026-11-05"
+  provider_source_scope: "game_details_and_rtp"
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://netent.com/games/dead-or-alive-2"
+  rtp_source_checked: "2026-11-05"
+  rtp_review_status: "confirmed_on_provider_page"
+  rtp_review_note: "NetEnt's official game page lists 96.80% RTP and describes the game as high volatility. The published €0.09–€9.00 stake range is provider-page information; the loaded operator configuration should still be checked."
+
+twin-spin:
+  rtp: 96.55
+  provider_rtp: 96.55
+  min_stake: 0.25
+  max_stake: 125.00
+  source: /slots/twin-spin/
+  checked: "2026-11-05"
+  provider_source_url: "https://beta.netent.com/games/twin-spin"
+  provider_source_checked: "2026-11-05"
+  provider_source_scope: "game_details_and_rtp"
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://beta.netent.com/games/twin-spin"
+  rtp_source_checked: "2026-11-05"
+  rtp_review_status: "confirmed_on_provider_page"
+  rtp_review_note: "NetEnt's official game page lists 96.55% RTP. Its published €0.25–€125.00 range is recorded as provider-page information; confirm the exact configuration in the loaded operator version."
+
+gonzos-quest:
+  rtp: 95.97
+  provider_rtp: 95.97
+  min_stake: 0.20
+  max_stake: 50.00
+  source: /slots/gonzos-quest/
+  checked: "2026-11-05"
+  provider_source_url: "https://netent.com/games/gonzos-quest"
+  provider_source_checked: "2026-11-05"
+  provider_source_scope: "game_details_and_rtp"
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://netent.com/games/gonzos-quest"
+  rtp_source_checked: "2026-11-05"
+  rtp_review_status: "confirmed_on_provider_page"
+  rtp_review_note: "NetEnt's official game page lists 95.97% RTP and a €0.20–€50.00 provider-page stake range. The exact configuration available at an operator may differ."
+
+fire-in-the-hole-3:
+  rtp: 96.05
+  provider_rtp: 96.05
+  min_stake: 0.20
+  max_stake: 100.00
+  source: /slots/fire-in-the-hole-3/
+  checked: "2026-11-05"
+  provider_source_url: "https://nolimitcity.com/games/fire-in-the-hole-3"
+  provider_source_checked: "2026-11-05"
+  provider_source_scope: "game_details_and_rtp"
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://nolimitcity.com/games/fire-in-the-hole-3"
+  rtp_source_checked: "2026-11-05"
+  rtp_review_status: "confirmed_on_provider_page"
+  rtp_review_note: "Nolimit City lists 96.05% RTP and a €0.20–€100.00 min/max bet range on its official game page. Confirm the version and settings displayed by the operator."
+
+pink-elephants-2-reborn:
+  rtp: 96.13
+  provider_rtp: 96.13
+  volatility: high
+  source: /slots/pink-elephants-2-reborn/
+  checked: "2026-11-05"
+  provider_source_url: "https://www.thunderkick.com/games/pink-elephants-2-reborn/"
+  provider_source_checked: "2026-11-05"
+  provider_source_scope: "game_details_and_rtp"
+  rtp_source_type: "provider_page"
+  rtp_source_url: "https://www.thunderkick.com/games/pink-elephants-2-reborn/"
+  rtp_source_checked: "2026-11-05"
+  rtp_review_status: "confirmed_on_provider_page"
+  rtp_review_note: "Thunderkick's official game page lists RTP 96.13% and High volatility. Confirm the exact configuration in the loaded operator version."
+
+buffalo-king-megaways:
+  source: /slots/buffalo-king-megaways/
+  checked: "2026-11-05"
+  provider_source_url: "https://www.pragmaticplay.com/en/games/buffalo-king-megaways/"
+  provider_source_checked: "2026-11-05"
+  provider_source_scope: "mechanics_only"
+  rtp_review_status: "not_published_on_provider_source"
+  rtp_review_note: "Pragmatic Play's checked game page documents the six tumbling reels, Megaways mechanic, bonus symbols and free-spin feature, but does not publish an RTP value on that page."
+
+hand-of-anubis:
+  volatility: high
+  source: /slots/hand-of-anubis/
+  checked: "2026-11-05"
+  provider_source_url: "https://www.hacksawgaming.com/news/new-game-release-april-summary"
+  provider_source_checked: "2026-11-05"
+  provider_source_scope: "release_announcement_mechanics_only"
+  rtp_review_status: "not_published_on_provider_source"
+  rtp_review_note: "Hacksaw Gaming's release announcement describes Hand of Anubis as a high-volatility 5×6 cascading cluster slot and gives a potential maximum win, but does not publish RTP in that announcement. The current game-loading screen remains the appropriate source for the active RTP setting."
+
+money-train-4:
+  min_stake: 0.10
+  max_stake: 6.00
+  source: /slots/money-train-4/
+  checked: "2026-11-05"
+  provider_source_url: "https://www.relax-gaming.com/products/casino/moneytrain4"
+  provider_source_checked: "2026-11-05"
+  provider_source_scope: "mechanics_and_stakes_only"
+  rtp_review_status: "not_published_on_provider_source"
+  rtp_review_note: "Relax Gaming's official product page lists a €0.10–€6.00 min/max bet range and describes the game's mechanics, but does not publish an RTP value on that page. Verify the RTP in the loaded game."
+
+pirots-4:
+  source: /slots/pirots-4/
+  checked: "2026-11-05"
+  provider_source_url: "https://www.elk-studios.com/games/pirots-4/"
+  provider_source_checked: "2026-11-05"
+  provider_source_scope: "mechanics_only"
+  rtp_review_status: "not_published_on_provider_source"
+  rtp_review_note: "ELK Studios' checked Pirots 4 page documents the grid, CollectR mechanic and bonus features, but does not publish an RTP value on that page."
