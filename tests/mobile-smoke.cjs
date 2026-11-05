@@ -466,6 +466,31 @@ async function inspectPage(page, path, expectedCards = null) {
   if (!staticComparisonOk) failed = true;
   await comparisonStaticPage.close();
 
+  // The provider's documented "Low / Mid" label must be localized in every static table.
+  const volatilityLocales = [
+    { path: '/game-comparison/', heading: 'Volatilität', expected: 'Niedrig bis mittel' },
+    { path: '/en/game-comparison/', heading: 'Volatility', expected: 'Low / Mid' },
+    { path: '/pl/game-comparison/', heading: 'Zmienność', expected: 'Niska / średnia' },
+    { path: '/es/game-comparison/', heading: 'Volatilidad', expected: 'Baja / media' },
+    { path: '/pt/game-comparison/', heading: 'Volatilidade', expected: 'Baixa / média' },
+    { path: '/ja/game-comparison/', heading: 'ボラティリティ', expected: '低〜中' }
+  ];
+  for (const item of volatilityLocales) {
+    const page = await browser.newPage({
+      viewport: { width: 1280, height: 900 }, javaScriptEnabled: false
+    });
+    const response = await page.goto(`http://127.0.0.1:4173${item.path}`, { waitUntil: 'networkidle' });
+    const actual = await page.locator('.compare-data-table').evaluate((table, heading) => {
+      const row = [...table.querySelectorAll('tbody tr')]
+        .find(candidate => candidate.querySelector('th')?.textContent.trim() === heading);
+      return row?.cells[1]?.textContent.trim() || '';
+    }, item.heading);
+    const localizedVolatilityOk = response?.status() === 200 && actual === item.expected;
+    console.log(`${localizedVolatilityOk ? 'OK' : 'FAIL'} ${item.path} static volatility="${actual}" expected="${item.expected}"`);
+    if (!localizedVolatilityOk) failed = true;
+    await page.close();
+  }
+
   const comparisonPage = await browser.newPage({ viewport: { width: 1280, height: 900 } });
   const comparisonErrors = [];
   comparisonPage.on('pageerror', error => comparisonErrors.push(error.message));
