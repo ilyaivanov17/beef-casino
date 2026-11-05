@@ -6,7 +6,7 @@ type: slots
 translationKey: "slot-profile-bigger-bass-bonanza"
 url: "/ja/slots/bigger-bass-bonanza/"
 ogImage: "/images/slots/bigger-bass-bonanza-cover.webp"
-lastmod: "2026-11-03"
+lastmod: "2026-11-05"
 article_review_status: editorial-review-pending
 aliases:
   - "/ja/catalog/slots/bigger-bass-bonanza/"

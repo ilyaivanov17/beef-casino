@@ -6,7 +6,7 @@ type: slots
 translationKey: "slot-profile-book-of-dead"
 url: "/en/slots/book-of-dead/"
 ogImage: "/images/slots/book-of-dead-cover.webp"
-lastmod: "2026-11-03"
+lastmod: "2026-11-05"
 article_review_status: editorial-review-pending
 aliases:
   - "/en/catalog/slots/book-of-dead/"

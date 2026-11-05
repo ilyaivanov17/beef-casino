@@ -6,7 +6,7 @@ type: slots
 translationKey: "slot-profile-fruit-party"
 url: "/ja/slots/fruit-party/"
 ogImage: "/images/slots/fruit-party-cover.webp"
-lastmod: "2026-11-03"
+lastmod: "2026-11-05"
 article_review_status: editorial-review-pending
 aliases:
   - "/ja/catalog/slots/fruit-party/"
