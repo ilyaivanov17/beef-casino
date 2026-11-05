@@ -661,12 +661,18 @@
         volatility: option.dataset.volatility || '',
         minStake: option.dataset.minStake || '',
         maxStake: option.dataset.maxStake || '',
+        stakeCurrency: option.dataset.stakeCurrency || '',
         label: option.dataset.label || '',
         profile: option.dataset.profile || '#'
       };
     }
-    function currencyAmount(value) {
-      return new Intl.NumberFormat(locale, { minimumFractionDigits: 0, maximumFractionDigits: 2 }).format(value) + ' €';
+    function currencyAmount(value, currency) {
+      return new Intl.NumberFormat(locale, {
+        style: 'currency',
+        currency: currency,
+        minimumFractionDigits: 0,
+        maximumFractionDigits: 2
+      }).format(value);
     }
     function appendCell(row, value, className) {
       var cell = document.createElement('td');
@@ -749,7 +755,7 @@
         { key: 'provider', label: labels.provider, value: function (g) { return g.provider || missing; } },
         { key: 'rtp', label: labels.rtp, value: function (g) { return g.rtp ? numberFormat(Number(g.rtp)) + ' %' : missing; } },
         { key: 'volatility', label: labels.volatility, value: function (g) { return g.volatility ? (volatilityLabels[g.volatility] || g.volatility) : missing; } },
-        { key: 'stake', label: labels.stake, value: function (g) { return g.minStake !== '' && g.maxStake !== '' ? currencyAmount(Number(g.minStake)) + ' – ' + currencyAmount(Number(g.maxStake)) : missing; } },
+        { key: 'stake', label: labels.stake, value: function (g) { return g.minStake !== '' && g.maxStake !== '' && g.stakeCurrency ? currencyAmount(Number(g.minStake), g.stakeCurrency) + ' – ' + currencyAmount(Number(g.maxStake), g.stakeCurrency) : missing; } },
         { key: 'mechanics', label: labels.mechanics, value: function (g) { return g.label || missing; } }
       ];
       function numberFormat(value) {
