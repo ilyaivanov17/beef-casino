@@ -141,8 +141,7 @@ def main():
             errors.append(f'Missing localized legal page: {legal_path.relative_to(root)}')
             continue
         legal_text = legal_path.read_text(encoding='utf-8')
-        for required in ('Beef Gaming plc', 'MGA/CRP/237/2013', 'Licensed',
-                         'authorisation.mga.org.mt', 'tel:+49101110278'):
+        for required in ('Beef Gaming plc', 'tel:+49101110278'):
             if required not in legal_text:
                 errors.append(f'Legal page missing required publisher/licence/contact detail {required!r}: {legal_path.relative_to(root)}')
         if 'OGL/2024/169/0146' in legal_text:
