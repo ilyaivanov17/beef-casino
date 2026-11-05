@@ -557,7 +557,7 @@ async function inspectPage(page, path, expectedCards = null) {
     fiveLionsRows?.rtp?.text.includes('95.52') &&
     fiveLionsRows?.provider?.href === 'https://www.pragmaticplay.com/br/jogos/5-lions-megaways/' &&
     fiveLionsRows?.evidence?.href === 'https://www.pragmaticplay.com/id/permainan/5-lions-megaways/' &&
-    fiveLionsRows?.evidence?.text.includes('Multiple RTP settings — verify loaded version');
+    fiveLionsRows?.evidence?.text.includes('Brazil page lists 96.50%; its Indonesian page lists 95.52%');
 
   await compareReset.click();
   await compareSelect.selectOption('wanted-dead-or-a-wild');
@@ -572,7 +572,10 @@ async function inspectPage(page, path, expectedCards = null) {
   const moneyTrainRows = await readGameRows('Money Train 3');
   const moneyTrainOptionsOk = moneyTrainRows?.rtp?.text.includes('90.00') &&
     moneyTrainRows?.rtp?.text.includes('94.00') &&
-    moneyTrainRows?.evidence?.href === 'https://www.relax-gaming.com/products/casino/moneytrain3';
+    moneyTrainRows?.evidence?.href === 'https://www.relax-gaming.com/products/casino/moneytrain3' &&
+    moneyTrainRows?.evidence?.text.includes('German RTP of 90.00%') &&
+    moneyTrainRows?.evidence?.text.includes('moneytrain3_92') &&
+    !moneyTrainRows?.evidence?.text.includes('92.00%');
 
   await compareReset.click();
   await compareSelect.selectOption('mega-fortune');
@@ -676,12 +679,36 @@ async function inspectPage(page, path, expectedCards = null) {
   }
   if (!localizedEvidenceOk) failed = true;
 
+  const localizedVariantCases = [
+    { path: '/slots/5-lions-megaways/', context: 'brasilianische Pragmatic-Play-Seite' },
+    { path: '/en/slots/5-lions-megaways/', context: 'Brazil page lists 96.50%' },
+    { path: '/pl/slots/5-lions-megaways/', context: 'Brazylijska strona' },
+    { path: '/es/slots/5-lions-megaways/', context: 'página brasileña' },
+    { path: '/pt/slots/5-lions-megaways/', context: 'página brasileira' },
+    { path: '/ja/slots/5-lions-megaways/', context: 'ブラジル向けページ' }
+  ];
+  let localizedVariantOk = true;
+  for (const item of localizedVariantCases) {
+    const response = await profileEvidencePage.goto('http://127.0.0.1:4173' + item.path, { waitUntil: 'networkidle' });
+    const evidence = profileEvidencePage.locator('[data-slot-rtp-evidence]');
+    const text = await evidence.innerText();
+    const status = await evidence.getAttribute('data-rtp-status');
+    const links = await evidence.locator('a').evaluateAll(nodes => nodes.map(node => node.href));
+    const ok = response?.status() === 200 && status === 'multiple_provider_configurations' &&
+      text.includes('96.50') && text.includes('95.52') && text.includes(item.context) &&
+      links.some(url => url.includes('pragmaticplay.com/br/jogos/5-lions-megaways')) &&
+      links.some(url => url.includes('pragmaticplay.com/id/permainan/5-lions-megaways'));
+    console.log(`${ok ? 'OK' : 'FAIL'} localized RTP variant context ${item.path} context=${Boolean(item.context)} links=${links.length}`);
+    if (!ok) localizedVariantOk = false;
+  }
+  if (!localizedVariantOk) failed = true;
+
   const evidenceProfiles = [
     { path: '/en/slots/bonanza/', status: 'conflict', first: '96.10', second: '96.00', source: 'bigtimegaming.com/games/bonanza' },
     { path: '/en/slots/mega-fortune/', status: 'confirmed_on_provider_page', first: '96.60', second: '', source: 'netent.com/games/mega-fortune' },
-    { path: '/en/slots/5-lions-megaways/', status: 'multiple_provider_configurations', first: '96.50', second: '95.52', source: 'pragmaticplay.com/br/jogos/5-lions-megaways', additionalSource: 'pragmaticplay.com/id/permainan/5-lions-megaways' },
+    { path: '/en/slots/5-lions-megaways/', status: 'multiple_provider_configurations', first: '96.50', second: '95.52', source: 'pragmaticplay.com/br/jogos/5-lions-megaways', additionalSource: 'pragmaticplay.com/id/permainan/5-lions-megaways', context: 'Brazil page lists 96.50%; its Indonesian page lists 95.52%' },
     { path: '/en/slots/wanted-dead-or-a-wild/', status: 'multiple_provider_configurations', first: '96.38', second: '94.55', source: 'hacksawgaming.com/games/wanted-dead-or-a-wild' },
-    { path: '/en/slots/money-train-3/', status: 'multiple_provider_configurations', first: '90.00', second: '94.00', source: 'relax-gaming.com/products/casino/moneytrain3' },
+    { path: '/en/slots/money-train-3/', status: 'multiple_provider_configurations', first: '90.00', second: '94.00', source: 'relax-gaming.com/products/casino/moneytrain3', context: 'German RTP of 90.00%' },
     { path: '/en/slots/bigger-bass-bonanza/', status: 'legacy_value_unverified', first: '96.71', second: '', source: 'pragmaticplay.com/en/news/pragmatic-play-heads-out-to-deep-waters-in-bigger-bass-bonanza', linkText: 'does not verify RTP' },
     { path: '/en/slots/book-of-dead/', status: 'legacy_value_unverified', first: '96.21', second: '', source: 'playngo.com/games/book-of-dead', linkText: 'does not verify RTP' },
     { path: '/en/slots/fruit-party/', status: 'legacy_value_unverified', first: '96.47', second: '', source: 'pragmaticplay.com/en/games/fruit-party-slot', linkText: 'does not verify RTP' },
@@ -699,7 +726,8 @@ async function inspectPage(page, path, expectedCards = null) {
       (!item.first || text.includes(item.first)) && (!item.second || text.includes(item.second)) &&
       (item.source ? links.some(url => url.includes(item.source)) : links.length === 0) &&
       (!item.additionalSource || links.some(url => url.includes(item.additionalSource))) &&
-      (!item.linkText || linkTexts.some(label => label.includes(item.linkText)));
+      (!item.linkText || linkTexts.some(label => label.includes(item.linkText))) &&
+      (!item.context || text.includes(item.context));
     console.log(`${ok ? 'OK' : 'FAIL'} RTP profile evidence ${item.path} status=${status} links=${links.length}`);
     if (!ok) evidenceProfileStatesOk = false;
   }
