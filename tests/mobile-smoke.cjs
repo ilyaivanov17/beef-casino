@@ -503,9 +503,20 @@ async function inspectPage(page, path, expectedCards = null) {
     item.href === 'https://www.bigtimegaming.com/games/bonanza/'
   );
   const conflictCellCount = await comparisonPage.locator('.compare-source-conflict').count();
+  await compareReset.click();
+  await compareSelect.selectOption('the-dog-house');
+  await compareAdd.click();
+  const missingRtpText = await comparisonPage.evaluate(() => {
+    const row = [...document.querySelectorAll('.compare-data-table tbody tr')]
+      .find(item => item.querySelector('th')?.textContent.trim() === 'RTP');
+    const gameHeading = [...document.querySelectorAll('.compare-data-table thead th')]
+      .findIndex(item => item.textContent.trim() === 'The Dog House');
+    return row && gameHeading > 0 ? row.cells[gameHeading].textContent.trim() : '';
+  });
+  const missingDataOk = missingRtpText === 'Not recorded in comparison data';
   const comparisonOk = secondaryEvidenceOk && providerEvidenceOk &&
-    conflictStatusOk && conflictCellCount === 1 && comparisonErrors.length === 0;
-  console.log(`${comparisonOk ? 'OK' : 'FAIL'} interactive RTP evidence secondary=${Boolean(secondaryEvidenceOk)} official=${Boolean(providerEvidenceOk)} conflict=${Boolean(conflictStatusOk)} conflictCells=${conflictCellCount} jsErrors=${comparisonErrors.length}`);
+    conflictStatusOk && conflictCellCount === 1 && missingDataOk && comparisonErrors.length === 0;
+  console.log(`${comparisonOk ? 'OK' : 'FAIL'} interactive RTP evidence secondary=${Boolean(secondaryEvidenceOk)} official=${Boolean(providerEvidenceOk)} conflict=${Boolean(conflictStatusOk)} conflictCells=${conflictCellCount} missingData=${missingDataOk} jsErrors=${comparisonErrors.length}`);
   if (!comparisonOk) failed = true;
   await comparisonPage.close();
 
