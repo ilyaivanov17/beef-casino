@@ -98,7 +98,7 @@
                 {{ printf "%.2f" $metric.rtp }} %
               {{- else if and $metric.provider_rtp_options (eq $metric.rtp_review_status "multiple_provider_configurations") -}}
                 {{ delimit $metric.provider_rtp_options " / " }} %
-              {{- else -}}{{- else -}}
+              {{- else -}}
                 {{ $missing }}
               {{- end -}}
               {{ if $metric.rtp_market }}<small class="compare-source-date">{{ $metric.rtp_market }} · {{ $metric.rtp_game_id }}</small>{{ end }}
