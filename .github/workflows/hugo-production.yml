@@ -71,10 +71,12 @@ jobs:
           node tests/mobile-smoke.cjs
           kill "$(cat /tmp/beef-casino-preview.pid)" || true
 
-      - name: Upload static site artifact
+      # Build validation is authoritative; optional artifact storage must not turn a passing build red.
+      - name: Upload optional static-site artifact
+        continue-on-error: true
         uses: actions/upload-artifact@v4
         with:
           name: beef-casino-public
           path: public/
           if-no-files-found: error
-          retention-days: 14
+          retention-days: 1
