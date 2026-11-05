@@ -53,6 +53,7 @@
       </div>
     </div>
     {{ if hasPrefix $translationKey "slot-profile-" }}{{ partial "slot-profile-expert-analysis.html" . }}{{ end }}
+    {{ if hasPrefix $translationKey "slot-profile-" }}{{ partial "slot-profile-rtp-evidence.html" . }}{{ end }}
     {{ if eq $variant "compact" }}{{ partial "cta-row.html" (dict "slot" "hero_cta") }}{{ partial "screenshots.html" . }}{{ end }}
     {{ if in (slice "account-help" "payments") .File.BaseFileName }}{{ partial "promo-codes.html" . }}{{ end }}
     {{ if eq .File.BaseFileName "bonuses" }}
