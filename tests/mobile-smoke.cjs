@@ -521,7 +521,7 @@ async function inspectPage(page, path, expectedCards = null) {
   );
   const sugarOfficialOk = sourcedEvidence?.some(item =>
     item.text.includes('Confirmed on provider page') &&
-    item.href === 'https://www.pragmaticplay.com/ru/%D0%B8%D0%B3%D1%80%D1%8B/sugar-rush/?curr=BYN&gamelang=ru'
+    item.href === 'https://www.pragmaticplay.com/en/games/sugar-rush/'
   );
   const sugarRtp = await comparisonPage.evaluate(() => {
     const row = [...document.querySelectorAll('.compare-data-table tbody tr')]
