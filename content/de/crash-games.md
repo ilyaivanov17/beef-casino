@@ -64,7 +64,7 @@ Besonders wichtig: Ein attraktives Dashboard oder eine lange Ergebnishistorie is
 
 Der Begriff „Crash Game“ allein verrät nicht, welcher rechtlichen Glücksspielkategorie ein konkretes Angebot zugeordnet wird. Maßgeblich sind die tatsächliche Spielmechanik, der Anbieter, die Domain und die dafür geltende Erlaubnis.
 
-Für eine Prüfung in Deutschland ist die aktuelle [GGL-Whitelist](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) ein wichtiger Ausgangspunkt. Sie führt erlaubte Veranstalter und Vermittler nach Glücksspielkategorien und Zuständigkeiten auf. Prüfe nicht nur einen Markennamen, sondern die konkrete Website und die zugelassene Spielart. Eine ausländische Lizenz ist kein Ersatz für die am Aufenthaltsort erforderliche Erlaubnis.
+Für eine Prüfung in Deutschland ist die aktuelle GGL-Whitelist ein wichtiger Ausgangspunkt. Sie führt erlaubte Veranstalter und Vermittler nach Glücksspielkategorien und Zuständigkeiten auf. Prüfe nicht nur einen Markennamen, sondern die konkrete Website und die zugelassene Spielart. Eine ausländische Lizenz ist kein Ersatz für die am Aufenthaltsort erforderliche Erlaubnis.
 
 ## Fazit: Spannung ist kein System
 
@@ -72,12 +72,8 @@ Crash Games verdichten eine Runde auf einen sichtbaren Multiplikator und einen k
 
 Glücksspiel kann zu finanziellen Verlusten führen und ist keine Einnahmequelle. Keine Cash-out-Regel garantiert einen Gewinn. Weitere Informationen findest du in unserem Beitrag zu [verantwortungsvollem Spielen]({{< relref "responsible-gaming" >}}) sowie im [Slot-Katalog]({{< relref "slots" >}}), der andere Spielmechaniken erklärt.
 
-**Offizielle Quelle:** [GGL – Whitelist erlaubter Glücksspielanbieter](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist).
-## Technische Primärquellen und Grenzen der Prüfung
+**Offizielle Quelle:** GGL – Whitelist erlaubter Glücksspielanbieter.
 
-Die britische Glücksspielaufsicht beschreibt in ihrem Standard [RTS 7 – Generation of random outcomes](https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-7-generation-of-random-outcomes), dass Zufallsergebnisse für die von ihr regulierten Angebote akzeptabel zufällig und unvorhersehbar sein müssen. Der Standard nennt unter anderem statistische Prüfbarkeit und die fehlende Vorhersagbarkeit des nächsten Ergebnisses. Er gilt für die jeweils erfassten Lizenznehmer unter UKGC-Aufsicht; er ist weder eine deutsche Erlaubnis noch ein Nachweis, dass ein bestimmtes Crash Game diese Anforderungen erfüllt.
+## Weiterlesen im Beef Casino
 
-Bei einem „Provably Fair“-Verfahren ist der Zeitablauf entscheidend: Ein nach einer Runde offengelegter Seed lässt sich nur dann als vorher festgelegt einordnen, wenn der dazugehörige Hash nachweislich vor der Runde gespeichert oder veröffentlicht wurde. Zusätzlich müssen die konkrete Formel, die verwendeten Eingaben und die vollständigen Rundendaten zur Spielversion passen. Eine Hash-Übereinstimmung allein belegt weder die Integrität des gesamten Casinos noch die korrekte Auszahlung.
-
-**Prüfgrenze:** Dieser Leitfaden dokumentiert keine Echtgeld-Spielrunde und behauptet keinen eigenen Test eines Anbieters oder eine unabhängige Prüfung eines Crash-Algorithmus. Für die Bewertung eines konkreten Spiels braucht es dessen Originalregeln, genaue Versionsangabe und einen reproduzierbaren Prüfweg mit vollständigen Rundendaten.
-
+Weitere Informationen findest du in unserem Leitfaden zu [rechtlichen Grundlagen]({{< relref "legal" >}}) und zu [verantwortungsvollem Spielen]({{< relref "responsible-gaming" >}}).
