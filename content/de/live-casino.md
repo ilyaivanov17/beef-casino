@@ -73,9 +73,9 @@ Ein aufwendig produziertes Studio ersetzt keine klaren Regeln. Ebenso ist eine h
 
 Die Bezeichnung „Live Casino“ ist keine eigenständige Erlaubnis. Entscheidend sind die konkrete Glücksspielart, der Betreiber, die Internetdomain und der räumliche Geltungsbereich seiner Erlaubnis.
 
-Die amtliche [Whitelist der Gemeinsamen Glücksspielbehörde der Länder (GGL)](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) unterscheidet verschiedene Glücksspielkategorien und zuständige Aufsichtsbehörden. Prüfe deshalb den konkreten Anbieter und die konkrete Domain in der jeweils aktuellen Liste. Eine ausländische Lizenz oder ein bekanntes Casino-Logo ersetzt keine deutsche Erlaubnis. Die Liste wird anlassbezogen und mindestens monatlich aktualisiert.
+Die amtliche Whitelist der Gemeinsamen Glücksspielbehörde der Länder (GGL) unterscheidet verschiedene Glücksspielkategorien und zuständige Aufsichtsbehörden. Prüfe deshalb den konkreten Anbieter und die konkrete Domain in der jeweils aktuellen Liste. Eine ausländische Lizenz oder ein bekanntes Casino-Logo ersetzt keine deutsche Erlaubnis. Die Liste wird anlassbezogen und mindestens monatlich aktualisiert.
 
-Auch Werbung für erlaubte Glücksspielangebote unterliegt Vorgaben. Die GGL weist unter anderem darauf hin, dass Werbung Risiken nicht verharmlosen und keinen Zeitdruck erzeugen darf. Weitere Informationen stehen in den [FAQ zur Glücksspielwerbung](https://gluecksspiel-behoerde.de/de/fuer-spielende/informationen-fuer-spielende-faqs/faq-gluecksspielwerbung).
+Auch Werbung für erlaubte Glücksspielangebote unterliegt Vorgaben. Die GGL weist unter anderem darauf hin, dass Werbung Risiken nicht verharmlosen und keinen Zeitdruck erzeugen darf. Weitere Informationen stehen in den FAQ zur Glücksspielwerbung.
 
 ## Das Wichtigste zum Mitnehmen
 
@@ -83,12 +83,8 @@ Live Casino verbindet einen echten Dealer-Stream mit digitalen Einsatz- und Ents
 
 Glücksspiel birgt das Risiko finanzieller Verluste. Es ist keine verlässliche Einnahmequelle, und keine Spielstrategie garantiert einen Gewinn. Weitere Hinweise findest du in unserem Leitfaden zu [verantwortungsvollem Spielen]({{< relref "responsible-gaming" >}}), in der Übersicht zu [Zahlungsmethoden]({{< relref "payments" >}}) und auf der Seite zur [redaktionellen Methodik]({{< relref "about" >}}).
 
-**Offizielle Quelle:** [GGL – Whitelist erlaubter Glücksspielanbieter](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist).
-## Regulatorische Referenz und Grenzen der Prüfung
+**Offizielle Quelle:** GGL – Whitelist erlaubter Glücksspielanbieter.
 
-Die britische Glücksspielaufsicht verlangt in [RTS 17 – Live dealer studios](https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-17-live-dealer-studios), dass Live-Dealer-Angebote fair und unabhängig prüfbar sind. Die Umsetzungshinweise nennen unter anderem geschultes Personal, beaufsichtigte Abläufe, Videoaufzeichnungen der relevanten Tischbereiche und gespeicherte Spielprotokolle. Das ist ein technischer Referenzrahmen für die von der UKGC regulierten Anbieter – keine deutsche Lizenz und kein Beleg, dass ein bestimmtes Studio diese Vorgaben erfüllt.
+## Weiterlesen im Beef Casino
 
-Für Deutschland ist die [GGL-Whitelist](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) die amtliche Ausgangsquelle zur Erlaubnis eines konkreten Anbieters und seiner aufgeführten Glücksspielkategorie. Die Eintragung eines Markennamens ersetzt nicht den Abgleich der exakten Domain und Angebotsart.
-
-**Prüfgrenze:** Für diesen Leitfaden wurden weder ein Live-Studio unabhängig auditiert noch Echtgeld-Tischrunden getestet. Die genannten Spielvarianten und Prüfkriterien erklären, was in den aktuellen Tischregeln und in den Anbieterunterlagen nachzulesen ist; sie sind kein Gütesiegel für einen Betreiber.
-
+Weitere Informationen findest du in unserem Leitfaden zu [rechtlichen Grundlagen]({{< relref "legal" >}}) und zu [verantwortungsvollem Spielen]({{< relref "responsible-gaming" >}}).
