@@ -68,6 +68,9 @@ footer_areas:
 - name: Autorzy
   pageRef: /authors
   weight: 50
+- name: Narzędzia
+  pageRef: /tools
+  weight: 60
 footer_guides_title: "Poradniki tematyczne"
 footer_guides:
 - name: Kasyno na żywo
