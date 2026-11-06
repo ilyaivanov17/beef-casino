@@ -140,13 +140,6 @@ The source used for that game profile does not document the value. Showing that 
 ### Where should I verify a game's RTP?
 Start with the rules, help screen and paytable of the game actually loaded. Consult the regulator for the relevant jurisdiction for guidance on RTP definitions and monitoring.
 
-### Sources and further reading
+### More from Beef Casino
 
-- [UK Gambling Commission: Theoretical RTP, actual RTP and volatility](https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/page/key-terms-relating-to-live-return-to-player-performance-monitoring-of-games)
-- [UK Gambling Commission: How to calculate RTP](https://www.gamblingcommission.gov.uk/authorities/codes-of-practice/guide/page/how-to-calculate-return-to-player-rtp)
-- [UK Gambling Commission: Rules, game descriptions and likelihood of winning (RTS 3)](https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-3-rules-game-descriptions-and-the-likelihood-of-winning)
-- [Google Search Central: Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
-
-The regulatory sources above explain UK terminology and requirements; they do not mean UK rules apply in every country.
-
-Explore the [slot catalogue]({{< relref "slots" >}}), compare documented game details with the tool above, or read the [bonus calculator guide]({{< relref "bonus-calculator" >}}).
+Compare documented titles in the [slot catalogue]({{< relref "slots" >}}), use the [bonus calculator]({{< relref "bonus-calculator" >}}), or read our [responsible gambling guide]({{< relref "responsible-gaming" >}}).
