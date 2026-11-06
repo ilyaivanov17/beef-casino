@@ -118,13 +118,6 @@ No existe una categoría universalmente mejor. La volatilidad describe la distri
 ### ¿Por qué faltan algunos datos en la comparación?
 La fuente del perfil no documenta ese valor. Es más preciso mostrar la limitación que inventar una estimación.
 
-### Fuentes
+### Más información en Beef Casino
 
-- [UK Gambling Commission: RTP teórico, RTP real y volatilidad](https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/page/key-terms-relating-to-live-return-to-player-performance-monitoring-of-games)
-- [UK Gambling Commission: cómo calcular el RTP](https://www.gamblingcommission.gov.uk/authorities/codes-of-practice/guide/page/how-to-calculate-return-to-player-rtp)
-- [UK Gambling Commission: reglas y probabilidad de ganar (RTS 3)](https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-3-rules-game-descriptions-and-the-likelihood-of-winning)
-- [Google Search Central: contenido útil y fiable centrado en las personas](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
-
-Las fuentes regulatorias explican los requisitos británicos; no significan que la normativa del Reino Unido se aplique en todos los países.
-
-Explora el [catálogo de tragaperras]({{< relref "slots" >}}) y compara los datos documentados en la herramienta.
+Compara los títulos documentados en el [catálogo de slots]({{< relref "slots" >}}), utiliza la [calculadora de bonos]({{< relref "bonus-calculator" >}}) o consulta la guía de [juego responsable]({{< relref "responsible-gaming" >}}).
