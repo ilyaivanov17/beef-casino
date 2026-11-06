@@ -15,11 +15,7 @@ bio: Dominic Fieldは、ギャンブル関連コンテンツに長年携わる�
 label: オンラインカジノ、スロット、ポーカー、スポーツベッティング、iGaming業界
 social:
   website: https://www.dominicfield.com/
-  showcase: https://www.dominicfield.com/showcase/
-  muckrack: https://muckrack.com/dominic-field
   medium: https://medium.com/@glowingwolf3930
-  substack: https://substack.com/@dominicfield1
-  wordpress: https://cleobetraslots.wordpress.com/
   instagram: ''
   x: ''
 verified: true
