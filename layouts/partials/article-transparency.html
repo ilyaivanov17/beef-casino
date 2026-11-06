@@ -5,38 +5,32 @@
     <h2 class="text-lg font-bold text-white mb-2">Quellen, Erfahrung und Aktualisierung</h2>
     <p class="text-sm text-slate-300 mb-2">Wir unterscheiden zwischen amtlichen oder technischen Primärquellen, Angaben eines Anbieters und redaktioneller Einordnung. Ein Aktualisierungsdatum dokumentiert eine redaktionelle Überarbeitung; es bedeutet nicht automatisch, dass sämtliche Bedingungen Dritter an diesem Tag erneut bestätigt wurden.</p>
     <p class="text-sm text-slate-300 mb-2">Persönliche Spiel-, Einzahlungs- oder Auszahlungstests behaupten wir nur, wenn ein nachvollziehbares Testprotokoll mit Umfang, Datum und konkreter Version vorliegt. Wo ein solches Protokoll fehlt, ist der Beitrag als Informations- und Quellenanalyse zu verstehen – nicht als Erfahrungsbericht oder unabhängige Prüfung eines Betreibers.</p>
-    {{ if eq .Params.article_review_status "editorial-review-pending" }}<p class="text-sm text-amber-300 mb-2"><strong>Redaktioneller Status:</strong> Der abschließende Fakten- und Sprachcheck ist für diese Fassung noch nicht dokumentiert.</p>{{ end }}
-    <a class="text-sm underline text-emerald-300" href="{{ "about/" | relLangURL }}">Redaktionelle Methodik, Quellen und Korrekturen ansehen</a>
+        <a class="text-sm underline text-emerald-300" href="{{ "about/" | relLangURL }}">Redaktionelle Methodik, Quellen und Korrekturen ansehen</a>
   {{ else if eq $lang "en" }}
     <h2 class="text-lg font-bold text-white mb-2">Sources, experience and updates</h2>
     <p class="text-sm text-slate-300 mb-2">We distinguish official or technical primary sources, statements made by providers and editorial analysis. An update date records an editorial revision; it does not automatically mean that every third-party term was rechecked on that date.</p>
     <p class="text-sm text-slate-300 mb-2">We claim hands-on play, deposit or withdrawal testing only when a reproducible test record identifies the scope, date and exact version. Without such a record, this page should be read as an informational review of published sources—not as a first-hand account or an independent audit of an operator.</p>
-    {{ if eq .Params.article_review_status "editorial-review-pending" }}<p class="text-sm text-amber-300 mb-2"><strong>Editorial status:</strong> A final fact-check and language review have not yet been recorded for this version.</p>{{ end }}
-    <a class="text-sm underline text-emerald-300" href="{{ "about/" | relLangURL }}">Read our editorial method, sources and corrections policy</a>
+        <a class="text-sm underline text-emerald-300" href="{{ "about/" | relLangURL }}">Read our editorial method, sources and corrections policy</a>
   {{ else if eq $lang "pl" }}
     <h2 class="text-lg font-bold text-white mb-2">Źródła, doświadczenie i aktualizacje</h2>
     <p class="text-sm text-slate-300 mb-2">Oddzielamy oficjalne lub techniczne źródła pierwotne, informacje podawane przez operatorów i redakcyjną analizę. Data aktualizacji oznacza redakcyjną zmianę treści; nie potwierdza automatycznie, że tego dnia ponownie sprawdzono wszystkie warunki podmiotów zewnętrznych.</p>
     <p class="text-sm text-slate-300 mb-2">Deklarujemy osobiste testy gry, wpłat lub wypłat tylko wtedy, gdy istnieje możliwy do prześledzenia protokół z zakresem, datą i dokładną wersją. Bez takiego protokołu artykuł jest analizą opublikowanych źródeł, a nie relacją z pierwszej ręki ani niezależnym audytem operatora.</p>
-    {{ if eq .Params.article_review_status "editorial-review-pending" }}<p class="text-sm text-amber-300 mb-2"><strong>Status redakcyjny:</strong> Końcowa kontrola faktów i języka nie została jeszcze odnotowana dla tej wersji.</p>{{ end }}
-    <a class="text-sm underline text-emerald-300" href="{{ "about/" | relLangURL }}">Metodyka redakcyjna, źródła i korekty</a>
+        <a class="text-sm underline text-emerald-300" href="{{ "about/" | relLangURL }}">Metodyka redakcyjna, źródła i korekty</a>
   {{ else if eq $lang "es" }}
     <h2 class="text-lg font-bold text-white mb-2">Fuentes, experiencia y actualizaciones</h2>
     <p class="text-sm text-slate-300 mb-2">Diferenciamos las fuentes primarias oficiales o técnicas, la información facilitada por los operadores y el análisis editorial. La fecha de actualización indica una revisión editorial; no significa automáticamente que ese día se hayan vuelto a confirmar todas las condiciones de terceros.</p>
     <p class="text-sm text-slate-300 mb-2">Solo afirmamos haber probado juegos, depósitos o retiradas cuando existe un registro reproducible que identifica el alcance, la fecha y la versión exacta. Sin ese registro, este artículo es un análisis informativo de fuentes publicadas, no una experiencia de primera mano ni una auditoría independiente del operador.</p>
-    {{ if eq .Params.article_review_status "editorial-review-pending" }}<p class="text-sm text-amber-300 mb-2"><strong>Estado editorial:</strong> Todavía no consta una verificación final de datos y lenguaje para esta versión.</p>{{ end }}
-    <a class="text-sm underline text-emerald-300" href="{{ "about/" | relLangURL }}">Consulta nuestra metodología, fuentes y política de correcciones</a>
+        <a class="text-sm underline text-emerald-300" href="{{ "about/" | relLangURL }}">Consulta nuestra metodología, fuentes y política de correcciones</a>
   {{ else if eq $lang "pt" }}
     <h2 class="text-lg font-bold text-white mb-2">Fontes, experiência e atualizações</h2>
     <p class="text-sm text-slate-300 mb-2">Distinguimos fontes primárias oficiais ou técnicas, informações fornecidas pelos operadores e análise editorial. A data de atualização regista uma revisão editorial; não significa automaticamente que todas as condições de terceiros foram novamente confirmadas nessa data.</p>
     <p class="text-sm text-slate-300 mb-2">Só afirmamos ter testado jogos, depósitos ou levantamentos quando existe um registo reproduzível que identifica o âmbito, a data e a versão exata. Sem esse registo, o artigo é uma análise informativa de fontes publicadas — não um relato em primeira mão nem uma auditoria independente ao operador.</p>
-    {{ if eq .Params.article_review_status "editorial-review-pending" }}<p class="text-sm text-amber-300 mb-2"><strong>Estado editorial:</strong> Ainda não foi registada uma verificação final dos factos e da linguagem para esta versão.</p>{{ end }}
-    <a class="text-sm underline text-emerald-300" href="{{ "about/" | relLangURL }}">Metodologia editorial, fontes e correções</a>
+        <a class="text-sm underline text-emerald-300" href="{{ "about/" | relLangURL }}">Metodologia editorial, fontes e correções</a>
   {{ else if eq $lang "ja" }}
     <h2 class="text-lg font-bold text-white mb-2">情報源・実体験・更新について</h2>
     <p class="text-sm text-slate-300 mb-2">公的機関や技術文書などの一次情報、運営事業者が公表する情報、編集部による分析を区別しています。更新日は記事の編集履歴を示すものであり、すべての第三者の規約や条件を同日に再確認したことを意味しません。</p>
     <p class="text-sm text-slate-300 mb-2">ゲーム、入金、出金を実際にテストしたと記載するのは、対象範囲・日付・正確なバージョンを確認できる記録がある場合に限ります。その記録がない記事は、公開資料に基づく情報分析であり、個人的な体験談や運営会社の独立監査ではありません。</p>
-    {{ if eq .Params.article_review_status "editorial-review-pending" }}<p class="text-sm text-amber-300 mb-2"><strong>編集ステータス：</strong>このバージョンの最終的な事実確認と言語確認は、まだ記録されていません。</p>{{ end }}
-    <a class="text-sm underline text-emerald-300" href="{{ "about/" | relLangURL }}">編集方針・情報源・訂正について</a>
+        <a class="text-sm underline text-emerald-300" href="{{ "about/" | relLangURL }}">編集方針・情報源・訂正について</a>
   {{ end }}
 </aside>
 {{- end -}}
