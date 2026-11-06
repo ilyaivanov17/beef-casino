@@ -14,8 +14,6 @@ photo: images/Dominic_Field.jpg
 bio: Dominic Fieldは、ギャンブル関連コンテンツに長年携わるフリーランスのiGamingライターです。オンラインカジノ、スロット、ポーカー、スポーツベッティング、iGaming業界の動向を扱っています。
 label: オンラインカジノ、スロット、ポーカー、スポーツベッティング、iGaming業界
 social:
-  linkedin: ''
-  website: ''
   instagram: ''
   x: ''
 verified: true
@@ -33,8 +31,14 @@ build:
 
 ## Beef Casinoでの編集業務
 
-Dominic FieldはBeef Casinoの編集協力者です。専門分野の記事を執筆し、ポータル内のコンテンツを編集・校正し、自身の名前で公開される記事を公開前に確認・承認しています。
+Dominic Fieldは、オンラインカジノ、スロット、ポーカー、ギャンブル業界を扱うフリーランスのiGamingライターです。Beef Casinoでは専門記事を執筆し、ポータル内のコンテンツを編集し、自身に割り当てられた公開物を公開前に確認・承認しています。
+
+### 専門分野
+
+- オンラインカジノとギャンブル商品
+- スロット、ポーカー、ゲームメカニクス
+- 利用条件、機能、プレイヤー向け情報
 
 ### Beef Casinoの記事
 
-以下はDominic Fieldが執筆・編集に携わり、本人が公開を確認した記事です。
+このページに掲載する記事はDominic Fieldに割り当てられ、本人が公開を確認・承認したものです。
