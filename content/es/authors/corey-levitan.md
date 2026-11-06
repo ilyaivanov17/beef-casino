@@ -16,8 +16,6 @@ bio: Corey Levitan cubre entretenimiento, gastronomía y juego en Las Vegas. Su 
   para Las Vegas Review-Journal; se incorporó a Casino.org en 2022.
 label: Las Vegas, noticias sobre juego, entretenimiento y periodismo de casinos
 social:
-  linkedin: ''
-  website: ''
   instagram: ''
   x: ''
 verified: true
@@ -35,8 +33,14 @@ build:
 
 ## Trabajo editorial en Beef Casino
 
-Corey Levitan colabora con la redacción de Beef Casino. Publica artículos propios sobre su especialidad, edita y revisa contenidos del portal y confirma las publicaciones que se le atribuyen antes de que se publiquen.
+Corey Levitan es periodista y redactor especializado en Las Vegas, juego, entretenimiento y actualidad de casinos. En Beef Casino publica artículos propios, edita contenidos del portal y confirma las publicaciones que se le atribuyen antes de su lanzamiento.
+
+### Áreas de especialidad
+
+- Vida de casino y entretenimiento en Las Vegas
+- Reglas de juego, ventaja de la casa y mitos habituales
+- Ofertas de casino, periodismo y análisis editorial
 
 ### Artículos en Beef Casino
 
-Los artículos que aparecen a continuación son contribuciones de Corey Levitan, confirmadas por el autor para su publicación.
+Los artículos que aparecen en esta página se atribuyen a Corey Levitan y han sido confirmados por él para su publicación.
