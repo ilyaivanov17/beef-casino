@@ -32,4 +32,4 @@ RTP is a theoretical long-run figure, not a prediction for an individual session
 
 This is an editorially maintained reference dataset, not a live feed or a measurement of actual stakes and prizes. For the version loaded at a casino, its in-game help and paytable take precedence.
 
-For more context, read our [slot comparison guide]({{< relref "game-comparison" >}}) and browse the [slot catalogue]({{< relref "slots" >}}).
+For more context, read our [slot comparison guide]({{< relref "/game-comparison" >}}) and browse the [slot catalogue]({{< relref "/slots" >}}).
