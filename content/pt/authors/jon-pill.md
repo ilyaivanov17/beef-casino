@@ -16,8 +16,7 @@ bio: Jon Pill trabalha como redator freelancer e jornalista sobre jogo desde 201
   e jogos de casino; a Casino Guru apresenta-o publicamente como Game Analyst.
 label: Estratégia de jogo, regras de póquer, jogos de casino e análise de mecânicas
 social:
-  linkedin: ''
-  website: https://medium.com/@JonPill
+  medium: https://medium.com/@JonPill
   instagram: ''
   x: ''
 verified: true
@@ -31,7 +30,6 @@ article_review_status: editorial-review-pending
 build:
   render: always
   list: always
-medium: https://medium.com/@JonPill
 ---
 
 ## Sobre Jon Pill
