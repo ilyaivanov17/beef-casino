@@ -2,7 +2,9 @@
 {{- if eq .Params.tool "bonus-calculator" -}}
   {{- $paths = slice "/bonuses" "/payments" "/game-comparison" "/account-help" -}}
 {{- else if eq .Params.tool "game-comparison" -}}
-  {{- $paths = slice "/slots" "/bonuses" "/bonus-calculator" "/slot-strategy" -}}
+  {{- $paths = slice "/slots" "/bonuses" "/bonus-calculator" "/tools/rtp-explorer" -}}
+{{- else if eq .Params.tool "rtp-explorer" -}}
+  {{- $paths = slice "/tools" "/game-comparison" "/slots" "/bonus-calculator" -}}
 {{- else if eq .Section "slots" -}}
   {{- $paths = slice "/slots" "/game-comparison" "/bonuses" "/bonus-calculator" -}}
 {{- else if eq .File.ContentBaseName "bonuses" -}}
