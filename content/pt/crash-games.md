@@ -2,6 +2,7 @@
 title: "Crash Games: multiplicadores, cash-out e justiça do jogo"
 description: "Como funcionam os crash games: multiplicadores crescentes, ponto de queda, cash-out, verificações Provably Fair e mitos sobre estratégias."
 seo_title: "Crash Games: multiplicadores e justiça | Beef Casino"
+image_alt: "Rastos de luz néon azuis e vermelhos que representam o multiplicador crescente de um crash game"
 type: page
 slug: crash-games
 author: corey-levitan
