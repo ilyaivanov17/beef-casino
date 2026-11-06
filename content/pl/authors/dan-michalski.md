@@ -16,8 +16,6 @@ bio: Dan Michalski jest doświadczonym dziennikarzem i redaktorem zajmującym si
   Publiczne profile dziennikarskie wymieniają jego pracę dla Casinos.com i The Washington Post.
 label: Branża hazardowa, media kasynowe, analiza redakcyjna i technologia
 social:
-  linkedin: ''
-  website: ''
   instagram: ''
   x: ''
 verified: true
@@ -35,8 +33,14 @@ build:
 
 ## Praca redakcyjna w Beef Casino
 
-Dan Michalski jest współpracownikiem redakcyjnym Beef Casino. Publikuje własne artykuły eksperckie, redaguje i poprawia treści portalu oraz potwierdza publikacje przypisane do jego autorstwa przed ich opublikowaniem.
+Dan Michalski jest dziennikarzem i redaktorem zajmującym się hazardem, kasynami, mediami i technologią. W Beef Casino publikuje własne artykuły specjalistyczne, redaguje treści portalu i potwierdza przypisane mu publikacje przed ich opublikowaniem.
+
+### Obszary specjalizacji
+
+- Branża hazardowa i media kasynowe
+- Analiza redakcyjna i dziennikarstwo
+- Technologia i cyfrowe modele biznesowe
 
 ### Artykuły w Beef Casino
 
-Poniższe materiały są artykułami Dana Michalskiego, zaakceptowanymi przez autora do publikacji.
+Materiały wymienione na tej stronie są przypisane Danowi Michalskiemu i potwierdzone przez niego do publikacji.
