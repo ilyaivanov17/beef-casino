@@ -1,9 +1,9 @@
 ---
-title: 'Beef Casino: guias de slots, bónus e pagamentos'
-description: 'Informação prática sobre mecânicas de jogo, regras das promoções, pagamentos e segurança da conta.'
+title: 'Beef Casino: guias de slots, casino ao vivo e crash games'
+description: 'Guias sobre slots, casino ao vivo, crash games e pagamentos cripto, com regras, fontes e contexto sobre riscos.'
 type: page
-seo_title: 'Beef Casino: slots, bónus e pagamentos'
-lastmod: '2026-11-05'
+seo_title: 'Beef Casino: slots, casino ao vivo e crash games'
+lastmod: '2026-11-06'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -41,6 +41,16 @@ Alguns links podem encaminhar para parceiros comerciais, e o site poderá recebe
 ### Jogar com responsabilidade
 
 O jogo online envolve a possibilidade de perdas financeiras e não é uma fonte segura de rendimento. Nenhuma estratégia garante uma vitória. Só devem jogar adultos a quem a lei do local onde vivem o permita. Defina limites de tempo e de despesa, não tente recuperar perdas e faça uma pausa se o jogo começar a afetar as suas finanças, relações ou bem-estar. Se sentir dificuldade em manter o controlo, recorra a ferramentas de bloqueio, limites ou autoexclusão e procure apoio junto de um serviço reconhecido na sua região.
+
+### Explore os novos formatos de jogo
+
+Uma mesa com dealer em direto, um multiplicador crescente ou uma transferência por blockchain: cada formato funciona de maneira diferente. Os nossos novos guias explicam as mecânicas, as regras importantes e as verificações que ajudam a distinguir factos documentados de mensagens promocionais.
+
+- [Casino ao vivo: roleta, blackjack e dealers]({{< relref "live-casino" >}}) — variantes, regras e limites.
+- [Crash Games: multiplicadores, cash-out e justiça]({{< relref "crash-games" >}}) — rondas e verificação.
+- [Casino cripto: Bitcoin, USDT e riscos de pagamento]({{< relref "crypto-casino" >}}) — carteiras, redes, comissões e taxas de câmbio.
+
+São guias informativos, não convites para jogar nem recomendações de operadores não verificados. A disponibilidade legal depende da oferta concreta e do local.
 
 ### Explore os conteúdos por assunto
 
