@@ -14,6 +14,9 @@ photo: images/Corey_Levitan.jpg
 bio: Corey Levitanは、ラスベガスのエンターテインメント、飲食、ギャンブルについて報道しています。Las Vegas Review-Journalで6年間取材し、2022年にCasino.orgに加わりました。
 label: ラスベガス、ギャンブルニュース、エンターテインメント、カジノ報道
 social:
+  linkedin: https://www.linkedin.com/in/coreylevitan
+  medium: https://corey-levitan-merklin.medium.com/
+  casino_org: https://www.casino.org/news/author/corey-levitan/
   instagram: ''
   x: ''
 verified: true
