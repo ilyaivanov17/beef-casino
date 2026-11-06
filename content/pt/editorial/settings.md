@@ -13,8 +13,8 @@ market_label: Casino online
 currency: EUR
 operator_name: ''
 affiliate_link: ''
-affiliate_cta: Ver informação
-affiliate_cta_bonus: Ler as condições
+affiliate_cta: Ver bónus
+affiliate_cta_bonus: Ver oferta
 affiliate_cta_register: Ver detalhes
 email: info@beef-casino.com
 phone: ''
@@ -83,7 +83,7 @@ footer_legal:
 - name: Informações legais
   pageRef: /legal
 cta_labels:
-  primary: Ver operador
+  primary: Ver bónus
   secondary: Consultar condições do bónus
   details: Conhecer oferta
 cta_variants:
