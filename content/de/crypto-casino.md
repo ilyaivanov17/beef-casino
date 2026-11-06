@@ -42,7 +42,7 @@ Bei einem Vergleich ist deshalb entscheidend, welche konkrete Coin- und Netzwerk
 | Umrechnung | Wird der Betrag in BTC, USDT oder Euro gutgeschrieben? Welcher Kurs und Zeitpunkt gelten? |
 | Mindestbetrag | Gibt es Mindest- und Höchstbeträge sowie eine erforderliche Zahl von Bestätigungen? |
 
-Krypto-Transaktionen lassen sich nach ihrer Bestätigung in der Regel nicht einfach wie eine Banküberweisung zurückholen. Eine Übertragung auf ein nicht unterstütztes Netzwerk oder eine falsche Adresse kann dazu führen, dass der Betrag nicht wiederhergestellt werden kann. Die Verbraucherzentrale erläutert diese Risiken sowie mögliche Gebühren und Verwahrungsprobleme in ihrem [Leitfaden zu Kryptoanlagen](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354).
+Krypto-Transaktionen lassen sich nach ihrer Bestätigung in der Regel nicht einfach wie eine Banküberweisung zurückholen. Eine Übertragung auf ein nicht unterstütztes Netzwerk oder eine falsche Adresse kann dazu führen, dass der Betrag nicht wiederhergestellt werden kann. Die Verbraucherzentrale erläutert diese Risiken sowie mögliche Gebühren und Verwahrungsprobleme in ihrem Leitfaden zu Kryptoanlagen.
 
 ## Wechselkurs: Der Kontostand kann sich anders entwickeln als erwartet
 
@@ -60,7 +60,7 @@ Misstraue Aussagen wie „keine Verifizierung nötig“ oder „vollständig ano
 
 Ob ein Glücksspielangebot in Deutschland erlaubt ist, wird nicht dadurch entschieden, dass es Bitcoin, Ether oder USDT akzeptiert. Relevant sind der konkrete Betreiber, die Domain, die angebotene Glücksspielart und die dafür erforderliche Erlaubnis.
 
-Die [amtliche GGL-Whitelist](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) führt zugelassene Veranstalter und Vermittler nach Kategorien und Zuständigkeiten auf. Prüfe die konkrete Internetadresse und die passende Spielkategorie in der aktuellen Fassung. Eine ausländische Lizenz, ein Krypto-Zahlungslogo oder eine positive Bewertung in sozialen Medien ersetzt diese Prüfung nicht.
+Die amtliche GGL-Whitelist führt zugelassene Veranstalter und Vermittler nach Kategorien und Zuständigkeiten auf. Prüfe die konkrete Internetadresse und die passende Spielkategorie in der aktuellen Fassung. Eine ausländische Lizenz, ein Krypto-Zahlungslogo oder eine positive Bewertung in sozialen Medien ersetzt diese Prüfung nicht.
 
 ## Checkliste vor einer Entscheidung
 
@@ -71,7 +71,7 @@ Die [amtliche GGL-Whitelist](https://gluecksspiel-behoerde.de/de/fuer-spielende/
 - Sind Identitätsprüfung, Auszahlungslimits und Bearbeitungsphasen transparent?
 - Werden keine privaten Schlüssel, Seed Phrases oder Einmalcodes verlangt?
 
-Fehlen wichtige Angaben, sollte der Vorgang nicht fortgesetzt werden, bis die Unklarheiten geklärt sind. Die Verbraucherzentrale weist außerdem auf starke Kursschwankungen, mögliche Totalverluste, Hacking, Phishing und begrenzte Rückholmöglichkeiten bei Kryptoanlagen hin. Lies dazu auch die [Informationen zu den Risiken von Kryptoanlagen](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354).
+Fehlen wichtige Angaben, sollte der Vorgang nicht fortgesetzt werden, bis die Unklarheiten geklärt sind. Die Verbraucherzentrale weist außerdem auf starke Kursschwankungen, mögliche Totalverluste, Hacking, Phishing und begrenzte Rückholmöglichkeiten bei Kryptoanlagen hin. Lies dazu auch die Informationen zu den Risiken von Kryptoanlagen.
 
 ## Fazit: Erst den Zahlungsweg verstehen, dann die Risiken bewerten
 
@@ -79,12 +79,8 @@ Krypto-Zahlungen können mehrere technische Schritte miteinander verbinden. Netz
 
 Online-Glücksspiel birgt das Risiko finanzieller Verluste. Kryptowährungen bringen zusätzliche technische und Wertschwankungsrisiken mit sich. Dieser Leitfaden ersetzt weder Rechtsberatung noch die Prüfung aktueller Anbieterbedingungen. Weitere Grundlagen findest du unter [Zahlungsmethoden]({{< relref "payments" >}}), [rechtliche Hinweise]({{< relref "legal" >}}) und [verantwortungsvollem Spielen]({{< relref "responsible-gaming" >}}).
 
-**Quellen:** [GGL – Whitelist erlaubter Glücksspielanbieter](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) · [Verbraucherzentrale – Kryptoanlagen: Was sind die Risiken?](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354).
-## Verbraucherquellen und Grenzen der Prüfung
+**Quellen:** GGL – Whitelist erlaubter Glücksspielanbieter · Verbraucherzentrale – Kryptoanlagen: Was sind die Risiken?.
 
-Die [Verbraucherzentrale: „Kryptoanlagen – Was sind die Risiken?“](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354) beschreibt unter anderem mögliche Netzwerk- und Umtauschgebühren, Risiken bei Wallets und Seed Phrases sowie die Schwierigkeit, bestätigte Blockchain-Transaktionen rückgängig zu machen. Die Hinweise beziehen sich allgemein auf Kryptoanlagen und sind keine Prüfung eines bestimmten Casino-Zahlungsdienstes.
+## Weiterlesen im Beef Casino
 
-Für die Glücksspielerlaubnis in Deutschland ist separat die [amtliche GGL-Whitelist](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) maßgeblich. Eine dortige Erlaubnis sagt für sich genommen nicht aus, welche Coins oder Netzwerke ein Anbieter tatsächlich akzeptiert oder wie sicher dessen Zahlungsabwicklung ist.
-
-**Prüfgrenze:** Für diesen Leitfaden wurde keine Wallet mit einem Casino verbunden und keine Ein- oder Auszahlung in Kryptowährung durchgeführt. Aussagen zu einem konkreten Betreiber müssen anhand seiner aktuellen Zahlungsbedingungen, der unterstützten Netzwerke und der tatsächlichen Transaktionsdaten geprüft werden.
-
+Weitere Informationen findest du in unseren Leitfäden zu [Zahlungsmethoden]({{< relref "payments" >}}), [Kontosicherheit]({{< relref "account-help" >}}) und [rechtlichen Grundlagen]({{< relref "legal" >}}).
