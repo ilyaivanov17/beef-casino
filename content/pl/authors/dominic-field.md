@@ -17,11 +17,7 @@ bio: Dominic Field jest niezależnym autorem treści z wieloletnim doświadczeni
 label: Kasyna online, sloty, poker, zakłady sportowe i branża iGaming
 social:
   website: https://www.dominicfield.com/
-  showcase: https://www.dominicfield.com/showcase/
-  muckrack: https://muckrack.com/dominic-field
   medium: https://medium.com/@glowingwolf3930
-  substack: https://substack.com/@dominicfield1
-  wordpress: https://cleobetraslots.wordpress.com/
   instagram: ''
   x: ''
 verified: true
