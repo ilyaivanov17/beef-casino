@@ -16,6 +16,9 @@ bio: Corey Levitan cobre entretenimento, restauração e jogo em Las Vegas. O se
   o Las Vegas Review-Journal; juntou-se à Casino.org em 2022.
 label: Las Vegas, notícias sobre jogo, entretenimento e jornalismo de casinos
 social:
+  linkedin: https://www.linkedin.com/in/coreylevitan
+  medium: https://corey-levitan-merklin.medium.com/
+  casino_org: https://www.casino.org/news/author/corey-levitan/
   instagram: ''
   x: ''
 verified: true
