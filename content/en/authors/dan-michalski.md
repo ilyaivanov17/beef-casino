@@ -45,7 +45,7 @@ Gambling industry, casino media, editorial analysis and technology
 ### Profile context
 This profile summarises publicly available professional information. The listed subject areas describe professional background; they do not verify personal testing, game outcomes or an endorsement of any operator.
 
-This profile is included as a public professional reference only. The publisher has confirmed this person as an editorial contributor and approved publication of this profile. This confirmation is provided by Beef Casino; it is not an independent credential audit. Listing does not imply that the person contributes to, endorses or reviewed this website or any page.
+This profile is included as a public professional reference only. The publisher has confirmed this person as an editorial contributor and approved publication of this profile. This contributor status is a publisher attestation, not an independent credential audit. It does not imply endorsement by the linked publishers or former employers, nor approval of this specific article. A page-level review is identified only when the reviewer and review date for that exact page are documented.
 ### How to use this profile
 
 When comparing casino games and offers, the full terms, the specific game version and the rules shown for the relevant account matter. Editorial comparisons should separate recorded figures from interpretation and link to relevant detail pages and primary information. This profile describes professional subject areas; it does not replace checking the terms of an individual offer.
