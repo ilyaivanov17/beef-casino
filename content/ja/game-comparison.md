@@ -155,13 +155,6 @@ RTPやボラティリティの数値があっても、ギャンブルに伴う�
 
 まず、実際に起動したゲームのルール、ヘルプ、ペイテーブルを確認してください。RTPの定義やモニタリング要件については、対象市場を管轄する規制当局の資料も参照してください。
 
-## 出典・参考資料
+## Beef Casinoの関連記事
 
-- [UK Gambling Commission：理論RTP、実績RTP、ボラティリティ](https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/page/key-terms-relating-to-live-return-to-player-performance-monitoring-of-games)
-- [UK Gambling Commission：RTPの計算方法](https://www.gamblingcommission.gov.uk/authorities/codes-of-practice/guide/page/how-to-calculate-return-to-player-rtp)
-- [UK Gambling Commission：ゲームルール、ゲーム説明、当選確率（RTS 3）](https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-3-rules-game-descriptions-and-the-likelihood-of-winning)
-- [Google Search Central：有用で信頼できる、ユーザーを第一に考えたコンテンツ](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
-
-上記の規制資料は英国の用語と要件を説明するものです。英国の規則がすべての国・地域に適用されるという意味ではありません。
-
-[スロットカタログ]({{< relref "slots" >}})で各ゲームのプロフィールを確認し、上のツールで記録済みのデータを比較してください。また、[ボーナス計算ツールのガイド]({{< relref "bonus-calculator" >}})も参照できます。
+[スロットカタログ]({{< relref "slots" >}})で掲載タイトルを比較し、[ボーナス計算ツール]({{< relref "bonus-calculator" >}})や[責任あるプレイのガイド]({{< relref "responsible-gaming" >}})もご覧ください。
