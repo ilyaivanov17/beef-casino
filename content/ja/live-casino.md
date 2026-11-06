@@ -78,3 +78,10 @@ GGLは、許可されたギャンブル商品の広告にも制限があると�
 ギャンブルには金銭的損失のリスクがあり、安定した収入源ではありません。どのような戦略も勝利を保証しません。[責任あるプレイ]({{< relref "responsible-gaming" >}})、[決済方法]({{< relref "payments" >}})、[編集方針]({{< relref "about" >}})もあわせてご覧ください。
 
 **公式情報：** [GGL – 許可されたギャンブル事業者のホワイトリスト](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist)。
+## 規制上の参考資料と確認範囲
+
+英国ギャンブル委員会の[RTS 17 – Live dealer studios](https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-17-live-dealer-studios)は、ライブディーラー運営が公正で、独立して監査できることを求めています。実施指針には、スタッフ研修、手順の監督、テーブル区域の映像記録、ゲームログの保存などが含まれます。これはUKGCの規則対象事業者向けの技術的な参考基準であり、日本やドイツの許可証明ではなく、特定スタジオの適合を示すものでもありません。
+
+ドイツでの許可状況は、[GGL公式ホワイトリスト](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist)で事業者と対象カテゴリーを個別に確認する必要があります。ブランド名だけでなく、正確なドメインとゲーム種別を照合してください。
+
+**確認範囲：**この記事ではライブスタジオの独立監査や、เงินจริงを使ったテーブルテストを実施していません。ここで示すゲーム形式と確認項目は、現在のテーブルルールや提供会社の資料で確認すべき点を説明するもので、運営会社の認証や推奨ではありません。
