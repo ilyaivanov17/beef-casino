@@ -16,6 +16,9 @@ bio: Dan Michalski ist ein langjähriger Journalist und Redakteur mit Schwerpunk
   In öffentlichen Journalistenprofilen werden Tätigkeiten für Casinos.com und The Washington Post aufgeführt.
 label: Glücksspielbranche, Casino-Medien, redaktionelle Einordnung und Technologie
 social:
+  linkedin: https://www.linkedin.com/in/danmichalski
+  muckrack: https://muckrack.com/dan-michalski
+  medium: https://medium.com/@Michalski_Dan
   instagram: ''
   x: ''
 verified: true
