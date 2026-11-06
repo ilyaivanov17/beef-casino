@@ -80,3 +80,11 @@ Płatności krypto łączą kilka kroków technicznych. Sieć, adres, opłaty i 
 Hazard online wiąże się z ryzykiem strat finansowych. Kryptoaktywa dodają ryzyko techniczne i cenowe. Ten poradnik nie stanowi porady prawnej i nie zastępuje aktualnych warunków operatora. Przeczytaj także o [metodach płatności]({{< relref "payments" >}}), [informacjach prawnych]({{< relref "legal" >}}) i [odpowiedzialnej grze]({{< relref "responsible-gaming" >}}).
 
 **Źródła:** [GGL – lista dozwolonych operatorów](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) · [Verbraucherzentrale – ryzyko związane z kryptoaktywami](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354).
+## Źródła konsumenckie i granice weryfikacji
+
+Niemiecka organizacja konsumencka [Verbraucherzentrale – ryzyka związane z kryptoaktywami](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354) opisuje m.in. możliwe opłaty sieciowe i za wymianę, ryzyka związane z portfelami i frazami seed oraz trudności z cofnięciem zatwierdzonych transakcji blockchain. Jest to ogólna informacja o kryptoaktywach, a nie audyt konkretnej usługi płatniczej kasyna.
+
+Zezwolenie na działalność hazardową w Niemczech to odrębna kwestia. [Oficjalna lista GGL](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) służy do sprawdzania operatora i dozwolonej kategorii gier. Sam wpis nie potwierdza, jakie monety lub sieci operator akceptuje ani czy jego obsługa płatności jest bezpieczna.
+
+**Granice weryfikacji:** Na potrzeby tego poradnika nie podłączono portfela do kasyna i nie wykonano wpłaty ani wypłaty w kryptowalucie. Informacje o konkretnym operatorze trzeba sprawdzić w jego aktualnych warunkach płatności, liście obsługiwanych sieci i rzeczywistych danych transakcji.
+
