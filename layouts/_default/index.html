@@ -1,6 +1,7 @@
 {{ define "main" }}
 <div class="home-page">
 {{ $images := .Site.Params.images }}
+{{ $affiliatePath := site.Params.affiliatePath | default "/go/bonus" }}
 <section class="lobby-hero">
   <div class="container mx-auto px-4">
     <div class="lobby-hero-card">
@@ -13,6 +14,7 @@
         <div class="lobby-hero-actions">
           <a href="{{ "slots/" | relLangURL }}" class="lobby-gold-cta">{{ if eq .Site.Language.Lang "de" }}Spiele entdecken{{ else if eq .Site.Language.Lang "en" }}Explore game guides{{ else if eq .Site.Language.Lang "es" }}Explorar juegos{{ else if eq .Site.Language.Lang "pt" }}Explorar jogos{{ else if eq .Site.Language.Lang "ja" }}ゲームを見る{{ else }}Poznaj gry{{ end }} <span aria-hidden="true">→</span></a>
           <a href="{{ "bonuses/" | relLangURL }}" class="lobby-outline-cta">{{ if eq .Site.Language.Lang "de" }}Bonusbedingungen verstehen{{ else if eq .Site.Language.Lang "en" }}Understand bonus terms{{ else if eq .Site.Language.Lang "es" }}Entender los bonos{{ else if eq .Site.Language.Lang "pt" }}Entender os bónus{{ else if eq .Site.Language.Lang "ja" }}ボーナス条件を確認{{ else }}Poznaj warunki bonusów{{ end }} <span aria-hidden="true">→</span></a>
+          <a href="{{ $affiliatePath }}" class="lobby-gold-cta" rel="nofollow sponsored" data-affiliate-cta="home-hero">{{ if eq .Site.Language.Lang "de" }}Bonus ansehen{{ else if eq .Site.Language.Lang "en" }}View bonus{{ else if eq .Site.Language.Lang "es" }}Ver bono{{ else if eq .Site.Language.Lang "pt" }}Ver bónus{{ else if eq .Site.Language.Lang "ja" }}ボーナスを見る{{ else }}Zobacz bonus{{ end }} <span aria-hidden="true">↗</span></a>
         </div>
         <div class="lobby-trust-row"><span>18+</span><span>{{ if eq .Site.Language.Lang "de" }}Unabhängige Orientierung{{ else if eq .Site.Language.Lang "en" }}Independent information{{ else if eq .Site.Language.Lang "es" }}Información independiente{{ else if eq .Site.Language.Lang "pt" }}Informação independente{{ else if eq .Site.Language.Lang "ja" }}独立した情報ガイド{{ else }}Niezależne informacje{{ end }}</span><span>{{ if eq .Site.Language.Lang "de" }}Bedingungen selbst prüfen{{ else if eq .Site.Language.Lang "en" }}Check official terms{{ else if eq .Site.Language.Lang "es" }}Consulta los términos oficiales{{ else if eq .Site.Language.Lang "pt" }}Consulte os termos oficiais{{ else if eq .Site.Language.Lang "ja" }}公式条件を確認{{ else }}Sprawdź oficjalne warunki{{ end }}</span></div>
       </div>
@@ -83,14 +85,17 @@
       {{ $label := index .label $.Site.Language.Lang }}
       {{ if not $alt }}{{ $alt = .name }}{{ end }}
       {{ if not $label }}{{ $label = index .label "en" }}{{ end }}
-      <a class="featured-game-card" href="{{ printf "slots/%s/" .anchor | relLangURL }}">
-        <div class="featured-game-image">
-          <img src="{{ .image | relURL }}" alt="{{ $alt }}" width="640" height="360" loading="lazy" decoding="async">
-          <span class="featured-game-provider">{{ .provider }}</span>
-        </div>
-        <div class="featured-game-copy"><h3>{{ .name }}</h3><span>{{ if eq $.Site.Language.Lang "de" }}Profil ansehen{{ else if eq $.Site.Language.Lang "en" }}View profile{{ else if eq $.Site.Language.Lang "es" }}Ver perfil{{ else if eq $.Site.Language.Lang "pt" }}Ver perfil{{ else if eq $.Site.Language.Lang "ja" }}プロフィールを見る{{ else }}Zobacz profil{{ end }} →</span></div>
-        <p class="featured-game-label">{{ $label }}</p>
-      </a>
+      <div class="featured-game-item">
+        <a class="featured-game-card" href="{{ printf "slots/%s/" .anchor | relLangURL }}">
+          <div class="featured-game-image">
+            <img src="{{ .image | relURL }}" alt="{{ $alt }}" width="640" height="360" loading="lazy" decoding="async">
+            <span class="featured-game-provider">{{ .provider }}</span>
+          </div>
+          <div class="featured-game-copy"><h3>{{ .name }}</h3><span>{{ if eq $.Site.Language.Lang "de" }}Profil ansehen{{ else if eq $.Site.Language.Lang "en" }}View profile{{ else if eq $.Site.Language.Lang "es" }}Ver perfil{{ else if eq $.Site.Language.Lang "pt" }}Ver perfil{{ else if eq $.Site.Language.Lang "ja" }}プロフィールを見る{{ else }}Zobacz profil{{ end }} →</span></div>
+          <p class="featured-game-label">{{ $label }}</p>
+        </a>
+        <a class="featured-game-cta" href="{{ $affiliatePath }}" rel="nofollow sponsored" data-affiliate-cta="home-featured-game">{{ if eq $.Site.Language.Lang "de" }}Bonus ansehen{{ else if eq $.Site.Language.Lang "en" }}View bonus{{ else if eq $.Site.Language.Lang "es" }}Ver bono{{ else if eq $.Site.Language.Lang "pt" }}Ver bónus{{ else if eq $.Site.Language.Lang "ja" }}ボーナスを見る{{ else }}Zobacz bonus{{ end }} <span aria-hidden="true">↗</span></a>
+      </div>
     {{ end }}
   </div>
 </div></section>
