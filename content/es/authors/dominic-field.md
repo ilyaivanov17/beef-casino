@@ -16,6 +16,12 @@ bio: Dominic Field es un redactor freelance de iGaming con amplia experiencia en
   temas incluyen casinos online, slots, póquer, apuestas deportivas y la evolución del sector.
 label: Casinos online, slots, póquer, apuestas deportivas e industria de iGaming
 social:
+  website: https://www.dominicfield.com/
+  showcase: https://www.dominicfield.com/showcase/
+  muckrack: https://muckrack.com/dominic-field
+  medium: https://medium.com/@glowingwolf3930
+  substack: https://substack.com/@dominicfield1
+  wordpress: https://cleobetraslots.wordpress.com/
   instagram: ''
   x: ''
 verified: true
