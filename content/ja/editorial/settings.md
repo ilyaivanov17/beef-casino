@@ -146,7 +146,7 @@ ui:
   bonus_type_vip: VIP特典
   bonus_type_free_spins: フリースピン
   independent_portal: 独立した情報サイト
-  affiliate_notice: '運営事業者と条件の確認が完了するまで、提携オファーは掲載しません。'
+  affiliate_notice: '当サイトのカジノガイドでは、ゲームの仕組み、ボーナス条件、決済方法を、出典とリスクに関する明確な情報とともに解説します。'
   data_status: 編集上の注記
   pending_verification: 運営事業者の最新条件を確認
   view_operator: ボーナスを見る
