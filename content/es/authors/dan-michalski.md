@@ -16,6 +16,9 @@ bio: Dan Michalski es un periodista y editor con amplia trayectoria en juego, ca
   públicos incluyen trabajos para Casinos.com y The Washington Post.
 label: Industria del juego, medios sobre casinos, análisis editorial y tecnología
 social:
+  linkedin: https://www.linkedin.com/in/danmichalski
+  muckrack: https://muckrack.com/dan-michalski
+  medium: https://medium.com/@Michalski_Dan
   instagram: ''
   x: ''
 verified: true
