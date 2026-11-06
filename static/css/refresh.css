@@ -993,3 +993,6 @@ footer.site-footer .footer-bottom p { color:#f1f2f4; }
 .site-footer ul.footer-contact > li.footer-contact-item > .footer-contact-label { display:block !important; width:100%; }
 .site-footer ul.footer-contact > li.footer-contact-item > .footer-contact-email { display:block !important; margin:0 !important; }
 .site-footer ul.footer-contact > li.footer-contact-item > .footer-contact-break { display:none !important; }
+
+/* Keep specialist editorial guides discoverable in the footer, not the primary navigation. */
+.footer-grid h3.footer-subheading { margin-top: 24px; }
