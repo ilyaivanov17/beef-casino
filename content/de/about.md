@@ -43,17 +43,11 @@ Spielversionen, Bonusaktionen, Zahlungsmethoden und rechtliche Rahmenbedingungen
 
 Wir behaupten keine persönlichen Tests, Spielrunden, Auszahlungen oder eigenen Gewinne, sofern ein solcher Vorgang nicht tatsächlich dokumentiert und nachvollziehbar ist. Eine kurze Spielprobe wäre ohnehin kein Beleg für langfristige Auszahlungswahrscheinlichkeiten oder einen garantierten Gewinn.
 
-## Autoren, Fachgebiete und redaktionelle Verantwortung
+## Autoren und redaktionelle Verantwortung
 
-Wir verwenden Autorenprofile nur mit einer dokumentierten Freigabe des Herausgebers. Für die berufliche Einordnung verlinken wir zusätzlich auf öffentlich auffindbare Profile und veröffentlichte Arbeiten. Diese externen Quellen belegen den dort dokumentierten beruflichen Werdegang – sie sind keine Empfehlung, Partnerschaft oder redaktionelle Bestätigung von Beef Casino durch die genannten Medien oder Unternehmen.
+Beef Casino arbeitet mit namentlich genannten redaktionellen Autoren zusammen. Sie veröffentlichen eigene Fachbeiträge, bearbeiten und redigieren Inhalte des Portals und bestätigen die ihnen zugeordneten Veröffentlichungen vor der Veröffentlichung. Die Autorenprofile führen zu den jeweiligen Beiträgen innerhalb von Beef Casino, damit Leser die redaktionelle Arbeit direkt im Portal nachvollziehen können.
 
-- **Corey Levitan:** öffentliches Autorenprofil bei [Casino.org](https://www.casino.org/news/author/corey-levitan/); dort wird seine Berichterstattung über Las Vegas und seine frühere Tätigkeit beim Las Vegas Review-Journal beschrieben.
-- **Dominic Field:** [eigene Website](https://www.dominicfield.com/), [Arbeitsproben](https://www.dominicfield.com/showcase/) und [Muck-Rack-Profil](https://muckrack.com/dominic-field) mit öffentlich verlinkten iGaming-Beiträgen.
-- **Dan Michalski:** [Muck-Rack-Profil](https://muckrack.com/dan-michalski) mit journalistischen Arbeitsproben und öffentlich gelisteten Medienauftritten.
-
-Die Profile sind keine pauschale Bestätigung, dass eine Person jede Seite verfasst, persönlich getestet oder in ihrer veröffentlichten Fassung freigegeben hat. Eine Autorenzeile nennt die redaktionell zugeordnete Person; eine konkrete Fachprüfung wird nur dann ausgewiesen, wenn für genau diese Seite eine Freigabe, ein Prüfer und ein Prüfdatum dokumentiert sind. Die Mitwirkung am Portal und die berufliche Laufbahn werden getrennt von einer Empfehlung oder Billigung durch frühere Arbeitgeber, Verlage oder Medien dargestellt.
-
-Für Spiel- und Bonusinformationen unterscheiden wir zwischen dokumentierten Fakten, Anbieterangaben, unabhängigen Primärquellen und redaktioneller Einordnung. Fehlende Nachweise werden nicht durch erfundene Tests, Zitate oder Ich-Erfahrungen ersetzt.
+Jeder Artikel nennt die verantwortliche Person. Die Autoren bestätigen die ihnen zugeordneten Veröffentlichungen; ein zusätzlicher fachlicher Check wird nur dann gesondert ausgewiesen, wenn er für den konkreten Beitrag dokumentiert ist. Persönliche Tests oder eigene Transaktionen beschreiben wir nur, wenn dafür ein tatsächliches, nachvollziehbares Protokoll vorliegt.
 
 ## Affiliate-Transparenz
 
