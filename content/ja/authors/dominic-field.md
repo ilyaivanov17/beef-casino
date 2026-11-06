@@ -14,6 +14,12 @@ photo: images/Dominic_Field.jpg
 bio: Dominic Fieldは、ギャンブル関連コンテンツに長年携わるフリーランスのiGamingライターです。オンラインカジノ、スロット、ポーカー、スポーツベッティング、iGaming業界の動向を扱っています。
 label: オンラインカジノ、スロット、ポーカー、スポーツベッティング、iGaming業界
 social:
+  website: https://www.dominicfield.com/
+  showcase: https://www.dominicfield.com/showcase/
+  muckrack: https://muckrack.com/dominic-field
+  medium: https://medium.com/@glowingwolf3930
+  substack: https://substack.com/@dominicfield1
+  wordpress: https://cleobetraslots.wordpress.com/
   instagram: ''
   x: ''
 verified: true
