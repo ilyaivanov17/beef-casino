@@ -74,3 +74,11 @@ Live casino combines a real-time dealer stream with digital betting and decision
 Gambling carries a risk of financial loss and is not a reliable source of income. No strategy guarantees a win. Read our guide to [responsible gambling]({{< relref "responsible-gaming" >}}), our [payment guide]({{< relref "payments" >}}) and our [editorial method]({{< relref "about" >}}) for more context.
 
 **Official source:** [GGL – Whitelist of authorised gambling providers](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist).
+## Regulatory reference and review limits
+
+The UK Gambling Commission states in [RTS 17 – Live dealer studios](https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-17-live-dealer-studios) that live dealer operations must be fair and independently auditable. Its implementation guidance refers to trained staff, supervised procedures, video recordings of relevant table areas and retained game logs. This is a technical reference for operators covered by UKGC rules—not a German licence and not evidence that a particular studio complies.
+
+For Germany, the [official GGL whitelist](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) is the primary source for checking an operator and the gambling category listed for it. A brand name alone is not enough; check the exact domain and product category.
+
+**Review limit:** No live studio was independently audited and no real-money table session was tested for this guide. The formats and checks above explain what to look for in current table rules and provider documentation; they are not an endorsement or certification of an operator.
+
