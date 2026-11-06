@@ -84,3 +84,10 @@ Bitcoin、Ether、USDTに対応しているかどうかで、ドイツ国内の�
 オンラインギャンブルには金銭的損失のリスクがあります。暗号資産には技術面と価格変動のリスクも加わります。このガイドは法律相談ではなく、運営会社の最新規約に代わるものでもありません。[決済方法]({{< relref "payments" >}})、[法的情報]({{< relref "legal" >}})、[責任あるプレイ]({{< relref "responsible-gaming" >}})もご確認ください。
 
 **出典：** [GGL – 許可されたギャンブル事業者のホワイトリスト](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) · [Verbraucherzentrale – 暗号資産のリスク](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354)。
+## 消費者向け資料と確認範囲
+
+ドイツの消費者団体[Verbraucherzentraleによる暗号資産リスクの解説](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354)では、ネットワーク手数料や交換費用、ウォレットとシードフレーズのリスク、承認後のブロックチェーン取引を取り消すことの難しさなどが説明されています。これは暗号資産全般に関する消費者向け資料であり、特定カジノの決済サービスを監査したものではありません。
+
+ドイツでのギャンブル提供許可は別の問題です。[GGL公式ホワイトリスト](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist)で事業者と許可対象のゲームカテゴリーを確認できます。リストへの掲載だけでは、どのコインやネットワークに対応しているか、決済処理が安全かどうかは分かりません。
+
+**確認範囲：**この記事ではカジノにウォレットを接続しておらず、暗号資産での入金・出金も実施していません。特定事業者について判断する際は、最新の決済条件、対応ネットワーク、実際の取引記録を確認してください。
