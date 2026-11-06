@@ -148,7 +148,7 @@ ui:
   bonus_type_vip: VIP offer
   bonus_type_free_spins: Free spins
   independent_portal: Independent information portal
-  affiliate_notice: 'No partner offers are published until the operator and terms have been verified.'
+  affiliate_notice: 'Our casino guides explain game mechanics, bonus terms and payment processes in plain language, with sources and clear risk information.'
   data_status: Editorial notes
   pending_verification: Check the operator’s current terms
   view_operator: View bonus
