@@ -16,8 +16,7 @@ bio: Jon Pill arbeitet seit 2015 als freiberuflicher Autor und Glücksspieljourn
   und Casinospiele. Er veröffentlicht Beiträge unter seinem Medium-Profil.
 label: Spielstrategien, Pokerregeln, Casinospiele und Analyse von Spielmechaniken
 social:
-  linkedin: ''
-  website: https://medium.com/@JonPill
+  medium: https://medium.com/@JonPill
   instagram: ''
   x: ''
 verified: true
@@ -31,7 +30,6 @@ article_review_status: editorial-review-pending
 build:
   render: always
   list: always
-medium: https://medium.com/@JonPill
 ---
 
 ## Über Jon Pill
