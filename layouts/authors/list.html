@@ -15,7 +15,17 @@
         <div class="directory-author-top"><div class="directory-author-avatar">{{ with .Params.photo }}<img src="{{ . | relURL }}" alt="{{ $.Title }}" loading="lazy" decoding="async">{{ else }}<span>{{ substr .Title 0 1 }}</span>{{ end }}</div><div><h2>{{ .Title }}</h2><p>{{ .Params.role }}</p></div></div>
         <div class="directory-author-specialty">{{ .Params.label }}</div>
         <p class="directory-author-bio">{{ .Params.description | default .Params.bio | plainify | truncate 190 }}</p>
-        <div class="directory-author-bottom"><a href="{{ .RelPermalink }}">{{ partial "t.html" "author_profile" }} <span aria-hidden="true">→</span></a><div class="directory-author-social">{{ with .Params.social.linkedin }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>{{ end }}{{ with .Params.social.website }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="{{ partial "t.html" "social_website" }}">↗</a>{{ end }}</div></div>
+        <div class="directory-author-bottom"><a href="{{ .RelPermalink }}">{{ partial "t.html" "author_profile" }} <span aria-hidden="true">→</span></a><div class="directory-author-social">
+          {{ with .Params.social.linkedin }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>{{ end }}
+          {{ with .Params.social.medium }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Medium</a>{{ end }}
+          {{ with .Params.social.substack }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Substack</a>{{ end }}
+          {{ with .Params.social.wordpress }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">WordPress</a>{{ end }}
+          {{ with .Params.social.muckrack }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Muck Rack</a>{{ end }}
+          {{ with .Params.social.casino_org }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Casino.org</a>{{ end }}
+          {{ with .Params.social.showcase }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ if eq $.Site.Language.Lang "de" }}Arbeitsproben{{ else if eq $.Site.Language.Lang "pl" }}Przykładowe publikacje{{ else if eq $.Site.Language.Lang "es" }}Trabajos publicados{{ else if eq $.Site.Language.Lang "pt" }}Trabalhos publicados{{ else if eq $.Site.Language.Lang "ja" }}執筆サンプル{{ else }}Published work{{ end }}</a>{{ end }}
+          {{ with .Params.social.website }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ if eq $.Site.Language.Lang "de" }}Website{{ else if eq $.Site.Language.Lang "ja" }}ウェブサイト{{ else if eq $.Site.Language.Lang "es" }}Sitio web{{ else if eq $.Site.Language.Lang "pt" }}Site{{ else if eq $.Site.Language.Lang "pl" }}Strona{{ else }}Website{{ end }}</a>{{ end }}
+          {{ with .Params.medium }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Medium</a>{{ end }}
+        </div></div>
       </article>
       {{ end }}
     </div>
