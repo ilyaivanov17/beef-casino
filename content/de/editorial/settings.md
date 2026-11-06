@@ -165,7 +165,7 @@ ui:
   bonus_type_vip: VIP-Bonus
   bonus_type_free_spins: Freispiele
   independent_portal: Unabhängiges Informationsportal
-  affiliate_notice: 'Keine Partnerangebote veröffentlicht, bis Anbieter und Bedingungen geprüft sind.'
+  affiliate_notice: 'Unsere Casino-Guides erklären Spielmechaniken, Bonusbedingungen und Zahlungswege verständlich – mit Quellen und klaren Risikohinweisen.'
   data_status: Datenstatus
   pending_verification: Aktuelle Bedingungen des Anbieters prüfen
   view_operator: Anbieter ansehen
