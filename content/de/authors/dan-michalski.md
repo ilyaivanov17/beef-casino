@@ -16,8 +16,6 @@ bio: Dan Michalski ist ein langjähriger Journalist und Redakteur mit Schwerpunk
   In öffentlichen Journalistenprofilen werden Tätigkeiten für Casinos.com und The Washington Post aufgeführt.
 label: Glücksspielbranche, Casino-Medien, redaktionelle Einordnung und Technologie
 social:
-  linkedin: ''
-  website: ''
   instagram: ''
   x: ''
 verified: true
@@ -35,8 +33,14 @@ build:
 
 ## Redaktionelle Arbeit bei Beef Casino
 
-Dan Michalski ist redaktioneller Mitwirkender von Beef Casino. Dan veröffentlicht eigene Fachbeiträge, bearbeitet und redigiert Inhalte des Portals und bestätigt die Dan zugeordneten Veröffentlichungen vor der Veröffentlichung.
+Dan Michalski ist Journalist und Redakteur mit Schwerpunkten Glücksspiel, Casinos, Medien und Technologie. Bei Beef Casino veröffentlicht er eigene Fachbeiträge, bearbeitet redaktionelle Inhalte und bestätigt die ihm zugeordneten Veröffentlichungen vor dem Erscheinen.
+
+### Fachgebiete
+
+- Glücksspielbranche und Casino-Medien
+- Redaktionelle Analyse und journalistische Einordnung
+- Technologie und digitale Geschäftsmodelle
 
 ### Beiträge bei Beef Casino
 
-Die nachfolgenden Artikel sind Beiträge von Dan Michalski, die redaktionell abgestimmt und zur Veröffentlichung bestätigt wurden.
+Die auf dieser Seite aufgeführten Beiträge sind Dan Michalski zugeordnet und von ihm zur Veröffentlichung bestätigt.
