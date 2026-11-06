@@ -63,9 +63,9 @@ Un estudio cuidado no sustituye unas reglas claras. Tampoco es una señal de cal
 
 «Casino en vivo» es una denominación comercial amplia, no una licencia. Importan la categoría concreta del juego, el operador, el dominio y el territorio cubierto por la autorización.
 
-En Alemania, la [lista oficial de la GGL](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) recoge operadores autorizados por categoría y autoridad competente. Comprueba el dominio exacto y la categoría de juego en la versión vigente. Una licencia extranjera o una marca conocida no sustituye la autorización exigida en Alemania. En otros países, consulta al regulador de tu jurisdicción.
+En Alemania, la lista oficial de la GGL recoge operadores autorizados por categoría y autoridad competente. Comprueba el dominio exacto y la categoría de juego en la versión vigente. Una licencia extranjera o una marca conocida no sustituye la autorización exigida en Alemania. En otros países, consulta al regulador de tu jurisdicción.
 
-La GGL también explica que la publicidad de juegos de azar permitidos está sujeta a restricciones: no debe minimizar los riesgos ni crear sensación de urgencia. Puedes consultar sus [preguntas frecuentes sobre publicidad](https://gluecksspiel-behoerde.de/de/fuer-spielende/informationen-fuer-spielende-faqs/faq-gluecksspielwerbung).
+La GGL también explica que la publicidad de juegos de azar permitidos está sujeta a restricciones: no debe minimizar los riesgos ni crear sensación de urgencia. Puedes consultar sus preguntas frecuentes sobre publicidad.
 
 ## En resumen
 
@@ -73,12 +73,8 @@ El casino en vivo combina una retransmisión con funciones digitales para aposta
 
 El juego implica riesgo de pérdidas económicas y no es una fuente fiable de ingresos. Ninguna estrategia garantiza ganar. Consulta nuestra guía sobre [juego responsable]({{< relref "responsible-gaming" >}}), la información sobre [métodos de pago]({{< relref "payments" >}}) y nuestra [metodología editorial]({{< relref "about" >}}).
 
-**Fuente oficial:** [GGL – Lista de proveedores de juego autorizados](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist).
-## Referencia regulatoria y límites de la revisión
+**Fuente oficial:** GGL – Lista de proveedores de juego autorizados.
 
-La Comisión del Juego del Reino Unido establece en [RTS 17 – Live dealer studios](https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-17-live-dealer-studios) que las operaciones con crupier en directo deben ser justas y auditables de forma independiente. Sus directrices mencionan formación del personal, supervisión de los procedimientos, grabaciones de vídeo de las zonas de juego y conservación de los registros de las partidas. Es una referencia técnica para operadores sujetos a la UKGC; no es una licencia alemana ni prueba que un estudio concreto cumpla esos requisitos.
+## Más información en Beef Casino
 
-En Alemania, la [lista oficial de la GGL](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) es la fuente principal para comprobar el operador y la categoría de juego autorizada que figura para él. No basta con el nombre comercial: comprueba el dominio exacto y el producto.
-
-**Límite de la revisión:** Para esta guía no se ha auditado de forma independiente ningún estudio ni se ha probado una mesa con dinero real. Los formatos y criterios explican qué consultar en las reglas vigentes y en la documentación del proveedor; no certifican ni recomiendan a ningún operador.
-
+Consulta nuestras guías sobre [aspectos legales]({{< relref "legal" >}}) y [juego responsable]({{< relref "responsible-gaming" >}}).
