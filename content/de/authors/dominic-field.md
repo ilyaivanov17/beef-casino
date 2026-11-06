@@ -17,7 +17,7 @@ bio: Dominic Field ist ein freiberuflicher Autor im iGaming-Bereich mit langjäh
 label: Online-Casinos, Slots, Poker, Sportwetten und iGaming-Branche
 social:
   linkedin: ''
-  website: https://www.dominicfield.com/
+  website: ''
   instagram: ''
   x: ''
 verified: true
@@ -31,30 +31,12 @@ article_review_status: editorial-review-pending
 build:
   render: always
   list: always
-medium: https://medium.com/@glowingwolf3930
-substack: https://substack.com/@dominicfield1
 ---
 
-## Über Dominic Field
+## Redaktionelle Arbeit bei Beef Casino
 
-Dominic Field ist ein freiberuflicher Autor im iGaming-Bereich mit langjähriger Erfahrung in Glücksspielinhalten. Seine Themen umfassen Online-Casinos, Slots, Poker, Sportwetten und Entwicklungen der iGaming-Branche.
+Dominic Field ist redaktioneller Mitwirkender von Beef Casino. Dominic veröffentlicht eigene Fachbeiträge, bearbeitet und redigiert Inhalte des Portals und bestätigt die Dominic zugeordneten Veröffentlichungen vor der Veröffentlichung.
 
-### Fachliche Schwerpunkte
+### Beiträge bei Beef Casino
 
-Online-Casinos, Slots, Poker, Sportwetten und iGaming-Branche
-
-### Einordnung des Profils
-Dieses Profil fasst öffentlich zugängliche berufliche Angaben zusammen. Die genannten Fachgebiete beschreiben den beruflichen Hintergrund; sie belegen weder persönliche Tests noch Spielergebnisse oder eine Empfehlung für einen Anbieter.
-
-Dieses Profil wird ausschließlich als öffentlich zugängliche berufliche Hintergrundinformation aufgeführt. Der Herausgeber hat bestätigt, dass diese Person zum Kreis der redaktionellen Mitwirkenden gehört, und die Veröffentlichung dieses Profils freigegeben. Diese Angabe beruht auf der Bestätigung des Herausgebers und ist keine unabhängige Prüfung von Qualifikationen. Sie bedeutet weder eine Empfehlung durch verlinkte Medien oder frühere Arbeitgeber noch eine Freigabe dieses konkreten Artikels. Eine seitenbezogene Prüfung wird nur ausgewiesen, wenn Prüfer und Datum für die konkrete Seite dokumentiert sind.
-### So ist das Profil einzuordnen
-
-Bei Casino- und Bonusinformationen zählen die vollständigen Bedingungen, die konkrete Spielversion und die für das jeweilige Konto angezeigten Regeln. Redaktionelle Vergleiche sollten Kennzahlen getrennt von Einschätzungen ausweisen und auf die entsprechenden Detailseiten und Primärinformationen verlinken. Dieses Profil beschreibt den beruflichen Schwerpunkt und ersetzt keine Prüfung einzelner Angebotsbedingungen.
-
-### Öffentliche Berufsprofile
-
-[DominicField.com](https://www.dominicfield.com/) · [Published work](https://www.dominicfield.com/showcase/) · [Muck Rack](https://muckrack.com/dominic-field) · [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1)
-
-| Rolle | Schwerpunkt | Öffentliches Profil | Fachgebiet |
-| --- | --- | --- | --- |
-| Freiberuflicher iGaming-Autor | Online-Casinos, Slots, Poker, Sportwetten und iGaming-Branche | [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/) | Online-Casinos, Slots, Poker, Sportwetten und iGaming-Branche |
+Die nachfolgenden Artikel sind Beiträge von Dominic Field, die redaktionell abgestimmt und zur Veröffentlichung bestätigt wurden.
