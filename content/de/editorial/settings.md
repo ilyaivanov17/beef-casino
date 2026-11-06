@@ -67,6 +67,9 @@ footer_areas:
 - name: Autoren
   pageRef: /authors
   weight: 50
+- name: Tools
+  pageRef: /tools
+  weight: 60
 footer_guides_title: "Thematische Ratgeber"
 footer_guides:
 - name: Live Casino
