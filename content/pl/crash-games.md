@@ -2,6 +2,7 @@
 title: "Crash Games: mnożniki, cash-out i uczciwość gry"
 description: "Jak działają crash games: rosnący mnożnik, punkt zakończenia rundy, cash-out, weryfikacja Provably Fair i mity o strategiach."
 seo_title: "Crash Games: mnożniki i uczciwość gry | Beef Casino"
+image_alt: "Abstrakcyjne niebieskie i czerwone neonowe smugi światła symbolizujące rosnący mnożnik w grze crash"
 type: page
 slug: crash-games
 author: corey-levitan
