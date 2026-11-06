@@ -1,9 +1,9 @@
 ---
-title: 'Beef Casino: Informationen zu Slots, Boni und Zahlungen'
-description: 'Einordnung von Spielautomaten, Bonusbedingungen und Zahlungsmethoden – mit Hinweisen zu Quellen, Risiken und Kontosicherheit.'
+title: 'Beef Casino: Guides zu Slots, Live Casino und Crash Games'
+description: 'Spielmechaniken von Slots, Live Casino und Crash Games sowie Bonusbedingungen und Krypto-Zahlungen – mit Quellen, Regeln und Risikohinweisen.'
 type: page
-seo_title: 'Beef Casino: Slot-Guides, Boni & Zahlungen'
-lastmod: '2026-11-05'
+seo_title: 'Beef Casino: Slots, Live Casino & Crash Games'
+lastmod: '2026-11-06'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -39,6 +39,16 @@ Einzelne Verweise können zu kommerziellen Partnern führen. Für Klicks oder be
 ### Glücksspiel mit Augenmaß
 
 Bei Online-Glücksspiel besteht das Risiko finanzieller Verluste. Es eignet sich nicht als verlässliche Einnahmequelle, und keine Strategie kann einen Gewinn garantieren. Spielen sollten ausschließlich Erwachsene, denen dies am jeweiligen Aufenthaltsort gesetzlich erlaubt ist. Setzen Sie persönliche Zeit- und Ausgabenlimits, versuchen Sie nicht, Verluste zurückzugewinnen, und unterbrechen Sie das Spielen, sobald es sich negativ auf Finanzen, Beziehungen oder Wohlbefinden auswirkt. Bei Bedarf können Sperren, Einsatzlimits oder Selbstsperren sowie anerkannte Beratungsangebote vor Ort helfen.
+
+### Neue Spielformate verstehen
+
+Croupier am Roulette-Tisch, ein Multiplikator, der Sekunde für Sekunde steigt, oder eine Zahlung über die Blockchain: Moderne Casino-Formate funktionieren sehr unterschiedlich. Wir ordnen die Mechaniken ein, erklären die entscheidenden Regeln und zeigen, wo Werbeaussagen nicht mit einem belegten Fakt verwechselt werden sollten.
+
+- [Live Casino: Roulette, Blackjack und Live Dealer]({{< relref "live-casino" >}}) – Tischvarianten, Limits und Regeln.
+- [Crash Games: Multiplikator, Cash-out und Fairness]({{< relref "crash-games" >}}) – Rundenablauf, Zufallsmechanik und technische Nachweise.
+- [Krypto-Casino: Bitcoin, USDT und Zahlungsrisiken]({{< relref "crypto-casino" >}}) – Wallets, Netzwerke, Gebühren und Wechselkurse.
+
+Die Beiträge sind Informationshilfen, keine Aufforderung zur Teilnahme und keine Empfehlung für einen ungeprüften Anbieter. Die rechtliche Verfügbarkeit hängt vom konkreten Angebot und Aufenthaltsort ab.
 
 ### Themen und weiterführende Informationen
 
