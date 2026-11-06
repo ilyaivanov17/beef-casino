@@ -19,6 +19,20 @@
     {{ $articleURLs = $articleURLs | append .RelPermalink }}
   {{ end }}
 {{ end }}
+{{/* Keep the newly launched topic assignments visible in contributor portfolios. */}}
+{{ $topicAssignments := dict
+  "dominic-field" (slice "live-casino")
+  "corey-levitan" (slice "crash-games")
+  "dan-michalski" (slice "crypto-casino")
+}}
+{{ range (index $topicAssignments $authorSlug | default (slice)) }}
+  {{ with site.GetPage (printf "/%s" .) }}
+    {{ if not (in $articleURLs .RelPermalink) }}
+      {{ $articles = $articles | append . }}
+      {{ $articleURLs = $articleURLs | append .RelPermalink }}
+    {{ end }}
+  {{ end }}
+{{ end }}
 <article class="author-detail-page">
   <div class="container mx-auto px-4 max-w-5xl">
     <nav class="breadcrumbs" aria-label="{{ partial "t.html" "breadcrumb" }}"><a href="{{ .Site.Home.RelPermalink }}">{{ partial "t.html" "home" }}</a><span aria-hidden="true">/</span><a href="{{ "authors/" | relLangURL }}">{{ partial "t.html" "authors" }}</a><span aria-hidden="true">/</span><span>{{ .Title }}</span></nav>
