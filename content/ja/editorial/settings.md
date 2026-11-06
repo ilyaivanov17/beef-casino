@@ -39,6 +39,24 @@ menu:
 - name: ゲーム
   pageRef: /slots
   weight: 40
+- name: ライブカジノ
+  pageRef: /live-casino
+  weight: 42
+- name: クラッシュゲーム
+  pageRef: /crash-games
+  weight: 44
+- name: 暗号資産カジノ
+  pageRef: /crypto-casino
+  weight: 46
+- name: ライブカジノ
+  pageRef: /live-casino
+  weight: 42
+- name: クラッシュゲーム
+  pageRef: /crash-games
+  weight: 44
+- name: 暗号資産カジノ
+  pageRef: /crypto-casino
+  weight: 46
 - name: ゲーム比較
   pageRef: /game-comparison
   weight: 45
