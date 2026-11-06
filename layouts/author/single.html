@@ -68,29 +68,22 @@
         <a href="{{ printf "%s/" .slug | relLangURL }}" class="glass rounded-xl p-4 hover:bg-white/10 transition group block">
           <span class="text-white font-semibold group-hover:text-emerald-300">{{ $assignedTitle }}</span>
           <span class="block text-sm text-slate-400 mt-2">{{ $assignedDescription }}</span>
-          <span class="block text-xs font-bold text-emerald-300 mt-3">{{ if eq $.Site.Language.Lang "de" }}Beitrag lesen →{{ else if eq $.Site.Language.Lang "pl" }}Czytaj artykuł →{{ else if eq $.Site.Language.Lang "es" }}Leer artículo →{{ else if eq $.Site.Language.Lang "pt" }}Ler artigo →{{ else if eq $.Site.Language.Lang "ja" }}記事を読む →{{ else }}Read article →{{ end }}</span>
         </a>
       </section>
     {{ end }}
       {{ if eq $authorSlug "corey-levitan" }}
       <section class="mt-6" aria-label="Additional Beef Casino article">
-        <a href="{{ "casino-business-model/" | relLangURL }}" class="glass rounded-xl p-4 hover:bg-white/10 transition group block">
+        <a href="https://corey-levitan-merklin.medium.com/i-worked-every-job-in-a-vegas-casino-heres-what-i-learned-about-how-they-really-make-money-f6d357244f00" target="_blank" rel="noopener noreferrer" class="glass rounded-xl p-4 hover:bg-white/10 transition group block">
           <span class="text-white font-semibold group-hover:text-emerald-300">
-            {{ if eq $.Site.Language.Lang "de" }}Wie Casinos wirklich Geld verdienen: Einblicke aus Las Vegas
-            {{ else if eq $.Site.Language.Lang "pl" }}Jak naprawdę zarabiają kasyna: doświadczenia z Las Vegas
-            {{ else if eq $.Site.Language.Lang "es" }}Cómo ganan dinero los casinos: experiencias desde Las Vegas
-            {{ else if eq $.Site.Language.Lang "pt" }}Como os casinos ganham dinheiro: experiências em Las Vegas
-            {{ else if eq $.Site.Language.Lang "ja" }}カジノはどう利益を得るのか：ラスベガスでの経験から
-            {{ else }}How Casinos Really Make Money: First-hand Lessons from Las Vegas
-            {{ end }}
+            I Worked Every Job in a Vegas Casino. Here’s What I Learned About How They Really Make Money
           </span>
           <span class="block text-sm text-slate-400 mt-2">
-            {{ if eq $.Site.Language.Lang "de" }}Hausvorteil, Casinomythen und das Geschäftsmodell eines Resorts.
-            {{ else if eq $.Site.Language.Lang "pl" }}Przewaga kasyna, mity graczy i model biznesowy resortu.
-            {{ else if eq $.Site.Language.Lang "es" }}Ventaja de la casa, mitos del jugador y modelo de resort.
-            {{ else if eq $.Site.Language.Lang "pt" }}Vantagem da casa, mitos dos jogadores e modelo de resort.
-            {{ else if eq $.Site.Language.Lang "ja" }}ハウスエッジ、プレイヤーの思い込み、リゾート事業の仕組み。
-            {{ else }}The house edge, player myths and the casino resort business model.
+            {{ if eq $.Site.Language.Lang "de" }}Corey berichtet aus eigener Erfahrung über seine Arbeit in verschiedenen Casino-Jobs in Las Vegas und erklärt, was er über Hausvorteil, Casinomythen und das Geschäft hinter dem Spiel gelernt hat.
+            {{ else if eq $.Site.Language.Lang "pl" }}Corey opisuje własne doświadczenia z pracy w różnych kasynowych zawodach w Las Vegas i wyjaśnia, czego dowiedział się o przewadze kasyna, mitach graczy i biznesie poza grą.
+            {{ else if eq $.Site.Language.Lang "es" }}Corey cuenta su experiencia trabajando en distintos puestos de casinos de Las Vegas y explica qué aprendió sobre la ventaja de la casa, los mitos del jugador y el negocio más allá del juego.
+            {{ else if eq $.Site.Language.Lang "pt" }}Corey partilha a experiência de ter trabalhado em várias funções num casino de Las Vegas e explica o que aprendeu sobre a vantagem da casa, os mitos dos jogadores e o negócio para além do jogo.
+            {{ else if eq $.Site.Language.Lang "ja" }}ラスベガスのカジノで複数の職務を経験したCoreyが、ハウスエッジ、プレイヤーの思い込み、ゲーム以外の収益構造について語ります。
+            {{ else }}Corey draws on first-hand experience across several Las Vegas casino jobs to explain the house edge, player myths and the business behind the games.
             {{ end }}
           </span>
           <span class="block text-xs font-bold text-emerald-300 mt-3">{{ if eq $.Site.Language.Lang "de" }}Beitrag lesen →{{ else if eq $.Site.Language.Lang "pl" }}Czytaj artykuł →{{ else if eq $.Site.Language.Lang "es" }}Leer artículo →{{ else if eq $.Site.Language.Lang "pt" }}Ler artigo →{{ else if eq $.Site.Language.Lang "ja" }}記事を読む →{{ else }}Read article →{{ end }}</span>
