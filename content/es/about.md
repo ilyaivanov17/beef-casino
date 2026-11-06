@@ -76,9 +76,11 @@ Los datos que pueden cambiar —sobre todo condiciones de bonos, métodos de pag
 
 Para consultar la identidad del operador y las condiciones vigentes enlazamos los términos oficiales y la página de contacto del proveedor. Esos datos se refieren al operador del casino y no identifican automáticamente al editor de este sitio informativo. El estado de la licencia y los dominios autorizados deben comprobarse en el registro del regulador correspondiente. Las fuentes deben leerse según su función: las fuentes primarias sirven para comprobar las condiciones vigentes del proveedor; una web comparativa aporta una perspectiva externa, pero no sustituye sus condiciones.
 
-## Autores y aportación editorial
+## Autores y responsabilidad editorial
 
-En los perfiles identificados expresamente como colaboradores editoriales de Beef Casino, el editor registra una declaración de colaboración y el permiso de publicación. Es una declaración interna del editor, no una auditoría independiente de credenciales. Los enlaces a perfiles profesionales públicos documentan la trayectoria y los trabajos publicados; no implican el respaldo de los medios enlazados ni de antiguos empleadores. La firma identifica al colaborador asignado, pero solo afirmamos una revisión experta de una página cuando constan el revisor y la fecha de esa página concreta. No declaramos pruebas con dinero real sin un registro fechado y reproducible.
+Beef Casino trabaja con colaboradores editoriales identificados por su nombre. Publican artículos originales sobre sus áreas de especialidad, editan y revisan los contenidos del portal y confirman las publicaciones que se les atribuyen antes de su publicación. Los perfiles de autor enlazan con sus trabajos dentro de Beef Casino, para que los lectores puedan consultar directamente en el portal la labor editorial de cada colaborador.
+
+Cada artículo identifica a la persona responsable. Los autores confirman las publicaciones que se les atribuyen; cualquier revisión adicional de un especialista se indica por separado solo cuando está documentada para ese artículo concreto. Solo describimos pruebas prácticas o transacciones personales cuando existe un registro real y reproducible.
 
 ## Divulgación de afiliación
 
@@ -116,11 +118,11 @@ Al comparar juegos y ofertas de casino importan las condiciones completas, la ve
 
 ### Perfiles profesionales públicos
 
-[LinkedIn](https://uk.linkedin.com/in/arthur-mustoe-6051a477) · [CasinoReviews.com](https://casinoreviews.com/)
+LinkedIn · CasinoReviews.com
 
 | Puesto | Enfoque | Perfil público | Especialidad |
 | --- | --- | --- | --- |
-| Redactor sénior • iGaming y casinos | Reseñas de casinos y slots, reglas de juego, información de proveedores y contenido orientado al cumplimiento | [LinkedIn](https://uk.linkedin.com/in/arthur-mustoe-6051a477) · [CasinoReviews.com](https://casinoreviews.com/) | Reseñas de casinos y slots, reglas de juego, información de proveedores y contenido orientado al cumplimiento |
+| Redactor sénior • iGaming y casinos | Reseñas de casinos y slots, reglas de juego, información de proveedores y contenido orientado al cumplimiento | LinkedIn · CasinoReviews.com | Reseñas de casinos y slots, reglas de juego, información de proveedores y contenido orientado al cumplimiento |
 
 ---
 
@@ -144,11 +146,11 @@ Al comparar juegos y ofertas de casino importan las condiciones completas, la ve
 
 ### Perfiles profesionales públicos
 
-[LinkedIn](https://www.linkedin.com/in/coreylevitan) · [Medium](https://corey-levitan-merklin.medium.com/)
+LinkedIn · Medium
 
 | Puesto | Enfoque | Perfil público | Especialidad |
 | --- | --- | --- | --- |
-| Periodista y redactor sobre casinos | Las Vegas, noticias sobre juego, entretenimiento y periodismo de casinos | [LinkedIn](https://www.linkedin.com/in/coreylevitan) · [Medium](https://corey-levitan-merklin.medium.com/) | Las Vegas, noticias sobre juego, entretenimiento y periodismo de casinos |
+| Periodista y redactor sobre casinos | Las Vegas, noticias sobre juego, entretenimiento y periodismo de casinos | LinkedIn · Medium | Las Vegas, noticias sobre juego, entretenimiento y periodismo de casinos |
 
 ---
 
@@ -172,11 +174,11 @@ Al comparar juegos y ofertas de casino importan las condiciones completas, la ve
 
 ### Perfiles profesionales públicos
 
-[LinkedIn](https://ro.linkedin.com/in/cristina-tudose-b1b925168) · [Website](https://cristinatudose.ro/)
+LinkedIn · Website
 
 | Puesto | Enfoque | Perfil público | Especialidad |
 | --- | --- | --- | --- |
-| Redactora de contenidos / copywriter • iGaming | Contenido multilingüe de iGaming, reseñas de casinos, bonos, descripciones de juegos y SEO | [LinkedIn](https://ro.linkedin.com/in/cristina-tudose-b1b925168) · [Website](https://cristinatudose.ro/) | Contenido multilingüe de iGaming, reseñas de casinos, bonos, descripciones de juegos y SEO |
+| Redactora de contenidos / copywriter • iGaming | Contenido multilingüe de iGaming, reseñas de casinos, bonos, descripciones de juegos y SEO | LinkedIn · Website | Contenido multilingüe de iGaming, reseñas de casinos, bonos, descripciones de juegos y SEO |
 
 ---
 
@@ -200,11 +202,11 @@ Al comparar juegos y ofertas de casino importan las condiciones completas, la ve
 
 ### Perfiles profesionales públicos
 
-[Medium](https://medium.com/@Michalski_Dan) · [LinkedIn](https://www.linkedin.com/in/danmichalski) · [Muck Rack](https://muckrack.com/dan-michalski)
+Medium · LinkedIn · Muck Rack
 
 | Puesto | Enfoque | Perfil público | Especialidad |
 | --- | --- | --- | --- |
-| Editor sénior y periodista | Industria del juego, medios sobre casinos, análisis editorial y tecnología | [LinkedIn](https://www.linkedin.com/in/danmichalski) · [Muck Rack](https://muckrack.com/dan-michalski) | Industria del juego, medios sobre casinos, análisis editorial y tecnología |
+| Editor sénior y periodista | Industria del juego, medios sobre casinos, análisis editorial y tecnología | LinkedIn · Muck Rack | Industria del juego, medios sobre casinos, análisis editorial y tecnología |
 
 ---
 
@@ -214,7 +216,7 @@ Al comparar juegos y ofertas de casino importan las condiciones completas, la ve
 
 Dominic Field es un redactor freelance de iGaming con amplia experiencia en contenidos sobre juego. Sus temas incluyen casinos online, slots, póquer, apuestas deportivas y la evolución del sector.
 
-**Perfiles públicos:** [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/)
+**Perfiles públicos:** Medium · Substack · WordPress
 
 ### Áreas de especialidad
 
@@ -230,11 +232,11 @@ Al comparar juegos y ofertas de casino importan las condiciones completas, la ve
 
 ### Perfiles profesionales públicos
 
-[LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Website](https://www.dominicfield.com/)
+LinkedIn · Website
 
 | Puesto | Enfoque | Perfil público | Especialidad |
 | --- | --- | --- | --- |
-| Redactor freelance de iGaming | Casinos online, slots, póquer, apuestas deportivas e industria de iGaming | [LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Website](https://www.dominicfield.com/) | Casinos online, slots, póquer, apuestas deportivas e industria de iGaming |
+| Redactor freelance de iGaming | Casinos online, slots, póquer, apuestas deportivas e industria de iGaming | LinkedIn · Website | Casinos online, slots, póquer, apuestas deportivas e industria de iGaming |
 
 ---
 
@@ -258,11 +260,11 @@ Al comparar juegos y ofertas de casino importan las condiciones completas, la ve
 
 ### Perfiles profesionales públicos
 
-[Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/)
+Medium · LCB.org
 
 | Puesto | Enfoque | Perfil público | Especialidad |
 | --- | --- | --- | --- |
-| Analista de juegos y periodista de juego | Estrategia de juego, reglas de póquer, juegos de casino y análisis de mecánicas | [Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/) | Estrategia de juego, reglas de póquer, juegos de casino y análisis de mecánicas |
+| Analista de juegos y periodista de juego | Estrategia de juego, reglas de póquer, juegos de casino y análisis de mecánicas | Medium · LCB.org | Estrategia de juego, reglas de póquer, juegos de casino y análisis de mecánicas |
 
 ---
 
@@ -286,8 +288,8 @@ Al comparar juegos y ofertas de casino importan las condiciones completas, la ve
 
 ### Perfiles profesionales públicos
 
-[LinkedIn](https://cl.linkedin.com/in/ibarram94/en) · [Website](https://marco-ibarra.com/)
+LinkedIn · Website
 
 | Puesto | Enfoque | Perfil público | Especialidad |
 | --- | --- | --- | --- |
-| Redactor y editor de iGaming | Casinos online, reseñas de slots, análisis de bonos y edición orientada al SEO | [LinkedIn](https://cl.linkedin.com/in/ibarram94/en) · [Website](https://marco-ibarra.com/) | Casinos online, reseñas de slots, análisis de bonos y edición orientada al SEO |
+| Redactor y editor de iGaming | Casinos online, reseñas de slots, análisis de bonos y edición orientada al SEO | LinkedIn · Website | Casinos online, reseñas de slots, análisis de bonos y edición orientada al SEO |
