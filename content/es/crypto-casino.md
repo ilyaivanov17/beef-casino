@@ -42,7 +42,7 @@ La frase «aceptamos USDT» está incompleta si no identifica la red admitida. U
 | Conversión | ¿La cuenta se abona en cripto, USDT o euros? ¿Qué tipo de cambio y momento se usan? |
 | Importe mínimo | ¿Hay límites y un número mínimo de confirmaciones? |
 
-Una vez confirmadas, las transacciones cripto normalmente no se pueden revertir como un cargo de tarjeta o una transferencia bancaria ordinaria. Enviar fondos a una dirección equivocada o a una red no admitida puede hacer que no se recuperen. La organización alemana de consumidores explica estos riesgos, comisiones y problemas de custodia en su [guía sobre los riesgos de los criptoactivos](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354).
+Una vez confirmadas, las transacciones cripto normalmente no se pueden revertir como un cargo de tarjeta o una transferencia bancaria ordinaria. Enviar fondos a una dirección equivocada o a una red no admitida puede hacer que no se recuperen. La organización alemana de consumidores explica estos riesgos, comisiones y problemas de custodia en su guía sobre los riesgos de los criptoactivos.
 
 ## El tipo de cambio puede cambiar el importe abonado
 
@@ -60,7 +60,7 @@ Desconfía de promesas como «sin verificación» o «totalmente anónimo» si n
 
 Que un casino acepte Bitcoin, Ether o USDT no determina si su oferta está autorizada en Alemania. Importan el operador, el dominio exacto, la categoría de juego y la autorización correspondiente.
 
-La [lista oficial de la GGL](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) muestra proveedores autorizados por categoría y autoridad supervisora. Comprueba el sitio concreto y la categoría de juego en la versión vigente. Una licencia extranjera, un logotipo de pago cripto o una recomendación en redes sociales no sustituyen esa comprobación. En otros países, consulta al regulador competente.
+La lista oficial de la GGL muestra proveedores autorizados por categoría y autoridad supervisora. Comprueba el sitio concreto y la categoría de juego en la versión vigente. Una licencia extranjera, un logotipo de pago cripto o una recomendación en redes sociales no sustituyen esa comprobación. En otros países, consulta al regulador competente.
 
 ## Antes de tomar una decisión
 
@@ -79,11 +79,8 @@ Los pagos cripto reúnen varios pasos técnicos. La red, la dirección, las comi
 
 El juego online implica riesgo de pérdidas económicas. Los criptoactivos añaden riesgos técnicos y de precio. Esta guía no es asesoramiento jurídico y no sustituye las condiciones actuales del operador. Consulta también [métodos de pago]({{< relref "payments" >}}), [información legal]({{< relref "legal" >}}) y [juego responsable]({{< relref "responsible-gaming" >}}).
 
-**Fuentes:** [GGL – Lista de proveedores autorizados](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) · [Verbraucherzentrale – Riesgos de los criptoactivos](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354).
-## Fuentes para consumidores y límites de la revisión
+**Fuentes:** GGL – Lista de proveedores autorizados · Verbraucherzentrale – Riesgos de los criptoactivos.
 
-La organización alemana de consumidores [Verbraucherzentrale, en su guía sobre los riesgos de los criptoactivos](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354), explica posibles comisiones de red e intercambio, riesgos de los monederos y las frases semilla, y por qué puede ser difícil revertir una transacción blockchain confirmada. Es una guía general sobre criptoactivos, no una auditoría de un servicio de pago de casinos.
+## Más información en Beef Casino
 
-La autorización para ofrecer juegos de azar en Alemania es una cuestión distinta. La [lista oficial de la GGL](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) permite comprobar el operador y la categoría de juego autorizada. Que un operador aparezca en ella no demuestra qué monedas o redes acepta ni que su procesamiento de pagos sea seguro.
-
-**Límite de la revisión:** Para esta guía no se conectó ningún monedero a un casino ni se realizó un depósito o retirada en criptomonedas. Las afirmaciones sobre un operador concreto deben contrastarse con sus condiciones de pago actuales, las redes admitidas y los datos reales de las transacciones.
+Continúa con nuestras guías sobre [métodos de pago]({{< relref "payments" >}}), [seguridad de la cuenta]({{< relref "account-help" >}}) y [aspectos legales]({{< relref "legal" >}}).
