@@ -16,8 +16,6 @@ bio: Dan Michalski es un periodista y editor con amplia trayectoria en juego, ca
   públicos incluyen trabajos para Casinos.com y The Washington Post.
 label: Industria del juego, medios sobre casinos, análisis editorial y tecnología
 social:
-  linkedin: ''
-  website: ''
   instagram: ''
   x: ''
 verified: true
@@ -35,8 +33,14 @@ build:
 
 ## Trabajo editorial en Beef Casino
 
-Dan Michalski colabora con la redacción de Beef Casino. Publica artículos propios sobre su especialidad, edita y revisa contenidos del portal y confirma las publicaciones que se le atribuyen antes de que se publiquen.
+Dan Michalski es periodista y editor especializado en juego, casinos, medios y tecnología. En Beef Casino publica artículos originales, edita contenidos del portal y confirma las publicaciones que se le atribuyen antes de su lanzamiento.
+
+### Áreas de especialidad
+
+- Industria del juego y medios de casino
+- Análisis editorial y periodismo
+- Tecnología y modelos de negocio digitales
 
 ### Artículos en Beef Casino
 
-Los artículos que aparecen a continuación son contribuciones de Dan Michalski, confirmadas por el autor para su publicación.
+Los artículos que aparecen en esta página se atribuyen a Dan Michalski y han sido confirmados por él para su publicación.
