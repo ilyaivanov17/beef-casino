@@ -64,7 +64,7 @@ Kolorowy panel lub długa historia nie są audytem technicznym. Większą warto�
 
 Sama nazwa „crash game” nie określa kategorii prawnej gry. Znaczenie mają faktyczna mechanika, operator, domena i wymagane zezwolenie.
 
-W Niemczech punktem wyjścia jest aktualna [lista GGL](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist). Wymienia ona uprawnionych operatorów według kategorii i organów nadzoru. Sprawdź konkretną stronę oraz to, czy zezwolenie obejmuje dany typ gry. Zagraniczna licencja nie zastępuje zezwolenia wymaganego w miejscu pobytu. W innych krajach należy skonsultować lokalnego regulatora.
+W Niemczech punktem wyjścia jest aktualna lista GGL. Wymienia ona uprawnionych operatorów według kategorii i organów nadzoru. Sprawdź konkretną stronę oraz to, czy zezwolenie obejmuje dany typ gry. Zagraniczna licencja nie zastępuje zezwolenia wymaganego w miejscu pobytu. W innych krajach należy skonsultować lokalnego regulatora.
 
 ## Wniosek: emocje nie są systemem
 
@@ -72,12 +72,8 @@ Crash games zamykają rundę w jednym widocznym mnożniku i wyraźnym punkcie ko
 
 Hazard może prowadzić do strat finansowych i nie jest źródłem dochodu. Żadna zasada cash-outu nie gwarantuje wygranej. Zobacz poradnik o [odpowiedzialnej grze]({{< relref "responsible-gaming" >}}) oraz [katalog slotów]({{< relref "slots" >}}), w którym opisujemy inne mechaniki.
 
-**Oficjalne źródło:** [GGL – lista dozwolonych operatorów](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist).
-## Źródła techniczne i zakres weryfikacji
+**Oficjalne źródło:** GGL – lista dozwolonych operatorów.
 
-W dokumencie [RTS 7 – Generation of random outcomes](https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-7-generation-of-random-outcomes) brytyjska Komisja ds. Hazardu wyjaśnia, że wyniki gier objętych jej regulacjami muszą być odpowiednio losowe i nieprzewidywalne. Standard odnosi się m.in. do możliwości statystycznego testowania generatora i braku możliwości przewidzenia kolejnego wyniku. Dotyczy licencjobiorców podlegających UKGC; nie jest niemieckim zezwoleniem ani dowodem, że konkretna gra crash spełnia te wymagania.
+## Przeczytaj także w Beef Casino
 
-W procedurze „Provably Fair” liczy się kolejność zdarzeń. Ujawniony po rundzie seed można porównać z hashem tylko wtedy, gdy wiadomo, że hash został zapisany lub opublikowany przed rozpoczęciem rundy. Formuła, dane wejściowe i pełne dane rundy muszą ponadto dotyczyć dokładnie tej wersji gry. Sam zgodny hash nie potwierdza uczciwości całego kasyna ani prawidłowej obsługi wypłat.
-
-**Granice weryfikacji:** Ten poradnik nie dokumentuje sesji na prawdziwe pieniądze, testu operatora ani niezależnego audytu algorytmu crash. Ocena konkretnej gry wymaga oryginalnych zasad, dokładnej wersji i odtwarzalnej procedury weryfikacji opartej na kompletnych danych rund.
-
+Zobacz nasze poradniki dotyczące [kwestii prawnych]({{< relref "legal" >}}) i [odpowiedzialnej gry]({{< relref "responsible-gaming" >}}).
