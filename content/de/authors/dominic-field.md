@@ -17,7 +17,7 @@ bio: Dominic Field ist ein freiberuflicher Autor im iGaming-Bereich mit langjäh
 label: Online-Casinos, Slots, Poker, Sportwetten und iGaming-Branche
 social:
   linkedin: ''
-  website: https://cleobetraslots.wordpress.com/
+  website: https://www.dominicfield.com/
   instagram: ''
   x: ''
 verified: true
@@ -47,15 +47,13 @@ Online-Casinos, Slots, Poker, Sportwetten und iGaming-Branche
 Dieses Profil fasst öffentlich zugängliche berufliche Angaben zusammen. Die genannten Fachgebiete beschreiben den beruflichen Hintergrund; sie belegen weder persönliche Tests noch Spielergebnisse oder eine Empfehlung für einen Anbieter.
 
 Dieses Profil wird ausschließlich als öffentlich zugängliche berufliche Hintergrundinformation aufgeführt. Der Herausgeber hat bestätigt, dass diese Person zum Kreis der redaktionellen Mitwirkenden gehört, und die Veröffentlichung dieses Profils freigegeben. Diese Bestätigung stammt von Beef Casino und ist keine unabhängige Prüfung von Qualifikationen oder beruflichen Nachweisen. Die Aufnahme bedeutet weder Mitarbeit noch Empfehlung oder Prüfung dieser Website oder einzelner Seiten.
-
-Dieses Profil wird ausschließlich als öffentlich zugängliche berufliche Hintergrundinformation aufgeführt. Der Herausgeber hat bestätigt, dass diese Person zum Kreis der redaktionellen Mitwirkenden gehört, und die Veröffentlichung dieses Profils freigegeben. Diese Bestätigung stammt von Beef Casino und ist keine unabhängige Prüfung von Qualifikationen oder beruflichen Nachweisen. Die Aufnahme bedeutet weder Mitarbeit noch Empfehlung oder Prüfung dieser Website oder einzelner Seiten.
 ### So ist das Profil einzuordnen
 
 Bei Casino- und Bonusinformationen zählen die vollständigen Bedingungen, die konkrete Spielversion und die für das jeweilige Konto angezeigten Regeln. Redaktionelle Vergleiche sollten Kennzahlen getrennt von Einschätzungen ausweisen und auf die entsprechenden Detailseiten und Primärinformationen verlinken. Dieses Profil beschreibt den beruflichen Schwerpunkt und ersetzt keine Prüfung einzelner Angebotsbedingungen.
 
 ### Öffentliche Berufsprofile
 
-[Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/)
+[DominicField.com](https://www.dominicfield.com/) · [Published work](https://www.dominicfield.com/showcase/) · [Muck Rack](https://muckrack.com/dominic-field) · [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1)
 
 | Rolle | Schwerpunkt | Öffentliches Profil | Fachgebiet |
 | --- | --- | --- | --- |
