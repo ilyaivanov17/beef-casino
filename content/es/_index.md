@@ -1,9 +1,9 @@
 ---
-title: 'Beef Casino: guías de slots, bonos y métodos de pago'
-description: 'Información práctica para entender las mecánicas de los juegos, las reglas de las promociones, los pagos y la seguridad de la cuenta.'
+title: 'Beef Casino: guías de slots, casino en vivo y crash games'
+description: 'Guías sobre slots, casino en vivo, crash games y pagos cripto, con reglas, fuentes y contexto sobre riesgos.'
 type: page
-seo_title: 'Beef Casino: guías de slots, bonos y pagos'
-lastmod: '2026-11-05'
+seo_title: 'Beef Casino: slots, casino en vivo y crash games'
+lastmod: '2026-11-06'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -41,6 +41,16 @@ Algunos enlaces pueden dirigir a colaboradores comerciales y el sitio podría re
 ### Juego responsable
 
 El juego online puede provocar pérdidas económicas y no constituye una fuente fiable de ingresos. Ningún sistema garantiza ganar. Solo deben participar adultos a quienes la legislación de su lugar de residencia se lo permita. Fije límites de tiempo y gasto, no intente recuperar el dinero perdido y deténgase si el juego perjudica sus finanzas, relaciones o bienestar. Si le cuesta mantener el control, utilice herramientas de bloqueo, límites o autoexclusión y contacte con un servicio de ayuda reconocido en su zona.
+
+### Descubre los nuevos formatos de juego
+
+Una mesa con crupier en directo, un multiplicador que no deja de subir o una transferencia en blockchain: cada formato funciona de manera distinta. Nuestras nuevas guías explican las mecánicas, las reglas importantes y las comprobaciones que ayudan a distinguir los datos documentados de los mensajes promocionales.
+
+- [Casino en vivo: ruleta, blackjack y crupieres]({{< relref "live-casino" >}}) — variantes, reglas y límites.
+- [Crash Games: multiplicadores, cobro y juego justo]({{< relref "crash-games" >}}) — rondas, cash-out y verificación.
+- [Casino cripto: Bitcoin, USDT y riesgos de pago]({{< relref "crypto-casino" >}}) — monederos, redes, comisiones y tipos de cambio.
+
+Son guías informativas, no invitaciones a jugar ni recomendaciones de operadores sin verificar. La disponibilidad legal depende de la oferta concreta y del lugar.
 
 ### Consulta la información por tema
 
