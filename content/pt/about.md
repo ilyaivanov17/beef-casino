@@ -78,7 +78,7 @@ Para consultar a identidade do operador e as condições atuais, ligamos aos ter
 
 ## Autores e contribuição editorial
 
-Os perfis profissionais públicos aqui indicados descrevem áreas temáticas e remetem para fontes profissionais públicas. A sua inclusão não confirma uma relação atual com a Beef Casino, uma colaboração ou a revisão de uma página específica. Não afirmamos ter realizado um teste com dinheiro real quando não existe um resultado documentado. Dados técnicos, avaliação editorial e opiniões de jogadores devem ser identificáveis como tipos de informação distintos.
+Nos perfis identificados expressamente como colaboradores editoriais da Beef Casino, o editor regista uma declaração de colaboração e a respetiva autorização de publicação. Trata-se de uma declaração interna do editor, não de uma auditoria independente às credenciais. As ligações a perfis profissionais públicos documentam o percurso e os trabalhos publicados; não implicam o apoio dos meios ligados nem de antigos empregadores. A assinatura identifica o colaborador atribuído ao texto, mas só declaramos uma revisão especializada de uma página quando o revisor e a data dessa página específica estão documentados. Não afirmamos ter realizado testes com dinheiro real sem um registo datado e reproduzível.
 
 ## Divulgação de afiliação
 
@@ -94,7 +94,7 @@ Páginas relacionadas: [perfis dos autores]({{< relref "about" >}}), [FAQ]({{< r
 
 ## Nota sobre os perfis públicos
 
-Os perfis e as biografias publicados correspondem a colaboradores cuja ligação ao projeto e autorização de publicação foram confirmadas.
+Os perfis identificados expressamente como colaboradores do projeto são publicados com base numa declaração do editor e numa autorização registada. Os restantes perfis são apenas referências profissionais públicas. Nenhum destes estados implica o apoio de publicações externas ou a aprovação de todos os artigos individuais.
 
 ## Arthur Mustoe
 
