@@ -54,6 +54,27 @@
         </div>
       </div>
     </section>
+    <section class="author-source-record glass rounded-xl p-5 mt-6" aria-label="Professional profiles and social links">
+      <h2 class="text-lg font-bold text-white mb-3">{{ if eq .Site.Language.Lang "de" }}Profile und soziale Netzwerke{{ else if eq .Site.Language.Lang "pl" }}Profile i media społecznościowe{{ else if eq .Site.Language.Lang "es" }}Perfiles y redes sociales{{ else if eq .Site.Language.Lang "pt" }}Perfis e redes sociais{{ else if eq .Site.Language.Lang "ja" }}プロフィール・ソーシャルネットワーク{{ else }}Profiles and social networks{{ end }}</h2>
+      <div class="flex flex-wrap gap-3 text-sm">
+        {{ if eq $authorSlug "corey-levitan" }}
+          <a class="underline text-emerald-300" href="https://www.casino.org/news/author/corey-levitan/" target="_blank" rel="noopener noreferrer">Casino.org</a>
+          <a class="underline text-emerald-300" href="https://www.linkedin.com/in/coreylevitan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="underline text-emerald-300" href="https://corey-levitan-merklin.medium.com/" target="_blank" rel="noopener noreferrer">Medium</a>
+        {{ else if eq $authorSlug "dominic-field" }}
+          <a class="underline text-emerald-300" href="https://www.dominicfield.com/" target="_blank" rel="noopener noreferrer">DominicField.com</a>
+          <a class="underline text-emerald-300" href="https://www.dominicfield.com/showcase/" target="_blank" rel="noopener noreferrer">{{ if eq .Site.Language.Lang "de" }}Arbeitsproben{{ else if eq .Site.Language.Lang "pl" }}Przykładowe publikacje{{ else if eq .Site.Language.Lang "es" }}Trabajos publicados{{ else if eq .Site.Language.Lang "pt" }}Trabalhos publicados{{ else if eq .Site.Language.Lang "ja" }}執筆サンプル{{ else }}Published work{{ end }}</a>
+          <a class="underline text-emerald-300" href="https://muckrack.com/dominic-field" target="_blank" rel="noopener noreferrer">Muck Rack</a>
+          <a class="underline text-emerald-300" href="https://medium.com/@glowingwolf3930" target="_blank" rel="noopener noreferrer">Medium</a>
+          <a class="underline text-emerald-300" href="https://substack.com/@dominicfield1" target="_blank" rel="noopener noreferrer">Substack</a>
+          <a class="underline text-emerald-300" href="https://cleobetraslots.wordpress.com/" target="_blank" rel="noopener noreferrer">WordPress</a>
+        {{ else if eq $authorSlug "dan-michalski" }}
+          <a class="underline text-emerald-300" href="https://www.linkedin.com/in/danmichalski" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="underline text-emerald-300" href="https://muckrack.com/dan-michalski" target="_blank" rel="noopener noreferrer">Muck Rack</a>
+          <a class="underline text-emerald-300" href="https://medium.com/@Michalski_Dan" target="_blank" rel="noopener noreferrer">Medium</a>
+        {{ end }}
+      </div>
+    </section>
     {{ $topicAssignments := dict
       "dominic-field" (dict "slug" "live-casino" "titles" (dict "de" "Live Casino: Roulette, Blackjack und Live Dealer" "en" "Live Casino: Roulette, Blackjack and Live Dealers" "es" "Casino en vivo: ruleta, blackjack y crupieres" "pl" "Kasyno na żywo: ruletka, blackjack i krupierzy" "pt" "Casino ao vivo: roleta, blackjack e dealers" "ja" "ライブカジノ：ルーレット、ブラックジャック、ライブディーラー") "descriptions" (dict "de" "Regeln, Varianten und Tischlimits verständlich erklärt." "en" "A practical guide to table variants, rules and limits." "es" "Variantes, reglas y límites de mesa explicados." "pl" "Wyjaśnienie wariantów, zasad i limitów stołów." "pt" "Variantes, regras e limites de mesa explicados." "ja" "テーブルの種類、ルール、上限を解説します。"))
       "corey-levitan" (dict "slug" "crash-games" "titles" (dict "de" "Crash Games: Multiplikator, Cash-out und Fairness" "en" "Crash Games: Multipliers, Cash-out and Fairness" "es" "Crash Games: multiplicadores, cobro y juego justo" "pl" "Crash Games: mnożniki, cash-out i uczciwość gry" "pt" "Crash Games: multiplicadores, cash-out e justiça" "ja" "クラッシュゲーム：倍率、キャッシュアウト、公平性") "descriptions" (dict "de" "Rundenmechanik, Zufall und technische Nachweise." "en" "Round mechanics, randomness and technical verification." "es" "Mecánica de las rondas, azar y verificación técnica." "pl" "Mechanika rund, losowość i weryfikacja techniczna." "pt" "Mecânica das rondas, aleatoriedade e verificação técnica." "ja" "ラウンドの仕組み、ランダム性、技術的な検証。"))
