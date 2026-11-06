@@ -45,6 +45,8 @@
       {{ partial "game-comparison.html" . }}
     {{ else if eq .Params.tool "bonus-calculator" }}
       {{ partial "bonus-calculator.html" . }}
+    {{ else if eq .Params.tool "rtp-explorer" }}
+      {{ partial "rtp-explorer.html" . }}
     {{ end }}
     <div class="editorial-layout">
       {{ if .TableOfContents }}
