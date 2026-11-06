@@ -80,3 +80,10 @@ Os pagamentos cripto juntam várias etapas técnicas. A rede, o endereço, as co
 O jogo online envolve o risco de perdas financeiras. Os criptoativos acrescentam riscos técnicos e de preço. Este guia não é aconselhamento jurídico e não substitui as condições atuais do operador. Consulta também [métodos de pagamento]({{< relref "payments" >}}), [informação legal]({{< relref "legal" >}}) e [jogo responsável]({{< relref "responsible-gaming" >}}).
 
 **Fontes:** [GGL – Lista de operadores autorizados](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) · [Verbraucherzentrale – Riscos dos criptoativos](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354).
+## Fontes para consumidores e limites da análise
+
+A organização alemã de consumidores [Verbraucherzentrale, no seu guia sobre os riscos dos criptoativos](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354), explica possíveis taxas de rede e de câmbio, riscos relacionados com carteiras e frases-semente, e a dificuldade de reverter transações blockchain já confirmadas. É uma orientação geral sobre criptoativos, não uma auditoria a um serviço de pagamentos de casino.
+
+A autorização para disponibilizar jogos de azar na Alemanha é uma questão separada. A [lista oficial da GGL](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) permite verificar o operador e a categoria de jogo autorizada. A presença na lista não demonstra quais moedas ou redes são aceites nem se o processamento de pagamentos é seguro.
+
+**Limite da análise:** Este guia não ligou uma carteira a um casino nem efetuou depósitos ou levantamentos em criptomoedas. As afirmações sobre um operador específico devem ser confirmadas nas condições de pagamento atuais, nas redes suportadas e nos dados reais das transações.
