@@ -14,8 +14,7 @@ photo: images/Jon_Pill.webp
 bio: Jon Pillは2015年からフリーランスのライター兼ギャンブルジャーナリストとして活動しています。ゲーム戦略、ポーカー、カジノゲームを扱い、Casino GuruではGame Analystとして紹介されています。
 label: ゲーム戦略、ポーカーのルール、カジノゲーム、ゲームメカニクスの分析
 social:
-  linkedin: ''
-  website: https://medium.com/@JonPill
+  medium: https://medium.com/@JonPill
   instagram: ''
   x: ''
 verified: true
@@ -29,7 +28,6 @@ article_review_status: editorial-review-pending
 build:
   render: always
   list: always
-medium: https://medium.com/@JonPill
 ---
 
 ## プロフィール Jon Pill
