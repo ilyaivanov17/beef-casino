@@ -45,7 +45,7 @@ Branża hazardowa, media kasynowe, analiza redakcyjna i technologia
 ### Kontekst profilu
 Profil podsumowuje publicznie dostępne informacje zawodowe. Wymienione obszary specjalizacji opisują doświadczenie zawodowe; nie potwierdzają osobistych testów, wyników gry ani rekomendacji żadnego operatora.
 
-Profil zamieszczono wyłącznie jako publiczną informację zawodową. Wydawca potwierdził, że osoba ta należy do grona współpracowników redakcyjnych, i zatwierdził publikację tego profilu. Jest to potwierdzenie przekazane przez Beef Casino, a nie niezależny audyt kwalifikacji. Umieszczenie profilu nie oznacza udziału w tworzeniu treści, poparcia ani sprawdzenia tej witryny lub którejkolwiek strony.
+Profil zamieszczono wyłącznie jako publiczną informację zawodową. Wydawca potwierdził, że osoba ta należy do grona współpracowników redakcyjnych, i zatwierdził publikację tego profilu. Jest to potwierdzenie przekazane przez Beef Casino, a nie niezależny audyt kwalifikacji. Status współpracownika jest potwierdzeniem wydawcy, a nie niezależnym audytem kwalifikacji. Nie oznacza rekomendacji ze strony wymienionych mediów lub poprzednich pracodawców ani zatwierdzenia konkretnego artykułu. Weryfikacja konkretnej strony jest wskazywana tylko wtedy, gdy dla tej strony udokumentowano recenzenta i datę kontroli.
 ### Jak korzystać z tego profilu
 
 Przy porównywaniu gier i ofert kasynowych znaczenie mają pełny regulamin, konkretna wersja gry oraz zasady widoczne na danym koncie. Porównania redakcyjne powinny oddzielać zapisane parametry od interpretacji i prowadzić do odpowiednich stron szczegółowych oraz źródeł pierwotnych. Profil opisuje obszar zawodowy, ale nie zastępuje sprawdzenia warunków konkretnej oferty.
