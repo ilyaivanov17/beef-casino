@@ -54,20 +54,23 @@
         </div>
       </div>
     </section>
-    {{ if gt (len $articles) 0 }}
-    <section class="mt-10 pt-8 border-t border-white/10" aria-labelledby="author-work-title">
-      <div class="lobby-section-kicker">BEEF CASINO · {{ if eq .Site.Language.Lang "de" }}BEITRÄGE{{ else if eq .Site.Language.Lang "ja" }}記事{{ else if eq .Site.Language.Lang "es" }}ARTÍCULOS{{ else if eq .Site.Language.Lang "pt" }}ARTIGOS{{ else if eq .Site.Language.Lang "pl" }}ARTYKUŁY{{ else }}ARTICLES{{ end }}</div>
-      <h2 id="author-work-title" class="text-2xl font-bold text-white mt-2">{{ if eq .Site.Language.Lang "de" }}Beiträge von {{ $author.name }}{{ else if eq .Site.Language.Lang "ja" }}{{ $author.name }} の記事{{ else if eq .Site.Language.Lang "es" }}Artículos de {{ $author.name }}{{ else if eq .Site.Language.Lang "pt" }}Artigos de {{ $author.name }}{{ else if eq .Site.Language.Lang "pl" }}Artykuły: {{ $author.name }}{{ else }}Articles by {{ $author.name }}{{ end }}</h2>
-      <div class="grid gap-4 sm:grid-cols-2 mt-5">
-        {{ range first 6 $articles }}
-        <a href="{{ .RelPermalink }}" class="glass rounded-xl p-4 hover:bg-white/10 transition group">
-          <span class="text-white font-semibold group-hover:text-emerald-300">{{ .Title }}</span>
-          <span class="block text-sm text-slate-400 mt-2">{{ .Description | plainify | truncate 120 }}</span>
+    {{ $topicAssignments := dict
+      "dominic-field" (dict "slug" "live-casino" "titles" (dict "de" "Live Casino: Roulette, Blackjack und Live Dealer" "en" "Live Casino: Roulette, Blackjack and Live Dealers" "es" "Casino en vivo: ruleta, blackjack y crupieres" "pl" "Kasyno na żywo: ruletka, blackjack i krupierzy" "pt" "Casino ao vivo: roleta, blackjack e dealers" "ja" "ライブカジノ：ルーレット、ブラックジャック、ライブディーラー") "descriptions" (dict "de" "Regeln, Varianten und Tischlimits verständlich erklärt." "en" "A practical guide to table variants, rules and limits." "es" "Variantes, reglas y límites de mesa explicados." "pl" "Wyjaśnienie wariantów, zasad i limitów stołów." "pt" "Variantes, regras e limites de mesa explicados." "ja" "テーブルの種類、ルール、上限を解説します。"))
+      "corey-levitan" (dict "slug" "crash-games" "titles" (dict "de" "Crash Games: Multiplikator, Cash-out und Fairness" "en" "Crash Games: Multipliers, Cash-out and Fairness" "es" "Crash Games: multiplicadores, cobro y juego justo" "pl" "Crash Games: mnożniki, cash-out i uczciwość gry" "pt" "Crash Games: multiplicadores, cash-out e justiça" "ja" "クラッシュゲーム：倍率、キャッシュアウト、公平性") "descriptions" (dict "de" "Rundenmechanik, Zufall und technische Nachweise." "en" "Round mechanics, randomness and technical verification." "es" "Mecánica de las rondas, azar y verificación técnica." "pl" "Mechanika rund, losowość i weryfikacja techniczna." "pt" "Mecânica das rondas, aleatoriedade e verificação técnica." "ja" "ラウンドの仕組み、ランダム性、技術的な検証。"))
+      "dan-michalski" (dict "slug" "crypto-casino" "titles" (dict "de" "Krypto-Casino: Bitcoin, USDT und Zahlungsrisiken" "en" "Crypto Casino: Bitcoin, USDT and Payment Risks" "es" "Casino cripto: Bitcoin, USDT y riesgos de pago" "pl" "Kasyno krypto: Bitcoin, USDT i ryzyko płatności" "pt" "Casino cripto: Bitcoin, USDT e riscos de pagamento" "ja" "暗号資産カジノ：Bitcoin、USDT、決済リスク") "descriptions" (dict "de" "Wallets, Netzwerke, Gebühren und rechtliche Prüfungen." "en" "Wallets, networks, fees and legal checks." "es" "Monederos, redes, comisiones y comprobaciones legales." "pl" "Portfele, sieci, opłaty i kwestie prawne." "pt" "Carteiras, redes, comissões e verificações legais." "ja" "ウォレット、ネットワーク、手数料、法的確認。"))
+    }}
+    {{ with (index $topicAssignments $authorSlug) }}
+      {{ $assignedTitle := index .titles $.Site.Language.Lang | default (index .titles "en") }}
+      {{ $assignedDescription := index .descriptions $.Site.Language.Lang | default (index .descriptions "en") }}
+      <section class="mt-10 pt-8 border-t border-white/10" aria-labelledby="author-work-title">
+        <div class="lobby-section-kicker">BEEF CASINO · {{ if eq $.Site.Language.Lang "de" }}BEITRÄGE{{ else if eq $.Site.Language.Lang "ja" }}記事{{ else if eq $.Site.Language.Lang "es" }}ARTÍCULOS{{ else if eq $.Site.Language.Lang "pt" }}ARTIGOS{{ else if eq $.Site.Language.Lang "pl" }}ARTYKUŁY{{ else }}ARTICLES{{ end }}</div>
+        <h2 id="author-work-title" class="text-2xl font-bold text-white mt-2">{{ if eq $.Site.Language.Lang "de" }}Beitrag von {{ $author.name }}{{ else if eq $.Site.Language.Lang "ja" }}{{ $author.name }} の記事{{ else if eq $.Site.Language.Lang "es" }}Artículo de {{ $author.name }}{{ else if eq $.Site.Language.Lang "pt" }}Artigo de {{ $author.name }}{{ else if eq $.Site.Language.Lang "pl" }}Artykuł: {{ $author.name }}{{ else }}Article by {{ $author.name }}{{ end }}</h2>
+        <a href="{{ printf "%s/" .slug | relLangURL }}" class="glass rounded-xl p-4 hover:bg-white/10 transition group block">
+          <span class="text-white font-semibold group-hover:text-emerald-300">{{ $assignedTitle }}</span>
+          <span class="block text-sm text-slate-400 mt-2">{{ $assignedDescription }}</span>
           <span class="block text-xs font-bold text-emerald-300 mt-3">{{ if eq $.Site.Language.Lang "de" }}Beitrag lesen →{{ else if eq $.Site.Language.Lang "pl" }}Czytaj artykuł →{{ else if eq $.Site.Language.Lang "es" }}Leer artículo →{{ else if eq $.Site.Language.Lang "pt" }}Ler artigo →{{ else if eq $.Site.Language.Lang "ja" }}記事を読む →{{ else }}Read article →{{ end }}</span>
         </a>
-        {{ end }}
-      </div>
-    </section>
+      </section>
     {{ end }}
     {{ else }}<section class="author-detail-card"><h1>{{ partial "t.html" "not_found" }}</h1></section>{{ end }}
   </div>
