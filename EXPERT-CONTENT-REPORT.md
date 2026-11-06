@@ -35,7 +35,7 @@ The successful Hugo and browser smoke tests in GitHub Actions run [41393612961](
 ## E-E-A-T and transparency pass — 6 November 2026
 
 ### Changes committed
-- Added a shared multilingual transparency panel to non-author content pages in all six locales. It distinguishes primary sources, provider statements and editorial interpretation; explains what an update date does and does not mean; prohibits unsupported first-hand testing claims; and displays the pending editorial-review status where applicable.
+- Added a shared multilingual transparency panel to non-author content pages in all six locales. It distinguishes primary sources, provider statements and editorial interpretation; explains what an update date does and does not mean; prohibits unsupported first-hand testing claims; and preserves the internal editorial-review status in front matter while the public panel focuses on sources, experience and testing scope.
 - Added page-specific Open Graph image selection so social previews use the article's own hero image where one is configured.
 - Replaced the Crash Games hero image with Rafael Minguet Delgado's Pexels photograph, “Dynamic Neon Light Trails in Abstract Photography”: https://www.pexels.com/photo/dynamic-neon-light-trails-in-abstract-photography-40083992/. The image is conceptual artwork, not a game screenshot or evidence about a particular operator. Pexels licence: https://www.pexels.com/license/.
 - Added regulator, technical-standard and consumer-protection references with explicit scope notes to the Live Casino, Crash Games and Crypto Casino guides in all six languages (18 localized pages):
