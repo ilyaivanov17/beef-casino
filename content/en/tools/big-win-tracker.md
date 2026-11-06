@@ -20,8 +20,8 @@ The amount is the largest single win reported by the source for that round. “W
 
 ### Coverage and limitations
 
-Data is loaded from publicly available JSON feeds and refreshed regularly. Coverage is limited to the six listed games. Missing values are not estimated; delays or gaps in the source files are possible. Past results do not predict future rounds.
+Data is loaded from publicly available JSON feeds, filtered to the past 24 hours, sorted by the highest reported individual win and refreshed regularly. Coverage is limited to the six listed games. Missing values are not estimated; delays or gaps in the source files are possible. Past results do not predict future rounds.
 
 ### Data source and licence
 
-The feeds are provided by CasinoDrop and reused under the Creative Commons Attribution 4.0 licence (CC BY 4.0). Source: [CasinoDrop](https://casinodrop.com/). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The feeds are provided by CasinoDrop and reused under the Creative Commons Attribution 4.0 licence (CC BY 4.0). Source: CasinoDrop. Licence: CC BY 4.0. Licence URI (plain text): `https://creativecommons.org/licenses/by/4.0/`.

@@ -20,8 +20,8 @@ El importe es el mayor premio individual que la fuente registra para esa ronda. 
 
 ### Cobertura y limitaciones
 
-Los datos se cargan desde feeds JSON disponibles públicamente y se actualizan periódicamente. La cobertura se limita a los seis juegos indicados. Los valores que faltan no se estiman; puede haber retrasos o lagunas en los archivos de origen. Los resultados anteriores no predicen rondas futuras.
+Los datos se cargan desde feeds JSON disponibles públicamente, se filtran a las últimas 24 horas, se ordenan por el mayor premio individual registrado y se actualizan periódicamente. La cobertura se limita a los seis juegos indicados. Los valores que faltan no se estiman; puede haber retrasos o lagunas en los archivos de origen. Los resultados anteriores no predicen rondas futuras.
 
 ### Fuente de datos y licencia
 
-Los feeds proceden de CasinoDrop y se reutilizan bajo la licencia Creative Commons Atribución 4.0 (CC BY 4.0). Fuente: [CasinoDrop](https://casinodrop.com/). Licencia: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Los feeds proceden de CasinoDrop y se reutilizan bajo la licencia Creative Commons Atribución 4.0 (CC BY 4.0). Fuente: CasinoDrop. Licencia: CC BY 4.0. URI de la licencia (solo texto): `https://creativecommons.org/licenses/by/4.0/`.

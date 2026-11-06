@@ -20,8 +20,8 @@ Der Betrag ist der höchste Einzelgewinn, den die Quelle für eine Runde meldet.
 
 ### Datenumfang und Grenzen
 
-Die Daten werden aus öffentlich verfügbaren JSON-Feeds geladen und regelmäßig aktualisiert. Die Abdeckung ist auf die sechs aufgeführten Spiele beschränkt. Fehlende Werte werden nicht geschätzt; Verzögerungen oder Lücken in der Quelldatei sind möglich. Vergangene Ergebnisse sagen nichts über zukünftige Runden aus.
+Die Daten werden aus öffentlich verfügbaren JSON-Feeds geladen, auf die letzten 24 Stunden gefiltert, nach dem höchsten gemeldeten Einzelgewinn sortiert und regelmäßig aktualisiert. Die Abdeckung ist auf die sechs aufgeführten Spiele beschränkt. Fehlende Werte werden nicht geschätzt; Verzögerungen oder Lücken in der Quelldatei sind möglich. Vergangene Ergebnisse sagen nichts über zukünftige Runden aus.
 
 ### Datenquelle und Lizenz
 
-Die Feeds stammen von CasinoDrop und werden unter der Creative-Commons-Lizenz CC BY 4.0 verwendet. Quelle: [CasinoDrop](https://casinodrop.com/). Lizenz: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Die Feeds stammen von CasinoDrop und werden unter der Creative-Commons-Lizenz CC BY 4.0 verwendet. Quelle: CasinoDrop. Lizenz: CC BY 4.0. Lizenz-URI (nur Text): `https://creativecommons.org/licenses/by/4.0/`.

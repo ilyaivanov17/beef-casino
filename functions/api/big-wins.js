@@ -30,8 +30,8 @@ export async function onRequestGet({request}){
       const outcome=value(row,feed.fields,game.outcome);
       return {round_id:String(at),finalized_at:iso(at),segment:outcome==null?null:String(outcome),multiplier:value(row,feed.fields,game.multiplier),total_amount:amount,total_winners:Number.isFinite(winners)?winners:null,currency:"EUR"};
     }).filter(Boolean).sort((a,b)=>b.total_amount-a.total_amount||b.round_id.localeCompare(a.round_id)).slice(0,10);
-    return json({status:"ok",source:"CasinoDrop",source_url:game.sourcePage,license:"CC BY 4.0",license_url:LICENSE,game:{id:slug,name:game.name,provider:game.provider},window:"24h",currency:"EUR",records,updated_at:iso(feed.generated_at)||new Date().toISOString()},200,CACHE);
+    return json({status:"ok",source:"CasinoDrop",source_url:game.sourcePage,feed_url:BASE+game.feed,license:"CC BY 4.0",license_url:LICENSE,game:{id:slug,name:game.name,provider:game.provider},window:"24h",currency:"EUR",records,updated_at:iso(feed.generated_at)||new Date().toISOString()},200,CACHE);
   }catch(error){
-    return json({status:error.message==="invalid_feed"?"invalid_feed":"upstream_unavailable",source:"CasinoDrop",source_url:game.sourcePage,game:{id:slug,name:game.name,provider:game.provider},window:"24h",currency:"EUR",records:[],updated_at:null},502);
+    return json({status:error.message==="invalid_feed"?"invalid_feed":"upstream_unavailable",source:"CasinoDrop",source_url:game.sourcePage,feed_url:BASE+game.feed,game:{id:slug,name:game.name,provider:game.provider},window:"24h",currency:"EUR",records:[],updated_at:null},502);
   }
 }

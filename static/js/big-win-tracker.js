@@ -6,6 +6,7 @@
   var refreshButton=root.querySelector('[data-big-win-refresh]');
   var statusNode=root.querySelector('[data-big-win-status]');
   var rowsNode=root.querySelector('[data-big-win-rows]');
+  var sourceUriNode=root.querySelector('[data-big-win-source-uri]');
   var lang=(root.getAttribute('data-lang')||'en').slice(0,2);
   var busy=false;
   var messages={
@@ -42,7 +43,7 @@
     busy=true;if(refreshButton)refreshButton.disabled=true;if(statusNode)statusNode.textContent=copy.loading;
     fetch('/api/big-wins?game='+encodeURIComponent(gameSelect.value),{method:'GET',headers:{Accept:'application/json'},credentials:'same-origin'})
       .then(function(response){return response.json().then(function(data){if(!response.ok)throw new Error(data&&data.status?data.status:'request_failed');return data;});})
-      .then(function(data){if(data.status!=='ok'){if(statusNode)statusNode.textContent=copy.invalid;showMessage(copy.invalid);return;}if(statusNode)statusNode.textContent=copy.ready;render(data.records,data.game);})
+      .then(function(data){if(data.status!=='ok'){if(statusNode)statusNode.textContent=copy.invalid;showMessage(copy.invalid);return;}if(sourceUriNode&&data.feed_url)sourceUriNode.textContent=data.feed_url;if(statusNode)statusNode.textContent=copy.ready;render(data.records,data.game);})
       .catch(function(error){var msg=error&&error.message==='invalid_feed'?copy.invalid:copy.unavailable;if(statusNode)statusNode.textContent=msg;showMessage(msg);})
       .finally(function(){busy=false;if(refreshButton)refreshButton.disabled=false;});
   }

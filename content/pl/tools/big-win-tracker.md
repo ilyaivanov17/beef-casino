@@ -20,8 +20,8 @@ Kwota oznacza największą pojedynczą wygraną zgłoszoną przez źródło dla 
 
 ### Zakres danych i ograniczenia
 
-Dane są pobierane z publicznie dostępnych kanałów JSON i regularnie odświeżane. Zakres obejmuje tylko sześć wymienionych gier. Brakujące wartości nie są szacowane; możliwe są opóźnienia lub luki w plikach źródłowych. Wyniki z przeszłości nie przewidują przyszłych rund.
+Dane są pobierane z publicznie dostępnych kanałów JSON, filtrowane do ostatnich 24 godzin, sortowane według najwyższej zgłoszonej pojedynczej wygranej i regularnie odświeżane. Zakres obejmuje tylko sześć wymienionych gier. Brakujące wartości nie są szacowane; możliwe są opóźnienia lub luki w plikach źródłowych. Wyniki z przeszłości nie przewidują przyszłych rund.
 
 ### Źródło danych i licencja
 
-Dane pochodzą z CasinoDrop i są wykorzystywane na licencji Creative Commons Uznanie autorstwa 4.0 (CC BY 4.0). Źródło: [CasinoDrop](https://casinodrop.com/). Licencja: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Dane pochodzą z CasinoDrop i są wykorzystywane na licencji Creative Commons Uznanie autorstwa 4.0 (CC BY 4.0). Źródło: CasinoDrop. Licencja: CC BY 4.0. URI licencji (sam tekst): `https://creativecommons.org/licenses/by/4.0/`.
