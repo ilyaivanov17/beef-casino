@@ -3638,3 +3638,71 @@ footer .border-t { border-color:var(--bc-line) !important; }
   .editorial-body { padding:20px; }
   .not-found-page { min-height:60vh; }
 }
+
+
+/* Author link layout: keep profile actions inside each card on every viewport. */
+.directory-author-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 12px;
+  min-width: 0;
+}
+.directory-author-bottom > a {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.directory-author-social {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+}
+.directory-author-social a {
+  box-sizing: border-box;
+  width: auto;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 30px;
+  padding: 5px 10px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  text-align: center;
+  line-height: 1.25;
+}
+.directory-author-card,
+.directory-author-card * {
+  min-width: 0;
+}
+.authors-directory-intro .table-scroll-container {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+}
+.authors-directory-intro .table-scroll-container table {
+  width: 100%;
+}
+.authors-directory-intro .table-scroll-container td,
+.authors-directory-intro .table-scroll-container th {
+  overflow-wrap: anywhere;
+}
+.authors-directory-intro .table-scroll-container a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.author-detail-aside,
+.author-detail-social,
+.author-detail-social a {
+  min-width: 0;
+}
+.author-detail-social a {
+  overflow-wrap: anywhere;
+}
