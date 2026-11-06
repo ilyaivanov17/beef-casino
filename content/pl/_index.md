@@ -1,9 +1,9 @@
 ---
-title: 'Beef Casino: przewodniki po slotach, bonusach i płatnościach'
-description: 'Wyjaśniamy mechanikę gier, zasady promocji, przebieg płatności i kwestie bezpieczeństwa konta.'
+title: 'Beef Casino: sloty, kasyno na żywo i crash games'
+description: 'Poradniki o slotach, kasynie na żywo, crash games i płatnościach krypto — z zasadami, źródłami i informacjami o ryzyku.'
 type: page
-seo_title: 'Beef Casino: sloty, bonusy i płatności'
-lastmod: '2026-11-05'
+seo_title: 'Beef Casino: sloty, kasyno na żywo i crash games'
+lastmod: '2026-11-06'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -41,6 +41,16 @@ Część odnośników może prowadzić do partnerów handlowych, a serwis może 
 ### Odpowiedzialne podejście do hazardu
 
 Udział w grach hazardowych online wiąże się z możliwością utraty pieniędzy i nie powinien być traktowany jako źródło stałego dochodu. Żadna metoda nie daje gwarancji wygranej. Grać mogą wyłącznie osoby pełnoletnie, którym zezwalają na to przepisy obowiązujące w ich miejscu pobytu. Ustal limity czasu i wydatków, nie próbuj odrabiać strat i zrób przerwę, gdy gra zaczyna negatywnie wpływać na finanse, relacje lub samopoczucie. W razie potrzeby skorzystaj z limitów, blokady lub samowykluczenia oraz pomocy uznanej lokalnej organizacji.
+
+### Poznaj nowe formaty gier
+
+Stół z krupierem na żywo, rosnący mnożnik i przelew blockchain działają na zupełnie innych zasadach. Nasze nowe poradniki wyjaśniają mechanikę, najważniejsze reguły i sposoby weryfikacji, które pomagają odróżnić udokumentowane informacje od przekazów reklamowych.
+
+- [Kasyno na żywo: ruletka, blackjack i krupierzy]({{< relref "live-casino" >}}) — warianty, zasady i limity.
+- [Crash Games: mnożniki, cash-out i uczciwość]({{< relref "crash-games" >}}) — mechanika rundy i weryfikacja.
+- [Kasyno krypto: Bitcoin, USDT i ryzyko płatności]({{< relref "crypto-casino" >}}) — portfele, sieci, opłaty i kursy.
+
+To materiały informacyjne, a nie zachęta do gry ani rekomendacja niezweryfikowanego operatora. Legalna dostępność zależy od konkretnej oferty i miejsca pobytu.
 
 ### Przejdź do wybranego tematu
 
