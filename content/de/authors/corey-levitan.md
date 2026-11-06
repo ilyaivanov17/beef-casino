@@ -18,7 +18,6 @@ label: Las Vegas, Glücksspielnachrichten, Unterhaltung und Casino-Berichterstat
 social:
   linkedin: https://www.linkedin.com/in/coreylevitan
   medium: https://corey-levitan-merklin.medium.com/
-  casino_org: https://www.casino.org/news/author/corey-levitan/
   instagram: ''
   x: ''
 verified: true
