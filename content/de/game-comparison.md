@@ -130,13 +130,6 @@ Keine Ausprägung ist grundsätzlich besser. Volatilität beschreibt die Verteil
 ### Warum fehlen manche Angaben im Vergleich?
 Weil die verwendete Quelle den Wert für das betreffende Profil nicht dokumentiert. Eine sichtbare Datenlücke ist ehrlicher als eine Schätzung.
 
-### Quellen und weiterführende Informationen
+### Weiterlesen im Beef Casino
 
-- [UK Gambling Commission: Theoretischer RTP, tatsächlicher RTP und Volatilität](https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/page/key-terms-relating-to-live-return-to-player-performance-monitoring-of-games)
-- [UK Gambling Commission: Berechnung des RTP](https://www.gamblingcommission.gov.uk/authorities/codes-of-practice/guide/page/how-to-calculate-return-to-player-rtp)
-- [UK Gambling Commission: Spielregeln und Gewinnwahrscheinlichkeit (RTS 3)](https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-3-rules-game-descriptions-and-the-likelihood-of-winning)
-- [Google Search Central: Hilfreiche und zuverlässige nutzerorientierte Inhalte](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
-
-Die regulatorischen Quellen erläutern britische Begriffe und Anforderungen. Sie bedeuten nicht, dass britische Vorschriften in jedem Land gelten.
-
-Entdecke den [Slot-Katalog]({{< relref "slots" >}}), vergleiche oben dokumentierte Spieldaten oder lies den [Leitfaden zum Bonus-Rechner]({{< relref "bonus-calculator" >}}).
+Vergleiche dokumentierte Titel im [Slot-Katalog]({{< relref "slots" >}}), nutze den [Bonus-Rechner]({{< relref "bonus-calculator" >}}) oder lies unsere Hinweise zu [verantwortungsvollem Spielen]({{< relref "responsible-gaming" >}}).
