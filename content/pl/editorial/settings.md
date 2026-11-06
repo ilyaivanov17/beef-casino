@@ -40,24 +40,6 @@ menu:
 - name: Gry
   pageRef: /slots
   weight: 40
-- name: Kasyno na żywo
-  pageRef: /live-casino
-  weight: 42
-- name: Crash Games
-  pageRef: /crash-games
-  weight: 44
-- name: Kasyno krypto
-  pageRef: /crypto-casino
-  weight: 46
-- name: Kasyno na żywo
-  pageRef: /live-casino
-  weight: 42
-- name: Crash Games
-  pageRef: /crash-games
-  weight: 44
-- name: Kasyno krypto
-  pageRef: /crypto-casino
-  weight: 46
 - name: Porównanie gier
   pageRef: /game-comparison
   weight: 45
@@ -86,6 +68,14 @@ footer_areas:
 - name: Autorzy
   pageRef: /authors
   weight: 50
+footer_guides_title: "Poradniki tematyczne"
+footer_guides:
+- name: Kasyno na żywo
+  pageRef: /live-casino
+- name: Crash Games
+  pageRef: /crash-games
+- name: Kasyno krypto
+  pageRef: /crypto-casino
 footer_legal:
 - name: Informacje prawne
   pageRef: /legal
