@@ -68,6 +68,9 @@ footer_areas:
 - name: Autores
   pageRef: /authors
   weight: 50
+- name: Ferramentas
+  pageRef: /tools
+  weight: 60
 footer_guides_title: "Guias temáticos"
 footer_guides:
 - name: Casino ao vivo
