@@ -31,3 +31,25 @@ Treat expert content as `editorial-review-pending` until the page has:
 5. Resolution or explicit disclosure of material limitations.
 
 The successful Hugo and browser smoke tests in GitHub Actions run [41393612961](https://github.com/ilyaivanov17/beef-casino/actions/runs/41393612961) validate the build and selected technical behavior; they do not validate editorial facts or legal compliance.
+
+## E-E-A-T and transparency pass — 6 November 2026
+
+### Changes committed
+- Added a shared multilingual transparency panel to non-author content pages in all six locales. It distinguishes primary sources, provider statements and editorial interpretation; explains what an update date does and does not mean; prohibits unsupported first-hand testing claims; and displays the pending editorial-review status where applicable.
+- Added page-specific Open Graph image selection so social previews use the article's own hero image where one is configured.
+- Replaced the Crash Games hero image with Rafael Minguet Delgado's Pexels photograph, “Dynamic Neon Light Trails in Abstract Photography”: https://www.pexels.com/photo/dynamic-neon-light-trails-in-abstract-photography-40083992/. The image is conceptual artwork, not a game screenshot or evidence about a particular operator. Pexels licence: https://www.pexels.com/license/.
+- Added regulator, technical-standard and consumer-protection references with explicit scope notes to the Live Casino, Crash Games and Crypto Casino guides in all six languages (18 localized pages):
+  - UK Gambling Commission RTS 7 for random-outcome requirements (Crash Games);
+  - UK Gambling Commission RTS 17 for live-dealer studio controls (Live Casino);
+  - Germany's GGL whitelist for operator/category checks;
+  - Verbraucherzentrale guidance for general crypto-asset risks.
+- Strengthened the German editorial-method page and added externally discoverable professional-career links to author profile pages in every locale. The links document public professional records; they do not imply endorsement by the linked publishers or employers.
+- Removed repeated boilerplate from the three German author profiles and added stronger public-profile references.
+
+### What remains pending
+- The 18 pillar guides still carry `article_review_status: editorial-review-pending`. This is intentional: a source list and a methodology block do not constitute final subject-matter review or contributor approval.
+- No first-hand casino session, cash-out, wallet transaction, deposit or withdrawal is claimed. Such experience must be supplied as a dated, reproducible record before publication as first-person evidence.
+- This pass does not constitute a native-language line edit of every one of the 378 Markdown pages, a legal opinion for every market, an audit of every operator, or a full source-by-source review of every legacy article.
+- The affiliate programme setting remains unset in `hugo.toml`; verify the actual commercial-link model and configure the disclosure before claiming that the site is fully affiliate-transparent.
+- Do not mark a page as reviewed, tested or approved until its named reviewer, evidence, version/market scope and review date are documented.
+
