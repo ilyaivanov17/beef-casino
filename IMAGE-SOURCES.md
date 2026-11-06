@@ -77,3 +77,16 @@ The current catalogue contains 35 distinct image paths: 30 local files under `st
 **Release gate:** do not treat any of the game-cover assets above (including the 30 local publisher/game artworks documented earlier in this file) as cleared for commercial redistribution until the relevant publisher, rights holder, or existing operator agreement confirms the permitted use. A public game page, press CDN, hotlink, or search result does not grant those rights. The five external images also remain dependent on third-party URL availability and are not yet self-hosted or WebP-optimized.
 
 The Pexels guide photography listed above has a separate, documented Pexels licence basis. That does not extend to slot logos, game covers, or publisher promotional artwork.
+
+
+## New editorial topic photography (6 November 2026)
+
+| Topic | Image | Creator/source | Site use |
+|---|---|---|---|
+| Live Casino | Original AI-generated editorial scene created for Beef Casino | Generated for this project; source asset stored in `data/editorial-images/live-casino-hero.webp.b64` | Self-hosted inline WebP hero on the six localized Live Casino guide pages |
+| Crash Games | “Vibrant Blue Light Trails Abstract Art” | Rafael Minguet Delgado — https://www.pexels.com/photo/vibrant-blue-light-trails-abstract-art-40726714/ | Pexels CDN image in the six localized Crash Games guide pages |
+| Crypto Casino | “Bitcoin Currency Concept on Black Background” | Rafael Minguet Delgado — https://www.pexels.com/photo/bitcoin-currency-concept-on-black-background-38697053/ | Pexels CDN image in the six localized Crypto Casino guide pages |
+
+The two Pexels images are covered by the Pexels License, which permits free commercial use on websites without mandatory attribution. Photographer and source details are retained here as a courtesy. Pexels also prohibits implying that the pictured person or brand endorses the website or service. Licence: https://www.pexels.com/license/
+
+The Crash Games image is an abstract motion-light photograph and is used as a visual metaphor for a rising multiplier, not as an actual game interface or as a representation of a specific operator. The Bitcoin photograph is an editorial illustration of digital-asset payments, not a statement about any casino or wallet provider.
