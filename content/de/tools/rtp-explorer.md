@@ -32,4 +32,4 @@ RTP ist ein theoretischer Langzeitwert und keine Vorhersage für eine einzelne S
 
 Die Übersicht ist ein redaktionell gepflegter Datensatz, kein Live-Feed und keine Messung tatsächlicher Einsätze oder Gewinne. Für die geladene Version sind die Hilfe und Auszahlungstabelle im konkreten Spiel maßgeblich.
 
-Weitere Einordnung findest du im [Leitfaden zum Vergleich von Slots]({{< relref "game-comparison" >}}) und im [Slot-Katalog]({{< relref "slots" >}}).
+Weitere Einordnung findest du im [Leitfaden zum Vergleich von Slots]({{< relref "/game-comparison" >}}) und im [Slot-Katalog]({{< relref "/slots" >}}).
