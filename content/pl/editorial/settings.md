@@ -148,7 +148,7 @@ ui:
   bonus_type_vip: Oferta VIP
   bonus_type_free_spins: Darmowe spiny
   independent_portal: Niezależny portal informacyjny
-  affiliate_notice: 'Oferty partnerskie nie są publikowane, dopóki operator i warunki nie zostaną zweryfikowane.'
+  affiliate_notice: 'Nasze poradniki kasynowe jasno wyjaśniają mechanikę gier, warunki bonusów i metody płatności, podając źródła oraz informacje o ryzyku.'
   data_status: Informacje redakcyjne
   pending_verification: Sprawdź aktualne warunki operatora
   view_operator: Zobacz bonus
