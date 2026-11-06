@@ -62,10 +62,10 @@ def main() -> int:
             if len(questions) < 3:
                 errors.append(f"{locale}: expected at least 3 FAQ questions, found {len(questions)}")
 
-        if not re.search(r"\]\(https://www\.gamblingcommission\.gov\.uk/", body):
-            errors.append(f"{locale}: missing UK Gambling Commission reference")
-        if not re.search(r"\]\(https://developers\.google\.com/search/docs/fundamentals/creating-helpful-content", body):
-            errors.append(f"{locale}: missing Google Search Central people-first content reference")
+        if not re.search(r'\{\{<\\s*relref\\s+"(?:slots|bonus-calculator|responsible-gaming)"\\s*>\}\}', body):
+            errors.append(f"{locale}: missing internal Beef Casino guide links")
+        if re.search(r"https?://", body):
+            errors.append(f"{locale}: outbound source URL found; use an internal Beef Casino article instead")
         if re.search(r"(?m)^\s*(?:[-*]\s*)?(?:TODO|TBD|Lorem ipsum)\b", body):
             errors.append(f"{locale}: unresolved editorial placeholder found")
 
