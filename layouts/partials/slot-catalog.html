@@ -76,9 +76,9 @@
             <span class="slot-game-card-action">{{ $readMore }} <span aria-hidden="true">→</span></span>
           </div>
         </a>
-        {{ $bonusHref := printf "%s#affiliate-title" $.RelPermalink }}
-        {{ $bonusLabel := index (dict "de" "Bonusangebote ansehen" "en" "Explore bonus terms" "pl" "Sprawdź warunki bonusów" "es" "Ver condiciones de bonos" "pt" "Ver condições dos bónus" "ja" "ボーナス条件を見る") $lang }}
-        <a class="slot-game-card-bonus-link" href="{{ $bonusHref }}" aria-label="{{ $bonusLabel }}">{{ $bonusLabel }} <span aria-hidden="true">↓</span></a>
+        {{ $bonusHref := site.Params.affiliatePath | default "/go/bonus" }}
+        {{ $bonusLabel := index (dict "de" "Bonus ansehen" "en" "View bonus" "pl" "Zobacz bonus" "es" "Ver bono" "pt" "Ver bónus" "ja" "ボーナスを見る") $lang }}
+        <a class="slot-game-card-bonus-link" href="{{ $bonusHref }}" rel="nofollow sponsored" data-affiliate-cta="slot-card" aria-label="{{ $bonusLabel }}">{{ $bonusLabel }} <span aria-hidden="true">↗</span></a>
       </article>
     {{ end }}
   </div>
