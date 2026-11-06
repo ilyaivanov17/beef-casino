@@ -18,7 +18,6 @@ label: Gambling industry, casino media, editorial analysis and technology
 social:
   linkedin: https://www.linkedin.com/in/danmichalski
   muckrack: https://muckrack.com/dan-michalski
-  medium: https://medium.com/@Michalski_Dan
   instagram: ''
   x: ''
 verified: true
