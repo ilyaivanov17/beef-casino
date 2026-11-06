@@ -2,6 +2,7 @@
 title: "Crash Games erklärt: Multiplikator, Cash-out und Fairness"
 description: "Wie Crash Games funktionieren: steigende Multiplikatoren, Cash-out, Absturzpunkt, Provably Fair und typische Missverständnisse."
 seo_title: "Crash Games erklärt: Multiplikator & Fairness | Beef Casino"
+image_alt: "Abstrakte blaue und rote Neon-Lichtspuren als visuelle Metapher für den steigenden Crash-Game-Multiplikator"
 type: page
 slug: crash-games
 author: corey-levitan
