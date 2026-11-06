@@ -80,3 +80,11 @@ Crypto payments combine several technical steps. Network, address, fees and exch
 Online gambling carries a risk of financial loss. Crypto-assets add technical and price risks. This guide is not legal advice and does not replace current operator terms. For more background, see [payment methods]({{< relref "payments" >}}), [legal information]({{< relref "legal" >}}) and [responsible gambling]({{< relref "responsible-gaming" >}}).
 
 **Sources:** [GGL – Whitelist of authorised gambling providers](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) · [Verbraucherzentrale – Crypto-asset risks](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354).
+## Consumer sources and review limits
+
+The German consumer organisation [Verbraucherzentrale’s guide to crypto-asset risks](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354) discusses possible network and exchange fees, wallet and seed-phrase risks, and why confirmed blockchain transactions can be difficult to reverse. It is general consumer guidance about crypto-assets, not an audit of any casino payment service.
+
+German gambling authorisation is a separate question. The [official GGL whitelist](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) is the relevant starting point for checking an operator and its authorised gambling category. A listing does not establish which coins or networks the operator accepts or whether its payment processing is secure.
+
+**Review limit:** No wallet was connected to a casino and no cryptocurrency deposit or withdrawal was performed for this guide. Claims about a specific operator must be checked against its current payment terms, supported networks and actual transaction records.
+
