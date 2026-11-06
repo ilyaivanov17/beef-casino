@@ -67,6 +67,9 @@ footer_areas:
 - name: 著者
   pageRef: /authors
   weight: 50
+- name: ツール
+  pageRef: /tools
+  weight: 60
 footer_guides_title: "テーマ別ガイド"
 footer_guides:
 - name: ライブカジノ
