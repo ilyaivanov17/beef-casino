@@ -32,4 +32,4 @@ El RTP es un valor teórico a largo plazo, no una predicción para una sesión i
 
 Este es un conjunto de datos mantenido por la redacción, no un feed en directo ni una medición de apuestas y premios reales. Para la versión cargada en un casino, prevalecen su ayuda y tabla de pagos.
 
-Para más contexto, consulta la [guía para comparar slots]({{< relref "game-comparison" >}}) y el [catálogo de slots]({{< relref "slots" >}}).
+Para más contexto, consulta la [guía para comparar slots]({{< relref "/game-comparison" >}}) y el [catálogo de slots]({{< relref "/slots" >}}).
