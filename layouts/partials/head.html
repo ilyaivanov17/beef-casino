@@ -85,6 +85,7 @@
   "name":{{ $settings.brand | jsonify | safeJS }},
   "url":{{ printf "%s/" $canonicalBase | jsonify | safeJS }},
   "description":{{ $description | jsonify | safeJS }},
+  "image":{{ $og | absURL | jsonify | safeJS }},
   "inLanguage":{{ .Site.Language.Lang | jsonify | safeJS }}
 }
 </script>
