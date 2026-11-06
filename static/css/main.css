@@ -3566,8 +3566,9 @@ footer .border-t { border-color:var(--bc-line) !important; }
 .directory-author-bio { color:var(--bc-muted); font-size:.86rem; line-height:1.65; }
 .directory-author-bottom { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-top:auto; padding-top:18px; }
 .directory-author-bottom > a { color:var(--bc-gold); font-size:.83rem; font-weight:850; }
-.directory-author-social { display:flex; gap:7px; }
-.directory-author-social a { width:28px; height:28px; display:grid; place-items:center; border:1px solid var(--bc-line); border-radius:8px; color:var(--bc-muted); font-size:.75rem; }
+.directory-author-social { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:6px; }
+.directory-author-social a { width:auto; min-height:28px; padding:0 8px; display:inline-flex; align-items:center; justify-content:center; border:1px solid var(--bc-line); border-radius:8px; color:var(--bc-muted); font-size:.68rem; line-height:1.2; white-space:nowrap; }
+.directory-author-social a:hover { color:var(--bc-gold); border-color:var(--bc-gold); }
 .author-detail-card { overflow:hidden; border:1px solid var(--bc-line); border-radius:25px; background:#171a20; box-shadow:var(--bc-shadow); }
 .author-detail-cover { height:150px; display:flex; justify-content:flex-end; align-items:center; padding:24px 40px; background:radial-gradient(circle at 80% 20%,rgba(34,207,122,.18),transparent 28%),linear-gradient(110deg,#f39a53,#291817 72%); }
 .author-detail-monogram { color:rgba(243,154,83,.17); font-size:5rem; font-weight:950; letter-spacing:-.1em; }
