@@ -39,6 +39,15 @@ menu:
 - name: Spiele
   pageRef: /slots
   weight: 40
+- name: Live Casino
+  pageRef: /live-casino
+  weight: 42
+- name: Crash Games
+  pageRef: /crash-games
+  weight: 44
+- name: Krypto-Casino
+  pageRef: /crypto-casino
+  weight: 46
 - name: Spielvergleich
   pageRef: /game-comparison
   weight: 45
@@ -61,6 +70,15 @@ footer_areas:
 - name: Games
   pageRef: /slots
   weight: 40
+- name: Live Casino
+  pageRef: /live-casino
+  weight: 42
+- name: Crash Games
+  pageRef: /crash-games
+  weight: 44
+- name: Krypto-Casino
+  pageRef: /crypto-casino
+  weight: 46
 - name: FAQ
   pageRef: /account-help
   weight: 40
