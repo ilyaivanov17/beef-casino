@@ -1,5 +1,4 @@
 ---
-medium: https://medium.com/@Michalski_Dan
 title: Dan Michalski
 description: Dan Michalski ist ein langjähriger Journalist und Redakteur mit Schwerpunkten Glücksspiel, Casinos, Medien und
   Technologie. In öffentlichen…
@@ -17,8 +16,8 @@ bio: Dan Michalski ist ein langjähriger Journalist und Redakteur mit Schwerpunk
   In öffentlichen Journalistenprofilen werden Tätigkeiten für Casinos.com und The Washington Post aufgeführt.
 label: Glücksspielbranche, Casino-Medien, redaktionelle Einordnung und Technologie
 social:
-  linkedin: https://www.linkedin.com/in/danmichalski
-  website: https://muckrack.com/dan-michalski
+  linkedin: ''
+  website: ''
   instagram: ''
   x: ''
 verified: true
@@ -34,26 +33,10 @@ build:
   list: always
 ---
 
-## Über Dan Michalski
+## Redaktionelle Arbeit bei Beef Casino
 
-Dan Michalski ist ein langjähriger Journalist und Redakteur mit Schwerpunkten Glücksspiel, Casinos, Medien und Technologie. In öffentlichen Journalistenprofilen werden Tätigkeiten für Casinos.com und The Washington Post aufgeführt.
+Dan Michalski ist redaktioneller Mitwirkender von Beef Casino. Dan veröffentlicht eigene Fachbeiträge, bearbeitet und redigiert Inhalte des Portals und bestätigt die Dan zugeordneten Veröffentlichungen vor der Veröffentlichung.
 
-### Fachliche Schwerpunkte
+### Beiträge bei Beef Casino
 
-Glücksspielbranche, Casino-Medien, redaktionelle Einordnung und Technologie
-
-### Einordnung des Profils
-Dieses Profil fasst öffentlich zugängliche berufliche Angaben zusammen. Die genannten Fachgebiete beschreiben den beruflichen Hintergrund; sie belegen weder persönliche Tests noch Spielergebnisse oder eine Empfehlung für einen Anbieter.
-
-Dieses Profil wird ausschließlich als öffentlich zugängliche berufliche Hintergrundinformation aufgeführt. Der Herausgeber hat bestätigt, dass diese Person zum Kreis der redaktionellen Mitwirkenden gehört, und die Veröffentlichung dieses Profils freigegeben. Diese Angabe beruht auf der Bestätigung des Herausgebers und ist keine unabhängige Prüfung von Qualifikationen. Sie bedeutet weder eine Empfehlung durch verlinkte Medien oder frühere Arbeitgeber noch eine Freigabe dieses konkreten Artikels. Eine seitenbezogene Prüfung wird nur ausgewiesen, wenn Prüfer und Datum für die konkrete Seite dokumentiert sind.
-### So ist das Profil einzuordnen
-
-Bei Casino- und Bonusinformationen zählen die vollständigen Bedingungen, die konkrete Spielversion und die für das jeweilige Konto angezeigten Regeln. Redaktionelle Vergleiche sollten Kennzahlen getrennt von Einschätzungen ausweisen und auf die entsprechenden Detailseiten und Primärinformationen verlinken. Dieses Profil beschreibt den beruflichen Schwerpunkt und ersetzt keine Prüfung einzelner Angebotsbedingungen.
-
-### Öffentliche Berufsprofile
-
-[Medium](https://medium.com/@Michalski_Dan) · [Muck Rack](https://muckrack.com/dan-michalski) · [LinkedIn](https://www.linkedin.com/in/danmichalski)
-
-| Rolle | Schwerpunkt | Öffentliches Profil | Fachgebiet |
-| --- | --- | --- | --- |
-| Leitender Redakteur und Journalist | Glücksspielbranche, Casino-Medien, redaktionelle Einordnung und Technologie | [LinkedIn](https://www.linkedin.com/in/danmichalski) · [Muck Rack](https://muckrack.com/dan-michalski) | Glücksspielbranche, Casino-Medien, redaktionelle Einordnung und Technologie |
+Die nachfolgenden Artikel sind Beiträge von Dan Michalski, die redaktionell abgestimmt und zur Veröffentlichung bestätigt wurden.
