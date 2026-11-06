@@ -27,7 +27,19 @@
         {{ with $pageDescription }}<p class="editorial-deck">{{ . }}</p>{{ end }}
         <div class="editorial-hero-meta">{{ partial "editorial-meta.html" . }}</div>
       </div>
-      {{ with .Params.image }}<figure class="editorial-hero-image"><img src="{{ . | relURL }}" alt="{{ $.Params.image_alt | default $.Title }}" width="960" height="540" fetchpriority="high" decoding="async"></figure>{{ end }}
+      {{ $heroImage := .Params.image }}
+      {{ if not $heroImage }}
+        {{ if eq .File.BaseFileName "live-casino" }}
+          {{ $heroImage = printf "data:image/webp;base64,%s" (strings.TrimSpace (readFile "data/editorial-images/live-casino-hero.webp.b64")) }}
+        {{ else }}
+          {{ $heroImage = index site.Params.images.guides .File.BaseFileName }}
+        {{ end }}
+      {{ end }}
+      {{ $heroImageSrc := $heroImage }}
+      {{ if and $heroImage (not (or (hasPrefix $heroImage "data:") (hasPrefix $heroImage "http://") (hasPrefix $heroImage "https://"))) }}
+        {{ $heroImageSrc = $heroImage | relURL }}
+      {{ end }}
+      {{ with $heroImage }}<figure class="editorial-hero-image"><img src="{{ $heroImageSrc }}" alt="{{ $.Params.image_alt | default $.Title }}" width="960" height="540" fetchpriority="high" decoding="async"></figure>{{ end }}
     </header>
     {{ if eq .File.BaseFileName "slots" }}
       {{ partial "slot-catalog.html" . }}
