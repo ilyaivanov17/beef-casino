@@ -17,7 +17,7 @@ bio: Dominic Field é um redator freelancer de iGaming com experiência prolonga
 label: Casinos online, slots, póquer, apostas desportivas e setor de iGaming
 social:
   linkedin: ''
-  website: https://cleobetraslots.wordpress.com/
+  website: ''
   instagram: ''
   x: ''
 verified: true
@@ -31,30 +31,12 @@ article_review_status: editorial-review-pending
 build:
   render: always
   list: always
-medium: https://medium.com/@glowingwolf3930
-substack: https://substack.com/@dominicfield1
 ---
 
-## Sobre Dominic Field
+## Trabalho editorial na Beef Casino
 
-Dominic Field é um redator freelancer de iGaming com experiência prolongada em conteúdos sobre jogo. Os seus temas incluem casinos online, slots, póquer, apostas desportivas e a evolução do setor.
+Dominic Field integra a equipa editorial da Beef Casino. Publica artigos originais nas suas áreas de especialidade, edita e revê conteúdos do portal e confirma as publicações que lhe são atribuídas antes de serem publicadas.
 
-### Áreas de especialidade
+### Artigos na Beef Casino
 
-Casinos online, slots, póquer, apostas desportivas e setor de iGaming
-
-### Contexto do perfil
-Este perfil resume informações profissionais disponíveis publicamente. As áreas indicadas descrevem a experiência profissional; não comprovam testes pessoais, resultados de jogo nem uma recomendação de qualquer operador.
-
-Este perfil é incluído apenas como referência profissional pública. O editor confirmou que esta pessoa integra o grupo de colaboradores editoriais e aprovou a publicação deste perfil. Esta confirmação é fornecida pela Beef Casino e não constitui uma verificação independente de credenciais. A condição de colaborador é uma declaração do editor, não uma auditoria independente de credenciais. Não implica o apoio dos meios ligados ou de antigos empregadores nem a aprovação deste artigo específico. Uma revisão de página só é identificada quando o revisor e a data estão documentados para essa página.
-### Como interpretar este perfil
-
-Ao comparar jogos e ofertas de casino, são importantes os termos completos, a versão concreta do jogo e as regras apresentadas para cada conta. As comparações editoriais devem separar os dados registados da interpretação e ligar às páginas de detalhe e a fontes primárias. Este perfil descreve a área profissional, mas não substitui a consulta das condições de uma oferta específica.
-
-### Perfis profissionais públicos
-
-[Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/)
-
-| Função | Foco | Perfil público | Especialidade |
-| --- | --- | --- | --- |
-| Redator freelancer de iGaming | Casinos online, slots, póquer, apostas desportivas e setor de iGaming | [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/) | Casinos online, slots, póquer, apostas desportivas e setor de iGaming |
+Os artigos abaixo são contribuições de Dominic Field, confirmadas pelo autor para publicação.
