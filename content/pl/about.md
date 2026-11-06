@@ -76,9 +76,11 @@ Informacje, które mogą się zmieniać — zwłaszcza warunki bonusów, metody 
 
 W sprawach tożsamości operatora i aktualnych warunków odsyłamy do oficjalnego regulaminu oraz strony kontaktowej dostawcy. Podane tam dane dotyczą operatora kasyna i nie identyfikują automatycznie wydawcy tego portalu informacyjnego. Status licencji i autoryzowane domeny należy sprawdzać w rejestrze właściwego regulatora. Źródła należy czytać zgodnie z ich funkcją: źródła pierwotne są istotne dla aktualnych warunków operatora, a serwis porównawczy daje zewnętrzny punkt widzenia, lecz nie zastępuje regulaminu dostawcy.
 
-## Autorzy i wkład redakcyjny
+## Autorzy i odpowiedzialność redakcyjna
 
-W przypadku profili wyraźnie oznaczonych jako współpracownicy redakcyjni Beef Casino wydawca odnotowuje potwierdzenie współpracy i zgodę na publikację. Jest to wewnętrzne oświadczenie wydawcy, a nie niezależny audyt kwalifikacji. Linki do publicznych profili dokumentują przebieg kariery i opublikowane prace; nie oznaczają rekomendacji ze strony wymienionych mediów ani byłych pracodawców. Podpis autora wskazuje osobę przypisaną redakcyjnie do tekstu, ale ekspercką weryfikację konkretnej strony deklarujemy tylko wtedy, gdy udokumentowano recenzenta i datę. Nie twierdzimy, że przeprowadziliśmy test za prawdziwe pieniądze bez datowanego, możliwego do odtworzenia protokołu.
+Beef Casino współpracuje z imiennie wskazanymi autorami redakcyjnymi. Publikują oni własne artykuły specjalistyczne, redagują i poprawiają treści portalu oraz potwierdzają przypisane im publikacje przed ich opublikowaniem. Profile autorów prowadzą do ich tekstów w Beef Casino, dzięki czemu czytelnicy mogą bezpośrednio w portalu zapoznać się z ich pracą redakcyjną.
+
+Każdy artykuł wskazuje osobę odpowiedzialną za jego treść. Autorzy potwierdzają przypisane im publikacje; dodatkowa weryfikacja merytoryczna jest oznaczana osobno tylko wtedy, gdy została udokumentowana dla konkretnego artykułu. O testach praktycznych lub własnych transakcjach piszemy wyłącznie wtedy, gdy istnieje rzeczywisty, możliwy do odtworzenia zapis.
 
 ## Informacja o afiliacji
 
@@ -116,11 +118,11 @@ Przy porównywaniu gier i ofert kasynowych znaczenie mają pełny regulamin, kon
 
 ### Publiczne profile zawodowe
 
-[LinkedIn](https://uk.linkedin.com/in/arthur-mustoe-6051a477) · [CasinoReviews.com](https://casinoreviews.com/)
+LinkedIn · CasinoReviews.com
 
 | Rola | Zakres | Profil publiczny | Specjalizacja |
 | --- | --- | --- | --- |
-| Starszy autor treści • iGaming i kasyna | Recenzje kasyn i slotów, zasady gier, informacje o dostawcach i treści uwzględniające zgodność | [LinkedIn](https://uk.linkedin.com/in/arthur-mustoe-6051a477) · [CasinoReviews.com](https://casinoreviews.com/) | Recenzje kasyn i slotów, zasady gier, informacje o dostawcach i treści uwzględniające zgodność |
+| Starszy autor treści • iGaming i kasyna | Recenzje kasyn i slotów, zasady gier, informacje o dostawcach i treści uwzględniające zgodność | LinkedIn · CasinoReviews.com | Recenzje kasyn i slotów, zasady gier, informacje o dostawcach i treści uwzględniające zgodność |
 
 ---
 
@@ -144,11 +146,11 @@ Przy porównywaniu gier i ofert kasynowych znaczenie mają pełny regulamin, kon
 
 ### Publiczne profile zawodowe
 
-[LinkedIn](https://www.linkedin.com/in/coreylevitan) · [Medium](https://corey-levitan-merklin.medium.com/)
+LinkedIn · Medium
 
 | Rola | Zakres | Profil publiczny | Specjalizacja |
 | --- | --- | --- | --- |
-| Dziennikarz i autor tekstów o kasynach | Las Vegas, wiadomości o hazardzie, rozrywka i dziennikarstwo kasynowe | [LinkedIn](https://www.linkedin.com/in/coreylevitan) · [Medium](https://corey-levitan-merklin.medium.com/) | Las Vegas, wiadomości o hazardzie, rozrywka i dziennikarstwo kasynowe |
+| Dziennikarz i autor tekstów o kasynach | Las Vegas, wiadomości o hazardzie, rozrywka i dziennikarstwo kasynowe | LinkedIn · Medium | Las Vegas, wiadomości o hazardzie, rozrywka i dziennikarstwo kasynowe |
 
 ---
 
@@ -172,11 +174,11 @@ Przy porównywaniu gier i ofert kasynowych znaczenie mają pełny regulamin, kon
 
 ### Publiczne profile zawodowe
 
-[LinkedIn](https://ro.linkedin.com/in/cristina-tudose-b1b925168) · [Website](https://cristinatudose.ro/)
+LinkedIn · Website
 
 | Rola | Zakres | Profil publiczny | Specjalizacja |
 | --- | --- | --- | --- |
-| Autorka treści / copywriterka • iGaming | Wielojęzyczne treści iGaming, recenzje kasyn, bonusy, opisy gier i SEO | [LinkedIn](https://ro.linkedin.com/in/cristina-tudose-b1b925168) · [Website](https://cristinatudose.ro/) | Wielojęzyczne treści iGaming, recenzje kasyn, bonusy, opisy gier i SEO |
+| Autorka treści / copywriterka • iGaming | Wielojęzyczne treści iGaming, recenzje kasyn, bonusy, opisy gier i SEO | LinkedIn · Website | Wielojęzyczne treści iGaming, recenzje kasyn, bonusy, opisy gier i SEO |
 
 ---
 
@@ -200,11 +202,11 @@ Przy porównywaniu gier i ofert kasynowych znaczenie mają pełny regulamin, kon
 
 ### Publiczne profile zawodowe
 
-[Medium](https://medium.com/@Michalski_Dan) · [LinkedIn](https://www.linkedin.com/in/danmichalski) · [Muck Rack](https://muckrack.com/dan-michalski)
+Medium · LinkedIn · Muck Rack
 
 | Rola | Zakres | Profil publiczny | Specjalizacja |
 | --- | --- | --- | --- |
-| Redaktor naczelny i dziennikarz | Branża hazardowa, media kasynowe, analiza redakcyjna i technologia | [LinkedIn](https://www.linkedin.com/in/danmichalski) · [Muck Rack](https://muckrack.com/dan-michalski) | Branża hazardowa, media kasynowe, analiza redakcyjna i technologia |
+| Redaktor naczelny i dziennikarz | Branża hazardowa, media kasynowe, analiza redakcyjna i technologia | LinkedIn · Muck Rack | Branża hazardowa, media kasynowe, analiza redakcyjna i technologia |
 
 ---
 
@@ -214,7 +216,7 @@ Przy porównywaniu gier i ofert kasynowych znaczenie mają pełny regulamin, kon
 
 Dominic Field jest niezależnym autorem treści z wieloletnim doświadczeniem w tematyce hazardowej. Pisze o kasynach online, slotach, pokerze, zakładach sportowych i rozwoju branży iGaming.
 
-**Profile publiczne:** [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/)
+**Profile publiczne:** Medium · Substack · WordPress
 
 ### Specjalizacja
 
@@ -230,11 +232,11 @@ Przy porównywaniu gier i ofert kasynowych znaczenie mają pełny regulamin, kon
 
 ### Publiczne profile zawodowe
 
-[LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Website](https://www.dominicfield.com/)
+LinkedIn · Website
 
 | Rola | Zakres | Profil publiczny | Specjalizacja |
 | --- | --- | --- | --- |
-| Niezależny autor treści iGaming | Kasyna online, sloty, poker, zakłady sportowe i branża iGaming | [LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Website](https://www.dominicfield.com/) | Kasyna online, sloty, poker, zakłady sportowe i branża iGaming |
+| Niezależny autor treści iGaming | Kasyna online, sloty, poker, zakłady sportowe i branża iGaming | LinkedIn · Website | Kasyna online, sloty, poker, zakłady sportowe i branża iGaming |
 
 ---
 
@@ -258,11 +260,11 @@ Przy porównywaniu gier i ofert kasynowych znaczenie mają pełny regulamin, kon
 
 ### Publiczne profile zawodowe
 
-[Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/)
+Medium · LCB.org
 
 | Rola | Zakres | Profil publiczny | Specjalizacja |
 | --- | --- | --- | --- |
-| Analityk gier i dziennikarz hazardowy | Strategie gry, zasady pokera, gry kasynowe i analiza mechaniki | [Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/) | Strategie gry, zasady pokera, gry kasynowe i analiza mechaniki |
+| Analityk gier i dziennikarz hazardowy | Strategie gry, zasady pokera, gry kasynowe i analiza mechaniki | Medium · LCB.org | Strategie gry, zasady pokera, gry kasynowe i analiza mechaniki |
 
 ---
 
@@ -286,8 +288,8 @@ Przy porównywaniu gier i ofert kasynowych znaczenie mają pełny regulamin, kon
 
 ### Publiczne profile zawodowe
 
-[LinkedIn](https://cl.linkedin.com/in/ibarram94/en) · [Website](https://marco-ibarra.com/)
+LinkedIn · Website
 
 | Rola | Zakres | Profil publiczny | Specjalizacja |
 | --- | --- | --- | --- |
-| Autor i redaktor iGaming | Kasyna online, recenzje slotów, analiza bonusów i redakcja SEO | [LinkedIn](https://cl.linkedin.com/in/ibarram94/en) · [Website](https://marco-ibarra.com/) | Kasyna online, recenzje slotów, analiza bonusów i redakcja SEO |
+| Autor i redaktor iGaming | Kasyna online, recenzje slotów, analiza bonusów i redakcja SEO | LinkedIn · Website | Kasyna online, recenzje slotów, analiza bonusów i redakcja SEO |
