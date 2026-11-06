@@ -80,3 +80,10 @@ Los pagos cripto reúnen varios pasos técnicos. La red, la dirección, las comi
 El juego online implica riesgo de pérdidas económicas. Los criptoactivos añaden riesgos técnicos y de precio. Esta guía no es asesoramiento jurídico y no sustituye las condiciones actuales del operador. Consulta también [métodos de pago]({{< relref "payments" >}}), [información legal]({{< relref "legal" >}}) y [juego responsable]({{< relref "responsible-gaming" >}}).
 
 **Fuentes:** [GGL – Lista de proveedores autorizados](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) · [Verbraucherzentrale – Riesgos de los criptoactivos](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354).
+## Fuentes para consumidores y límites de la revisión
+
+La organización alemana de consumidores [Verbraucherzentrale, en su guía sobre los riesgos de los criptoactivos](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354), explica posibles comisiones de red e intercambio, riesgos de los monederos y las frases semilla, y por qué puede ser difícil revertir una transacción blockchain confirmada. Es una guía general sobre criptoactivos, no una auditoría de un servicio de pago de casinos.
+
+La autorización para ofrecer juegos de azar en Alemania es una cuestión distinta. La [lista oficial de la GGL](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) permite comprobar el operador y la categoría de juego autorizada. Que un operador aparezca en ella no demuestra qué monedas o redes acepta ni que su procesamiento de pagos sea seguro.
+
+**Límite de la revisión:** Para esta guía no se conectó ningún monedero a un casino ni se realizó un depósito o retirada en criptomonedas. Las afirmaciones sobre un operador concreto deben contrastarse con sus condiciones de pago actuales, las redes admitidas y los datos reales de las transacciones.
