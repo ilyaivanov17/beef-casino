@@ -109,6 +109,7 @@
 {{- with .Params.social.linkedin }}{{ $sameAs = $sameAs | append . }}{{ end -}}
 {{- with .Params.social.website }}{{ $sameAs = $sameAs | append . }}{{ end -}}
 {{- with .Params.muckrack }}{{ $sameAs = $sameAs | append . }}{{ end -}}
+{{- if eq .File.ContentBaseName "dominic-field" }}{{ $sameAs = $sameAs | append "https://muckrack.com/dominic-field" }}{{ end -}}
 {{- $person := dict "@context" "https://schema.org" "@type" "Person" "@id" (printf "%s#person" $canonicalURL) "name" .Title "url" $canonicalURL "jobTitle" (.Params.role | default "iGaming-Autor und Redakteur") "sameAs" $sameAs -}}
 {{- with .Params.photo }}{{ $person = merge $person (dict "image" (. | absURL)) }}{{ end -}}
 {{ $person | jsonify | safeJS }}
