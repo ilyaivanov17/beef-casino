@@ -26,8 +26,8 @@ Die Autorenangabe zeigt, wer einem Beitrag redaktionell zugeordnet ist. Ein Prof
 | Corey Levitan | Las Vegas, Unterhaltung und Glücksspieljournalismus | [LinkedIn](https://www.linkedin.com/in/coreylevitan) · [Medium](https://corey-levitan-merklin.medium.com/) |
 | Cristina Tudose | iGaming-Content, Copywriting, Casino-Inhalte und SEO | [LinkedIn](https://ro.linkedin.com/in/cristina-tudose-b1b925168) · [Website](https://cristinatudose.ro/) |
 | Dan Michalski | Glücksspiel, Casinos, Medien und Technologie | [LinkedIn](https://www.linkedin.com/in/danmichalski) · [Muck Rack](https://muckrack.com/dan-michalski) |
-| Dominic Field | Casinos, Slots, Poker und Sportwetten | [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/) |
-| Jon Pill | Spielstrategie, Poker und Casinospiele | [Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/) · [Casino Guru](https://www.casino.guru/team/jon-pill) |
+| Dominic Field | Casinos, Slots, Poker und Sportwetten | [Website](https://www.dominicfield.com/) · [Medium](https://medium.com/@glowingwolf3930) |
+| Jon Pill | Spielstrategie, Poker und Casinospiele | [Medium](https://medium.com/@JonPill) |
 | Marco Ibarra | iGaming, Slot-Reviews, Boni und redaktionelle SEO-Arbeit | [LinkedIn](https://cl.linkedin.com/in/ibarram94/en) · [Website](https://marco-ibarra.com/) |
 
 Öffne ein Profil, um die beruflichen Angaben direkt bei der jeweiligen Quelle nachzulesen.
