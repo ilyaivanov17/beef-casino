@@ -72,3 +72,10 @@ Los crash games concentran la ronda en un multiplicador visible y un final claro
 El juego puede causar pérdidas económicas y no es una fuente de ingresos. Ninguna regla de cobro garantiza ganar. Consulta nuestra guía de [juego responsable]({{< relref "responsible-gaming" >}}) y el [catálogo de slots]({{< relref "slots" >}}) para conocer otras mecánicas.
 
 **Fuente oficial:** [GGL – Lista de proveedores de juego autorizados](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist).
+## Fuentes técnicas y límites de la revisión
+
+En [RTS 7 – Generation of random outcomes](https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-7-generation-of-random-outcomes), la Comisión del Juego del Reino Unido explica que los resultados de los juegos sujetos a sus normas deben ser suficientemente aleatorios e impredecibles. El estándar contempla la posibilidad de realizar pruebas estadísticas y la imposibilidad de anticipar el siguiente resultado. Se aplica a los operadores sujetos a la supervisión de la UKGC; no es una licencia alemana ni demuestra que un crash game concreto cumpla esos requisitos.
+
+En un sistema «Provably Fair» importa el orden temporal. Una semilla revelada después de la ronda solo puede contrastarse con un hash si consta que ese hash se registró o publicó antes de empezar la ronda. La fórmula, las entradas y los datos completos deben corresponder también a la versión exacta del juego. La coincidencia de un hash no demuestra por sí sola la integridad de todo el casino ni la correcta tramitación de retiradas.
+
+**Límite de la revisión:** Esta guía no documenta una sesión con dinero real, una prueba práctica de un operador ni una auditoría independiente de un algoritmo crash. Para evaluar un juego concreto hacen falta sus reglas originales, la versión exacta y un procedimiento reproducible con todos los datos de las rondas.
