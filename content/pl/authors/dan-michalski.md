@@ -1,5 +1,4 @@
 ---
-medium: https://medium.com/@Michalski_Dan
 title: Dan Michalski
 description: Dan Michalski jest doświadczonym dziennikarzem i redaktorem zajmującym się hazardem, kasynami, mediami i technologią.
   Publiczne profile dziennikarskie…
@@ -17,8 +16,8 @@ bio: Dan Michalski jest doświadczonym dziennikarzem i redaktorem zajmującym si
   Publiczne profile dziennikarskie wymieniają jego pracę dla Casinos.com i The Washington Post.
 label: Branża hazardowa, media kasynowe, analiza redakcyjna i technologia
 social:
-  linkedin: https://www.linkedin.com/in/danmichalski
-  website: https://muckrack.com/dan-michalski
+  linkedin: ''
+  website: ''
   instagram: ''
   x: ''
 verified: true
@@ -34,26 +33,10 @@ build:
   list: always
 ---
 
-## O Dan Michalski
+## Praca redakcyjna w Beef Casino
 
-Dan Michalski jest doświadczonym dziennikarzem i redaktorem zajmującym się hazardem, kasynami, mediami i technologią. Publiczne profile dziennikarskie wymieniają jego pracę dla Casinos.com i The Washington Post.
+Dan Michalski jest współpracownikiem redakcyjnym Beef Casino. Publikuje własne artykuły eksperckie, redaguje i poprawia treści portalu oraz potwierdza publikacje przypisane do jego autorstwa przed ich opublikowaniem.
 
-### Specjalizacja
+### Artykuły w Beef Casino
 
-Branża hazardowa, media kasynowe, analiza redakcyjna i technologia
-
-### Kontekst profilu
-Profil podsumowuje publicznie dostępne informacje zawodowe. Wymienione obszary specjalizacji opisują doświadczenie zawodowe; nie potwierdzają osobistych testów, wyników gry ani rekomendacji żadnego operatora.
-
-Profil zamieszczono wyłącznie jako publiczną informację zawodową. Wydawca potwierdził, że osoba ta należy do grona współpracowników redakcyjnych, i zatwierdził publikację tego profilu. Jest to potwierdzenie przekazane przez Beef Casino, a nie niezależny audyt kwalifikacji. Status współpracownika jest potwierdzeniem wydawcy, a nie niezależnym audytem kwalifikacji. Nie oznacza rekomendacji ze strony wymienionych mediów lub poprzednich pracodawców ani zatwierdzenia konkretnego artykułu. Weryfikacja konkretnej strony jest wskazywana tylko wtedy, gdy dla tej strony udokumentowano recenzenta i datę kontroli.
-### Jak korzystać z tego profilu
-
-Przy porównywaniu gier i ofert kasynowych znaczenie mają pełny regulamin, konkretna wersja gry oraz zasady widoczne na danym koncie. Porównania redakcyjne powinny oddzielać zapisane parametry od interpretacji i prowadzić do odpowiednich stron szczegółowych oraz źródeł pierwotnych. Profil opisuje obszar zawodowy, ale nie zastępuje sprawdzenia warunków konkretnej oferty.
-
-### Publiczne profile zawodowe
-
-[Medium](https://medium.com/@Michalski_Dan) · [LinkedIn](https://www.linkedin.com/in/danmichalski) · [Muck Rack](https://muckrack.com/dan-michalski)
-
-| Rola | Zakres | Profil publiczny | Specjalizacja |
-| --- | --- | --- | --- |
-| Redaktor naczelny i dziennikarz | Branża hazardowa, media kasynowe, analiza redakcyjna i technologia | [LinkedIn](https://www.linkedin.com/in/danmichalski) · [Muck Rack](https://muckrack.com/dan-michalski) | Branża hazardowa, media kasynowe, analiza redakcyjna i technologia |
+Poniższe materiały są artykułami Dana Michalskiego, zaakceptowanymi przez autora do publikacji.
