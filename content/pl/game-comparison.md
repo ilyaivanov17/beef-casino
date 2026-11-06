@@ -110,13 +110,6 @@ Nie ma jednej lepszej kategorii. Zmienność opisuje rozkład wyników, a nie ja
 ### Dlaczego niektóre pola porównania są puste?
 Źródło dla danego profilu nie dokumentuje wartości. Nie szacujemy jej na podstawie innej gry.
 
-### Źródła
+### Przeczytaj także w Beef Casino
 
-- [UK Gambling Commission: teoretyczne i rzeczywiste RTP oraz zmienność](https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/page/key-terms-relating-to-live-return-to-player-performance-monitoring-of-games)
-- [UK Gambling Commission: obliczanie RTP](https://www.gamblingcommission.gov.uk/authorities/codes-of-practice/guide/page/how-to-calculate-return-to-player-rtp)
-- [UK Gambling Commission: zasady gier i prawdopodobieństwo wygranej](https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-3-rules-game-descriptions-and-the-likelihood-of-winning)
-- [Google Search Central: pomocne i wiarygodne treści](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
-
-Źródła regulatora opisują brytyjskie zasady i terminologię; nie oznacza to, że przepisy Wielkiej Brytanii obowiązują w każdym kraju.
-
-Zobacz [katalog slotów]({{< relref "slots" >}}) lub porównaj udokumentowane dane w narzędziu powyżej.
+Porównaj udokumentowane tytuły w [katalogu slotów]({{< relref "slots" >}}), skorzystaj z [kalkulatora bonusów]({{< relref "bonus-calculator" >}}) lub przeczytaj poradnik o [odpowiedzialnej grze]({{< relref "responsible-gaming" >}}).
