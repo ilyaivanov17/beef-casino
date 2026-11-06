@@ -148,7 +148,7 @@ ui:
   bonus_type_vip: Oferta VIP
   bonus_type_free_spins: Rodadas grátis
   independent_portal: Portal informativo independente
-  affiliate_notice: 'Não publicamos ofertas de parceiros até verificar o operador e as condições.'
+  affiliate_notice: 'Os nossos guias de casino explicam de forma clara as mecânicas dos jogos, as condições dos bónus e os métodos de pagamento, com fontes e informações sobre os riscos.'
   data_status: Notas editoriais
   pending_verification: Consulte as condições atuais do operador
   view_operator: Ver bônus
