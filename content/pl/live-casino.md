@@ -63,9 +63,9 @@ Dobrze przygotowane studio nie zastępuje jasnych zasad. Duża liczba stołów r
 
 Określenie „kasyno na żywo” jest szeroką nazwą produktu, a nie licencją. Znaczenie mają kategoria gry, operator, konkretna domena i terytorialny zakres zezwolenia.
 
-W Niemczech [oficjalna lista GGL](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) wymienia uprawnionych operatorów według kategorii gier i właściwych organów nadzoru. Sprawdź dokładną domenę oraz kategorię gry w aktualnej wersji listy. Zagraniczna licencja ani znana marka nie zastępują zezwolenia wymaganego w Niemczech. W innych krajach należy sprawdzić właściwy lokalny organ regulacyjny.
+W Niemczech oficjalna lista GGL wymienia uprawnionych operatorów według kategorii gier i właściwych organów nadzoru. Sprawdź dokładną domenę oraz kategorię gry w aktualnej wersji listy. Zagraniczna licencja ani znana marka nie zastępują zezwolenia wymaganego w Niemczech. W innych krajach należy sprawdzić właściwy lokalny organ regulacyjny.
 
-GGL wyjaśnia również, że reklama dozwolonej działalności hazardowej podlega ograniczeniom. Nie powinna bagatelizować ryzyka ani wywierać presji czasu. Szczegóły znajdują się w [FAQ GGL dotyczącym reklamy hazardu](https://gluecksspiel-behoerde.de/de/fuer-spielende/informationen-fuer-spielende-faqs/faq-gluecksspielwerbung).
+GGL wyjaśnia również, że reklama dozwolonej działalności hazardowej podlega ograniczeniom. Nie powinna bagatelizować ryzyka ani wywierać presji czasu. Szczegóły znajdują się w FAQ GGL dotyczącym reklamy hazardu.
 
 ## Najważniejsze wnioski
 
@@ -73,12 +73,8 @@ Kasyno na żywo łączy transmisję z prawdziwym krupierem z cyfrowymi funkcjami
 
 Hazard wiąże się z ryzykiem strat finansowych i nie jest pewnym źródłem dochodu. Żadna strategia nie gwarantuje wygranej. Więcej informacji znajdziesz w poradniku o [odpowiedzialnej grze]({{< relref "responsible-gaming" >}}), w sekcji [metod płatności]({{< relref "payments" >}}) i na stronie [zasad redakcyjnych]({{< relref "about" >}}).
 
-**Oficjalne źródło:** [GGL – lista dozwolonych operatorów gier hazardowych](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist).
-## Odniesienie regulacyjne i granice weryfikacji
+**Oficjalne źródło:** GGL – lista dozwolonych operatorów gier hazardowych.
 
-Brytyjska Komisja ds. Hazardu wskazuje w dokumencie [RTS 17 – Live dealer studios](https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-17-live-dealer-studios), że gry z krupierem na żywo muszą być uczciwe i podlegać niezależnemu audytowi. Wytyczne wykonawcze obejmują m.in. szkolenie personelu, nadzór nad procedurami, nagrania wideo obszarów stołów i przechowywanie logów rozgrywek. To punkt odniesienia dla operatorów podlegających UKGC, a nie niemiecka licencja ani dowód zgodności konkretnego studia.
+## Przeczytaj także w Beef Casino
 
-W Niemczech [oficjalna lista GGL](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) jest podstawowym źródłem do sprawdzenia operatora i wskazanej dla niego kategorii gier. Sama nazwa marki nie wystarcza – należy sprawdzić dokładną domenę i rodzaj oferty.
-
-**Granice weryfikacji:** Na potrzeby tego poradnika nie przeprowadzono niezależnego audytu studia ani testu stołu na prawdziwe pieniądze. Opisane warianty i kryteria pokazują, czego szukać w aktualnych zasadach i dokumentacji dostawcy; nie są certyfikatem ani rekomendacją operatora.
-
+Zobacz nasze poradniki dotyczące [kwestii prawnych]({{< relref "legal" >}}) i [odpowiedzialnej gry]({{< relref "responsible-gaming" >}}).
