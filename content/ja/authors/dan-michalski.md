@@ -14,6 +14,9 @@ photo: images/Dan_Michalski.jpg
 bio: Dan Michalskiは、ギャンブル、カジノ、メディア、テクノロジーを扱う経験豊富なジャーナリスト兼編集者です。公開されているジャーナリストプロフィールでは、Casinos.comとThe Washington Postでの仕事が挙げられています。
 label: ギャンブル業界、カジノメディア、編集分析、テクノロジー
 social:
+  linkedin: https://www.linkedin.com/in/danmichalski
+  muckrack: https://muckrack.com/dan-michalski
+  medium: https://medium.com/@Michalski_Dan
   instagram: ''
   x: ''
 verified: true
