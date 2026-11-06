@@ -40,6 +40,24 @@ menu:
 - name: Gry
   pageRef: /slots
   weight: 40
+- name: Kasyno na żywo
+  pageRef: /live-casino
+  weight: 42
+- name: Crash Games
+  pageRef: /crash-games
+  weight: 44
+- name: Kasyno krypto
+  pageRef: /crypto-casino
+  weight: 46
+- name: Kasyno na żywo
+  pageRef: /live-casino
+  weight: 42
+- name: Crash Games
+  pageRef: /crash-games
+  weight: 44
+- name: Kasyno krypto
+  pageRef: /crypto-casino
+  weight: 46
 - name: Porównanie gier
   pageRef: /game-comparison
   weight: 45
