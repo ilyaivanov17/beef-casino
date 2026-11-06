@@ -12,6 +12,16 @@ The author names in article front matter should remain attached to the drafts on
 - **Cristina Tudose — iGaming content and editorial SEO:** use precise headings and natural search language without keyword stuffing; keep answers direct and non-repetitive.
 - **Arthur Mustoe — casino and slot reviews:** prioritise game rules, interface details, paytable checks, and clear distinctions between verified specifications and impressions.
 
+## New topic assignments
+
+- **Dominic Field — live casino:** explain table formats and rule differences in practical terms; foreground table limits, variants, and jurisdiction-specific availability.
+- **Corey Levitan — crash games:** use vivid, readable descriptions of the round and multiplier mechanics, then separate the player's cash-out decision from the underlying random outcome.
+- **Dan Michalski — crypto casino and payments:** explain wallets, networks, conversions, fees, custody and verification with a technology-and-risk lens; never imply that crypto makes an operator anonymous or legally authorised.
+
+## Voice standard for the portal
+
+Write with movement and personality: open with a recognisable moment from the game or payment flow, then quickly give the reader useful facts. Use concrete examples and comparisons rather than generic hype. Keep the energy in the explanation, not in pressure to deposit, play, or chase losses. Avoid urgency, fabricated first-person stories, "secret systems", guaranteed outcomes, and claims that a strategy can overcome randomness.
+
 ## Non-negotiable editorial rules
 
 1. Do not invent quotes, first-hand testing, credentials, or personal opinions for a named contributor.
