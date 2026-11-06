@@ -83,10 +83,10 @@ The Pexels guide photography listed above has a separate, documented Pexels lice
 
 | Topic | Image | Creator/source | Site use |
 |---|---|---|---|
-| Live Casino | Original AI-generated editorial scene created for Beef Casino | Generated for this project; source asset stored in `data/editorial-images/live-casino-hero.webp.b64` | Self-hosted inline WebP hero on the six localized Live Casino guide pages |
+| Live Casino | “Playing Poker in a Casino” | Pavel Danilyuk — https://www.pexels.com/photo/playing-poker-in-a-casino-7594313/ | Pexels CDN image in the six localized Live Casino guide pages |
 | Crash Games | “Vibrant Blue Light Trails Abstract Art” | Rafael Minguet Delgado — https://www.pexels.com/photo/vibrant-blue-light-trails-abstract-art-40726714/ | Pexels CDN image in the six localized Crash Games guide pages |
 | Crypto Casino | “Bitcoin Currency Concept on Black Background” | Rafael Minguet Delgado — https://www.pexels.com/photo/bitcoin-currency-concept-on-black-background-38697053/ | Pexels CDN image in the six localized Crypto Casino guide pages |
 
-The two Pexels images are covered by the Pexels License, which permits free commercial use on websites without mandatory attribution. Photographer and source details are retained here as a courtesy. Pexels also prohibits implying that the pictured person or brand endorses the website or service. Licence: https://www.pexels.com/license/
+All three Pexels images are covered by the Pexels License, which permits free commercial use on websites without mandatory attribution. Photographer and source details are retained here as a courtesy. Pexels also prohibits implying that the pictured person or brand endorses the website or service. Licence: https://www.pexels.com/license/
 
-The Crash Games image is an abstract motion-light photograph and is used as a visual metaphor for a rising multiplier, not as an actual game interface or as a representation of a specific operator. The Bitcoin photograph is an editorial illustration of digital-asset payments, not a statement about any casino or wallet provider.
+The Live Casino photograph illustrates a table-game setting with a dealer and players. The Crash Games image is an abstract motion-light photograph and is used as a visual metaphor for a rising multiplier, not as an actual game interface or as a representation of a specific operator. The Bitcoin photograph is an editorial illustration of digital-asset payments, not a statement about any casino or wallet provider.
