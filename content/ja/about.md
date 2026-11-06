@@ -74,9 +74,11 @@ screenshots_note: '編集用のイラストです。実際の運営画面のス�
 
 運営会社の情報と最新の利用条件を確認できるよう、提供元の公式利用規約とお問い合わせページにリンクしています。そこに記載された会社情報はカジノ運営会社に関するものであり、この情報サイトの発行者を自動的に示すものではありません。ライセンスの状態と認可ドメインは、該当する規制当局の登録簿で確認してください。一次資料は提供元の最新条件を確認するために、比較サイトは外部の視点を知るために利用し、提供元自身の規約の代わりにはしないでください。
 
-## 著者と編集への貢献
+## 著者と編集責任
 
-Beef Casinoの編集協力者として明示されたプロフィールについては、発行者が協力確認と掲載許可を記録しています。これは発行者による内部確認であり、資格や経歴を独立して監査したものではありません。公開プロフィールへのリンクは職歴と執筆実績を示すもので、リンク先の媒体や過去の雇用主によるBeef Casinoの推奨を意味しません。執筆者表記は編集上の担当者を示しますが、個別ページの専門家レビューは、そのページの担当レビュアーと日付が記録されている場合に限って示します。日付と再現可能な記録のない実資金テストを実施したとは主張しません。
+Beef Casinoは、氏名を明示した編集協力者とともに記事を制作しています。各著者は専門分野の記事を執筆し、ポータル内のコンテンツを編集・校正し、自身の名前で公開される記事を公開前に確認・承認します。著者プロフィールからはBeef Casino内の執筆記事へ移動でき、読者は各著者の編集活動をポータル内で確認できます。
+
+各記事には責任著者を明記します。著者は自身に割り当てられた公開物を確認します。追加の専門レビューは、該当記事について記録がある場合に限り別途表示します。実地テストや個人的な取引については、実際の再現可能な記録がある場合にのみ記載します。
 
 ## アフィリエイトの開示
 
@@ -114,11 +116,11 @@ Arthur Mustoeは、iGamingとカジノを専門とする英国拠点のフリー
 
 ### 公開されている職業プロフィール
 
-[LinkedIn](https://uk.linkedin.com/in/arthur-mustoe-6051a477) · [CasinoReviews.com](https://casinoreviews.com/)
+LinkedIn · CasinoReviews.com
 
 | 役割 | 専門分野 | 公開プロフィール | 担当領域 |
 | --- | --- | --- | --- |
-| シニアコンテンツライター • iGaming・カジノ | カジノ・スロットのレビュー、ゲームルール、プロバイダー情報、コンプライアンスを考慮した内容 | [LinkedIn](https://uk.linkedin.com/in/arthur-mustoe-6051a477) · [CasinoReviews.com](https://casinoreviews.com/) | カジノ・スロットのレビュー、ゲームルール、プロバイダー情報、コンプライアンスを考慮した内容 |
+| シニアコンテンツライター • iGaming・カジノ | カジノ・スロットのレビュー、ゲームルール、プロバイダー情報、コンプライアンスを考慮した内容 | LinkedIn · CasinoReviews.com | カジノ・スロットのレビュー、ゲームルール、プロバイダー情報、コンプライアンスを考慮した内容 |
 
 ---
 
@@ -142,11 +144,11 @@ Corey Levitanは、ラスベガスのエンターテインメント、飲食、�
 
 ### 公開されている職業プロフィール
 
-[LinkedIn](https://www.linkedin.com/in/coreylevitan) · [Medium](https://corey-levitan-merklin.medium.com/)
+LinkedIn · Medium
 
 | 役割 | 専門分野 | 公開プロフィール | 担当領域 |
 | --- | --- | --- | --- |
-| ジャーナリスト・カジノライター | ラスベガス、ギャンブルニュース、エンターテインメント、カジノ報道 | [LinkedIn](https://www.linkedin.com/in/coreylevitan) · [Medium](https://corey-levitan-merklin.medium.com/) | ラスベガス、ギャンブルニュース、エンターテインメント、カジノ報道 |
+| ジャーナリスト・カジノライター | ラスベガス、ギャンブルニュース、エンターテインメント、カジノ報道 | LinkedIn · Medium | ラスベガス、ギャンブルニュース、エンターテインメント、カジノ報道 |
 
 ---
 
@@ -170,11 +172,11 @@ Cristina Tudoseは、英語とルーマニア語で執筆するiGaming分野の�
 
 ### 公開されている職業プロフィール
 
-[LinkedIn](https://ro.linkedin.com/in/cristina-tudose-b1b925168) · [Website](https://cristinatudose.ro/)
+LinkedIn · Website
 
 | 役割 | 専門分野 | 公開プロフィール | 担当領域 |
 | --- | --- | --- | --- |
-| コンテンツライター／コピーライター • iGaming | 多言語iGamingコンテンツ、カジノレビュー、ボーナス、ゲーム説明、SEO | [LinkedIn](https://ro.linkedin.com/in/cristina-tudose-b1b925168) · [Website](https://cristinatudose.ro/) | 多言語iGamingコンテンツ、カジノレビュー、ボーナス、ゲーム説明、SEO |
+| コンテンツライター／コピーライター • iGaming | 多言語iGamingコンテンツ、カジノレビュー、ボーナス、ゲーム説明、SEO | LinkedIn · Website | 多言語iGamingコンテンツ、カジノレビュー、ボーナス、ゲーム説明、SEO |
 
 ---
 
@@ -198,11 +200,11 @@ Dan Michalskiは、ギャンブル、カジノ、メディア、テクノロジ�
 
 ### 公開されている職業プロフィール
 
-[LinkedIn](https://www.linkedin.com/in/danmichalski) · [Muck Rack](https://muckrack.com/dan-michalski)
+LinkedIn · Muck Rack
 
 | 役割 | 専門分野 | 公開プロフィール | 担当領域 |
 | --- | --- | --- | --- |
-| シニアエディター・ジャーナリスト | ギャンブル業界、カジノメディア、編集分析、テクノロジー | [LinkedIn](https://www.linkedin.com/in/danmichalski) · [Muck Rack](https://muckrack.com/dan-michalski) | ギャンブル業界、カジノメディア、編集分析、テクノロジー |
+| シニアエディター・ジャーナリスト | ギャンブル業界、カジノメディア、編集分析、テクノロジー | LinkedIn · Muck Rack | ギャンブル業界、カジノメディア、編集分析、テクノロジー |
 
 ---
 
@@ -212,7 +214,7 @@ Dan Michalskiは、ギャンブル、カジノ、メディア、テクノロジ�
 
 Dominic Fieldは、ギャンブル関連コンテンツに長年携わるフリーランスのiGamingライターです。オンラインカジノ、スロット、ポーカー、スポーツベッティング、iGaming業界の動向を扱っています。
 
-**公開プロフィール:** [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/)
+**公開プロフィール:** Medium · Substack · WordPress
 
 ### 専門分野
 
@@ -228,11 +230,11 @@ Dominic Fieldは、ギャンブル関連コンテンツに長年携わるフリ�
 
 ### 公開されている職業プロフィール
 
-[LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Website](https://www.dominicfield.com/)
+LinkedIn · Website
 
 | 役割 | 専門分野 | 公開プロフィール | 担当領域 |
 | --- | --- | --- | --- |
-| フリーランスiGamingライター | オンラインカジノ、スロット、ポーカー、スポーツベッティング、iGaming業界 | [LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Website](https://www.dominicfield.com/) | オンラインカジノ、スロット、ポーカー、スポーツベッティング、iGaming業界 |
+| フリーランスiGamingライター | オンラインカジノ、スロット、ポーカー、スポーツベッティング、iGaming業界 | LinkedIn · Website | オンラインカジノ、スロット、ポーカー、スポーツベッティング、iGaming業界 |
 
 ---
 
@@ -256,11 +258,11 @@ Jon Pillは2015年からフリーランスのライター兼ギャンブルジ�
 
 ### 公開されている職業プロフィール
 
-[Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/)
+Medium · LCB.org
 
 | 役割 | 専門分野 | 公開プロフィール | 担当領域 |
 | --- | --- | --- | --- |
-| ゲームアナリスト・ギャンブルジャーナリスト | ゲーム戦略、ポーカーのルール、カジノゲーム、ゲームメカニクスの分析 | [Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/) | ゲーム戦略、ポーカーのルール、カジノゲーム、ゲームメカニクスの分析 |
+| ゲームアナリスト・ギャンブルジャーナリスト | ゲーム戦略、ポーカーのルール、カジノゲーム、ゲームメカニクスの分析 | Medium · LCB.org | ゲーム戦略、ポーカーのルール、カジノゲーム、ゲームメカニクスの分析 |
 
 ---
 
@@ -284,8 +286,8 @@ Marco Ibarraは、バイリンガルのiGamingライター、編集者、マネ�
 
 ### 公開されている職業プロフィール
 
-[LinkedIn](https://cl.linkedin.com/in/ibarram94/en) · [Website](https://marco-ibarra.com/)
+LinkedIn · Website
 
 | 役割 | 専門分野 | 公開プロフィール | 担当領域 |
 | --- | --- | --- | --- |
-| iGamingライター・編集者 | オンラインカジノ、スロットレビュー、ボーナス分析、SEOを意識した編集 | [LinkedIn](https://cl.linkedin.com/in/ibarram94/en) · [Website](https://marco-ibarra.com/) | オンラインカジノ、スロットレビュー、ボーナス分析、SEOを意識した編集 |
+| iGamingライター・編集者 | オンラインカジノ、スロットレビュー、ボーナス分析、SEOを意識した編集 | LinkedIn · Website | オンラインカジノ、スロットレビュー、ボーナス分析、SEOを意識した編集 |
