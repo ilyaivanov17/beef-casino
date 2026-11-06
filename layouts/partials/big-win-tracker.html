@@ -1,0 +1,80 @@
+{{ $lang := .Site.Language.Lang }}
+<section class="interactive-tool big-win-tracker" data-big-win-tracker data-lang="{{ $lang }}">
+  <header class="tool-section-heading big-win-heading">
+    <div>
+      <span class="tool-eyebrow">BEEF · GAME DATA</span>
+      <h2>{{ if eq $lang "de" }}Gemeldete Top-Gewinne{{ else if eq $lang "pl" }}Najwyższe zgłoszone wygrane{{ else if eq $lang "es" }}Mayores premios registrados{{ else if eq $lang "pt" }}Maiores prémios registados{{ else if eq $lang "ja" }}報告された高額配当{{ else }}Reported biggest wins{{ end }}</h2>
+      <p>{{ if eq $lang "de" }}Wähle ein unterstütztes Spiel und prüfe die höchsten gemeldeten Auszahlungen der letzten 24 Stunden.{{ else if eq $lang "pl" }}Wybierz obsługiwaną grę i sprawdź najwyższe zgłoszone wypłaty z ostatnich 24 godzin.{{ else if eq $lang "es" }}Elige un juego compatible y consulta los mayores premios registrados durante las últimas 24 horas.{{ else if eq $lang "pt" }}Escolha um jogo compatível e consulte os maiores prémios registados nas últimas 24 horas.{{ else if eq $lang "ja" }}対応ゲームを選択して、過去24時間に報告された高額配当を確認できます。{{ else }}Choose a supported game to view the highest reported payouts from the past 24 hours.{{ end }}</p>
+    </div>
+    <span class="tool-count-badge">{{ if eq $lang "de" }}24 Feeds{{ else if eq $lang "pl" }}24 źródła{{ else if eq $lang "es" }}24 feeds{{ else if eq $lang "pt" }}24 feeds{{ else if eq $lang "ja" }}24フィード{{ else }}24 feeds{{ end }}</span>
+  </header>
+
+  <div class="big-win-controls">
+    <div class="big-win-game-select">
+      <label for="big-win-game">{{ if eq $lang "de" }}Spiel auswählen{{ else if eq $lang "pl" }}Wybierz grę{{ else if eq $lang "es" }}Seleccionar juego{{ else if eq $lang "pt" }}Selecionar jogo{{ else if eq $lang "ja" }}ゲームを選択{{ else }}Select a game{{ end }}</label>
+      <select id="big-win-game" data-big-win-game>
+        <optgroup label="Crash &amp; Slide">
+          <option value="stake-crash">Stake · Crash</option>
+          <option value="stake-slide">Stake · Slide</option>
+          <option value="crash">Roobet · Crash</option>
+          <option value="slide">Roobet · Slide</option>
+          <option value="duel-crash">Duel · Crash</option>
+          <option value="shuffle-crash">Shuffle · Crash</option>
+          <option value="shuffle-slide">Shuffle · Slide</option>
+        </optgroup>
+        <optgroup label="Evolution · Live games">
+          <option value="crazytime">Crazy Time</option>
+          <option value="crazytimea">Crazy Time A</option>
+          <option value="monopolylive">Monopoly Live</option>
+          <option value="monopolybigballer">MONOPOLY Big Baller</option>
+          <option value="dreamcatcher">Dream Catcher</option>
+          <option value="lightningstorm">Lightning Storm</option>
+          <option value="icefishing">Ice Fishing</option>
+          <option value="lightningdice">Lightning Dice</option>
+          <option value="lightningroulette">Lightning Roulette</option>
+          <option value="reddoorroulette">Red Door Roulette</option>
+          <option value="lightningbaccarat">Lightning Baccarat</option>
+          <option value="supercolorgame">Super Color Game</option>
+          <option value="monopolyroulette">Monopoly Roulette</option>
+          <option value="gatesofolympusroulette">Gates of Olympus Roulette</option>
+          <option value="goldvaultroulette">Gold Vault Roulette</option>
+          <option value="immersiveroulette">Immersive Roulette</option>
+          <option value="discoballs">Disco Balls</option>
+        </optgroup>
+      </select>
+    </div>
+    <button type="button" class="tool-text-button big-win-refresh" data-big-win-refresh>
+      {{ if eq $lang "de" }}Aktualisieren{{ else if eq $lang "pl" }}Odśwież{{ else if eq $lang "es" }}Actualizar{{ else if eq $lang "pt" }}Atualizar{{ else if eq $lang "ja" }}更新{{ else }}Refresh{{ end }}
+    </button>
+    <span class="big-win-window-label">{{ if eq $lang "de" }}Zeitraum: letzte 24 Stunden{{ else if eq $lang "pl" }}Okres: ostatnie 24 godziny{{ else if eq $lang "es" }}Periodo: últimas 24 horas{{ else if eq $lang "pt" }}Período: últimas 24 horas{{ else if eq $lang "ja" }}期間：過去24時間{{ else }}Window: past 24 hours{{ end }}</span>
+  </div>
+
+  <div class="big-win-status" data-big-win-status role="status" aria-live="polite">
+    {{ if eq $lang "de" }}Datenquelle wird geprüft …{{ else if eq $lang "pl" }}Sprawdzanie źródła danych …{{ else if eq $lang "es" }}Comprobando la fuente de datos …{{ else if eq $lang "pt" }}A verificar a fonte de dados …{{ else if eq $lang "ja" }}データソースを確認中…{{ else }}Checking the data feed …{{ end }}
+  </div>
+
+  <div class="big-win-table-scroll">
+    <table class="big-win-table">
+      <thead>
+        <tr>
+          <th scope="col">{{ if eq $lang "de" }}Spiel / Runde{{ else if eq $lang "pl" }}Gra / runda{{ else if eq $lang "es" }}Juego / ronda{{ else if eq $lang "pt" }}Jogo / ronda{{ else if eq $lang "ja" }}ゲーム / ラウンド{{ else }}Game / round{{ end }}</th>
+          <th scope="col">{{ if eq $lang "de" }}Multiplikator{{ else if eq $lang "pl" }}Mnożnik{{ else if eq $lang "es" }}Multiplicador{{ else if eq $lang "pt" }}Multiplicador{{ else if eq $lang "ja" }}倍率{{ else }}Multiplier{{ end }}</th>
+          <th scope="col">{{ if eq $lang "de" }}Betrag (Quelleneinheiten){{ else if eq $lang "pl" }}Kwota (jednostki źródła){{ else if eq $lang "es" }}Importe (unidades de origen){{ else if eq $lang "pt" }}Valor (unidades da fonte){{ else if eq $lang "ja" }}金額（ソース単位）{{ else }}Amount (source units){{ end }}</th>
+          <th scope="col">{{ if eq $lang "de" }}Gewinner{{ else if eq $lang "pl" }}Zwycięzcy{{ else if eq $lang "es" }}Ganadores{{ else if eq $lang "pt" }}Vencedores{{ else if eq $lang "ja" }}当選者{{ else }}Winners{{ end }}</th>
+          <th scope="col">{{ if eq $lang "de" }}Zeitpunkt{{ else if eq $lang "pl" }}Czas{{ else if eq $lang "es" }}Hora{{ else if eq $lang "pt" }}Hora{{ else if eq $lang "ja" }}日時{{ else }}Time{{ end }}</th>
+        </tr>
+      </thead>
+      <tbody data-big-win-rows>
+        <tr><td colspan="5">{{ if eq $lang "de" }}Warte auf die Datenquelle …{{ else if eq $lang "pl" }}Oczekiwanie na źródło danych …{{ else if eq $lang "es" }}Esperando la fuente de datos …{{ else if eq $lang "pt" }}À espera da fonte de dados …{{ else if eq $lang "ja" }}データソースを待っています…{{ else }}Waiting for the data feed …{{ end }}</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="big-win-footnote">
+    <p>{{ if eq $lang "de" }}Die Beträge werden in den Einheiten angezeigt, die der Datenanbieter liefert; Währungen werden nicht umgerechnet. Nicht alle Casinos oder Spielautomaten sind abgedeckt. Vergangene Ergebnisse sagen nichts über zukünftige Runden aus.{{ else if eq $lang "pl" }}Kwoty są wyświetlane w jednostkach przekazanych przez dostawcę danych; waluty nie są przeliczane. Źródło nie obejmuje wszystkich kasyn ani automatów. Wyniki z przeszłości nie przewidują kolejnych rund.{{ else if eq $lang "es" }}Los importes se muestran en las unidades proporcionadas por la fuente; no se convierten divisas. No se cubren todos los casinos ni todas las tragamonedas. Los resultados anteriores no predicen rondas futuras.{{ else if eq $lang "pt" }}Os valores são apresentados nas unidades fornecidas pela fonte; não há conversão de moedas. A cobertura não inclui todos os casinos nem todas as slots. Os resultados anteriores não preveem rondas futuras.{{ else if eq $lang "ja" }}金額はデータ提供元の単位で表示され、通貨換算は行いません。すべてのカジノやスロットを網羅するものではありません。過去の結果は今後のラウンドを予測しません。{{ else }}Amounts are shown in the units supplied by the data provider; currencies are not converted. Coverage does not include every casino or slot game. Past results do not predict future rounds.{{ end }}</p>
+    <p class="big-win-attribution">
+      {{ if eq $lang "de" }}Datenquelle und Attribution:{{ else if eq $lang "pl" }}Źródło danych i oznaczenie:{{ else if eq $lang "es" }}Fuente de datos y atribución:{{ else if eq $lang "pt" }}Fonte de dados e atribuição:{{ else if eq $lang "ja" }}データソースとクレジット：{{ else }}Data source and attribution:{{ end }}
+      <a href="https://trackersino.com/data" target="_blank" rel="noopener noreferrer">TrackerSino Data API ↗</a>
+    </p>
+  </div>
+</section>

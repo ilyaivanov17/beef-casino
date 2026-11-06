@@ -47,6 +47,8 @@
       {{ partial "bonus-calculator.html" . }}
     {{ else if eq .Params.tool "rtp-explorer" }}
       {{ partial "rtp-explorer.html" . }}
+    {{ else if eq .Params.tool "big-win-tracker" }}
+      {{ partial "big-win-tracker.html" . }}
     {{ end }}
     <div class="editorial-layout">
       {{ if .TableOfContents }}
