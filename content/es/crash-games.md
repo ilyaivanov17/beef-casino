@@ -2,6 +2,7 @@
 title: "Crash Games: multiplicadores, cobro y juego justo"
 description: "Cómo funcionan los crash games: multiplicador ascendente, punto de caída, retirada, verificaciones Provably Fair y mitos sobre estrategias."
 seo_title: "Crash Games: multiplicadores y juego justo | Beef Casino"
+image_alt: "Estelas de luz de neón azules y rojas que representan el multiplicador ascendente de un crash game"
 type: page
 slug: crash-games
 author: corey-levitan
