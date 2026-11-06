@@ -39,24 +39,6 @@ menu:
 - name: ゲーム
   pageRef: /slots
   weight: 40
-- name: ライブカジノ
-  pageRef: /live-casino
-  weight: 42
-- name: クラッシュゲーム
-  pageRef: /crash-games
-  weight: 44
-- name: 暗号資産カジノ
-  pageRef: /crypto-casino
-  weight: 46
-- name: ライブカジノ
-  pageRef: /live-casino
-  weight: 42
-- name: クラッシュゲーム
-  pageRef: /crash-games
-  weight: 44
-- name: 暗号資産カジノ
-  pageRef: /crypto-casino
-  weight: 46
 - name: ゲーム比較
   pageRef: /game-comparison
   weight: 45
@@ -85,6 +67,14 @@ footer_areas:
 - name: 著者
   pageRef: /authors
   weight: 50
+footer_guides_title: "テーマ別ガイド"
+footer_guides:
+- name: ライブカジノ
+  pageRef: /live-casino
+- name: クラッシュゲーム
+  pageRef: /crash-games
+- name: 暗号資産カジノ
+  pageRef: /crypto-casino
 footer_legal:
 - name: 法的情報
   pageRef: /legal
