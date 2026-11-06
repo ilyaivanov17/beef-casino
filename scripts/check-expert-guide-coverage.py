@@ -3,7 +3,7 @@
 
 This is a structural regression check, not a substitute for native-language
 editing or factual review. It prevents a locale from silently losing most of
-the core sections, FAQ coverage, or its essential references.
+the core sections, FAQ coverage, and internal Beef Casino navigation.
 """
 from __future__ import annotations
 
@@ -15,12 +15,12 @@ ROOT = Path(__file__).resolve().parents[1]
 GUIDE = "game-comparison.md"
 
 LOCALES = {
-    "de": (r"^#{2,3}\s+Häufige Fragen\s*$", r"^#{2,3}\s+Quellen und weiterführende Informationen\s*$"),
-    "en": (r"^#{2,3}\s+Frequently asked questions\s*$", r"^#{2,3}\s+Sources and further reading\s*$"),
-    "pl": (r"^#{2,3}\s+Najczęstsze pytania\s*$", r"^#{2,3}\s+Źródła\s*$"),
-    "es": (r"^#{2,3}\s+Preguntas frecuentes\s*$", r"^#{2,3}\s+Fuentes\s*$"),
-    "pt": (r"^#{2,3}\s+Perguntas frequentes\s*$", r"^#{2,3}\s+Fontes e leitura adicional\s*$"),
-    "ja": (r"^#{2,3}\s+よくある質問\s*$", r"^#{2,3}\s+出典・参考資料\s*$"),
+    "de": (r"^#{2,3}\\s+Häufige Fragen\\s*$", r"^#{2,3}\\s+Weiterlesen im Beef Casino\\s*$"),
+    "en": (r"^#{2,3}\\s+Frequently asked questions\\s*$", r"^#{2,3}\\s+More from Beef Casino\\s*$"),
+    "pl": (r"^#{2,3}\\s+Najczęstsze pytania\\s*$", r"^#{2,3}\\s+Przeczytaj także w Beef Casino\\s*$"),
+    "es": (r"^#{2,3}\\s+Preguntas frecuentes\\s*$", r"^#{2,3}\\s+Más información en Beef Casino\\s*$"),
+    "pt": (r"^#{2,3}\\s+Perguntas frequentes\\s*$", r"^#{2,3}\\s+Mais conteúdos no Beef Casino\\s*$"),
+    "ja": (r"^#{2,3}\\s+よくある質問\\s*$", r"^#{2,3}\\s+Beef Casinoの関連記事\\s*$"),
 }
 
 
@@ -53,7 +53,7 @@ def main() -> int:
         if faq_index is None:
             errors.append(f"{locale}: FAQ section heading not found")
         elif source_index is None or source_index <= faq_index:
-            errors.append(f"{locale}: source section must follow the FAQ section")
+            errors.append(f"{locale}: internal navigation section must follow the FAQ section")
         else:
             questions = [
                 line for line in lines[faq_index + 1:source_index]
