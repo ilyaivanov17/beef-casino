@@ -16,8 +16,6 @@ bio: Dominic Field é um redator freelancer de iGaming com experiência prolonga
   seus temas incluem casinos online, slots, póquer, apostas desportivas e a evolução do setor.
 label: Casinos online, slots, póquer, apostas desportivas e setor de iGaming
 social:
-  linkedin: ''
-  website: ''
   instagram: ''
   x: ''
 verified: true
@@ -35,8 +33,14 @@ build:
 
 ## Trabalho editorial na Beef Casino
 
-Dominic Field integra a equipa editorial da Beef Casino. Publica artigos originais nas suas áreas de especialidade, edita e revê conteúdos do portal e confirma as publicações que lhe são atribuídas antes de serem publicadas.
+Dominic Field é redator freelancer de iGaming, com temas que incluem casinos online, slots, póquer e a indústria do jogo. Na Beef Casino publica artigos originais, edita conteúdos do portal e confirma as publicações que lhe são atribuídas antes de serem lançadas.
+
+### Áreas de especialidade
+
+- Casinos online e produtos de jogo
+- Slots, póquer e mecânicas de jogo
+- Condições, funcionalidades e informação clara para jogadores
 
 ### Artigos na Beef Casino
 
-Os artigos abaixo são contribuições de Dominic Field, confirmadas pelo autor para publicação.
+Os artigos apresentados nesta página são atribuídos a Dominic Field e foram confirmados pelo autor para publicação.
