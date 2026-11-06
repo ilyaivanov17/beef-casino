@@ -17,11 +17,7 @@ bio: Dominic Field is a freelance iGaming writer with long-standing experience i
 label: Online casinos, slots, poker, sports betting and the iGaming industry
 social:
   website: https://www.dominicfield.com/
-  showcase: https://www.dominicfield.com/showcase/
-  muckrack: https://muckrack.com/dominic-field
   medium: https://medium.com/@glowingwolf3930
-  substack: https://substack.com/@dominicfield1
-  wordpress: https://cleobetraslots.wordpress.com/
   instagram: ''
   x: ''
 verified: true
