@@ -16,8 +16,6 @@ bio: Dominic Field is a freelance iGaming writer with long-standing experience i
   areas include online casinos, slots, poker, sports betting and developments across the iGaming industry.
 label: Online casinos, slots, poker, sports betting and the iGaming industry
 social:
-  linkedin: ''
-  website: ''
   instagram: ''
   x: ''
 verified: true
@@ -35,8 +33,14 @@ build:
 
 ## Editorial work at Beef Casino
 
-Dominic Field is a Beef Casino editorial contributor. Dominic publishes original specialist articles, edits and revises portal content, and confirms the publications attributed to Dominic before they go live.
+Dominic Field is a freelance iGaming writer whose areas include online casinos, slots, poker and the gambling industry. At Beef Casino, he publishes original specialist articles, edits editorial content and confirms the publications attributed to him before they go live.
+
+### Areas of focus
+
+- Online casinos and gambling products
+- Slots, poker and game mechanics
+- Terms, features and clear player information
 
 ### Beef Casino articles
 
-The articles listed below are Dominic Field's contributions, approved for publication by the author.
+The articles listed on this page are attributed to Dominic Field and confirmed by him for publication.
