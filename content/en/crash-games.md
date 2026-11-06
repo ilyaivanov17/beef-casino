@@ -2,6 +2,7 @@
 title: "Crash Games Explained: Multipliers, Cash-out and Fairness"
 description: "How crash games work: rising multipliers, crash points, cash-out timing, Provably Fair checks and common strategy myths."
 seo_title: "Crash Games Explained: Multipliers & Fairness | Beef Casino"
+image_alt: "Abstract blue and red neon light trails representing the rising multiplier in a crash game"
 type: page
 slug: crash-games
 author: corey-levitan
