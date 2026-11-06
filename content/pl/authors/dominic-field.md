@@ -16,8 +16,6 @@ bio: Dominic Field jest niezależnym autorem treści z wieloletnim doświadczeni
   o kasynach online, slotach, pokerze, zakładach sportowych i rozwoju branży iGaming.
 label: Kasyna online, sloty, poker, zakłady sportowe i branża iGaming
 social:
-  linkedin: ''
-  website: ''
   instagram: ''
   x: ''
 verified: true
@@ -35,8 +33,14 @@ build:
 
 ## Praca redakcyjna w Beef Casino
 
-Dominic Field jest współpracownikiem redakcyjnym Beef Casino. Publikuje własne artykuły eksperckie, redaguje i poprawia treści portalu oraz potwierdza publikacje przypisane do jego autorstwa przed ich opublikowaniem.
+Dominic Field jest niezależnym autorem treści iGaming, zajmującym się kasynami online, slotami, pokerem i branżą hazardową. W Beef Casino publikuje własne artykuły specjalistyczne, redaguje treści portalu i potwierdza przypisane mu publikacje przed ich opublikowaniem.
+
+### Obszary specjalizacji
+
+- Kasyna online i produkty hazardowe
+- Sloty, poker i mechanika gier
+- Warunki, funkcje i przejrzysta informacja dla graczy
 
 ### Artykuły w Beef Casino
 
-Poniższe materiały są artykułami Dominica Fielda, zaakceptowanymi przez autora do publikacji.
+Materiały wymienione na tej stronie są przypisane Dominicowi Fieldowi i potwierdzone przez niego do publikacji.
