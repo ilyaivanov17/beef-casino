@@ -54,6 +54,8 @@ disableKinds = ['taxonomy', 'term']
   showExternalRatings = false
   affiliatePolicy = 'affiliate-links' # Commercial calls-to-action use the same-site redirect.
   affiliatePath = '/go/bonus' # Single source of truth for every partner CTA.
+  affiliatePopupEnabled = true # Show a compact, non-blocking bonus banner to visitors.
+  affiliatePopupDelayMs = 30000 # Show after 30 seconds in the current browsing session.
   googleAnalyticsID = ''
 
 

@@ -3709,3 +3709,137 @@ footer .border-t { border-color:var(--bc-line) !important; }
 .author-detail-social a {
   overflow-wrap: anywhere;
 }
+
+
+/* Timed affiliate promo: compact and non-blocking, never an interstitial. */
+.affiliate-timed-promo {
+  position: fixed;
+  z-index: 90;
+  right: 22px;
+  bottom: 22px;
+  display: grid;
+  grid-template-columns: 122px minmax(0, 1fr);
+  gap: 0;
+  width: min(440px, calc(100vw - 32px));
+  overflow: hidden;
+  border: 1px solid rgba(244, 189, 80, .38);
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(23, 26, 32, .98), rgba(13, 15, 19, .985));
+  color: #f1f2f4;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, .42);
+  animation: affiliate-promo-enter .28s ease-out both;
+}
+.affiliate-timed-promo[hidden] { display: none !important; }
+.affiliate-timed-promo-image {
+  display: block;
+  width: 122px;
+  height: 100%;
+  min-height: 166px;
+  object-fit: cover;
+  object-position: center;
+}
+.affiliate-timed-promo-copy {
+  min-width: 0;
+  padding: 16px 42px 14px 16px;
+}
+.affiliate-timed-promo-eyebrow {
+  display: block;
+  margin: 0 0 5px;
+  color: #f4bd50;
+  font-size: .59rem;
+  font-weight: 900;
+  letter-spacing: .09em;
+  line-height: 1.35;
+}
+.affiliate-timed-promo-copy h2 {
+  margin: 0 0 5px;
+  color: #fff;
+  font-size: 1.04rem;
+  font-weight: 900;
+  line-height: 1.25;
+}
+.affiliate-timed-promo-body {
+  margin: 0 0 10px;
+  color: #c7cbd1;
+  font-size: .76rem;
+  line-height: 1.45;
+}
+.affiliate-timed-promo-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 8px 14px;
+  border: 1px solid #22cf7a;
+  border-radius: 9px;
+  background: #22cf7a;
+  color: #07130d !important;
+  font-size: .78rem;
+  font-weight: 900;
+  line-height: 1.2;
+  text-decoration: none !important;
+  transition: background .18s ease, transform .18s ease;
+}
+.affiliate-timed-promo-cta:hover {
+  transform: translateY(-1px);
+  background: #40df91;
+}
+.affiliate-timed-promo-cta:focus-visible,
+.affiliate-timed-promo-close:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+.affiliate-timed-promo-note {
+  margin: 8px 0 0;
+  color: #9ba3ad;
+  font-size: .62rem;
+  line-height: 1.35;
+}
+.affiliate-timed-promo-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: grid;
+  width: 29px;
+  height: 29px;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, .16);
+  border-radius: 50%;
+  background: rgba(0, 0, 0, .28);
+  color: #f1f2f4;
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.affiliate-timed-promo-close:hover { background: rgba(255, 255, 255, .12); }
+@keyframes affiliate-promo-enter {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 700px) {
+  .affiliate-timed-promo {
+    right: 10px;
+    bottom: 10px;
+    left: 10px;
+    grid-template-columns: 92px minmax(0, 1fr);
+    width: auto;
+    border-radius: 13px;
+  }
+  .affiliate-timed-promo-image { width: 92px; min-height: 150px; }
+  .affiliate-timed-promo-copy { padding: 13px 38px 12px 12px; }
+  .affiliate-timed-promo-copy h2 { font-size: .94rem; }
+  .affiliate-timed-promo-body { font-size: .72rem; margin-bottom: 8px; }
+  .affiliate-timed-promo-cta { min-height: 35px; padding: 7px 11px; }
+  .affiliate-timed-promo-note { font-size: .57rem; }
+}
+@media (max-width: 360px) {
+  .affiliate-timed-promo { grid-template-columns: 76px minmax(0, 1fr); }
+  .affiliate-timed-promo-image { width: 76px; }
+  .affiliate-timed-promo-eyebrow { font-size: .53rem; }
+  .affiliate-timed-promo-copy { padding-right: 34px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .affiliate-timed-promo { animation: none; }
+  .affiliate-timed-promo-cta { transition: none; }
+}
