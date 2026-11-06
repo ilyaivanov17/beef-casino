@@ -94,6 +94,8 @@ disableKinds = ['taxonomy', 'term']
   auszahlung = '/images/guides/casino-payments.webp'
   schnelle-auszahlung = '/images/guides/security-casino.webp'
   trustly-casino = '/images/guides/payments-casino.webp'
+  crash-games = 'https://images.pexels.com/photos/40726714/pexels-photo-40726714.jpeg?auto=compress&cs=tinysrgb&w=1800'
+  crypto-casino = 'https://images.pexels.com/photos/38697053/pexels-photo-38697053.jpeg?auto=compress&cs=tinysrgb&w=1800'
 [imaging]
   resampleFilter = 'Lanczos'
 
