@@ -1,4 +1,5 @@
 {{ $settings := (site.GetPage "/editorial/settings").Params }}
+{{ $affiliatePath := site.Params.affiliatePath }}
 <footer class="site-footer">
   <div class="container mx-auto px-4 py-12">
     <section class="footer-feature">
@@ -10,7 +11,7 @@
       </div>
       <div class="footer-feature-side">
         <span class="footer-feature-chip"><i></i> {{ if eq .Site.Language.Lang "de" }}UNABHÄNGIGE INFORMATIONEN{{ else if eq .Site.Language.Lang "en" }}INDEPENDENT INFORMATION{{ else if eq .Site.Language.Lang "es" }}INFORMACIÓN INDEPENDIENTE{{ else if eq .Site.Language.Lang "pt" }}INFORMAÇÃO INDEPENDENTE{{ else if eq .Site.Language.Lang "ja" }}独立した情報{{ else }}NIEZALEŻNE INFORMACJE{{ end }}</span>
-        {{ with $settings.affiliate_link }}<a href="{{ . }}" class="lobby-gold-cta">{{ $settings.affiliate_cta_bonus }} <span aria-hidden="true">↗</span></a>{{ end }}
+        {{ with $affiliatePath }}<a href="{{ . }}" class="lobby-gold-cta" rel="nofollow sponsored" data-affiliate-cta="footer">{{ $settings.affiliate_cta_bonus }} <span aria-hidden="true">↗</span></a>{{ end }}
       </div>
     </section>
     <div class="footer-grid">

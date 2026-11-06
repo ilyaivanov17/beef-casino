@@ -226,16 +226,15 @@ def main():
         if not de_settings.get("operator_name"):
             errors.append("productionReady=true requires the responsible legal entity in content/de/editorial/settings.md")
         affiliate_policy = cfg.get("params", {}).get("affiliatePolicy", "")
+        affiliate_path = cfg.get("params", {}).get("affiliatePath", "")
         if affiliate_policy not in {"affiliate-links", "no-affiliate-links"}:
             errors.append("productionReady=true requires params.affiliatePolicy to be explicitly set to affiliate-links or no-affiliate-links")
         elif affiliate_policy == "affiliate-links":
-            for lang, locale_settings in settings.items():
-                if not str(locale_settings.get("affiliate_link", "")).startswith("https://"):
-                    errors.append(f"affiliatePolicy=affiliate-links requires an HTTPS affiliate_link for locale {lang}")
+            if affiliate_path != "/go/bonus":
+                errors.append("affiliatePolicy=affiliate-links requires params.affiliatePath to be exactly /go/bonus")
         elif affiliate_policy == "no-affiliate-links":
-            for lang, locale_settings in settings.items():
-                if locale_settings.get("affiliate_link"):
-                    errors.append(f"affiliatePolicy=no-affiliate-links requires affiliate_link to remain empty for locale {lang}")
+            if affiliate_path:
+                errors.append("affiliatePolicy=no-affiliate-links requires params.affiliatePath to remain empty")
         registry_path = os.path.join(root, "data", "site", "source-registry.yaml")
         registry = load_yaml(registry_path) if os.path.exists(registry_path) else {}
         if registry.get("status") != "verified":

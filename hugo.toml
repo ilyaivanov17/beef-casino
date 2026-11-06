@@ -52,7 +52,8 @@ disableKinds = ['taxonomy', 'term']
   indexingEnabled = true
   authorProfilesIndexable = true  # Publisher-confirmed author profiles are public and indexable.
   showExternalRatings = false
-  affiliatePolicy = '' # Explicitly choose affiliate-links or no-affiliate-links before production readiness.
+  affiliatePolicy = 'affiliate-links' # Commercial calls-to-action use the same-site redirect.
+  affiliatePath = '/go/bonus' # Single source of truth for every partner CTA.
   googleAnalyticsID = ''
 
 
