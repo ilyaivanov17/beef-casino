@@ -14,8 +14,6 @@ photo: images/Corey_Levitan.jpg
 bio: Corey Levitanは、ラスベガスのエンターテインメント、飲食、ギャンブルについて報道しています。Las Vegas Review-Journalで6年間取材し、2022年にCasino.orgに加わりました。
 label: ラスベガス、ギャンブルニュース、エンターテインメント、カジノ報道
 social:
-  linkedin: ''
-  website: ''
   instagram: ''
   x: ''
 verified: true
@@ -33,8 +31,14 @@ build:
 
 ## Beef Casinoでの編集業務
 
-Corey LevitanはBeef Casinoの編集協力者です。専門分野の記事を執筆し、ポータル内のコンテンツを編集・校正し、自身の名前で公開される記事を公開前に確認・承認しています。
+Corey Levitanは、ラスベガス、ギャンブル、エンターテインメント、カジノ報道を専門とするジャーナリスト・ライターです。Beef Casinoでは独自記事を執筆し、ポータル内のコンテンツを編集し、自身に割り当てられた公開物を公開前に確認・承認しています。
+
+### 専門分野
+
+- カジノの現場とラスベガスのエンターテインメント
+- ゲームルール、ハウスエッジ、一般的なギャンブルの思い込み
+- カジノオファー、報道、編集分析
 
 ### Beef Casinoの記事
 
-以下はCorey Levitanが執筆・編集に携わり、本人が公開を確認した記事です。
+このページに掲載する記事はCorey Levitanに割り当てられ、本人が公開を確認・承認したものです。
