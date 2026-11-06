@@ -20,7 +20,12 @@
       </div>
       <div><h3>{{ partial "t.html" "areas" }}</h3><ul>
         {{ range $settings.footer_areas }}<li><a href="{{ .pageRef | relLangURL }}">{{ .name }}</a></li>{{ end }}
-      </ul></div>
+      </ul>
+      {{ with $settings.footer_guides }}
+        <h3 class="footer-subheading">{{ $settings.footer_guides_title }}</h3>
+        <ul>{{ range . }}<li><a href="{{ .pageRef | relLangURL }}">{{ .name }}</a></li>{{ end }}</ul>
+      {{ end }}
+      </div>
       <div><h3>{{ partial "t.html" "legal" }}</h3><ul>
         {{ range $settings.footer_legal }}<li><a href="{{ .pageRef | relLangURL }}">{{ .name }}</a></li>{{ end }}
         <li><a href="{{ "responsible-gaming/" | relLangURL }}">{{ partial "t.html" "responsible" }}</a></li>
