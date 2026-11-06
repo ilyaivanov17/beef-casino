@@ -53,3 +53,9 @@ The successful Hugo and browser smoke tests in GitHub Actions run [41393612961](
 - The affiliate programme setting remains unset in `hugo.toml`; verify the actual commercial-link model and configure the disclosure before claiming that the site is fully affiliate-transparent.
 - Do not mark a page as reviewed, tested or approved until its named reviewer, evidence, version/market scope and review date are documented.
 
+### Deployment status checked on 6 November 2026
+- Source changes are committed to `main` at `51857ddac4f330be8e117e5a6cbcb446523d5c64`.
+- The public production pages still return the previous content and the old generic social-preview image. The new Crash Games artwork and editorial/source sections are therefore **not confirmed live**.
+- The latest GitHub Actions run (`42210164282`) failed before executing any workflow step: the `validate-and-build` job reports `runner_id: 0` and `steps: []`. A retry did not resolve it. This is a runner/allocation-level failure, not a reported Hugo or content-validation error.
+- The Cloudflare Pages preview URL for the current commit was not available. Do not describe the changes as deployed until a new build succeeds and the public page is rechecked.
+
