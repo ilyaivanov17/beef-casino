@@ -76,9 +76,11 @@ Details that may change—especially bonus terms, payment methods, limits and av
 
 For operator identity and current conditions, we link to the provider’s official terms and contact pages. Those details refer to the casino operator and do not automatically identify the publisher of this information website. Licence status and authorised domains should be checked against the relevant regulator’s register. Sources need to be read according to their role: primary sources are relevant for current provider terms; a comparison website offers an external perspective but does not replace the provider’s own terms.
 
-## Authors and editorial contribution
+## Authors and editorial responsibility
 
-For profiles explicitly marked as Beef Casino editorial contributors, the publisher records a contributor attestation and permission to publish. This is an internal publisher statement, not an independent credential audit. Links to public professional profiles document career history and published work; they do not imply endorsement by the linked publishers or former employers. A byline identifies the assigned contributor, but a page-specific expert review is claimed only when the reviewer and date for that exact page are documented. We do not claim a real-money test without a dated, reproducible test record.
+Beef Casino works with named editorial contributors. They publish original specialist articles, edit and revise portal content, and confirm the publications attributed to them before publication. Author profiles lead to their work within Beef Casino, allowing readers to follow each contributor's editorial work directly on the portal.
+
+Every article identifies the person responsible for it. Contributors confirm the publications attributed to them; any additional subject-matter review is identified separately only when it is documented for that specific article. We describe hands-on tests or personal transactions only when an actual, reproducible record exists.
 
 ## Affiliate disclosure
 
@@ -116,11 +118,11 @@ When comparing casino games and offers, the full terms, the specific game versio
 
 ### Public professional profiles
 
-[LinkedIn](https://uk.linkedin.com/in/arthur-mustoe-6051a477) · [CasinoReviews.com](https://casinoreviews.com/)
+LinkedIn · CasinoReviews.com
 
 | Role | Focus | Public profile | Specialty |
 | --- | --- | --- | --- |
-| Senior Content Writer • iGaming and casino | Casino and slot reviews, game rules, provider information and compliance-aware content | [LinkedIn](https://uk.linkedin.com/in/arthur-mustoe-6051a477) · [CasinoReviews.com](https://casinoreviews.com/) | Casino and slot reviews, game rules, provider information and compliance-aware content |
+| Senior Content Writer • iGaming and casino | Casino and slot reviews, game rules, provider information and compliance-aware content | LinkedIn · CasinoReviews.com | Casino and slot reviews, game rules, provider information and compliance-aware content |
 
 ---
 
@@ -144,11 +146,11 @@ When comparing casino games and offers, the full terms, the specific game versio
 
 ### Public professional profiles
 
-[LinkedIn](https://www.linkedin.com/in/coreylevitan) · [Medium](https://corey-levitan-merklin.medium.com/)
+LinkedIn · Medium
 
 | Role | Focus | Public profile | Specialty |
 | --- | --- | --- | --- |
-| Journalist and casino writer | Las Vegas, gambling news, entertainment and casino journalism | [LinkedIn](https://www.linkedin.com/in/coreylevitan) · [Medium](https://corey-levitan-merklin.medium.com/) | Las Vegas, gambling news, entertainment and casino journalism |
+| Journalist and casino writer | Las Vegas, gambling news, entertainment and casino journalism | LinkedIn · Medium | Las Vegas, gambling news, entertainment and casino journalism |
 
 ---
 
@@ -172,11 +174,11 @@ When comparing casino games and offers, the full terms, the specific game versio
 
 ### Public professional profiles
 
-[LinkedIn](https://ro.linkedin.com/in/cristina-tudose-b1b925168) · [Website](https://cristinatudose.ro/)
+LinkedIn · Website
 
 | Role | Focus | Public profile | Specialty |
 | --- | --- | --- | --- |
-| Content writer / copywriter • iGaming | Multilingual iGaming content, casino reviews, bonuses, game descriptions and SEO | [LinkedIn](https://ro.linkedin.com/in/cristina-tudose-b1b925168) · [Website](https://cristinatudose.ro/) | Multilingual iGaming content, casino reviews, bonuses, game descriptions and SEO |
+| Content writer / copywriter • iGaming | Multilingual iGaming content, casino reviews, bonuses, game descriptions and SEO | LinkedIn · Website | Multilingual iGaming content, casino reviews, bonuses, game descriptions and SEO |
 
 ---
 
@@ -200,11 +202,11 @@ When comparing casino games and offers, the full terms, the specific game versio
 
 ### Public professional profiles
 
-[LinkedIn](https://www.linkedin.com/in/danmichalski) · [Muck Rack](https://muckrack.com/dan-michalski)
+LinkedIn · Muck Rack
 
 | Role | Focus | Public profile | Specialty |
 | --- | --- | --- | --- |
-| Senior editor and journalist | Gambling industry, casino media, editorial analysis and technology | [LinkedIn](https://www.linkedin.com/in/danmichalski) · [Muck Rack](https://muckrack.com/dan-michalski) | Gambling industry, casino media, editorial analysis and technology |
+| Senior editor and journalist | Gambling industry, casino media, editorial analysis and technology | LinkedIn · Muck Rack | Gambling industry, casino media, editorial analysis and technology |
 
 ---
 
@@ -214,7 +216,7 @@ When comparing casino games and offers, the full terms, the specific game versio
 
 Dominic Field is a freelance iGaming writer with long-standing experience in gambling content. His subject areas include online casinos, slots, poker, sports betting and developments across the iGaming industry.
 
-**Public profiles:** [Medium](https://medium.com/@glowingwolf3930) · [Substack](https://substack.com/@dominicfield1) · [WordPress](https://cleobetraslots.wordpress.com/)
+**Public profiles:** Medium · Substack · WordPress
 
 ### Areas of expertise
 
@@ -230,11 +232,11 @@ When comparing casino games and offers, the full terms, the specific game versio
 
 ### Public professional profiles
 
-[LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Website](https://www.dominicfield.com/)
+LinkedIn · Website
 
 | Role | Focus | Public profile | Specialty |
 | --- | --- | --- | --- |
-| Freelance iGaming writer | Online casinos, slots, poker, sports betting and the iGaming industry | [LinkedIn](https://ph.linkedin.com/in/dominic-field-5aa70a1b) · [Website](https://www.dominicfield.com/) | Online casinos, slots, poker, sports betting and the iGaming industry |
+| Freelance iGaming writer | Online casinos, slots, poker, sports betting and the iGaming industry | LinkedIn · Website | Online casinos, slots, poker, sports betting and the iGaming industry |
 
 ---
 
@@ -258,11 +260,11 @@ When comparing casino games and offers, the full terms, the specific game versio
 
 ### Public professional profiles
 
-[Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/)
+Medium · LCB.org
 
 | Role | Focus | Public profile | Specialty |
 | --- | --- | --- | --- |
-| Game analyst and gambling journalist | Game strategy, poker rules, casino games and analysis of game mechanics | [Medium](https://medium.com/@JonPill) · [LCB.org](https://lcb.org/) | Game strategy, poker rules, casino games and analysis of game mechanics |
+| Game analyst and gambling journalist | Game strategy, poker rules, casino games and analysis of game mechanics | Medium · LCB.org | Game strategy, poker rules, casino games and analysis of game mechanics |
 
 ---
 
@@ -286,8 +288,8 @@ When comparing casino games and offers, the full terms, the specific game versio
 
 ### Public professional profiles
 
-[LinkedIn](https://cl.linkedin.com/in/ibarram94/en) · [Website](https://marco-ibarra.com/)
+LinkedIn · Website
 
 | Role | Focus | Public profile | Specialty |
 | --- | --- | --- | --- |
-| iGaming writer and editor | Online casinos, slot reviews, bonus analysis and SEO-focused editing | [LinkedIn](https://cl.linkedin.com/in/ibarram94/en) · [Website](https://marco-ibarra.com/) | Online casinos, slot reviews, bonus analysis and SEO-focused editing |
+| iGaming writer and editor | Online casinos, slot reviews, bonus analysis and SEO-focused editing | LinkedIn · Website | Online casinos, slot reviews, bonus analysis and SEO-focused editing |
