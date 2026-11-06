@@ -9,7 +9,9 @@ author: corey-levitan
 author_name: Corey Levitan
 date: "2026-11-06"
 lastmod: "2026-11-06"
-article_review_status: editorial-review-pending
+article_review_status: author-confirmed
+author_confirmed: true
+author_confirmation_date: "2026-11-06"
 build:
   render: always
   list: always
