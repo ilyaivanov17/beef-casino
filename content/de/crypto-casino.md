@@ -80,3 +80,11 @@ Krypto-Zahlungen können mehrere technische Schritte miteinander verbinden. Netz
 Online-Glücksspiel birgt das Risiko finanzieller Verluste. Kryptowährungen bringen zusätzliche technische und Wertschwankungsrisiken mit sich. Dieser Leitfaden ersetzt weder Rechtsberatung noch die Prüfung aktueller Anbieterbedingungen. Weitere Grundlagen findest du unter [Zahlungsmethoden]({{< relref "payments" >}}), [rechtliche Hinweise]({{< relref "legal" >}}) und [verantwortungsvollem Spielen]({{< relref "responsible-gaming" >}}).
 
 **Quellen:** [GGL – Whitelist erlaubter Glücksspielanbieter](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) · [Verbraucherzentrale – Kryptoanlagen: Was sind die Risiken?](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354).
+## Verbraucherquellen und Grenzen der Prüfung
+
+Die [Verbraucherzentrale: „Kryptoanlagen – Was sind die Risiken?“](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354) beschreibt unter anderem mögliche Netzwerk- und Umtauschgebühren, Risiken bei Wallets und Seed Phrases sowie die Schwierigkeit, bestätigte Blockchain-Transaktionen rückgängig zu machen. Die Hinweise beziehen sich allgemein auf Kryptoanlagen und sind keine Prüfung eines bestimmten Casino-Zahlungsdienstes.
+
+Für die Glücksspielerlaubnis in Deutschland ist separat die [amtliche GGL-Whitelist](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) maßgeblich. Eine dortige Erlaubnis sagt für sich genommen nicht aus, welche Coins oder Netzwerke ein Anbieter tatsächlich akzeptiert oder wie sicher dessen Zahlungsabwicklung ist.
+
+**Prüfgrenze:** Für diesen Leitfaden wurde keine Wallet mit einem Casino verbunden und keine Ein- oder Auszahlung in Kryptowährung durchgeführt. Aussagen zu einem konkreten Betreiber müssen anhand seiner aktuellen Zahlungsbedingungen, der unterstützten Netzwerke und der tatsächlichen Transaktionsdaten geprüft werden.
+
