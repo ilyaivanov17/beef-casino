@@ -40,24 +40,6 @@ menu:
 - name: Games
   pageRef: /slots
   weight: 40
-- name: Live Casino
-  pageRef: /live-casino
-  weight: 42
-- name: Crash Games
-  pageRef: /crash-games
-  weight: 44
-- name: Crypto Casino
-  pageRef: /crypto-casino
-  weight: 46
-- name: Live Casino
-  pageRef: /live-casino
-  weight: 42
-- name: Crash Games
-  pageRef: /crash-games
-  weight: 44
-- name: Crypto Casino
-  pageRef: /crypto-casino
-  weight: 46
 - name: Game comparison
   pageRef: /game-comparison
   weight: 45
@@ -86,6 +68,14 @@ footer_areas:
 - name: Authors
   pageRef: /authors
   weight: 50
+footer_guides_title: "Topic guides"
+footer_guides:
+- name: Live Casino
+  pageRef: /live-casino
+- name: Crash Games
+  pageRef: /crash-games
+- name: Crypto Casino
+  pageRef: /crypto-casino
 footer_legal:
 - name: Legal information
   pageRef: /legal
