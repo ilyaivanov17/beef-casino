@@ -78,7 +78,7 @@ For operator identity and current conditions, we link to the provider’s offici
 
 ## Authors and editorial contribution
 
-The listed public professional profiles describe subject areas and link to public professional sources. Their inclusion does not establish any current relationship with Beef Casino, contribution to this website or review of a specific page. We do not claim to have completed a real-money test unless a documented test result exists. Technical data, editorial assessment and player opinions should remain distinguishable.
+For profiles explicitly marked as Beef Casino editorial contributors, the publisher records a contributor attestation and permission to publish. This is an internal publisher statement, not an independent credential audit. Links to public professional profiles document career history and published work; they do not imply endorsement by the linked publishers or former employers. A byline identifies the assigned contributor, but a page-specific expert review is claimed only when the reviewer and date for that exact page are documented. We do not claim a real-money test without a dated, reproducible test record.
 
 ## Affiliate disclosure
 
@@ -94,7 +94,7 @@ Related pages: [author profiles]({{< relref "about" >}}), [FAQ]({{< relref "acco
 
 ## Public profile note
 
-The published author profiles and biographies are provided with the contributors’ confirmed affiliation with the project and permission to publish.
+Profiles explicitly marked as project contributors are published on the basis of a publisher attestation and recorded permission. Other profiles are public professional references only. Neither status implies endorsement by external publishers or approval of every individual article.
 
 ## Arthur Mustoe
 
