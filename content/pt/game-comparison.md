@@ -155,13 +155,6 @@ A fonte utilizada para o perfil não documenta esse valor. Assinalar a ausência
 
 Comece pelas regras, pela ajuda e pela tabela de pagamentos do jogo efetivamente carregado. Para compreender as definições de RTP e os requisitos de monitorização, consulte também o regulador competente no mercado relevante.
 
-### Fontes e leitura adicional
+### Mais conteúdos no Beef Casino
 
-- [UK Gambling Commission: RTP teórico, RTP real e volatilidade](https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/page/key-terms-relating-to-live-return-to-player-performance-monitoring-of-games)
-- [UK Gambling Commission: como calcular o RTP](https://www.gamblingcommission.gov.uk/authorities/codes-of-practice/guide/page/how-to-calculate-return-to-player-rtp)
-- [UK Gambling Commission: regras, descrições dos jogos e probabilidade de ganhar (RTS 3)](https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-3-rules-game-descriptions-and-the-likelihood-of-winning)
-- [Google Search Central: criar conteúdo útil, fiável e centrado nas pessoas](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
-
-As fontes regulatórias acima explicam a terminologia e os requisitos britânicos; não significam que as regras do Reino Unido se apliquem em todos os países.
-
-Explore o [catálogo de slots]({{< relref "slots" >}}), compare os dados documentados com a ferramenta acima ou consulte o [guia da calculadora de bónus]({{< relref "bonus-calculator" >}}).
+Compara os títulos documentados no [catálogo de slots]({{< relref "slots" >}}), utiliza a [calculadora de bónus]({{< relref "bonus-calculator" >}}) ou consulta o guia de [jogo responsável]({{< relref "responsible-gaming" >}}).
