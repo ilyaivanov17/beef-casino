@@ -3,7 +3,7 @@ title: 'Slot-Leitfaden: Grundlagen und Spielprofile'
 description: "35 Slot-Profile mit Fokus auf Gewinnsystem, Sonderfunktionen und versionsabhängige Spieldaten."
 type: page
 seo_title: "Slot-Katalog: 35 Spiele und ihre Mechaniken | Beef Casino"
-lastmod: '2026-11-03'
+lastmod: '2026-11-06'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -28,7 +28,7 @@ Freispiele, Wild-Symbole, Kaskaden, Multiplikatoren und Jackpot-Funktionen unter
 
 ## Spiele gezielt vergleichen
 
-Nutze die Profile als Einstieg und gleiche anschließend die entscheidenden Regeln ab. Für einen direkten Überblick gibt es den [Spielvergleich]({{< relref "game-comparison" >}}); Begriffe und Abläufe erklärt der Leitfaden zu [Slot-Funktionen]({{< relref "slot-features" >}}). So lässt sich ein Titel nach Mechanik statt nur nach Gestaltung einordnen.
+Nutze die Profile als Einstieg und gleiche anschließend die entscheidenden Regeln ab. Für einen direkten Überblick gibt es den [Spielvergleich]({{< relref "game-comparison" >}}); Begriffe und Abläufe erklärt der Leitfaden zu [Slot-Funktionen]({{< relref "slot-features" >}}). Wer andere Spielformate vergleichen möchte, findet eigene Erklärungen zu [Live Casino]({{< relref "live-casino" >}}), [Crash Games]({{< relref "crash-games" >}}) und [Krypto-Zahlungen im Casino]({{< relref "crypto-casino" >}}). So lässt sich ein Titel nach Mechanik statt nur nach Gestaltung einordnen.
 
 ## Quellen und Versionsprüfung
 
