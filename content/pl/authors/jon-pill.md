@@ -16,8 +16,7 @@ bio: Jon Pill pracuje jako niezależny autor i dziennikarz zajmujący się hazar
   i grach kasynowych; Casino Guru publicznie wymienia go jako Game Analyst.
 label: Strategie gry, zasady pokera, gry kasynowe i analiza mechaniki
 social:
-  linkedin: ''
-  website: https://medium.com/@JonPill
+  medium: https://medium.com/@JonPill
   instagram: ''
   x: ''
 verified: true
@@ -31,7 +30,6 @@ article_review_status: editorial-review-pending
 build:
   render: always
   list: always
-medium: https://medium.com/@JonPill
 ---
 
 ## O Jon Pill
