@@ -24,7 +24,6 @@
           {{ with .Params.social.casino_org }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Casino.org</a>{{ end }}
           {{ with .Params.social.showcase }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ if eq $.Site.Language.Lang "de" }}Arbeitsproben{{ else if eq $.Site.Language.Lang "pl" }}Przykładowe publikacje{{ else if eq $.Site.Language.Lang "es" }}Trabajos publicados{{ else if eq $.Site.Language.Lang "pt" }}Trabalhos publicados{{ else if eq $.Site.Language.Lang "ja" }}執筆サンプル{{ else }}Published work{{ end }}</a>{{ end }}
           {{ with .Params.social.website }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ if eq $.Site.Language.Lang "de" }}Website{{ else if eq $.Site.Language.Lang "ja" }}ウェブサイト{{ else if eq $.Site.Language.Lang "es" }}Sitio web{{ else if eq $.Site.Language.Lang "pt" }}Site{{ else if eq $.Site.Language.Lang "pl" }}Strona{{ else }}Website{{ end }}</a>{{ end }}
-          {{ with .Params.medium }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Medium</a>{{ end }}
         </div></div>
       </article>
       {{ end }}
