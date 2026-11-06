@@ -43,11 +43,17 @@ Spielversionen, Bonusaktionen, Zahlungsmethoden und rechtliche Rahmenbedingungen
 
 Wir behaupten keine persönlichen Tests, Spielrunden, Auszahlungen oder eigenen Gewinne, sofern ein solcher Vorgang nicht tatsächlich dokumentiert und nachvollziehbar ist. Eine kurze Spielprobe wäre ohnehin kein Beleg für langfristige Auszahlungswahrscheinlichkeiten oder einen garantierten Gewinn.
 
-## Autoren und redaktionelle Verantwortung
+## Autoren, Fachgebiete und redaktionelle Verantwortung
 
-Die im Projekt aufgeführten öffentlichen Berufsprofile beschreiben berufliche Schwerpunkte und verlinken auf öffentlich zugängliche berufliche Informationen. Ihre Aufnahme bestätigt weder eine aktuelle Zusammenarbeit mit Beef Casino noch die Urheberschaft oder Prüfung einer bestimmten Seite. Ein Profil allein belegt nicht, dass die betreffende Person Inhalte getestet, geprüft oder freigegeben hat.
+Wir verwenden Autorenprofile nur mit einer dokumentierten Freigabe des Herausgebers. Für die berufliche Einordnung verlinken wir zusätzlich auf öffentlich auffindbare Profile und veröffentlichte Arbeiten. Diese externen Quellen belegen den dort dokumentierten beruflichen Werdegang – sie sind keine Empfehlung, Partnerschaft oder redaktionelle Bestätigung von Beef Casino durch die genannten Medien oder Unternehmen.
 
-Die Namen, Fachgebiete und Links sind im [Autorenverzeichnis]({{< relref "authors" >}}) zusammengefasst. Bei Spiel- und Bonusinformationen unterscheiden wir zwischen dokumentierten Fakten, Angaben des Anbieters und redaktioneller Einordnung.
+- **Corey Levitan:** öffentliches Autorenprofil bei [Casino.org](https://www.casino.org/news/author/corey-levitan/); dort wird seine Berichterstattung über Las Vegas und seine frühere Tätigkeit beim Las Vegas Review-Journal beschrieben.
+- **Dominic Field:** [eigene Website](https://www.dominicfield.com/), [Arbeitsproben](https://www.dominicfield.com/showcase/) und [Muck-Rack-Profil](https://muckrack.com/dominic-field) mit öffentlich verlinkten iGaming-Beiträgen.
+- **Dan Michalski:** [Muck-Rack-Profil](https://muckrack.com/dan-michalski) mit journalistischen Arbeitsproben und öffentlich gelisteten Medienauftritten.
+
+Die Profile sind keine pauschale Bestätigung, dass eine Person jede Seite verfasst, persönlich getestet oder in ihrer veröffentlichten Fassung freigegeben hat. Eine Autorenzeile nennt die redaktionell zugeordnete Person; eine konkrete Fachprüfung wird nur dann ausgewiesen, wenn für genau diese Seite eine Freigabe, ein Prüfer und ein Prüfdatum dokumentiert sind. Die Mitwirkung am Portal und die berufliche Laufbahn werden getrennt von einer Empfehlung oder Billigung durch frühere Arbeitgeber, Verlage oder Medien dargestellt.
+
+Für Spiel- und Bonusinformationen unterscheiden wir zwischen dokumentierten Fakten, Anbieterangaben, unabhängigen Primärquellen und redaktioneller Einordnung. Fehlende Nachweise werden nicht durch erfundene Tests, Zitate oder Ich-Erfahrungen ersetzt.
 
 ## Affiliate-Transparenz
 
