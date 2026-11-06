@@ -11,6 +11,9 @@
   </main>
   {{ partial "footer.html" . }}
   {{ partial "cookie-banner.html" . }}
+  {{ if and site.Params.affiliatePopupEnabled (not (hasPrefix .RelPermalink "/go/")) }}
+    {{ partial "affiliate-timed-promo.html" . }}
+  {{ end }}
   {{ partial "scripts.html" . }}
 </body>
 </html>

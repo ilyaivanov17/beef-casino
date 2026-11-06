@@ -1,0 +1,22 @@
+{{- $lang := .Site.Language.Lang -}}
+{{- $copy := dict
+  "de" (dict "eyebrow" "BEEF CASINO · PARTNERANGEBOT" "title" "Bonusangebot entdecken" "body" "Sieh dir das aktuelle Angebot und die Bedingungen direkt beim Anbieter an." "cta" "Bonus ansehen" "note" "18+ · Es gelten die Bedingungen des Anbieters. Partnerlink." "close" "Schließen")
+  "en" (dict "eyebrow" "BEEF CASINO · PARTNER OFFER" "title" "Explore the bonus offer" "body" "Review the current offer and terms on the partner's website." "cta" "View bonus" "note" "18+ · Partner terms apply. Affiliate link." "close" "Close")
+  "pl" (dict "eyebrow" "BEEF CASINO · OFERTA PARTNERSKA" "title" "Poznaj ofertę bonusową" "body" "Sprawdź aktualną ofertę i warunki bezpośrednio na stronie partnera." "cta" "Zobacz bonus" "note" "18+ · Obowiązują warunki partnera. Link afiliacyjny." "close" "Zamknij")
+  "es" (dict "eyebrow" "BEEF CASINO · OFERTA DE SOCIO" "title" "Descubre la oferta de bono" "body" "Consulta la oferta actual y las condiciones en el sitio del socio." "cta" "Ver bono" "note" "18+ · Se aplican las condiciones del socio. Enlace de afiliado." "close" "Cerrar")
+  "pt" (dict "eyebrow" "BEEF CASINO · OFERTA DE PARCEIRO" "title" "Descubra a oferta de bónus" "body" "Consulte a oferta atual e as condições no site do parceiro." "cta" "Ver bónus" "note" "18+ · Aplicam-se as condições do parceiro. Link de afiliado." "close" "Fechar")
+  "ja" (dict "eyebrow" "BEEF CASINO · パートナーオファー" "title" "ボーナスオファーを見る" "body" "最新のオファーと条件はパートナーサイトでご確認ください。" "cta" "ボーナスを見る" "note" "18歳以上 · パートナーの規約が適用されます。アフィリエイトリンク。" "close" "閉じる")
+-}}
+{{- $text := index $copy $lang | default (index $copy "en") -}}
+{{- $affiliatePath := site.Params.affiliatePath | default "/go/bonus" -}}
+<aside id="affiliate-timed-promo" class="affiliate-timed-promo" role="region" aria-label="{{ $text.title }}" data-delay-ms="{{ site.Params.affiliatePopupDelayMs | default 30000 }}" hidden>
+  <img class="affiliate-timed-promo-image" src="{{ "images/guides/bonuses-casino.webp" | relURL }}" alt="" width="320" height="220" loading="lazy" decoding="async">
+  <div class="affiliate-timed-promo-copy">
+    <span class="affiliate-timed-promo-eyebrow">{{ $text.eyebrow }}</span>
+    <h2>{{ $text.title }}</h2>
+    <p class="affiliate-timed-promo-body">{{ $text.body }}</p>
+    <a class="affiliate-timed-promo-cta" href="{{ $affiliatePath }}" rel="nofollow sponsored" data-affiliate-cta="timed-popup">{{ $text.cta }} <span aria-hidden="true">↗</span></a>
+    <p class="affiliate-timed-promo-note">{{ $text.note }}</p>
+  </div>
+  <button class="affiliate-timed-promo-close" type="button" data-affiliate-popup-close aria-label="{{ $text.close }}">×</button>
+</aside>
