@@ -64,7 +64,7 @@ A colourful dashboard or long history is not a technical audit. Documented rules
 
 The label “crash game” does not by itself identify the legal gambling category. The actual mechanics, operator, domain and applicable authorisation matter.
 
-For Germany, use the current [GGL whitelist](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) as a starting point. It lists authorised providers by gambling category and supervisory authority. Check the exact website and whether the relevant type of game is covered. A foreign licence is not a substitute for the authorisation required where you are located. Elsewhere, consult the relevant local regulator.
+For Germany, use the current GGL whitelist as a starting point. It lists authorised providers by gambling category and supervisory authority. Check the exact website and whether the relevant type of game is covered. A foreign licence is not a substitute for the authorisation required where you are located. Elsewhere, consult the relevant local regulator.
 
 ## The takeaway: excitement is not a system
 
@@ -72,12 +72,8 @@ Crash games compress a round into a visible multiplier and a clear end point. Th
 
 Gambling can result in financial loss and is not a source of income. No cash-out rule guarantees a win. See our guide to [responsible gambling]({{< relref "responsible-gaming" >}}) and the [slot catalogue]({{< relref "slots" >}}) for other game mechanics.
 
-**Official source:** [GGL – Whitelist of authorised gambling providers](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist).
-## Technical primary sources and review limits
+**Official source:** GGL – Whitelist of authorised gambling providers.
 
-In [RTS 7 – Generation of random outcomes](https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-7-generation-of-random-outcomes), the UK Gambling Commission explains that random outcomes for the games covered by its rules must be acceptably random and unpredictable. The standard refers to statistical testability and the inability to predict the next result. It applies to relevant licensees under UKGC oversight; it is not a German licence and does not prove that any particular crash game meets the standard.
+## More from Beef Casino
 
-For a “Provably Fair” process, timing matters. A revealed seed can be checked against a hash only if the hash was demonstrably recorded or published before the round. The formula, inputs and complete round data must also match the exact game version. A matching hash alone does not establish the integrity of an entire casino or prove that withdrawals are handled correctly.
-
-**Review limit:** This guide does not document a real-money session, a hands-on test of an operator or an independent audit of a crash algorithm. Assessing a specific game requires its original rules, exact version and a reproducible verification process using complete round data.
-
+Explore our guides to [legal information]({{< relref "legal" >}}) and [responsible gambling]({{< relref "responsible-gaming" >}}).
