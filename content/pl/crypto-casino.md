@@ -42,7 +42,7 @@ Informacja „akceptujemy USDT” jest niepełna, jeśli nie wskazuje obsługiwa
 | Przewalutowanie | Czy konto jest zasilane w krypto, USDT czy euro? Jaki kurs i moment przeliczenia obowiązuje? |
 | Minimum | Czy istnieją limity i wymagania dotyczące liczby potwierdzeń? |
 
-Po potwierdzeniu transakcji krypto zasadniczo nie da się cofnąć tak łatwo jak płatności kartą lub zwykłego przelewu bankowego. Transfer na błędny adres lub nieobsługiwaną sieć może być niemożliwy do odzyskania. Niemiecka organizacja konsumencka opisuje te problemy, opłaty i ryzyko przechowywania aktywów w [poradniku o ryzyku związanym z kryptoaktywami](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354).
+Po potwierdzeniu transakcji krypto zasadniczo nie da się cofnąć tak łatwo jak płatności kartą lub zwykłego przelewu bankowego. Transfer na błędny adres lub nieobsługiwaną sieć może być niemożliwy do odzyskania. Niemiecka organizacja konsumencka opisuje te problemy, opłaty i ryzyko przechowywania aktywów w poradniku o ryzyku związanym z kryptoaktywami.
 
 ## Kurs może zmienić zaksięgowaną kwotę
 
@@ -60,7 +60,7 @@ Uważaj na hasła typu „bez weryfikacji” lub „pełna anonimowość”, je�
 
 To, że kasyno przyjmuje Bitcoin, Ether lub USDT, nie rozstrzyga, czy jego oferta jest dozwolona w Niemczech. Liczą się operator, konkretna domena, kategoria gry i wymagane zezwolenie.
 
-[Oficjalna lista GGL](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) prezentuje uprawnionych operatorów według kategorii i organów nadzoru. Sprawdź konkretną stronę oraz właściwą kategorię w aktualnej wersji. Zagraniczna licencja, logo płatności krypto ani rekomendacja w mediach społecznościowych nie zastępują takiej weryfikacji. W innych krajach należy sprawdzić lokalnego regulatora.
+Oficjalna lista GGL prezentuje uprawnionych operatorów według kategorii i organów nadzoru. Sprawdź konkretną stronę oraz właściwą kategorię w aktualnej wersji. Zagraniczna licencja, logo płatności krypto ani rekomendacja w mediach społecznościowych nie zastępują takiej weryfikacji. W innych krajach należy sprawdzić lokalnego regulatora.
 
 ## Przed podjęciem decyzji
 
@@ -79,12 +79,8 @@ Płatności krypto łączą kilka kroków technicznych. Sieć, adres, opłaty i 
 
 Hazard online wiąże się z ryzykiem strat finansowych. Kryptoaktywa dodają ryzyko techniczne i cenowe. Ten poradnik nie stanowi porady prawnej i nie zastępuje aktualnych warunków operatora. Przeczytaj także o [metodach płatności]({{< relref "payments" >}}), [informacjach prawnych]({{< relref "legal" >}}) i [odpowiedzialnej grze]({{< relref "responsible-gaming" >}}).
 
-**Źródła:** [GGL – lista dozwolonych operatorów](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) · [Verbraucherzentrale – ryzyko związane z kryptoaktywami](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354).
-## Źródła konsumenckie i granice weryfikacji
+**Źródła:** GGL – lista dozwolonych operatorów · Verbraucherzentrale – ryzyko związane z kryptoaktywami.
 
-Niemiecka organizacja konsumencka [Verbraucherzentrale – ryzyka związane z kryptoaktywami](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354) opisuje m.in. możliwe opłaty sieciowe i za wymianę, ryzyka związane z portfelami i frazami seed oraz trudności z cofnięciem zatwierdzonych transakcji blockchain. Jest to ogólna informacja o kryptoaktywach, a nie audyt konkretnej usługi płatniczej kasyna.
+## Przeczytaj także w Beef Casino
 
-Zezwolenie na działalność hazardową w Niemczech to odrębna kwestia. [Oficjalna lista GGL](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) służy do sprawdzania operatora i dozwolonej kategorii gier. Sam wpis nie potwierdza, jakie monety lub sieci operator akceptuje ani czy jego obsługa płatności jest bezpieczna.
-
-**Granice weryfikacji:** Na potrzeby tego poradnika nie podłączono portfela do kasyna i nie wykonano wpłaty ani wypłaty w kryptowalucie. Informacje o konkretnym operatorze trzeba sprawdzić w jego aktualnych warunkach płatności, liście obsługiwanych sieci i rzeczywistych danych transakcji.
-
+Przejdź do naszych poradników o [metodach płatności]({{< relref "payments" >}}), [bezpieczeństwie konta]({{< relref "account-help" >}}) i [kwestiach prawnych]({{< relref "legal" >}}).
