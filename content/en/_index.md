@@ -1,9 +1,9 @@
 ---
-title: 'Beef Casino: slot guides, bonuses and payment information'
-description: 'Practical context on slot mechanics, promotion rules, payment processes and account safety, with attention to sources and risk.'
+title: 'Beef Casino: slot, live casino and crash game guides'
+description: 'Guides to slot mechanics, live casino tables, crash games, crypto payments and promotion terms, with sources and risk context.'
 type: page
-seo_title: 'Beef Casino: slot guides, bonus terms & payments'
-lastmod: '2026-11-05'
+seo_title: 'Beef Casino: Slots, Live Casino, Crash Games & Crypto'
+lastmod: '2026-11-06'
 article_review_status: editorial-review-pending
 build:
   render: always
@@ -39,6 +39,16 @@ Some links may lead to commercial partners, and the site may receive compensatio
 ### Keeping gambling in perspective
 
 Online gambling carries a risk of financial loss and should not be treated as a dependable way to make money. No system or strategy can guarantee a win. Only adults who are legally allowed to gamble where they live should consider doing so. Set firm limits on time and spending, do not chase losses, and take a break if gambling begins to affect your finances, relationships or wellbeing. Blocking tools, spending limits and self-exclusion options may be available locally; recognised support services can help when gambling feels difficult to control.
+
+### Explore the new game formats
+
+Live dealer tables, rising multipliers and blockchain transfers work in very different ways. Our new guides break down the mechanics, key rules and checks that help readers distinguish documented facts from promotional claims.
+
+- [Live Casino: roulette, blackjack and live dealers]({{< relref "live-casino" >}}) — table variants, rules and limits.
+- [Crash Games: multipliers, cash-out and fairness]({{< relref "crash-games" >}}) — round mechanics and verification.
+- [Crypto Casino: Bitcoin, USDT and payment risks]({{< relref "crypto-casino" >}}) — wallets, networks, fees and exchange rates.
+
+These are information guides, not invitations to gamble or recommendations of unverified operators. Legal availability depends on the exact offer and location.
 
 ### Explore the information by topic
 
