@@ -1,15 +1,6 @@
-{{- $lang := .Site.Language.Lang -}}
-{{- $catalog := site.Data.slot_catalog -}}
-{{- $metrics := site.Data.slot_comparison -}}
-{{- $confirmed := 0 -}}
-{{- $multiple := 0 -}}
-{{- $operator := 0 -}}
-{{- range $catalog.games -}}
-  {{- $m := index $metrics .anchor | default dict -}}
-  {{- if eq $m.rtp_review_status "confirmed_on_provider_page" -}}{{- $confirmed = add $confirmed 1 -}}{{- end -}}
-  {{- if eq $m.rtp_review_status "multiple_provider_configurations" -}}{{- $multiple = add $multiple 1 -}}{{- end -}}
-  {{- if or (eq $m.rtp_review_status "operator_rules_only") (eq $m.rtp_review_status "operator_listing_only") -}}{{- $operator = add $operator 1 -}}{{- end -}}
-{{- end -}}
+{{ $lang := .Site.Language.Lang }}
+{{ $catalog := site.Data.slot_catalog }}
+{{ $metrics := site.Data.slot_comparison }}
 <section class="interactive-tool rtp-explorer-tool" data-rtp-explorer data-lang="{{ $lang }}">
   <header class="tool-section-heading rtp-explorer-heading">
     <div>
@@ -20,16 +11,10 @@
     <span class="tool-count-badge">{{ len $catalog.games }} {{ if eq $lang "de" }}Spiele{{ else if eq $lang "pl" }}gier{{ else if eq $lang "es" }}juegos{{ else if eq $lang "pt" }}jogos{{ else if eq $lang "ja" }}タイトル{{ else }}games{{ end }}</span>
   </header>
 
-  <div class="rtp-explorer-stats" aria-label="{{ if eq $lang "de" }}Datenübersicht{{ else if eq $lang "ja" }}データ概要{{ else if eq $lang "es" }}Resumen de datos{{ else if eq $lang "pt" }}Resumo dos dados{{ else if eq $lang "pl" }}Przegląd danych{{ else }}Data overview{{ end }}">
-    <div class="rtp-stat-card"><strong>{{ len $catalog.games }}</strong><span>{{ if eq $lang "de" }}Spiele im Katalog{{ else if eq $lang "pl" }}Gier w katalogu{{ else if eq $lang "es" }}Juegos en el catálogo{{ else if eq $lang "pt" }}Jogos no catálogo{{ else if eq $lang "ja" }}カタログ内のゲーム{{ else }}Games in catalogue{{ end }}</span></div>
-    <div class="rtp-stat-card"><strong>{{ $confirmed }}</strong><span>{{ if eq $lang "de" }}Auf Anbieterseiten bestätigt{{ else if eq $lang "pl" }}Potwierdzone u dostawcy{{ else if eq $lang "es" }}Confirmados por proveedores{{ else if eq $lang "pt" }}Confirmados pelos fornecedores{{ else if eq $lang "ja" }}プロバイダー公式情報で確認{{ else }}Provider-page confirmed{{ end }}</span></div>
-    <div class="rtp-stat-card"><strong>{{ $multiple }}</strong><span>{{ if eq $lang "de" }}Mit mehreren RTP-Versionen{{ else if eq $lang "pl" }}Z wieloma wersjami RTP{{ else if eq $lang "es" }}Con varias versiones RTP{{ else if eq $lang "pt" }}Com várias versões RTP{{ else if eq $lang "ja" }}複数のRTP設定あり{{ else }}Multiple RTP configurations{{ end }}</span></div>
-  </div>
-
   <div class="rtp-filter-panel">
     <div class="rtp-filter-search">
       <label for="rtp-search">{{ if eq $lang "de" }}Spiel oder Anbieter suchen{{ else if eq $lang "pl" }}Szukaj gry lub dostawcy{{ else if eq $lang "es" }}Buscar juego o proveedor{{ else if eq $lang "pt" }}Pesquisar jogo ou fornecedor{{ else if eq $lang "ja" }}ゲーム名・プロバイダーで検索{{ else }}Search game or provider{{ end }}</label>
-      <input id="rtp-search" type="search" autocomplete="off" placeholder="{{ if eq $lang "de" }}z. B. Starburst oder NetEnt{{ else if eq $lang "pl" }}np. Starburst lub NetEnt{{ else if $lang "es" }}p. ej. Starburst o NetEnt{{ else if $lang "pt" }}ex. Starburst ou NetEnt{{ else if eq $lang "ja" }}例：Starburst、NetEnt{{ else }}e.g. Starburst or NetEnt{{ end }}" data-rtp-search>
+      <input id="rtp-search" type="search" autocomplete="off" placeholder="{{ if eq $lang "de" }}z. B. Starburst oder NetEnt{{ else if eq $lang "pl" }}np. Starburst lub NetEnt{{ else if eq $lang "es" }}p. ej. Starburst o NetEnt{{ else if eq $lang "pt" }}ex. Starburst ou NetEnt{{ else if eq $lang "ja" }}例：Starburst、NetEnt{{ else }}e.g. Starburst or NetEnt{{ end }}" data-rtp-search>
     </div>
     <div class="rtp-filter-row">
       <div>
@@ -92,89 +77,84 @@
       </tr></thead>
       <tbody data-rtp-rows>
       {{ range $catalog.games }}
-        {{- $game := . -}}
-        {{- $metric := index $metrics .anchor | default dict -}}
-        {{- $status := $metric.rtp_review_status | default "unknown" -}}
-        {{- $volFilter := $metric.volatility | default "unknown" -}}
-        {{- if and (eq $volFilter "unknown") $metric.provider_volatility_label -}}{{- $volFilter = "other" -}}{{- end -}}
-        {{- $localizedVolatility := $metric.provider_volatility_label_localized | default dict -}}
-        {{- $variantContext := $metric.rtp_variant_context | default dict -}}
-        {{- $volDisplay := $metric.volatility -}}
-        {{- if eq $metric.volatility "high" -}}{{- $volDisplay = (cond (eq $lang "de") "Hoch" (cond (eq $lang "pl") "Wysoka" (cond (eq $lang "es") "Alta" (cond (eq $lang "pt") "Alta" (cond (eq $lang "ja") "高" "High"))))) -}}
-        {{- else if eq $metric.volatility "medium" -}}{{- $volDisplay = (cond (eq $lang "de") "Mittel" (cond (eq $lang "pl") "Średnia" (cond (eq $lang "es") "Media" (cond (eq $lang "pt") "Média" (cond (eq $lang "ja") "中" "Medium"))))) -}}
-        {{- else if eq $metric.volatility "low" -}}{{- $volDisplay = (cond (eq $lang "de") "Niedrig" (cond (eq $lang "pl") "Niska" (cond (eq $lang "es") "Baja" (cond (eq $lang "pt") "Baixa" (cond (eq $lang "ja") "低" "Low"))))) -}}
-        {{- else -}}{{- $volDisplay = index $localizedVolatility $lang | default $metric.provider_volatility_label | default (cond (eq $lang "de") "Nicht angegeben" (cond (eq $lang "pl") "Brak danych" (cond (eq $lang "es") "Sin datos" (cond (eq $lang "pt") "Não indicado" (cond (eq $lang "ja") "未掲載" "Not recorded"))))) -}}
-        {{- end -}}
-        {{- $singleValue := and $metric.rtp (or (eq $status "confirmed_on_provider_page") (eq $status "operator_rules_only") (eq $status "operator_listing_only") (eq $status "market_specific_provider_value")) -}}
-        {{- $options := $metric.provider_rtp_options | default (slice) -}}
-        {{- $rtpSource := $metric.rtp_source_url | default $metric.provider_source_url -}}
-        {{- $sourceDate := $metric.rtp_source_checked | default $metric.provider_source_checked | default $metric.checked -}}
-        {{- $providerSource := $metric.provider_source_url -}}
-        <tr data-rtp-row data-name="{{ $game.name }}" data-provider="{{ $game.provider }}" data-search="{{ $game.name }} {{ $game.provider }}" data-status="{{ $status }}" data-status-group="{{ if or (eq $status "confirmed_on_provider_page") (eq $status "market_specific_provider_value") }}provider{{ else if or (eq $status "operator_rules_only") (eq $status "operator_listing_only") }}operator{{ else if eq $status "multiple_provider_configurations" }}multiple{{ else if eq $status "not_published_on_provider_source" }}unpublished{{ else }}review{{ end }}" data-volatility="{{ $volFilter }}" data-rtp="{{ if $singleValue }}{{ printf "%.2f" $metric.rtp }}{{ end }}" data-rtp-values="{{ if $singleValue }}{{ printf "%.2f" $metric.rtp }}{{ else if and (eq $status "multiple_provider_configurations") $options }}{{ delimit $options "," }}{{ end }}">
-          <td class="rtp-game-cell"><a href="{{ printf "slots/%s/" $game.anchor | relLangURL }}">{{ $game.name }}</a><small>{{ if eq $lang "de" }}Spielprofil öffnen{{ else if eq $lang "pl" }}Otwórz profil gry{{ else if eq $lang "es" }}Ver perfil del juego{{ else if eq $lang "pt" }}Abrir perfil do jogo{{ else if eq $lang "ja" }}ゲームプロフィールを見る{{ else }}View game profile{{ end }} →</small>
-            {{- if or $metric.rtp_review_note $metric.rtp_variant_context }}
+        {{ $game := . }}
+        {{ $metric := index $metrics .anchor }}
+        {{ $status := $metric.rtp_review_status | default "unknown" }}
+        {{ $providerVolatilityLabels := $metric.provider_volatility_label_localized | default dict }}
+        {{ $displayVolatility := $metric.volatility | default (index $providerVolatilityLabels $lang) | default $metric.provider_volatility_label }}
+        {{ $sourceDate := $metric.rtp_source_checked | default $metric.provider_source_checked | default $metric.checked }}
+        {{ $sourceURL := $metric.rtp_source_url | default $metric.provider_source_url }}
+        <tr data-rtp-row
+          data-name="{{ $game.name }}"
+          data-provider="{{ $game.provider }}"
+          data-search="{{ $game.name }} {{ $game.provider }}"
+          data-status="{{ $status }}"
+          data-status-group="{{ if or (eq $status "confirmed_on_provider_page") (eq $status "market_specific_provider_value") }}provider{{ else if or (eq $status "operator_rules_only") (eq $status "operator_listing_only") }}operator{{ else if eq $status "multiple_provider_configurations" }}multiple{{ else if eq $status "not_published_on_provider_source" }}unpublished{{ else }}review{{ end }}"
+          data-volatility="{{ if $metric.volatility }}{{ $metric.volatility }}{{ else if or $metric.provider_volatility_label (index $providerVolatilityLabels $lang) }}other{{ else }}unknown{{ end }}"
+          data-rtp="{{ if and $metric.rtp (or (eq $status "confirmed_on_provider_page") (eq $status "market_specific_provider_value") (eq $status "operator_rules_only") (eq $status "operator_listing_only")) }}{{ printf "%.2f" $metric.rtp }}{{ end }}"
+          data-rtp-values="{{ if and $metric.rtp (or (eq $status "confirmed_on_provider_page") (eq $status "market_specific_provider_value") (eq $status "operator_rules_only") (eq $status "operator_listing_only")) }}{{ printf "%.2f" $metric.rtp }}{{ else if and (eq $status "multiple_provider_configurations") $metric.provider_rtp_options }}{{ delimit $metric.provider_rtp_options "," }}{{ end }}">
+          <td class="rtp-game-cell">
+            <a href="{{ printf "slots/%s/" $game.anchor | relLangURL }}">{{ $game.name }}</a>
+            <small>{{ if eq $lang "de" }}Spielprofil öffnen{{ else if eq $lang "pl" }}Otwórz profil gry{{ else if eq $lang "es" }}Ver perfil del juego{{ else if eq $lang "pt" }}Abrir perfil do jogo{{ else if eq $lang "ja" }}ゲームプロフィールを見る{{ else }}View game profile{{ end }} →</small>
+            {{ if or $metric.rtp_review_note $metric.rtp_variant_context }}
               <details class="rtp-detail">
                 <summary>{{ if eq $lang "de" }}Hinweise{{ else if eq $lang "pl" }}Szczegóły{{ else if eq $lang "es" }}Detalles{{ else if eq $lang "pt" }}Detalhes{{ else if eq $lang "ja" }}詳細{{ else }}Details{{ end }}</summary>
                 <p>
-                  {{- if eq $status "multiple_provider_configurations" -}}
-                    {{- with index $variantContext $lang -}}{{ . }}{{- else -}}
-                      {{- if eq $lang "de" }}Der Anbieter veröffentlicht mehrere RTP-Versionen. Welche Version geladen wird, muss in den Spielregeln des jeweiligen Betreibers geprüft werden.{{ else if eq $lang "pl" }}Dostawca publikuje kilka wersji RTP. Wersję załadowaną przez operatora trzeba sprawdzić w zasadach gry.{{ else if eq $lang "es" }}El proveedor publica varias versiones RTP. La versión utilizada debe comprobarse en las reglas del operador.{{ else if eq $lang "pt" }}O fornecedor publica várias versões RTP. A versão utilizada deve ser confirmada nas regras do operador.{{ else if eq $lang "ja" }}プロバイダーは複数のRTP設定を公開しています。実際の設定は運営事業者のゲームルールで確認してください。{{ else }}The provider publishes more than one RTP configuration. Check the operator's game rules to identify the version in use.{{ end -}}
-                    {{- end -}}
-                  {{- else if eq $status "conflict" -}}
-                    {{- if eq $lang "de" }}Die erfassten Quellenwerte stimmen nicht überein. Deshalb wird keine einzelne RTP-Zahl als bestätigt angezeigt.{{ else if eq $lang "pl" }}Zapisane wartości źródłowe są sprzeczne, dlatego nie pokazujemy jednej liczby RTP jako potwierdzonej.{{ else if eq $lang "es" }}Los valores registrados en las fuentes no coinciden; por eso no se muestra una cifra RTP única como confirmada.{{ else if eq $lang "pt" }}Os valores registados nas fontes divergem; por isso, não apresentamos um único RTP como confirmado.{{ else if eq $lang "ja" }}記録された出典の数値が一致しないため、単一のRTP値を確認済みとして表示していません。{{ else }}The recorded source values differ, so no single RTP figure is presented as confirmed.{{ end -}}
-                  {{- else if eq $status "not_published_on_provider_source" -}}
-                    {{- if eq $lang "de" }}Die geprüfte Anbieterseite veröffentlicht keinen RTP-Wert. Deshalb bleibt das Zahlenfeld leer.{{ else if eq $lang "pl" }}Sprawdzona strona dostawcy nie publikuje wartości RTP, dlatego pole liczbowe pozostaje puste.{{ else if eq $lang "es" }}La página del proveedor consultada no publica un valor RTP; por eso el campo numérico queda vacío.{{ else if eq $lang "pt" }}A página do fornecedor consultada não publica um valor RTP; por isso, o campo numérico fica vazio.{{ else if eq $lang "ja" }}確認したプロバイダーのページにはRTP値が掲載されていないため、数値欄は空欄です。{{ else }}The checked provider page does not publish an RTP value, so the numeric field is left blank.{{ end -}}
-                  {{- else if or (eq $status "operator_rules_only") (eq $status "operator_listing_only") -}}
-                    {{- if eq $lang "de" }}Dies ist eine Angabe eines bestimmten Betreibers und keine allgemeingültige Anbieter-Einstellung. Andere Casinos können eine andere Konfiguration laden.{{ else if eq $lang "pl" }}To wartość opublikowana przez konkretnego operatora, a nie uniwersalne ustawienie dostawcy. Inne kasyna mogą używać innej konfiguracji.{{ else if eq $lang "es" }}Es un dato publicado por un operador concreto, no una configuración universal del proveedor. Otros casinos pueden utilizar otra versión.{{ else if eq $lang "pt" }}É um dado publicado por um operador específico, não uma configuração universal do fornecedor. Outros casinos podem utilizar outra versão.{{ else if eq $lang "ja" }}これは特定の運営事業者が公開した値であり、プロバイダー共通の設定ではありません。他のカジノでは異なる設定の場合があります。{{ else }}This figure is published by a specific operator, not a universal provider setting. Other casinos may load a different configuration.{{ end -}}
-                  {{- else if eq $status "market_specific_provider_value" -}}
-                    {{- if eq $lang "de" }}Dieser Wert gilt für die ausdrücklich genannte deutsche Spielkonfiguration. Er darf nicht auf andere Märkte oder Spiel-IDs übertragen werden.{{ else if eq $lang "pl" }}Ta wartość dotyczy wskazanej niemieckiej konfiguracji gry. Nie należy przenosić jej na inne rynki ani identyfikatory gry.{{ else if eq $lang "es" }}Este valor corresponde a la configuración alemana indicada. No debe aplicarse a otros mercados o identificadores de juego.{{ else if eq $lang "pt" }}Este valor corresponde à configuração alemã indicada. Não deve ser aplicado a outros mercados ou IDs de jogo.{{ else if eq $lang "ja" }}この値は明記されたドイツ向け設定に限られます。他の市場やゲームIDに適用しないでください。{{ else }}This figure applies to the stated German game configuration only. Do not apply it to other markets or game IDs.{{ end -}}
-                  {{- else -}}
-                    {{- if eq $lang "de" }}Der RTP-Wert ist ein theoretischer Langzeitwert. Die beim Betreiber geladene Konfiguration kann abweichen.{{ else if eq $lang "pl" }}RTP to teoretyczna wartość długoterminowa. Konfiguracja załadowana u operatora może się różnić.{{ else if eq $lang "es" }}El RTP es un valor teórico a largo plazo. La configuración cargada por el operador puede variar.{{ else if eq $lang "pt" }}O RTP é um valor teórico de longo prazo. A configuração carregada pelo operador pode ser diferente.{{ else if eq $lang "ja" }}RTPは長期的な理論値です。運営事業者が読み込む設定は異なる場合があります。{{ else }}RTP is a theoretical long-run figure. The configuration loaded by an operator may differ.{{ end -}}
-                  {{- end -}}
+                  {{ if eq $status "multiple_provider_configurations" }}
+                    {{ with $metric.rtp_variant_context }}{{ with index . $lang }}{{ . }}{{ else }}{{ if eq $lang "de" }}Der Anbieter veröffentlicht mehrere RTP-Versionen. Welche Version geladen wird, muss in den Spielregeln des jeweiligen Betreibers geprüft werden.{{ else if eq $lang "pl" }}Dostawca publikuje kilka wersji RTP. Wersję załadowaną przez operatora trzeba sprawdzić w zasadach gry.{{ else if eq $lang "es" }}El proveedor publica varias versiones RTP. La versión utilizada debe comprobarse en las reglas del operador.{{ else if eq $lang "pt" }}O fornecedor publica várias versões RTP. A versão utilizada deve ser confirmada nas regras do operador.{{ else if eq $lang "ja" }}プロバイダーは複数のRTP設定を公開しています。実際の設定は運営事業者のゲームルールで確認してください。{{ else }}The provider publishes more than one RTP configuration. Check the operator's game rules to identify the version in use.{{ end }}{{ end }}{{ else if eq $status "conflict" }}
+                    {{ if eq $lang "de" }}Die erfassten Quellenwerte stimmen nicht überein. Deshalb wird keine einzelne RTP-Zahl als bestätigt angezeigt.{{ else if eq $lang "pl" }}Zapisane wartości źródłowe są sprzeczne, dlatego nie pokazujemy jednej liczby RTP jako potwierdzonej.{{ else if eq $lang "es" }}Los valores registrados en las fuentes no coinciden; por eso no se muestra una cifra RTP única como confirmada.{{ else if eq $lang "pt" }}Os valores registados nas fontes divergem; por isso, não apresentamos um único RTP como confirmado.{{ else if eq $lang "ja" }}記録された出典の数値が一致しないため、単一のRTP値を確認済みとして表示していません。{{ else }}The recorded source values differ, so no single RTP figure is presented as confirmed.{{ end }}
+                  {{ else if eq $status "not_published_on_provider_source" }}
+                    {{ if eq $lang "de" }}Die geprüfte Anbieterseite veröffentlicht keinen RTP-Wert. Deshalb bleibt das Zahlenfeld leer.{{ else if eq $lang "pl" }}Sprawdzona strona dostawcy nie publikuje wartości RTP, dlatego pole liczbowe pozostaje puste.{{ else if eq $lang "es" }}La página del proveedor consultada no publica un valor RTP; por eso el campo numérico queda vacío.{{ else if eq $lang "pt" }}A página do fornecedor consultada não publica um valor RTP; por isso, o campo numérico fica vazio.{{ else if eq $lang "ja" }}確認したプロバイダーのページにはRTP値が掲載されていないため、数値欄は空欄です。{{ else }}The checked provider page does not publish an RTP value, so the numeric field is left blank.{{ end }}
+                  {{ else if or (eq $status "operator_rules_only") (eq $status "operator_listing_only") }}
+                    {{ if eq $lang "de" }}Dies ist eine Angabe eines bestimmten Betreibers und keine allgemeingültige Anbieter-Einstellung. Andere Casinos können eine andere Konfiguration laden.{{ else if eq $lang "pl" }}To wartość opublikowana przez konkretnego operatora, a nie uniwersalne ustawienie dostawcy. Inne kasyna mogą używać innej konfiguracji.{{ else if eq $lang "es" }}Es un dato publicado por un operador concreto, no una configuración universal del proveedor. Otros casinos pueden utilizar otra versión.{{ else if eq $lang "pt" }}É um dado publicado por um operador específico, não uma configuração universal do fornecedor. Outros casinos podem utilizar outra versão.{{ else if eq $lang "ja" }}これは特定の運営事業者が公開した値であり、プロバイダー共通の設定ではありません。他のカジノでは異なる設定の場合があります。{{ else }}This figure is published by a specific operator, not a universal provider setting. Other casinos may load a different configuration.{{ end }}
+                  {{ else if eq $status "market_specific_provider_value" }}
+                    {{ if eq $lang "de" }}Dieser Wert gilt für die ausdrücklich genannte deutsche Spielkonfiguration. Er darf nicht auf andere Märkte oder Spiel-IDs übertragen werden.{{ else if eq $lang "pl" }}Ta wartość dotyczy wskazanej niemieckiej konfiguracji gry. Nie należy przenosić jej na inne rynki ani identyfikatory gry.{{ else if eq $lang "es" }}Este valor corresponde a la configuración alemana indicada. No debe aplicarse a otros mercados o identificadores de juego.{{ else if eq $lang "pt" }}Este valor corresponde à configuração alemã indicada. Não deve ser aplicado a outros mercados ou IDs de jogo.{{ else if eq $lang "ja" }}この値は明記されたドイツ向け設定に限られます。他の市場やゲームIDに適用しないでください。{{ else }}This figure applies to the stated German game configuration only. Do not apply it to other markets or game IDs.{{ end }}
+                  {{ else }}
+                    {{ if eq $lang "de" }}Der RTP-Wert ist ein theoretischer Langzeitwert. Die beim Betreiber geladene Konfiguration kann abweichen.{{ else if eq $lang "pl" }}RTP to teoretyczna wartość długoterminowa. Konfiguracja załadowana u operatora może się różnić.{{ else if eq $lang "es" }}El RTP es un valor teórico a largo plazo. La configuración cargada por el operador puede variar.{{ else if eq $lang "pt" }}O RTP é um valor teórico de longo prazo. A configuração carregada pelo operador pode ser diferente.{{ else if eq $lang "ja" }}RTPは長期的な理論値です。運営事業者が読み込む設定は異なる場合があります。{{ else }}RTP is a theoretical long-run figure. The configuration loaded by an operator may differ.{{ end }}
+                  {{ end }}
                 </p>
               </details>
-            {{- end }}
+            {{ end }}
           </td>
           <td>{{ $game.provider }}</td>
           <td class="rtp-value-cell">
-            {{- if $singleValue -}}
+            {{ if and $metric.rtp (eq $status "confirmed_on_provider_page") }}
               <strong>{{ printf "%.2f" $metric.rtp }}%</strong>
-              {{- if $metric.rtp_market }}<small>{{ $metric.rtp_market }}{{ with $metric.rtp_game_id }} · {{ . }}{{ end }}</small>{{ end -}}
-            {{- else if and (eq $status "multiple_provider_configurations") $options -}}
-              <div class="rtp-variant-values">{{ range $options }}<span>{{ printf "%.2f" . }}%</span>{{ end }}</div>
+            {{ else if and $metric.rtp (eq $status "market_specific_provider_value") }}
+              <strong>{{ printf "%.2f" $metric.rtp }}%</strong><small>{{ $metric.rtp_market }}{{ with $metric.rtp_game_id }} · {{ . }}{{ end }}</small>
+            {{ else if and $metric.rtp (or (eq $status "operator_rules_only") (eq $status "operator_listing_only")) }}
+              <strong>{{ printf "%.2f" $metric.rtp }}%</strong>
+            {{ else if and (eq $status "multiple_provider_configurations") $metric.provider_rtp_options }}
+              <div class="rtp-variant-values">{{ range $metric.provider_rtp_options }}<span>{{ printf "%.2f" . }}%</span>{{ end }}</div>
               <small>{{ if eq $lang "de" }}Version im Casino prüfen{{ else if eq $lang "pl" }}Sprawdź wersję w kasynie{{ else if eq $lang "es" }}Verifica la versión en el casino{{ else if eq $lang "pt" }}Verifique a versão no casino{{ else if eq $lang "ja" }}利用中の設定を確認{{ else }}Check loaded version{{ end }}</small>
-            {{- else if eq $status "conflict" -}}
+            {{ else if eq $status "conflict" }}
               <span class="rtp-no-value">{{ if eq $lang "de" }}Widerspruch{{ else if eq $lang "pl" }}Sprzeczne dane{{ else if eq $lang "es" }}Datos en conflicto{{ else if eq $lang "pt" }}Dados divergentes{{ else if eq $lang "ja" }}不一致{{ else }}Conflict{{ end }}</span>
-            {{- else if eq $status "not_published_on_provider_source" -}}
+            {{ else if eq $status "not_published_on_provider_source" }}
               <span class="rtp-no-value">{{ if eq $lang "de" }}Nicht veröffentlicht{{ else if eq $lang "pl" }}Nie opublikowano{{ else if eq $lang "es" }}No publicado{{ else if eq $lang "pt" }}Não publicado{{ else if eq $lang "ja" }}未掲載{{ else }}Not published{{ end }}</span>
-            {{- else -}}
+            {{ else }}
               <span class="rtp-no-value">—</span>
-            {{- end }}
+            {{ end }}
           </td>
-          <td>{{ $volDisplay | default "—" }}</td>
+          <td>
+            {{ if eq $metric.volatility "high" }}{{ if eq $lang "de" }}Hoch{{ else if eq $lang "pl" }}Wysoka{{ else if eq $lang "es" }}Alta{{ else if eq $lang "pt" }}Alta{{ else if eq $lang "ja" }}高{{ else }}High{{ end }}
+            {{ else if eq $metric.volatility "medium" }}{{ if eq $lang "de" }}Mittel{{ else if eq $lang "pl" }}Średnia{{ else if eq $lang "es" }}Media{{ else if eq $lang "pt" }}Média{{ else if eq $lang "ja" }}中{{ else }}Medium{{ end }}
+            {{ else if eq $metric.volatility "low" }}{{ if eq $lang "de" }}Niedrig{{ else if eq $lang "pl" }}Niska{{ else if eq $lang "es" }}Baja{{ else if eq $lang "pt" }}Baixa{{ else if eq $lang "ja" }}低{{ else }}Low{{ end }}
+            {{ else }}{{ $displayVolatility | default "—" }}{{ end }}
+          </td>
           <td>
             <span class="rtp-status-badge rtp-status-{{ if or (eq $status "confirmed_on_provider_page") (eq $status "market_specific_provider_value") }}confirmed{{ else if or (eq $status "operator_rules_only") (eq $status "operator_listing_only") }}operator{{ else if eq $status "multiple_provider_configurations" }}multiple{{ else if eq $status "not_published_on_provider_source" }}unpublished{{ else }}review{{ end }}">
-              {{- if eq $status "confirmed_on_provider_page" -}}
-                {{- if eq $lang "de" }}Anbieterseite bestätigt{{ else if eq $lang "pl" }}Potwierdzone u dostawcy{{ else if eq $lang "es" }}Confirmado por proveedor{{ else if eq $lang "pt" }}Confirmado pelo fornecedor{{ else if eq $lang "ja" }}プロバイダー確認済み{{ else }}Provider confirmed{{ end -}}
-              {{- else if eq $status "operator_rules_only" -}}
-                {{- if eq $lang "de" }}Betreiber-Spielregeln{{ else if eq $lang "pl" }}Zasady gry operatora{{ else if eq $lang "es" }}Reglas del operador{{ else if eq $lang "pt" }}Regras do operador{{ else if eq $lang "ja" }}運営事業者のルール{{ else }}Operator game rules{{ end -}}
-              {{- else if eq $status "operator_listing_only" -}}
-                {{- if eq $lang "de" }}Betreiber-Spielseite{{ else if eq $lang "pl" }}Strona gry operatora{{ else if eq $lang "es" }}Ficha del operador{{ else if eq $lang "pt" }}Página do operador{{ else if eq $lang "ja" }}運営事業者のゲーム情報{{ else }}Operator game listing{{ end -}}
-              {{- else if eq $status "multiple_provider_configurations" -}}
-                {{- if eq $lang "de" }}Mehrere Versionen{{ else if eq $lang "pl" }}Wiele wersji{{ else if eq $lang "es" }}Varias versiones{{ else if eq $lang "pt" }}Várias versões{{ else if eq $lang "ja" }}複数バージョン{{ else }}Multiple versions{{ end -}}
-              {{- else if eq $status "not_published_on_provider_source" -}}
-                {{- if eq $lang "de" }}Kein RTP veröffentlicht{{ else if eq $lang "pl" }}Brak opublikowanego RTP{{ else if eq $lang "es" }}RTP no publicado{{ else if eq $lang "pt" }}RTP não publicado{{ else if eq $lang "ja" }}RTP未掲載{{ else }}RTP not published{{ end -}}
-              {{- else if eq $status "market_specific_provider_value" -}}
-                {{- if eq $lang "de" }}Marktspezifisch{{ else if eq $lang "pl" }}Zależne od rynku{{ else if eq $lang "es" }}Por mercado{{ else if eq $lang "pt" }}Por mercado{{ else if eq $lang "ja" }}市場別設定{{ else }}Market-specific{{ end -}}
-              {{- else -}}
-                {{- if eq $lang "de" }}Prüfung nötig{{ else if eq $lang "pl" }}Wymaga sprawdzenia{{ else if eq $lang "es" }}Requiere revisión{{ else if eq $lang "pt" }}Requer revisão{{ else if eq $lang "ja" }}要確認{{ else }}Needs review{{ end -}}
-              {{- end -}}
+              {{ if eq $status "confirmed_on_provider_page" }}{{ if eq $lang "de" }}Anbieterseite bestätigt{{ else if eq $lang "pl" }}Potwierdzone u dostawcy{{ else if eq $lang "es" }}Confirmado por proveedor{{ else if eq $lang "pt" }}Confirmado pelo fornecedor{{ else if eq $lang "ja" }}プロバイダー確認済み{{ else }}Provider confirmed{{ end }}
+              {{ else if eq $status "operator_rules_only" }}{{ if eq $lang "de" }}Betreiber-Spielregeln{{ else if eq $lang "pl" }}Zasady gry operatora{{ else if eq $lang "es" }}Reglas del operador{{ else if eq $lang "pt" }}Regras do operador{{ else if eq $lang "ja" }}運営事業者のルール{{ else }}Operator game rules{{ end }}
+              {{ else if eq $status "operator_listing_only" }}{{ if eq $lang "de" }}Betreiber-Spielseite{{ else if eq $lang "pl" }}Strona gry operatora{{ else if eq $lang "es" }}Ficha del operador{{ else if eq $lang "pt" }}Página do operador{{ else if eq $lang "ja" }}運営事業者のゲーム情報{{ else }}Operator game listing{{ end }}
+              {{ else if eq $status "multiple_provider_configurations" }}{{ if eq $lang "de" }}Mehrere Versionen{{ else if eq $lang "pl" }}Wiele wersji{{ else if eq $lang "es" }}Varias versiones{{ else if eq $lang "pt" }}Várias versões{{ else if eq $lang "ja" }}複数バージョン{{ else }}Multiple versions{{ end }}
+              {{ else if eq $status "not_published_on_provider_source" }}{{ if eq $lang "de" }}Kein RTP veröffentlicht{{ else if eq $lang "pl" }}Brak opublikowanego RTP{{ else if eq $lang "es" }}RTP no publicado{{ else if eq $lang "pt" }}RTP não publicado{{ else if eq $lang "ja" }}RTP未掲載{{ else }}RTP not published{{ end }}
+              {{ else if eq $status "market_specific_provider_value" }}{{ if eq $lang "de" }}Marktspezifisch{{ else if eq $lang "pl" }}Zależne od rynku{{ else if eq $lang "es" }}Por mercado{{ else if eq $lang "pt" }}Por mercado{{ else if eq $lang "ja" }}市場別設定{{ else }}Market-specific{{ end }}
+              {{ else }}{{ if eq $lang "de" }}Prüfung nötig{{ else if eq $lang "pl" }}Wymaga sprawdzenia{{ else if eq $lang "es" }}Requiere revisión{{ else if eq $lang "pt" }}Requer revisão{{ else if eq $lang "ja" }}要確認{{ else }}Needs review{{ end }}{{ end }}
             </span>
           </td>
           <td class="rtp-source-cell">
-            {{- with $rtpSource -}}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ if eq $lang "de" }}Quelle öffnen ↗{{ else if eq $lang "pl" }}Otwórz źródło ↗{{ else if eq $lang "es" }}Abrir fuente ↗{{ else if eq $lang "pt" }}Abrir fonte ↗{{ else if eq $lang "ja" }}出典を開く ↗{{ else }}Open source ↗{{ end }}</a>{{- else -}}—{{- end }}
-            {{- with $sourceDate }}<small>{{ if eq $lang "de" }}Geprüft{{ else if eq $lang "pl" }}Sprawdzono{{ else if eq $lang "es" }}Consultado{{ else if eq $lang "pt" }}Consultado{{ else if eq $lang "ja" }}確認日{{ else }}Checked{{ end }} {{ . }}</small>{{ end -}}
-            {{- if and $providerSource $rtpSource (ne $providerSource $rtpSource) -}}<small><a href="{{ $providerSource }}" target="_blank" rel="noopener noreferrer">{{ if eq $lang "de" }}Weitere Anbieterseite ↗{{ else if eq $lang "pl" }}Druga strona dostawcy ↗{{ else if eq $lang "es" }}Otra página del proveedor ↗{{ else if eq $lang "pt" }}Outra página do fornecedor ↗{{ else if eq $lang "ja" }}別の公式ページ ↗{{ else }}Additional provider page ↗{{ end }}</a></small>{{- end }}
+            {{ with $sourceURL }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ if eq $lang "de" }}Quelle öffnen ↗{{ else if eq $lang "pl" }}Otwórz źródło ↗{{ else if eq $lang "es" }}Abrir fuente ↗{{ else if eq $lang "pt" }}Abrir fonte ↗{{ else if eq $lang "ja" }}出典を開く ↗{{ else }}Open source ↗{{ end }}</a>{{ else }}—{{ end }}
+            {{ with $sourceDate }}<small>{{ if eq $lang "de" }}Geprüft{{ else if eq $lang "pl" }}Sprawdzono{{ else if eq $lang "es" }}Consultado{{ else if eq $lang "pt" }}Consultado{{ else if eq $lang "ja" }}確認日{{ else }}Checked{{ end }} {{ . }}</small>{{ end }}
           </td>
         </tr>
       {{ end }}
