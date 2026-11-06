@@ -32,4 +32,4 @@ RTP to teoretyczna wartość długoterminowa, a nie prognoza wyniku pojedynczej 
 
 To zbiór danych utrzymywany redakcyjnie, a nie kanał na żywo ani pomiar rzeczywistych stawek i wygranych. W przypadku wersji uruchomionej w kasynie pierwszeństwo mają jej pomoc i tabela wypłat.
 
-Więcej wyjaśnień znajdziesz w [przewodniku porównywania slotów]({{< relref "game-comparison" >}}) oraz w [katalogu slotów]({{< relref "slots" >}}).
+Więcej wyjaśnień znajdziesz w [przewodniku porównywania slotów]({{< relref "/game-comparison" >}}) oraz w [katalogu slotów]({{< relref "/slots" >}}).
