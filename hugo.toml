@@ -95,7 +95,7 @@ disableKinds = ['taxonomy', 'term']
   schnelle-auszahlung = '/images/guides/security-casino.webp'
   trustly-casino = '/images/guides/payments-casino.webp'
   live-casino = 'https://images.pexels.com/photos/7594313/pexels-photo-7594313.jpeg?auto=compress&cs=tinysrgb&w=1800'
-  crash-games = 'https://images.pexels.com/photos/40726714/pexels-photo-40726714.jpeg?auto=compress&cs=tinysrgb&w=1800'
+  crash-games = 'https://images.pexels.com/photos/40083992/pexels-photo-40083992.jpeg?auto=compress&cs=tinysrgb&w=1800'
   crypto-casino = 'https://images.pexels.com/photos/38697053/pexels-photo-38697053.jpeg?auto=compress&cs=tinysrgb&w=1800'
 [imaging]
   resampleFilter = 'Lanczos'
