@@ -17,7 +17,7 @@ bio: Corey Levitan berichtet über Unterhaltung, Gastronomie und Glücksspiel in
 label: Las Vegas, Glücksspielnachrichten, Unterhaltung und Casino-Berichterstattung
 social:
   linkedin: https://www.linkedin.com/in/coreylevitan
-  website: https://corey-levitan-merklin.medium.com/
+  website: https://www.casino.org/news/author/corey-levitan/
   instagram: ''
   x: ''
 verified: true
@@ -46,17 +46,13 @@ Las Vegas, Glücksspielnachrichten, Unterhaltung und Casino-Berichterstattung
 Dieses Profil fasst öffentlich zugängliche berufliche Angaben zusammen. Die genannten Fachgebiete beschreiben den beruflichen Hintergrund; sie belegen weder persönliche Tests noch Spielergebnisse oder eine Empfehlung für einen Anbieter.
 
 Dieses Profil wird ausschließlich als öffentlich zugängliche berufliche Hintergrundinformation aufgeführt. Der Herausgeber hat bestätigt, dass diese Person zum Kreis der redaktionellen Mitwirkenden gehört, und die Veröffentlichung dieses Profils freigegeben. Diese Bestätigung stammt von Beef Casino und ist keine unabhängige Prüfung von Qualifikationen oder beruflichen Nachweisen. Die Aufnahme bedeutet weder Mitarbeit noch Empfehlung oder Prüfung dieser Website oder einzelner Seiten.
-
-Dieses Profil wird ausschließlich als öffentlich zugängliche berufliche Hintergrundinformation aufgeführt. Der Herausgeber hat bestätigt, dass diese Person zum Kreis der redaktionellen Mitwirkenden gehört, und die Veröffentlichung dieses Profils freigegeben. Diese Bestätigung stammt von Beef Casino und ist keine unabhängige Prüfung von Qualifikationen oder beruflichen Nachweisen. Die Aufnahme bedeutet weder Mitarbeit noch Empfehlung oder Prüfung dieser Website oder einzelner Seiten.
-
-Dieses Profil wird ausschließlich als öffentlich zugängliche berufliche Hintergrundinformation aufgeführt. Der Herausgeber hat bestätigt, dass diese Person zum Kreis der redaktionellen Mitwirkenden gehört, und die Veröffentlichung dieses Profils freigegeben. Diese Bestätigung stammt von Beef Casino und ist keine unabhängige Prüfung von Qualifikationen oder beruflichen Nachweisen. Die Aufnahme bedeutet weder Mitarbeit noch Empfehlung oder Prüfung dieser Website oder einzelner Seiten.
 ### So ist das Profil einzuordnen
 
 Bei Casino- und Bonusinformationen zählen die vollständigen Bedingungen, die konkrete Spielversion und die für das jeweilige Konto angezeigten Regeln. Redaktionelle Vergleiche sollten Kennzahlen getrennt von Einschätzungen ausweisen und auf die entsprechenden Detailseiten und Primärinformationen verlinken. Dieses Profil beschreibt den beruflichen Schwerpunkt und ersetzt keine Prüfung einzelner Angebotsbedingungen.
 
 ### Öffentliche Berufsprofile
 
-[LinkedIn](https://www.linkedin.com/in/coreylevitan) · [Medium](https://corey-levitan-merklin.medium.com/)
+[Casino.org author profile](https://www.casino.org/news/author/corey-levitan/) · [LinkedIn](https://www.linkedin.com/in/coreylevitan) · [Medium](https://corey-levitan-merklin.medium.com/)
 
 | Rolle | Schwerpunkt | Öffentliches Profil | Fachgebiet |
 | --- | --- | --- | --- |
