@@ -16,6 +16,9 @@ bio: Dan Michalski is a long-time journalist and editor whose areas include gamb
   journalism profiles list work for Casinos.com and The Washington Post.
 label: Gambling industry, casino media, editorial analysis and technology
 social:
+  linkedin: https://www.linkedin.com/in/danmichalski
+  muckrack: https://muckrack.com/dan-michalski
+  medium: https://medium.com/@Michalski_Dan
   instagram: ''
   x: ''
 verified: true
