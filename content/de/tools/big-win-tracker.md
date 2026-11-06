@@ -1,7 +1,7 @@
 ---
-title: "Big Win Tracker: gemeldete Großgewinne"
-description: "Durchsuche gemeldete Top-Auszahlungen ausgewählter Crash-, Slide- und Live-Game-Feeds mit Multiplikator, Zeitstempel und Quellenhinweisen."
-seo_title: "Big Win Tracker: gemeldete Großgewinne | Beef Casino"
+title: "Big Win Tracker: gemeldete Einzelgewinne"
+description: "Sieh dir gemeldete höchste Einzelgewinne aus sechs Evolution-Livegames der letzten 24 Stunden an."
+seo_title: "Big Win Tracker: gemeldete Einzelgewinne | Beef Casino"
 type: page
 slug: big-win-tracker
 translationKey: "beef-big-win-tracker"
@@ -12,16 +12,16 @@ build:
   list: always
 ---
 
-## Gemeldete Top-Ergebnisse durchsuchen
+## Die größten gemeldeten Einzelgewinne
 
-Wähle einen unterstützten Feed und sieh dir die höchsten gemeldeten Auszahlungen der letzten 24 Stunden an. Die Tabelle wird aus den Daten des Anbieters geladen und regelmäßig aktualisiert.
+Der Tracker zeigt die höchsten gemeldeten Einzelgewinne aus sechs Evolution-Livegames der letzten 24 Stunden: Crazy Time, Funky Time, Ice Fishing, Lightning Storm, Dream Catcher und Monopoly Live.
+
+Der Betrag ist der höchste Einzelgewinn, den die Quelle für eine Runde meldet. „Gewinner in der Runde“ bezeichnet die Gesamtzahl der Gewinner dieser Runde und nicht die Anzahl der Empfänger des höchsten Einzelgewinns. Die Beträge werden in EUR angezeigt.
 
 ### Datenumfang und Grenzen
 
-Der Tracker umfasst nur die ausdrücklich aufgeführten Spiele und Datenfeeds. Er zeigt nicht sämtliche Online-Casinos, alle Spielautomatenspiele oder jede Auszahlung im Internet. Beträge bleiben in den Einheiten der Quelle; Währungen werden nicht umgerechnet. Fehlende Daten werden nicht ergänzt oder geschätzt.
+Die Daten werden aus öffentlich verfügbaren JSON-Feeds geladen und regelmäßig aktualisiert. Die Abdeckung ist auf die sechs aufgeführten Spiele beschränkt. Fehlende Werte werden nicht geschätzt; Verzögerungen oder Lücken in der Quelldatei sind möglich. Vergangene Ergebnisse sagen nichts über zukünftige Runden aus.
 
-Vergangene Runden sagen nichts über zukünftige Ergebnisse aus. Der Tracker ist ein historischer Datenüberblick und kein Signal, keine Strategie und keine Gewinnprognose.
+### Datenquelle und Lizenz
 
-### Datenquelle
-
-Für die öffentliche Anzeige ist ein Datenfeed mit Weiterverteilungsrecht und Quellenangabe erforderlich. Bis dieser Feed eingerichtet ist, zeigt das Tool einen klaren Verbindungsstatus und keine erfundenen Beispieldaten.
+Die Feeds stammen von CasinoDrop und werden unter der Creative-Commons-Lizenz CC BY 4.0 verwendet. Quelle: [CasinoDrop](https://casinodrop.com/). Lizenz: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

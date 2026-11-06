@@ -1,7 +1,7 @@
 ---
-title: "Big Win Tracker: grandes prémios registados"
-description: "Consulte os maiores pagamentos registados em feeds selecionados de Crash, Slide e jogos ao vivo, com multiplicadores, datas e fontes."
-seo_title: "Big Win Tracker: grandes prémios registados | Beef Casino"
+title: "Big Win Tracker: maiores prémios individuais registados"
+description: "Consulte os maiores prémios individuais registados em seis jogos ao vivo da Evolution nas últimas 24 horas."
+seo_title: "Big Win Tracker: maiores prémios individuais | Beef Casino"
 type: page
 slug: big-win-tracker
 translationKey: "beef-big-win-tracker"
@@ -12,16 +12,16 @@ build:
   list: always
 ---
 
-## Consulte os maiores resultados registados
+## Maiores prémios individuais registados
 
-Escolha um feed compatível para ver os maiores pagamentos registados nas últimas 24 horas. A tabela obtém os dados do fornecedor e é atualizada regularmente.
+O tracker mostra os maiores prémios individuais registados em seis jogos ao vivo da Evolution nas últimas 24 horas: Crazy Time, Funky Time, Ice Fishing, Lightning Storm, Dream Catcher e Monopoly Live.
+
+O valor corresponde ao maior prémio individual comunicado pela fonte para essa ronda. «Vencedores na ronda» é o número total de vencedores da ronda, não a quantidade de pessoas que recebeu o maior prémio individual. Os valores são apresentados em EUR.
 
 ### Cobertura e limitações
 
-O tracker inclui apenas os jogos e feeds indicados no seletor. Não representa todos os casinos online, todas as slots ou todos os pagamentos na internet. Os valores mantêm as unidades fornecidas pela fonte; não há conversão de moedas. Os dados em falta não são preenchidos nem estimados.
+Os dados são carregados a partir de feeds JSON disponíveis publicamente e atualizados regularmente. A cobertura limita-se aos seis jogos indicados. Os valores em falta não são estimados; podem ocorrer atrasos ou lacunas nos ficheiros de origem. Os resultados anteriores não preveem rondas futuras.
 
-Os resultados anteriores não preveem rondas futuras. Esta é uma consulta histórica de dados, não um sinal, estratégia ou previsão de ganhos.
+### Fonte de dados e licença
 
-### Fonte de dados
-
-A apresentação pública exige um feed com direitos de redistribuição e atribuição da fonte. Até essa fonte ser configurada, a ferramenta apresenta claramente o estado da ligação e não mostra dados de exemplo inventados.
+Os feeds são fornecidos pela CasinoDrop e reutilizados ao abrigo da licença Creative Commons Atribuição 4.0 (CC BY 4.0). Fonte: [CasinoDrop](https://casinodrop.com/). Licença: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

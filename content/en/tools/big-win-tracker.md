@@ -1,7 +1,7 @@
 ---
-title: "Big Win Tracker: reported top payouts"
-description: "Explore reported top payouts from selected Crash, Slide and live-game feeds, with multipliers, timestamps and source details."
-seo_title: "Big Win Tracker: reported top payouts | Beef Casino"
+title: "Big Win Tracker: reported individual wins"
+description: "Explore reported biggest individual wins from six Evolution live games over the past 24 hours."
+seo_title: "Big Win Tracker: reported individual wins | Beef Casino"
 type: page
 slug: big-win-tracker
 translationKey: "beef-big-win-tracker"
@@ -12,16 +12,16 @@ build:
   list: always
 ---
 
-## Explore reported top results
+## Reported biggest individual wins
 
-Choose a supported feed to view the highest reported payouts from the past 24 hours. The table is loaded from the data provider and refreshed regularly.
+The tracker shows the highest reported individual wins from six Evolution live games over the past 24 hours: Crazy Time, Funky Time, Ice Fishing, Lightning Storm, Dream Catcher and Monopoly Live.
+
+The amount is the largest single win reported by the source for that round. “Winners in round” is the total winner count for the round, not the number of people who received the largest individual win. Amounts are shown in EUR.
 
 ### Coverage and limitations
 
-The tracker covers only the games and feeds explicitly listed in the selector. It does not represent every online casino, every slot game or every payout on the internet. Amounts remain in the units supplied by the source; currencies are not converted. Missing data is not filled in or estimated.
+Data is loaded from publicly available JSON feeds and refreshed regularly. Coverage is limited to the six listed games. Missing values are not estimated; delays or gaps in the source files are possible. Past results do not predict future rounds.
 
-Past rounds do not predict future results. This is a historical data view, not a signal, strategy or prediction of winning outcomes.
+### Data source and licence
 
-### Data source
-
-Public display requires a data feed with redistribution rights and source attribution. Until that feed is configured, the tool shows a clear connection status and does not display invented sample results.
+The feeds are provided by CasinoDrop and reused under the Creative Commons Attribution 4.0 licence (CC BY 4.0). Source: [CasinoDrop](https://casinodrop.com/). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

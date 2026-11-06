@@ -1,155 +1,37 @@
 const GAMES = Object.freeze({
-  "stake-crash": { name: "Crash", provider: "Stake" },
-  "stake-slide": { name: "Slide", provider: "Stake" },
-  "crash": { name: "Crash", provider: "Roobet" },
-  "slide": { name: "Slide", provider: "Roobet" },
-  "duel-crash": { name: "Crash", provider: "Duel" },
-  "shuffle-crash": { name: "Crash", provider: "Shuffle" },
-  "shuffle-slide": { name: "Slide", provider: "Shuffle" },
-  "crazytime": { name: "Crazy Time", provider: "Evolution" },
-  "crazytimea": { name: "Crazy Time A", provider: "Evolution" },
-  "monopolylive": { name: "Monopoly Live", provider: "Evolution" },
-  "monopolybigballer": { name: "MONOPOLY Big Baller", provider: "Evolution" },
-  "dreamcatcher": { name: "Dream Catcher", provider: "Evolution" },
-  "lightningstorm": { name: "Lightning Storm", provider: "Evolution" },
-  "icefishing": { name: "Ice Fishing", provider: "Evolution" },
-  "lightningdice": { name: "Lightning Dice", provider: "Evolution" },
-  "lightningroulette": { name: "Lightning Roulette", provider: "Evolution" },
-  "reddoorroulette": { name: "Red Door Roulette", provider: "Evolution" },
-  "lightningbaccarat": { name: "Lightning Baccarat", provider: "Evolution" },
-  "supercolorgame": { name: "Super Color Game", provider: "Evolution" },
-  "monopolyroulette": { name: "Monopoly Roulette", provider: "Evolution" },
-  "gatesofolympusroulette": { name: "Gates of Olympus Roulette", provider: "Evolution" },
-  "goldvaultroulette": { name: "Gold Vault Roulette", provider: "Evolution" },
-  "immersiveroulette": { name: "Immersive Roulette", provider: "Evolution" },
-  "discoballs": { name: "Disco Balls", provider: "Evolution" }
+  "crazy-time": { name:"Crazy Time", provider:"Evolution", feed:"crazytime-history.json", sourcePage:"https://casinodrop.com/tracker/crazytime/", outcome:"sector", multiplier:"payout" },
+  "funky-time": { name:"Funky Time", provider:"Evolution", feed:"funkytime-history.json", sourcePage:"https://casinodrop.com/tracker/funkytime/", outcome:"sector", multiplier:"payout" },
+  "ice-fishing": { name:"Ice Fishing", provider:"Evolution", feed:"icefishing-history.json", sourcePage:"https://casinodrop.com/tracker/icefishing/", outcome:"sector", multiplier:"final_multiplier" },
+  "lightning-storm": { name:"Lightning Storm", provider:"Evolution", feed:"lightningstorm-history.json", sourcePage:"https://casinodrop.com/tracker/lightningstorm/", outcome:"outcome", multiplier:"payout" },
+  "dream-catcher": { name:"Dream Catcher", provider:"Evolution", feed:"dreamcatcher-history.json", sourcePage:"https://casinodrop.com/tracker/dreamcatcher/", outcome:"outcome", multiplier:"total_multiplier" },
+  "monopoly-live": { name:"Monopoly Live", provider:"Evolution", feed:"monopoly-history.json", sourcePage:"https://casinodrop.com/tracker/monopoly/", outcome:"sector", multiplier:"payout" }
 });
-
-const SOURCE_URL = "https://trackersino.com/data";
-const CACHE_CONTROL = "public, max-age=0, s-maxage=45, stale-while-revalidate=45";
-
-function json(data, status, cacheControl) {
-  return new Response(JSON.stringify(data), {
-    status: status || 200,
-    headers: {
-      "Content-Type": "application/json; charset=utf-8",
-      "Cache-Control": cacheControl || "no-store",
-      "X-Content-Type-Options": "nosniff"
-    }
-  });
-}
-
-function firstDefined() {
-  for (var i = 0; i < arguments.length; i += 1) {
-    if (arguments[i] !== undefined && arguments[i] !== null && arguments[i] !== "") {
-      return arguments[i];
-    }
-  }
-  return null;
-}
-
-function normalizeRows(payload) {
-  if (Array.isArray(payload)) return payload;
-  if (payload && Array.isArray(payload.records)) return payload.records;
-  if (payload && Array.isArray(payload.data)) return payload.data;
-  if (payload && Array.isArray(payload.wins)) return payload.wins;
-  if (payload && Array.isArray(payload.items)) return payload.items;
-  return [];
-}
-
-export async function onRequestGet(context) {
-  var url = new URL(context.request.url);
-  var slug = url.searchParams.get("game") || "stake-crash";
-  var game = GAMES[slug];
-
-  if (!game) {
-    return json({
-      status: "invalid_game",
-      message: "Choose a game from the supported feed list.",
-      records: []
-    }, 400);
-  }
-
-  var apiKey = context.env.TRACKERSINO_API_KEY;
-  if (!apiKey) {
-    return json({
-      status: "not_configured",
-      source: "TrackerSino",
-      source_url: SOURCE_URL,
-      game: { id: slug, name: game.name, provider: game.provider },
-      window: "24h",
-      records: [],
-      updated_at: null
-    }, 503);
-  }
-
-  var endpoint = "https://api.trackersino.com/v1-beta/games/" +
-    encodeURIComponent(slug) +
-    "/stats/biggest-wins?window=24h&limit=10";
-
-  try {
-    var upstream = await fetch(endpoint, {
-      method: "GET",
-      headers: {
-        "Authorization": "Bearer " + apiKey,
-        "Accept": "application/json"
-      }
-    });
-
-    if (!upstream.ok) {
-      var statusCode = upstream.status === 401 || upstream.status === 403
-        ? "upstream_access"
-        : upstream.status === 429
-          ? "rate_limited"
-          : upstream.status >= 500
-            ? "upstream_unavailable"
-            : "upstream_error";
-
-      return json({
-        status: statusCode,
-        source: "TrackerSino",
-        source_url: SOURCE_URL,
-        game: { id: slug, name: game.name, provider: game.provider },
-        window: "24h",
-        records: [],
-        updated_at: null
-      }, 502);
-    }
-
-    var payload = await upstream.json();
-    var rows = normalizeRows(payload);
-    var records = rows.slice(0, 10).map(function (row) {
-      var raw = row && row.raw ? row.raw : {};
-      return {
-        round_id: firstDefined(row.round_id, row.roundId, row.id),
-        multiplier: firstDefined(row.multiplier, row.multiplier_text, row.multiplierText),
-        finalized_at: firstDefined(row.finalized_at, row.finalizedAt, row.timestamp),
-        segment: firstDefined(row.segment, raw.segment),
-        total_amount: firstDefined(row.total_amount, row.totalAmount, row.payout_amount, row.payoutAmount),
-        total_winners: firstDefined(row.total_winners, row.totalWinners)
-      };
-    }).filter(function (record) {
-      return record.multiplier !== null || record.total_amount !== null;
-    });
-
-    return json({
-      status: "ok",
-      source: "TrackerSino",
-      source_url: SOURCE_URL,
-      game: { id: slug, name: game.name, provider: game.provider },
-      window: "24h",
-      records: records,
-      updated_at: new Date().toISOString()
-    }, 200, CACHE_CONTROL);
-  } catch (error) {
-    return json({
-      status: "upstream_unavailable",
-      source: "TrackerSino",
-      source_url: SOURCE_URL,
-      game: { id: slug, name: game.name, provider: game.provider },
-      window: "24h",
-      records: [],
-      updated_at: null
-    }, 502);
+const BASE="https://casinodrop.com/tracker/";
+const LICENSE="https://creativecommons.org/licenses/by/4.0/";
+const CACHE="public, max-age=0, s-maxage=45, stale-while-revalidate=45";
+function json(data,status=200,cache="no-store"){return new Response(JSON.stringify(data),{status,headers:{"Content-Type":"application/json; charset=utf-8","Cache-Control":cache,"X-Content-Type-Options":"nosniff"}});}
+function value(row,fields,name){const i=fields.indexOf(name);return i<0||!Array.isArray(row)||i>=row.length?null:row[i];}
+function iso(v){const n=Number(v);if(!Number.isFinite(n)||n<=0)return null;return new Date(n>1e12?n:n*1000).toISOString();}
+export async function onRequestGet({request}){
+  const slug=new URL(request.url).searchParams.get("game")||"crazy-time";
+  const game=GAMES[slug];
+  if(!game)return json({status:"invalid_game",records:[]},400);
+  try{
+    const response=await fetch(BASE+game.feed,{headers:{Accept:"application/json"}});
+    if(!response.ok)throw new Error("feed_unavailable");
+    const feed=await response.json();
+    if(!Array.isArray(feed.fields)||!Array.isArray(feed.rounds))throw new Error("invalid_feed");
+    const now=Math.floor(Date.now()/1000),cutoff=now-86400;
+    const records=feed.rounds.map(row=>{
+      const at=Number(value(row,feed.fields,"settled_at"));
+      const amount=Number(value(row,feed.fields,"top_win_amount"));
+      const winners=Number(value(row,feed.fields,"winners"));
+      if(!Number.isFinite(at)||at<cutoff||at>now+300||!Number.isFinite(amount)||amount<=0)return null;
+      const outcome=value(row,feed.fields,game.outcome);
+      return {round_id:String(at),finalized_at:iso(at),segment:outcome==null?null:String(outcome),multiplier:value(row,feed.fields,game.multiplier),total_amount:amount,total_winners:Number.isFinite(winners)?winners:null,currency:"EUR"};
+    }).filter(Boolean).sort((a,b)=>b.total_amount-a.total_amount||b.round_id.localeCompare(a.round_id)).slice(0,10);
+    return json({status:"ok",source:"CasinoDrop",source_url:game.sourcePage,license:"CC BY 4.0",license_url:LICENSE,game:{id:slug,name:game.name,provider:game.provider},window:"24h",currency:"EUR",records,updated_at:iso(feed.generated_at)||new Date().toISOString()},200,CACHE);
+  }catch(error){
+    return json({status:error.message==="invalid_feed"?"invalid_feed":"upstream_unavailable",source:"CasinoDrop",source_url:game.sourcePage,game:{id:slug,name:game.name,provider:game.provider},window:"24h",currency:"EUR",records:[],updated_at:null},502);
   }
 }

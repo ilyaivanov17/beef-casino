@@ -1,7 +1,7 @@
 ---
-title: "Big Win Tracker: zgłoszone wysokie wygrane"
-description: "Przeglądaj zgłoszone wysokie wypłaty z wybranych kanałów Crash, Slide i gier live, wraz z mnożnikami, czasem i źródłem."
-seo_title: "Big Win Tracker: zgłoszone wysokie wygrane | Beef Casino"
+title: "Big Win Tracker: zgłoszone pojedyncze wygrane"
+description: "Przeglądaj największe zgłoszone pojedyncze wygrane z sześciu gier Evolution na żywo z ostatnich 24 godzin."
+seo_title: "Big Win Tracker: zgłoszone pojedyncze wygrane | Beef Casino"
 type: page
 slug: big-win-tracker
 translationKey: "beef-big-win-tracker"
@@ -12,16 +12,16 @@ build:
   list: always
 ---
 
-## Przeglądaj zgłoszone najwyższe wyniki
+## Najwyższe zgłoszone pojedyncze wygrane
 
-Wybierz obsługiwany kanał danych, aby zobaczyć najwyższe zgłoszone wypłaty z ostatnich 24 godzin. Tabela pobiera dane od dostawcy i jest regularnie odświeżana.
+Tracker pokazuje najwyższe zgłoszone pojedyncze wygrane z sześciu gier Evolution na żywo z ostatnich 24 godzin: Crazy Time, Funky Time, Ice Fishing, Lightning Storm, Dream Catcher i Monopoly Live.
+
+Kwota oznacza największą pojedynczą wygraną zgłoszoną przez źródło dla danej rundy. „Zwycięzcy w rundzie” to łączna liczba zwycięzców rundy, a nie liczba osób, które otrzymały najwyższą pojedynczą wygraną. Kwoty są podawane w EUR.
 
 ### Zakres danych i ograniczenia
 
-Tracker obejmuje wyłącznie gry i kanały wymienione w selektorze. Nie przedstawia wszystkich kasyn online, wszystkich automatów ani każdej wypłaty w internecie. Kwoty pozostają w jednostkach przekazanych przez źródło; waluty nie są przeliczane. Brakujące dane nie są uzupełniane ani szacowane.
+Dane są pobierane z publicznie dostępnych kanałów JSON i regularnie odświeżane. Zakres obejmuje tylko sześć wymienionych gier. Brakujące wartości nie są szacowane; możliwe są opóźnienia lub luki w plikach źródłowych. Wyniki z przeszłości nie przewidują przyszłych rund.
 
-Wyniki poprzednich rund nie przewidują przyszłych rezultatów. To historyczny przegląd danych, a nie sygnał, strategia ani prognoza wygranej.
+### Źródło danych i licencja
 
-### Źródło danych
-
-Publiczne wyświetlanie wymaga źródła danych z prawem do redystrybucji i oznaczeniem pochodzenia. Do czasu skonfigurowania takiego źródła narzędzie pokazuje jasny status połączenia i nie wyświetla wymyślonych danych przykładowych.
+Dane pochodzą z CasinoDrop i są wykorzystywane na licencji Creative Commons Uznanie autorstwa 4.0 (CC BY 4.0). Źródło: [CasinoDrop](https://casinodrop.com/). Licencja: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

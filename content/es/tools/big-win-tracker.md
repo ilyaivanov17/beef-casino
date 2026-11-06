@@ -1,7 +1,7 @@
 ---
-title: "Big Win Tracker: grandes premios registrados"
-description: "Consulta los mayores pagos registrados en feeds seleccionados de Crash, Slide y juegos en vivo, con multiplicadores, fechas y fuentes."
-seo_title: "Big Win Tracker: grandes premios registrados | Beef Casino"
+title: "Big Win Tracker: mayores premios individuales registrados"
+description: "Consulta los mayores premios individuales registrados en seis juegos en vivo de Evolution durante las últimas 24 horas."
+seo_title: "Big Win Tracker: mayores premios individuales | Beef Casino"
 type: page
 slug: big-win-tracker
 translationKey: "beef-big-win-tracker"
@@ -12,16 +12,16 @@ build:
   list: always
 ---
 
-## Consulta los mayores resultados registrados
+## Mayores premios individuales registrados
 
-Elige un feed compatible para ver los mayores pagos registrados durante las últimas 24 horas. La tabla obtiene los datos del proveedor y se actualiza periódicamente.
+El tracker muestra los mayores premios individuales registrados en seis juegos en vivo de Evolution durante las últimas 24 horas: Crazy Time, Funky Time, Ice Fishing, Lightning Storm, Dream Catcher y Monopoly Live.
+
+El importe es el mayor premio individual que la fuente registra para esa ronda. «Ganadores en la ronda» es el número total de ganadores de la ronda, no la cantidad de personas que recibieron el mayor premio individual. Los importes se muestran en EUR.
 
 ### Cobertura y limitaciones
 
-El tracker solo incluye los juegos y feeds que aparecen expresamente en el selector. No representa todos los casinos online, todas las tragamonedas ni todos los pagos de internet. Los importes conservan las unidades proporcionadas por la fuente; no se convierten divisas. Los datos que faltan no se completan ni se estiman.
+Los datos se cargan desde feeds JSON disponibles públicamente y se actualizan periódicamente. La cobertura se limita a los seis juegos indicados. Los valores que faltan no se estiman; puede haber retrasos o lagunas en los archivos de origen. Los resultados anteriores no predicen rondas futuras.
 
-Los resultados anteriores no predicen rondas futuras. Es una consulta histórica de datos, no una señal, estrategia ni predicción de ganancias.
+### Fuente de datos y licencia
 
-### Fuente de datos
-
-La visualización pública requiere un feed con derechos de redistribución y atribución de la fuente. Hasta que se configure, la herramienta mostrará claramente el estado de conexión y no presentará datos de ejemplo inventados.
+Los feeds proceden de CasinoDrop y se reutilizan bajo la licencia Creative Commons Atribución 4.0 (CC BY 4.0). Fuente: [CasinoDrop](https://casinodrop.com/). Licencia: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
