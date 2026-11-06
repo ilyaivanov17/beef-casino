@@ -16,8 +16,8 @@ bio: Corey Levitan cubre entretenimiento, gastronomía y juego en Las Vegas. Su 
   para Las Vegas Review-Journal; se incorporó a Casino.org en 2022.
 label: Las Vegas, noticias sobre juego, entretenimiento y periodismo de casinos
 social:
-  linkedin: https://www.linkedin.com/in/coreylevitan
-  website: https://corey-levitan-merklin.medium.com/
+  linkedin: ''
+  website: ''
   instagram: ''
   x: ''
 verified: true
@@ -31,29 +31,12 @@ article_review_status: editorial-review-pending
 build:
   render: always
   list: always
-medium: https://corey-levitan-merklin.medium.com/
 ---
 
-## Sobre Corey Levitan
+## Trabajo editorial en Beef Casino
 
-Corey Levitan cubre entretenimiento, gastronomía y juego en Las Vegas. Su trayectoria incluye seis años de trabajo informativo para Las Vegas Review-Journal; se incorporó a Casino.org en 2022.
+Corey Levitan colabora con la redacción de Beef Casino. Publica artículos propios sobre su especialidad, edita y revisa contenidos del portal y confirma las publicaciones que se le atribuyen antes de que se publiquen.
 
-### Áreas de especialidad
+### Artículos en Beef Casino
 
-Las Vegas, noticias sobre juego, entretenimiento y periodismo de casinos
-
-### Contexto del perfil
-Este perfil resume información profesional disponible públicamente. Las áreas indicadas describen la trayectoria profesional; no acreditan pruebas personales, resultados de juego ni una recomendación de ningún operador.
-
-Este perfil se incluye únicamente como referencia profesional pública. El editor ha confirmado que esta persona forma parte del equipo de colaboradores editoriales y ha autorizado la publicación de este perfil. Esta confirmación procede de Beef Casino y no constituye una auditoría independiente de credenciales. La condición de colaborador es una declaración del editor, no una auditoría independiente de credenciales. No implica el respaldo de los medios enlazados o antiguos empleadores ni la aprobación de este artículo concreto. Solo identificamos una revisión de página cuando constan el revisor y la fecha para esa página.
-### Cómo interpretar este perfil
-
-Al comparar juegos y ofertas de casino importan las condiciones completas, la versión concreta del juego y las reglas que aparecen para cada cuenta. Las comparativas editoriales deben distinguir los datos registrados de la interpretación y enlazar a páginas de detalle y fuentes primarias. Este perfil describe el ámbito profesional, pero no sustituye la lectura de las condiciones de una oferta concreta.
-
-### Perfiles profesionales públicos
-
-[LinkedIn](https://www.linkedin.com/in/coreylevitan) · [Medium](https://corey-levitan-merklin.medium.com/)
-
-| Puesto | Enfoque | Perfil público | Especialidad |
-| --- | --- | --- | --- |
-| Periodista y redactor sobre casinos | Las Vegas, noticias sobre juego, entretenimiento y periodismo de casinos | [LinkedIn](https://www.linkedin.com/in/coreylevitan) · [Medium](https://corey-levitan-merklin.medium.com/) | Las Vegas, noticias sobre juego, entretenimiento y periodismo de casinos |
+Los artículos que aparecen a continuación son contribuciones de Corey Levitan, confirmadas por el autor para su publicación.
