@@ -2,6 +2,7 @@
 title: "クラッシュゲーム入門：倍率、キャッシュアウト、公平性"
 description: "クラッシュゲームの仕組みを解説。上昇する倍率、クラッシュポイント、キャッシュアウト、Provably Fairの検証、戦略に関する誤解を紹介します。"
 seo_title: "クラッシュゲーム：倍率と公平性の確認方法 | Beef Casino"
+image_alt: "クラッシュゲームの上昇する倍率を表す、青と赤の抽象的なネオン光跡"
 type: page
 slug: crash-games
 author: corey-levitan
