@@ -996,3 +996,73 @@ footer.site-footer .footer-bottom p { color:#f1f2f4; }
 
 /* Keep specialist editorial guides discoverable in the footer, not the primary navigation. */
 .footer-grid h3.footer-subheading { margin-top: 24px; }
+
+/* RTP Explorer */
+.rtp-explorer-tool { margin-top:30px; }
+.rtp-explorer-heading { align-items:flex-end; }
+.rtp-explorer-stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:18px 0; }
+.rtp-stat-card { display:flex; flex-direction:column; gap:4px; min-width:0; padding:16px 18px; border:1px solid rgba(232,237,243,.10); border-radius:14px; background:linear-gradient(145deg,#20262e,#171b21); }
+.rtp-stat-card strong { color:#8cebb5; font-size:1.65rem; line-height:1; font-weight:950; font-variant-numeric:tabular-nums; }
+.rtp-stat-card span { color:#a8b4be; font-size:.7rem; line-height:1.45; }
+.rtp-filter-panel { padding:19px; border:1px solid rgba(232,237,243,.10); border-radius:17px; background:linear-gradient(145deg,#1b2028,#14181e); box-shadow:0 15px 42px rgba(0,0,0,.17); }
+.rtp-filter-panel label { display:block; margin:0 0 7px; color:#c8d0d8; font-size:.7rem; font-weight:850; }
+.rtp-filter-panel input,.rtp-filter-panel select { display:block; box-sizing:border-box; width:100%; min-width:0; min-height:43px; padding:0 11px; border:1px solid rgba(232,237,243,.13); border-radius:9px; outline:none; background:#10151b; color:#f1f2f4; font:inherit; font-size:.76rem; }
+.rtp-filter-panel input:focus,.rtp-filter-panel select:focus { border-color:#22cf7a; box-shadow:0 0 0 3px rgba(34,207,122,.10); }
+.rtp-filter-panel input::placeholder { color:#778491; }
+.rtp-filter-search { max-width:100%; }
+.rtp-filter-row { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:13px; margin-top:14px; }
+.rtp-filter-actions { display:flex; align-items:flex-end; min-height:63px; }
+.rtp-filter-actions button { min-height:42px; }
+.rtp-results-line { display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px 18px; margin-top:13px; color:#8997a3; font-size:.66rem; line-height:1.5; }
+.rtp-results-line [data-rtp-results] { color:#a7f0c3; font-weight:850; font-variant-numeric:tabular-nums; }
+.rtp-table-scroll { width:100%; margin-top:16px; overflow-x:auto; overscroll-behavior-x:contain; border:1px solid rgba(232,237,243,.11); border-radius:16px; background:#151a21; box-shadow:0 18px 50px rgba(0,0,0,.18); scrollbar-color:#394651 #151a21; }
+.rtp-data-table { width:100%; min-width:940px; border-collapse:separate; border-spacing:0; color:#d8dfe5; font-size:.74rem; }
+.rtp-data-table th,.rtp-data-table td { padding:13px 14px; border-right:1px solid rgba(232,237,243,.055); border-bottom:1px solid rgba(232,237,243,.075); text-align:left; vertical-align:top; }
+.rtp-data-table thead th { position:sticky; top:0; z-index:1; background:linear-gradient(180deg,#222a33,#1b222a); color:#f4f6f8; font-size:.68rem; font-weight:950; white-space:nowrap; }
+.rtp-data-table tbody tr:nth-child(even) td { background:rgba(255,255,255,.018); }
+.rtp-data-table tbody tr:last-child td { border-bottom:0; }
+.rtp-data-table tr>*:last-child { border-right:0; }
+.rtp-data-table tr[hidden] { display:none; }
+.rtp-game-cell { min-width:170px; max-width:230px; }
+.rtp-game-cell>a { color:#f2f5f7; font-size:.78rem; font-weight:900; line-height:1.4; }
+.rtp-game-cell>a:hover { color:#8cebb5; }
+.rtp-game-cell>small,.rtp-source-cell>small,.rtp-value-cell>small { display:block; margin-top:4px; color:#778592; font-size:.61rem; line-height:1.4; }
+.rtp-game-cell>small { margin-top:2px; }
+.rtp-value-cell { min-width:155px; }
+.rtp-value-cell>strong { color:#8ff0b8; font-size:.91rem; font-weight:950; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.rtp-variant-values { display:flex; flex-wrap:wrap; gap:5px; max-width:170px; }
+.rtp-variant-values span { padding:4px 6px; border:1px solid rgba(243,173,115,.22); border-radius:6px; background:rgba(243,173,115,.06); color:#f3c28f; font-size:.68rem; font-weight:850; font-variant-numeric:tabular-nums; }
+.rtp-no-value { color:#8996a1; font-size:.67rem; font-weight:750; }
+.rtp-status-badge { display:inline-flex; max-width:170px; padding:5px 8px; border:1px solid rgba(232,237,243,.10); border-radius:7px; font-size:.62rem; font-weight:800; line-height:1.35; }
+.rtp-status-confirmed { border-color:rgba(34,207,122,.25); background:rgba(34,207,122,.075); color:#8cebb5; }
+.rtp-status-operator { border-color:rgba(93,170,235,.22); background:rgba(93,170,235,.07); color:#a9d4fa; }
+.rtp-status-multiple { border-color:rgba(243,173,115,.25); background:rgba(243,173,115,.07); color:#f3c28f; }
+.rtp-status-unpublished { border-color:rgba(232,237,243,.10); background:rgba(255,255,255,.025); color:#9aa6b1; }
+.rtp-status-review { border-color:rgba(239,117,117,.22); background:rgba(239,117,117,.065); color:#f0a4a4; }
+.rtp-source-cell { min-width:130px; }
+.rtp-source-cell>a,.rtp-source-cell small a { color:#65dda0; font-size:.66rem; font-weight:850; white-space:nowrap; }
+.rtp-source-cell>a:hover,.rtp-source-cell small a:hover { color:#fff; }
+.rtp-detail { margin-top:8px; }
+.rtp-detail summary { display:inline-flex; align-items:center; color:#8cebb5; font-size:.62rem; font-weight:800; cursor:pointer; }
+.rtp-detail p { max-width:330px; margin:6px 0 0; color:#98a5b0; font-size:.65rem; line-height:1.6; text-align:left; }
+.rtp-empty-state { margin-top:13px; padding:24px 16px; border:1px dashed rgba(232,237,243,.15); border-radius:12px; color:#9eabb5; text-align:center; font-size:.78rem; }
+.rtp-explorer-footnote { margin-top:15px; }
+@media(max-width:760px) {
+  .rtp-explorer-stats { grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+  .rtp-stat-card { padding:13px 11px; }
+  .rtp-stat-card strong { font-size:1.4rem; }
+  .rtp-stat-card span { font-size:.62rem; }
+  .rtp-filter-row { grid-template-columns:repeat(2,minmax(0,1fr)); gap:11px; }
+  .rtp-filter-actions { min-height:0; align-items:center; }
+  .rtp-results-line { flex-direction:column; gap:4px; }
+}
+@media(max-width:480px) {
+  .rtp-explorer-stats { grid-template-columns:1fr; }
+  .rtp-stat-card { flex-direction:row; align-items:center; gap:12px; }
+  .rtp-stat-card strong { min-width:42px; font-size:1.35rem; }
+  .rtp-filter-panel { padding:13px; }
+  .rtp-filter-row { grid-template-columns:1fr 1fr; }
+  .rtp-filter-panel label { font-size:.64rem; }
+  .rtp-filter-panel input,.rtp-filter-panel select { padding-inline:8px; font-size:.7rem; }
+  .rtp-filter-actions { grid-column:1/-1; }
+}
