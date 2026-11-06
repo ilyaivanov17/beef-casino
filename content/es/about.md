@@ -78,7 +78,7 @@ Para consultar la identidad del operador y las condiciones vigentes enlazamos lo
 
 ## Autores y aportación editorial
 
-Los perfiles profesionales públicos incluidos describen áreas temáticas y enlazan a fuentes profesionales públicas. Su inclusión no acredita una relación actual con Beef Casino, una colaboración ni la revisión de una página concreta. No afirmamos haber realizado una prueba con dinero real si no existe un resultado documentado. Los datos técnicos, las valoraciones editoriales y las opiniones de jugadores deben distinguirse.
+En los perfiles identificados expresamente como colaboradores editoriales de Beef Casino, el editor registra una declaración de colaboración y el permiso de publicación. Es una declaración interna del editor, no una auditoría independiente de credenciales. Los enlaces a perfiles profesionales públicos documentan la trayectoria y los trabajos publicados; no implican el respaldo de los medios enlazados ni de antiguos empleadores. La firma identifica al colaborador asignado, pero solo afirmamos una revisión experta de una página cuando constan el revisor y la fecha de esa página concreta. No declaramos pruebas con dinero real sin un registro fechado y reproducible.
 
 ## Divulgación de afiliación
 
@@ -94,7 +94,7 @@ Páginas relacionadas: [perfiles de autor]({{< relref "about" >}}), [FAQ]({{< re
 
 ## Nota sobre los perfiles públicos
 
-Los perfiles siguientes se incluyen únicamente como referencias profesionales públicas. No se ha confirmado de forma independiente la relación actual de estas personas con Beef Casino ni el permiso para publicar estas biografías. Su inclusión no implica autoría, respaldo ni revisión de ninguna página de Beef Casino.
+Los perfiles identificados expresamente como colaboradores del proyecto se publican sobre la base de una declaración del editor y de un permiso registrado. Los demás perfiles son únicamente referencias profesionales públicas. Ninguno de estos estados implica el respaldo de publicaciones externas ni la aprobación de todos los artículos individuales.
 
 ## Arthur Mustoe
 
