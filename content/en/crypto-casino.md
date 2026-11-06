@@ -42,7 +42,7 @@ A statement such as “USDT accepted” is incomplete unless the supported netwo
 | Conversion | Is the account credited in crypto, USDT or euros? Which rate and timestamp apply? |
 | Minimum amount | Are there minimums, maximums and confirmation requirements? |
 
-Once confirmed, crypto transactions generally cannot be reversed in the same way as a card chargeback or ordinary bank transfer. A transfer to the wrong address or an unsupported network may be unrecoverable. The German consumer advice centre explains these issues, fees and custody risks in its guide to [crypto-asset risks](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354).
+Once confirmed, crypto transactions generally cannot be reversed in the same way as a card chargeback or ordinary bank transfer. A transfer to the wrong address or an unsupported network may be unrecoverable. The German consumer advice centre explains these issues, fees and custody risks in its guide to crypto-asset risks.
 
 ## Exchange rates can change the credited amount
 
@@ -60,7 +60,7 @@ Be cautious with claims such as “no verification” or “fully anonymous” u
 
 Whether a gambling offer is authorised in Germany is not decided by whether it accepts Bitcoin, Ether or USDT. The relevant factors include the operator, exact domain, type of gambling and required authorisation.
 
-The [official GGL whitelist](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) lists authorised providers by category and supervisory authority. Check the exact website and the relevant game category in the current version. A foreign licence, crypto-payment logo or positive social-media post does not replace that check. In other countries, use the regulator for your location.
+The official GGL whitelist lists authorised providers by category and supervisory authority. Check the exact website and the relevant game category in the current version. A foreign licence, crypto-payment logo or positive social-media post does not replace that check. In other countries, use the regulator for your location.
 
 ## Before making a decision
 
@@ -71,7 +71,7 @@ The [official GGL whitelist](https://gluecksspiel-behoerde.de/de/fuer-spielende/
 - Are identity checks, withdrawal limits and processing stages explained?
 - Does the platform avoid asking for seed phrases, private keys or one-time codes?
 
-If important details are missing, do not proceed until they are clarified. The consumer advice centre also warns about price volatility, possible total loss, hacking, phishing and limited recovery options for crypto-assets. Read its [guide to crypto-asset risks](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354).
+If important details are missing, do not proceed until they are clarified. The consumer advice centre also warns about price volatility, possible total loss, hacking, phishing and limited recovery options for crypto-assets. Read its guide to crypto-asset risks.
 
 ## The takeaway: understand the transfer before assessing the offer
 
@@ -79,12 +79,8 @@ Crypto payments combine several technical steps. Network, address, fees and exch
 
 Online gambling carries a risk of financial loss. Crypto-assets add technical and price risks. This guide is not legal advice and does not replace current operator terms. For more background, see [payment methods]({{< relref "payments" >}}), [legal information]({{< relref "legal" >}}) and [responsible gambling]({{< relref "responsible-gaming" >}}).
 
-**Sources:** [GGL – Whitelist of authorised gambling providers](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) · [Verbraucherzentrale – Crypto-asset risks](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354).
-## Consumer sources and review limits
+**Sources:** GGL – Whitelist of authorised gambling providers · Verbraucherzentrale – Crypto-asset risks.
 
-The German consumer organisation [Verbraucherzentrale’s guide to crypto-asset risks](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354) discusses possible network and exchange fees, wallet and seed-phrase risks, and why confirmed blockchain transactions can be difficult to reverse. It is general consumer guidance about crypto-assets, not an audit of any casino payment service.
+## More from Beef Casino
 
-German gambling authorisation is a separate question. The [official GGL whitelist](https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist) is the relevant starting point for checking an operator and its authorised gambling category. A listing does not establish which coins or networks the operator accepts or whether its payment processing is secure.
-
-**Review limit:** No wallet was connected to a casino and no cryptocurrency deposit or withdrawal was performed for this guide. Claims about a specific operator must be checked against its current payment terms, supported networks and actual transaction records.
-
+Continue with our guides to [payment methods]({{< relref "payments" >}}), [account security]({{< relref "account-help" >}}) and [legal information]({{< relref "legal" >}}).
