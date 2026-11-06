@@ -48,31 +48,12 @@
         <div class="author-detail-columns">
           <div><h2>{{ partial "t.html" "about_author" }}</h2><div class="prose prose-invert"><p>{{ $author.bio }}</p>{{ .Content }}</div></div>
           <aside class="author-detail-aside"><h2>{{ partial "t.html" "editorial_focus" }}</h2><p>{{ $author.label }}</p><div class="author-detail-social">
-            {{ with $author.social.linkedin }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer"><span>in</span>{{ partial "t.html" "social_linkedin" }}</a>{{ end }}
+            {{ with $author.social.linkedin }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer"><span>in</span>LinkedIn</a>{{ end }}
+            {{ with $author.social.medium }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer"><span>↗</span>Medium</a>{{ end }}
+            {{ with $author.social.muckrack }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer"><span>↗</span>Muck Rack</a>{{ end }}
             {{ with $author.social.website }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer"><span>↗</span>{{ partial "t.html" "social_website" }}</a>{{ end }}
           </div></aside>
         </div>
-      </div>
-    </section>
-    <section class="author-source-record glass rounded-xl p-5 mt-6" aria-label="Professional profiles and social links">
-      <h2 class="text-lg font-bold text-white mb-3">{{ if eq .Site.Language.Lang "de" }}Profile und soziale Netzwerke{{ else if eq .Site.Language.Lang "pl" }}Profile i media społecznościowe{{ else if eq .Site.Language.Lang "es" }}Perfiles y redes sociales{{ else if eq .Site.Language.Lang "pt" }}Perfis e redes sociais{{ else if eq .Site.Language.Lang "ja" }}プロフィール・ソーシャルネットワーク{{ else }}Profiles and social networks{{ end }}</h2>
-      <div class="flex flex-wrap gap-3 text-sm">
-        {{ if eq $authorSlug "corey-levitan" }}
-          <a class="underline text-emerald-300" href="https://www.casino.org/news/author/corey-levitan/" target="_blank" rel="noopener noreferrer">Casino.org</a>
-          <a class="underline text-emerald-300" href="https://www.linkedin.com/in/coreylevitan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a class="underline text-emerald-300" href="https://corey-levitan-merklin.medium.com/" target="_blank" rel="noopener noreferrer">Medium</a>
-        {{ else if eq $authorSlug "dominic-field" }}
-          <a class="underline text-emerald-300" href="https://www.dominicfield.com/" target="_blank" rel="noopener noreferrer">DominicField.com</a>
-          <a class="underline text-emerald-300" href="https://www.dominicfield.com/showcase/" target="_blank" rel="noopener noreferrer">{{ if eq .Site.Language.Lang "de" }}Arbeitsproben{{ else if eq .Site.Language.Lang "pl" }}Przykładowe publikacje{{ else if eq .Site.Language.Lang "es" }}Trabajos publicados{{ else if eq .Site.Language.Lang "pt" }}Trabalhos publicados{{ else if eq .Site.Language.Lang "ja" }}執筆サンプル{{ else }}Published work{{ end }}</a>
-          <a class="underline text-emerald-300" href="https://muckrack.com/dominic-field" target="_blank" rel="noopener noreferrer">Muck Rack</a>
-          <a class="underline text-emerald-300" href="https://medium.com/@glowingwolf3930" target="_blank" rel="noopener noreferrer">Medium</a>
-          <a class="underline text-emerald-300" href="https://substack.com/@dominicfield1" target="_blank" rel="noopener noreferrer">Substack</a>
-          <a class="underline text-emerald-300" href="https://cleobetraslots.wordpress.com/" target="_blank" rel="noopener noreferrer">WordPress</a>
-        {{ else if eq $authorSlug "dan-michalski" }}
-          <a class="underline text-emerald-300" href="https://www.linkedin.com/in/danmichalski" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a class="underline text-emerald-300" href="https://muckrack.com/dan-michalski" target="_blank" rel="noopener noreferrer">Muck Rack</a>
-          <a class="underline text-emerald-300" href="https://medium.com/@Michalski_Dan" target="_blank" rel="noopener noreferrer">Medium</a>
-        {{ end }}
       </div>
     </section>
     {{ $topicAssignments := dict
