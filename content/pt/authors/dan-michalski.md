@@ -18,7 +18,6 @@ label: Setor do jogo, media de casinos, análise editorial e tecnologia
 social:
   linkedin: https://www.linkedin.com/in/danmichalski
   muckrack: https://muckrack.com/dan-michalski
-  medium: https://medium.com/@Michalski_Dan
   instagram: ''
   x: ''
 verified: true
