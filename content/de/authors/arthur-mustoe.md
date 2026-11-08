@@ -8,7 +8,7 @@ slug: arthur-mustoe
 aliases:
 - /authors/author-4/
 date: '2026-09-27'
-lastmod: '2026-11-02'
+lastmod: '2026-11-08'
 author_id: author-4
 role: Senior Content Writer • iGaming und Casino
 photo: images/arthur_mustoe.jpg
@@ -19,6 +19,7 @@ label: Casino- und Slot-Tests, Spielregeln, Anbieterinformationen und Compliance
 social:
   linkedin: https://uk.linkedin.com/in/arthur-mustoe-6051a477
   website: https://casinoreviews.com/
+  quora: https://de.quora.com/profile/Arthur-Mustoe
   instagram: ''
   x: ''
 verified: true
@@ -59,3 +60,8 @@ Bei Casino- und Bonusinformationen zählen die vollständigen Bedingungen, die k
 | Rolle | Schwerpunkt | Öffentliches Profil | Fachgebiet |
 | --- | --- | --- | --- |
 | Senior Content Writer • iGaming und Casino | Casino- und Slot-Tests, Spielregeln, Anbieterinformationen und Compliance-orientierte Inhalte | [LinkedIn](https://uk.linkedin.com/in/arthur-mustoe-6051a477) · [CasinoReviews.com](https://casinoreviews.com/) | Casino- und Slot-Tests, Spielregeln, Anbieterinformationen und Compliance-orientierte Inhalte |
+
+
+### Fachbeitrag auf Quora
+
+Eine deutschsprachige Einordnung der Kennzahlen hat Arthur Mustoe auch auf Quora veröffentlicht: [RTP und Volatilität bei Spielautomaten: die Unterschiede erklärt](https://de.quora.com/Was-sagt-der-RTP-Wert-bei-Spielautomaten-wirklich-aus/answer/Arthur-Mustoe).
