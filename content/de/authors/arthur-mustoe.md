@@ -64,4 +64,4 @@ Bei Casino- und Bonusinformationen zählen die vollständigen Bedingungen, die k
 
 ### Fachbeitrag auf Quora
 
-Eine deutschsprachige Einordnung der Kennzahlen hat Arthur Mustoe auch auf Quora veröffentlicht: [RTP und Volatilität bei Spielautomaten: die Unterschiede erklärt](https://de.quora.com/Was-sagt-der-RTP-Wert-bei-Spielautomaten-wirklich-aus/answer/Arthur-Mustoe).
+Eine deutschsprachige Einordnung der Kennzahlen hat Arthur Mustoe auch auf Quora veröffentlicht: [RTP und Volatilität bei Spielautomaten: die Unterschiede erklärt](https://qr.ae/pF3NZT).
