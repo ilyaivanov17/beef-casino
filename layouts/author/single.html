@@ -52,6 +52,7 @@
             {{ with $author.social.medium }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer"><span>↗</span>Medium</a>{{ end }}
             {{ with $author.social.muckrack }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer"><span>↗</span>Muck Rack</a>{{ end }}
             {{ with $author.social.website }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer"><span>↗</span>{{ partial "t.html" "social_website" }}</a>{{ end }}
+            {{ with $author.social.quora }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer"><span>Q</span>{{ if eq $.Site.Language.Lang "de" }}Quora-Profil von {{ $author.name }}{{ else if eq $.Site.Language.Lang "pl" }}Profil {{ $author.name }} na Quora{{ else if eq $.Site.Language.Lang "es" }}Perfil de {{ $author.name }} en Quora{{ else if eq $.Site.Language.Lang "pt" }}Perfil de {{ $author.name }} no Quora{{ else if eq $.Site.Language.Lang "ja" }}{{ $author.name }}のQuoraプロフィール{{ else }}{{ $author.name }} on Quora{{ end }}</a>{{ end }}
           </div></aside>
         </div>
       </div>
