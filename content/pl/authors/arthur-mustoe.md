@@ -8,7 +8,7 @@ slug: arthur-mustoe
 aliases:
 - /pl/authors/author-4/
 date: '2026-09-27'
-lastmod: '2026-11-02'
+lastmod: '2026-11-08'
 author_id: author-4
 role: Starszy autor treści • iGaming i kasyna
 photo: images/arthur_mustoe.jpg
@@ -19,6 +19,7 @@ label: Recenzje kasyn i slotów, zasady gier, informacje o dostawcach i treści 
 social:
   linkedin: https://uk.linkedin.com/in/arthur-mustoe-6051a477
   website: https://casinoreviews.com/
+  quora: https://de.quora.com/profile/Arthur-Mustoe
   instagram: ''
   x: ''
 verified: true
