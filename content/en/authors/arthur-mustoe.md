@@ -8,7 +8,7 @@ slug: arthur-mustoe
 aliases:
 - /en/authors/author-4/
 date: '2026-09-27'
-lastmod: '2026-11-02'
+lastmod: '2026-11-08'
 author_id: author-4
 role: Senior Content Writer • iGaming and casino
 photo: images/arthur_mustoe.jpg
@@ -18,6 +18,7 @@ label: Casino and slot reviews, game rules, provider information and compliance-
 social:
   linkedin: https://uk.linkedin.com/in/arthur-mustoe-6051a477
   website: https://casinoreviews.com/
+  quora: https://de.quora.com/profile/Arthur-Mustoe
   instagram: ''
   x: ''
 verified: true
