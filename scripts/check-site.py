@@ -174,6 +174,13 @@ def main():
         for placeholder in UNRESOLVED_PUBLIC_PLACEHOLDERS:
             if re.search(placeholder, source_text, flags=re.IGNORECASE):
                 errors.append(f"{path}: unresolved public-facing placeholder: {placeholder}")
+        # All editorial mail links must resolve to the single official site contact.
+        for mailto_address in re.findall(r"mailto:([^\\s\\\"'<>\\)]+)", source_text, flags=re.IGNORECASE):
+            normalized_mailto = mailto_address.split("?", 1)[0].strip().lower()
+            if normalized_mailto != PRIMARY_EDITORIAL_EMAIL:
+                errors.append(
+                    f"{path}: non-primary editorial mailto address {normalized_mailto}; use {PRIMARY_EDITORIAL_EMAIL}"
+                )
 
         # Validate every local screenshot reference against Hugo's static directory.
         screenshots = fm.get("screenshots", [])
