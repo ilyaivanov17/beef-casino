@@ -314,6 +314,13 @@ def main():
         if not editorial.get("score") or not reviews_data.get("sources"):
             errors.append("showExternalRatings=true requires a documented score and at least one source in data/site/reviews.yaml")
 
+    # Keep quicklink card label/description text separate for screen readers and search text extraction.
+    quicklink_template = os.path.join(root, "layouts", "_default", "index.html")
+    if os.path.exists(quicklink_template):
+        quicklink_text = open(quicklink_template, encoding="utf-8").read()
+        if "</strong><small>" in quicklink_text:
+            errors.append("layouts/_default/index.html: quicklink label and description must have a whitespace separator")
+
     for path in glob.glob(os.path.join(root, "layouts", "**", "*.html"), recursive=True):
         text = open(path, encoding="utf-8").read()
         for marker in HARDCODED_TEMPLATE_MARKERS:
