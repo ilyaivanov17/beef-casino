@@ -175,7 +175,7 @@ def main():
             if re.search(placeholder, source_text, flags=re.IGNORECASE):
                 errors.append(f"{path}: unresolved public-facing placeholder: {placeholder}")
         # All editorial mail links must resolve to the single official site contact.
-        for mailto_address in re.findall(r"mailto:([^\\s\\\"'<>\\)]+)", source_text, flags=re.IGNORECASE):
+        for mailto_address in re.findall(r"""mailto:([^\"'\\s)>]+)""", source_text, flags=re.IGNORECASE):
             normalized_mailto = mailto_address.split("?", 1)[0].strip().lower()
             if normalized_mailto != PRIMARY_EDITORIAL_EMAIL:
                 errors.append(
