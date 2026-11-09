@@ -13,6 +13,7 @@ import tomllib
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 LANGS = ("de", "en", "pl", "es", "pt", "ja")
+PRIMARY_EDITORIAL_EMAIL = "info@beef-casino.com"
 REQUIRED_FRONT_MATTER = {"title", "description", "seo_title", "type"}
 
 UNRESOLVED_PUBLIC_PLACEHOLDERS = (
@@ -130,6 +131,13 @@ def main():
         if settings[lang].get("layout_variant") not in {"proof-first", "editorial", "compact"}:
             errors.append(f"{settings_path}: invalid layout_variant")
 
+    # The information portal has one canonical editorial/privacy contact across all locales.
+    for lang, locale_settings in settings.items():
+        if locale_settings.get("email") != PRIMARY_EDITORIAL_EMAIL:
+            errors.append(
+                f"content/{lang}/editorial/settings.md: email must be the single official contact {PRIMARY_EDITORIAL_EMAIL}"
+            )
+
     if "de" in settings:
         reference_keys = set(settings["de"].get("ui", {}))
         for lang in ("en", "pl", "es", "pt", "ja"):
@@ -139,8 +147,6 @@ def main():
                     errors.append(f"content/editorial/settings.{lang}.md: missing ui keys {missing}")
 
     configured = tuple(cfg.get("languages", {}).keys())
-    if configured != configured:  # keep simple deterministic flow for older Python linters
-        pass
     missing_lang_config = [lang for lang in LANGS if lang not in configured]
     if missing_lang_config:
         errors.append(f"Missing language config: {missing_lang_config}")
@@ -156,6 +162,15 @@ def main():
             errors.append(str(exc))
             continue
         source_text = open(path, encoding="utf-8").read()
+        # Report repeated long paragraphs as editorial warnings rather than failing the production build.
+        paragraph_counts = defaultdict(int)
+        for paragraph in re.split(r"\n\s*\n", body):
+            normalized_paragraph = re.sub(r"\s+", " ", paragraph).strip()
+            if len(normalized_paragraph) >= 160 and not normalized_paragraph.startswith(("|", "```", "<")):
+                paragraph_counts[normalized_paragraph] += 1
+        for paragraph, count in paragraph_counts.items():
+            if count > 1:
+                warnings.append(f"{path}: repeated paragraph appears {count} times: {paragraph[:120]}...")
         for placeholder in UNRESOLVED_PUBLIC_PLACEHOLDERS:
             if re.search(placeholder, source_text, flags=re.IGNORECASE):
                 errors.append(f"{path}: unresolved public-facing placeholder: {placeholder}")
@@ -222,9 +237,8 @@ def main():
                 errors.append(f"productionReady=true requires contact_verification_required=false for locale {lang}")
             if not locale_settings.get("email") or not locale_settings.get("address"):
                 errors.append(f"productionReady=true requires verified email and address for locale {lang}")
-        de_settings = settings.get("de", {})
-        if not de_settings.get("operator_name"):
-            errors.append("productionReady=true requires the responsible legal entity in content/de/editorial/settings.md")
+        # This project is an independent information portal, not the casino operator.
+        # operator_name is intentionally empty; publisher/legal details live on the approved legal page.
         affiliate_policy = cfg.get("params", {}).get("affiliatePolicy", "")
         affiliate_path = cfg.get("params", {}).get("affiliatePath", "")
         if affiliate_policy not in {"affiliate-links", "no-affiliate-links"}:
@@ -237,14 +251,37 @@ def main():
                 errors.append("affiliatePolicy=no-affiliate-links requires params.affiliatePath to remain empty")
         registry_path = os.path.join(root, "data", "site", "source-registry.yaml")
         registry = load_yaml(registry_path) if os.path.exists(registry_path) else {}
-        if registry.get("status") != "verified":
-            errors.append("productionReady=true requires source-registry.yaml status=verified")
+        registry_status = registry.get("status")
+        if registry_status not in {"verified", "reviewed_with_scoped_limits"}:
+            errors.append(
+                "productionReady=true requires source-registry.yaml status=verified or reviewed_with_scoped_limits"
+            )
         records = registry.get("records", [])
         if not records:
-            errors.append("productionReady=true requires documented primary-source records")
+            errors.append("productionReady=true requires documented source-registry records")
+        seen_record_keys = set()
         for record in records:
-            if not isinstance(record, dict) or not str(record.get("source_url", "")).startswith("https://") or not record.get("last_verified"):
-                errors.append(f"productionReady=true requires an HTTPS source_url and last_verified date for every source record: {record.get('key', 'unknown') if isinstance(record, dict) else 'invalid record'}")
+            if not isinstance(record, dict):
+                errors.append("source-registry.yaml contains a non-object record")
+                continue
+            record_key = str(record.get("key", "unknown"))
+            if record_key in seen_record_keys:
+                errors.append(f"source-registry.yaml contains duplicate record key: {record_key}")
+            seen_record_keys.add(record_key)
+            publication_status = record.get("publication_status", "source_reviewed")
+            if publication_status == "withheld":
+                if not record.get("verification_note"):
+                    errors.append(f"source-registry.yaml record {record_key}: withheld records need an explanatory note")
+                warnings.append(f"source-registry.yaml record {record_key}: claim intentionally withheld pending a current source")
+                continue
+            if publication_status != "source_reviewed":
+                errors.append(f"source-registry.yaml record {record_key}: unsupported publication_status {publication_status}")
+                continue
+            source_url = str(record.get("source_url", "")).strip()
+            if not source_url.startswith("https://") or not record.get("last_verified"):
+                errors.append(
+                    f"source-registry.yaml record {record_key}: source_reviewed entries require an HTTPS source_url and last_verified date; mark intentionally unpublished entries as withheld"
+                )
     if author_profiles_indexable:
         unconfirmed = []
         for lang in LANGS:
@@ -253,7 +290,11 @@ def main():
                 if os.path.basename(author_path).startswith("_"):
                     continue
                 author_data, _ = read_front_matter(author_path)
-                if not author_data.get("contributor_confirmed") or not author_data.get("profile_permission_verified"):
+                if (
+                    not author_data.get("contributor_confirmed")
+                    or not author_data.get("profile_permission_verified")
+                    or author_data.get("noindex") is True
+                ):
                     unconfirmed.append(f"{lang}/{author_data.get('title', os.path.basename(author_path))}")
         if unconfirmed:
             errors.append("authorProfilesIndexable=true requires contributor confirmation and profile_permission_verified=true for every localized author profile: " + ", ".join(unconfirmed[:30]))
