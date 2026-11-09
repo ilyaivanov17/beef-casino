@@ -10,7 +10,7 @@ for tool in python3 hugo; do
   fi
 done
 
-echo skip
+python3 scripts/check-site.py
 python3 scripts/check-slot-profiles.py
 python3 scripts/check-slot-comparison.py
 python3 scripts/check-bonuses.py
@@ -21,5 +21,6 @@ python3 scripts/check-locales.py
 # Build into the same public/ directory Cloudflare Pages publishes.
 hugo --cleanDestinationDir --minify --environment production --printPathWarnings
 python3 scripts/check-sitemap.py
+python3 scripts/check-generated-seo.py
 ./scripts/check-public-output.sh public
 printf '\nOK: all checks passed and the production output is ready in ./public/\n'
