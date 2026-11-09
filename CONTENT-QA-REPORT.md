@@ -53,3 +53,8 @@ Before a page or data point is treated as publication-ready:
 5. Record reviewer, date, scope and unresolved issues.
 
 Do not infer publication approval from automated checks, the presence of an author field, a source link alone, or an updated `lastmod` date.
+
+
+## CI infrastructure note — 2026-11-09
+
+The latest workflow run for the readiness-check branch (`42589702310`) failed before any workflow step was started: GitHub reported `runner_id: 0` and an empty step list. This is a GitHub-hosted runner provisioning failure, not a reported Python, Hugo, content or SEO-check failure. The code-level result remains unverified until GitHub provisions a runner and the full job executes.
