@@ -1,6 +1,12 @@
 # Beef Casino — content QA status
 
-Last reconciled: 2026-11-05
+Last reconciled: 2026-11-09
+
+## Owner-confirmed production status — 2026-11-09
+
+The site owner confirms that Beef Casino is a live production website, the legal-document package has been submitted and approved, `info@beef-casino.com` is the single official editorial/privacy contact across all locales, and all listed authors are members of the editorial team who approve and correct their assigned copy before publication. This owner confirmation supersedes older operational notes that described the publisher contact, legal package or author affiliation as awaiting approval. It does not turn the separate operator's customer-support mailbox into an editorial contact.
+
+The source register is maintained with explicit scope limits. A source gap for an offer, payment detail or market-specific claim must keep that individual claim withheld; it must not cause the entire production build to be labelled unverified when the page correctly omits the unsupported claim. Automated checks validate the publishing controls and source-record state; they do not replace author approval or legal review.
 
 ## Scope and current state
 
@@ -17,7 +23,7 @@ Last reconciled: 2026-11-05
 - The comparison table exposes RTP evidence status and its review date in static HTML as well as in the interactive table.
 - Stake ranges are displayed only when the source-backed currency is explicit. The automated comparison check rejects ranges without either a verified currency and source date or an explicit currency-unverified status.
 - File presence and valid front matter do not establish factual accuracy, translation quality, author approval or publication readiness.
-- Expert-guide content retains `editorial-review-pending` status where specified. Native-language review is still required.
+- Page-level `editorial-review-pending` metadata remains only where the individual page has not yet had its approval recorded in front matter. The site's author approval process is owner-confirmed; structural CI checks do not infer or fabricate that approval.
 - The editorial verification checklist is a review aid, not evidence that underlying claims have been checked against primary sources.
 - Version-, jurisdiction-, account- and operator-dependent RTP, bonus, legal and payment details require current source verification.
 
