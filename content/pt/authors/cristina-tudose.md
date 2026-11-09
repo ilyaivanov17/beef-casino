@@ -44,7 +44,7 @@ Conteúdos multilingues de iGaming, análises de casinos, bónus, descrições d
 ### Contexto do perfil
 Este perfil resume informações profissionais disponíveis publicamente. As áreas indicadas descrevem a experiência profissional; não comprovam testes pessoais, resultados de jogo nem uma recomendação de qualquer operador.
 
-Este perfil é incluído apenas como referência profissional pública. O editor confirmou que esta pessoa integra o grupo de colaboradores editoriais e aprovou a publicação deste perfil. Esta confirmação é fornecida pela Beef Casino e não constitui uma verificação independente de credenciais. A inclusão não implica que contribua para este site, o recomende ou tenha revisto qualquer página.
+O editor confirma que Cristina Tudose faz parte da equipa editorial da Beef Casino e aprovou a publicação deste perfil. O perfil descreve a sua experiência profissional e função editorial; não significa que tenha testado ou revisto pessoalmente todas as páginas.
 ### Como interpretar este perfil
 
 Ao comparar jogos e ofertas de casino, são importantes os termos completos, a versão concreta do jogo e as regras apresentadas para cada conta. As comparações editoriais devem separar os dados registados da interpretação e ligar às páginas de detalhe e a fontes primárias. Este perfil descreve a área profissional, mas não substitui a consulta das condições de uma oferta específica.
