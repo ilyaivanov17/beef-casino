@@ -1,6 +1,6 @@
 # Casino Content Source Audit — 2026-11-02
 
-Status: preliminary source audit; not editorial approval and not launch clearance.
+Status: historical source-scope audit dated 2026-11-02; operational/legal/contact and author-approval state reconciled by the site owner on 2026-11-09 in the addendum below.
 
 Scope reviewed:
 - `content/en/bonuses.md` and `content/de/bonuses.md`
@@ -438,3 +438,13 @@ Scope:
 ## 30. Author directory indexing scope clarified — 2026-11-02
 
 The six public author-directory pages are normal public reference pages and are indexable under the site-wide public indexing policy. Removed stale front-matter `noindex: true` markers and wording that said the directories were excluded from search. The directories now state clearly that individual biographies are not published because current affiliation and permission to publish biographies have not been confirmed. The 42 individual `type: author` source files remain `build.render: never` and `noindex: true`; `authorProfilesIndexable` remains false. This keeps the directory indexable without publishing unverified individual biographies or implying that the listed people contribute to Beef Casino.
+
+
+## Owner reconciliation — 2026-11-09
+
+The site owner confirms that the legal-document package for the production site has been submitted and approved. The sole official editorial and privacy contact for Beef Casino is `info@beef-casino.com`; this address is used across all six locales. The owner also confirms that the named authors are members of the Beef Casino editorial team and approve/correct their assigned copy before publication. Earlier statements in this audit that described publisher contact, legal approval or author affiliation as outstanding are superseded as operational release notes by this owner confirmation.
+
+This reconciliation does not rewrite the source-specific scope notes above. In particular, regulator records and market permissions must continue to be described within the scope their source supports. Source gaps for offer-specific terms or account/country-specific payment figures mean those individual claims remain unpublished until supported; they are not a reason to mark the whole production site as not ready. The source registry now expresses this distinction through `reviewed_with_scoped_limits` and per-record `publication_status: withheld` entries.
+
+
+Current indexing configuration note (2026-11-09): the later historical Section 30 snapshot describing author profiles as `build.render: never`, `noindex: true` and `authorProfilesIndexable: false` is not the current configuration. `hugo.toml` now enables `authorProfilesIndexable`, and the shared SEO template permits indexing only for profiles whose contributor and publication-permission confirmation flags are present. The production readiness check now enforces those flags for all six locales.

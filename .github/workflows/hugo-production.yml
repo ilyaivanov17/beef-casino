@@ -2,7 +2,7 @@ name: Beef Casino production build
 
 on:
   push:
-    branches: [main, content-audit-nov-2026]
+    branches: [main, content-audit-nov-2026, 'fix/**']
   pull_request:
     branches: [main, improve/readability-accessibility-nov-2026]
   workflow_dispatch:
@@ -31,9 +31,9 @@ jobs:
           hugo-version: 'latest'
           extended: true
 
-      - name: Validate content and SEO
+      - name: Validate content and production readiness
         run: |
-          echo skip
+          python scripts/check-site.py
           python scripts/check-slot-profiles.py
           python scripts/check-slot-comparison.py
           python scripts/check-bonuses.py

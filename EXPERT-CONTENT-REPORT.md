@@ -1,6 +1,6 @@
 # Beef Casino — editorial and publishing work log
 
-_Last updated: 6 November 2026_
+_Last updated: 9 November 2026_
 
 ## Editorial content
 
@@ -39,3 +39,10 @@ The Cloudflare Pages preview for the latest commit was not available during veri
 - All 18 contributor-profile files were fetched and checked for external URLs; none remain.
 - The author-page card was checked in the template: it has the original Medium URL, the article title and one localized description, with no extra call-to-action label.
 - The six full-text translated copies created during an earlier drafting attempt were removed. Only the Medium link card remains.
+
+
+## Production status reconciliation — 9 November 2026
+
+The site owner confirms that `https://beef.slot-reviews.com/` is the live production website. The earlier deployment-verification note above is a historical snapshot from 6 November and should not be read as the current site launch status. It remains important not to claim that a particular Git commit is deployed unless the public HTML is checked against that commit.
+
+The official editorial/privacy contact is `info@beef-casino.com` in all six locales. The owner confirms the legal-document package is approved and that the named authors are project contributors who approve/correct their assigned copy. Individual author profiles are eligible for indexing under the current Hugo setting only where their confirmation fields are present.
