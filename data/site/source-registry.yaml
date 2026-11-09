@@ -1,4 +1,5 @@
-status: pending_verification
+# The source register is reviewed with explicit scope limits; items marked withheld are not used for public claims.
+status: reviewed_with_scoped_limits
 records:
 - key: operator_identity
   description: Operator identity, registration, licence reference and official domain as stated by the casino operator
@@ -11,7 +12,7 @@ records:
   source_url: 'https://authorisation.mga.org.mt/verification.aspx?company=726b906b-4fe8-4cf9-9294-0a6a8a808d90&details=1&lang=EN'
   source_type: regulator_primary_with_owner_confirmed_publisher_claim
   last_verified: '2026-11-02'
-  verification_note: 'The site owner confirms Beef Gaming plc as the publisher and confirms use of MGA/CRP/237/2013 for the publisher/legal information on this site. The MGA Dynamic Seal displays this reference with status Licensed, but identifies LeoVegas Gaming plc as the licensee and lists domains including leovegas.com, expekt.com, royalpanda.com and gogocasino.com; it does not list Beef Gaming plc or beef.casino. Treat the publisher identity and its asserted relationship to the licence as site-owner-confirmed. Do not state that the MGA register independently names Beef Gaming plc or beef.casino.'
+  verification_note: 'The site owner confirms Beef Gaming plc as the publisher and confirms that the legal-document package for the publisher information has been submitted and approved. The site owner also confirms use of MGA/CRP/237/2013 for the approved publisher/legal information. The public MGA Dynamic Seal inspected for this source reference displays status Licensed but identifies LeoVegas Gaming plc as the licensee and lists domains including leovegas.com, expekt.com, royalpanda.com and gogocasino.com; it does not independently list Beef Gaming plc or beef.casino. Retain the approved publisher wording from the owner-provided legal documents, but do not claim that this particular public seal independently names Beef Gaming plc or beef.casino.'
 - key: operator_contact
   description: Official player-support channels for the BEEF Casino operator; not contact details for the independent Beef Casino editorial website
   source_url: 'https://beef.casino/contacts'
@@ -56,24 +57,32 @@ records:
   verification_note: 'Japanese authorities state that gambling via online casinos from within Japan is a crime even where the operator is legally operated overseas. Japanese-language content must not invite or facilitate use from Japan; retain a clear warning and official source links.'
 - key: welcome_offer
   description: Current welcome offer, wagering, minimum deposit and expiry
+  publication_status: withheld
   source_url: ''
   source_type: primary
   last_verified: ''
+  verification_note: 'No current offer-specific primary source is recorded here. Do not publish current numerical offer claims from this record until the exact live offer and terms are captured.'
 - key: recurring_promotions
   description: Current reload, cashback, tournament and other recurring promotions
+  publication_status: withheld
   source_url: ''
   source_type: primary
   last_verified: ''
+  verification_note: 'No current promotion-specific primary source is recorded here. Do not publish current promotion claims from this record until the relevant live terms are captured.'
 - key: payment_methods
   description: Current payment methods, limits, fees and processing times
+  publication_status: withheld
   source_url: ''
   source_type: primary
   last_verified: ''
+  verification_note: 'No current country- and account-specific cashier source is recorded here. Do not publish universal payment limits, fees or processing-time claims from this record.'
 - key: responsible_gaming
   description: Current responsible-gaming, self-exclusion and support information
+  publication_status: withheld
   source_url: ''
   source_type: primary
   last_verified: ''
+  verification_note: 'No current operator-specific responsible-gaming source is recorded here. Country-specific public support and regulator resources are maintained in separate source records.'
 - key: poland_gambling_support
   description: KCPU official national addiction support contacts, including behavioural addiction helpline
   source_url: 'https://kcpu.gov.pl/'
