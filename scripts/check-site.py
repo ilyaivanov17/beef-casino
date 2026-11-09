@@ -23,6 +23,8 @@ UNRESOLVED_PUBLIC_PLACEHOLDERS = (
     r"連絡先は確認後に掲載します",
     r"\[Kontaktadresse vor Veröffentlichung ergänzen\]",
     r"\[Ladungsfähige Anschrift vor Veröffentlichung ergänzen\]",
+    r"\[\s*email\s+protected\s*\]",
+    r"\[email\s*@\s*protected\]",
 )
 
 HARDCODED_TEMPLATE_MARKERS = (
@@ -175,7 +177,7 @@ def main():
             if re.search(placeholder, source_text, flags=re.IGNORECASE):
                 errors.append(f"{path}: unresolved public-facing placeholder: {placeholder}")
         # All editorial mail links must resolve to the single official site contact.
-        for mailto_address in re.findall(r"""mailto:([^\"'\\s)>]+)""", source_text, flags=re.IGNORECASE):
+        for mailto_address in re.findall(r"""mailto:([^"'\s)>]+)""", source_text, flags=re.IGNORECASE):
             normalized_mailto = mailto_address.split("?", 1)[0].strip().lower()
             if normalized_mailto != PRIMARY_EDITORIAL_EMAIL:
                 errors.append(
