@@ -46,7 +46,7 @@ Recenzje kasyn i slotów, zasady gier, informacje o dostawcach i treści uwzglę
 ### Kontekst profilu
 Profil podsumowuje publicznie dostępne informacje zawodowe. Wymienione obszary specjalizacji opisują doświadczenie zawodowe; nie potwierdzają osobistych testów, wyników gry ani rekomendacji żadnego operatora.
 
-Profil zamieszczono wyłącznie jako publiczną informację zawodową. Wydawca potwierdził, że osoba ta należy do grona współpracowników redakcyjnych, i zatwierdził publikację tego profilu. Jest to potwierdzenie przekazane przez Beef Casino, a nie niezależny audyt kwalifikacji. Umieszczenie profilu nie oznacza udziału w tworzeniu treści, poparcia ani sprawdzenia tej witryny lub którejkolwiek strony.
+Wydawca potwierdza, że Arthur Mustoe należy do zespołu redakcyjnego Beef Casino i zatwierdził publikację tego profilu. Profil przedstawia jego doświadczenie zawodowe i rolę redakcyjną; nie oznacza to, że osobiście testował lub sprawdził każdą stronę serwisu.
 
 Profil zamieszczono wyłącznie jako publiczną informację zawodową. Wydawca potwierdził, że osoba ta należy do grona współpracowników redakcyjnych, i zatwierdził publikację tego profilu. Jest to potwierdzenie przekazane przez Beef Casino, a nie niezależny audyt kwalifikacji. Umieszczenie profilu nie oznacza udziału w tworzeniu treści, poparcia ani sprawdzenia tej witryny lub którejkolwiek strony.
 ### Jak korzystać z tego profilu
