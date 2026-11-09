@@ -47,7 +47,7 @@
         {{ if not $description }}{{ $description = index . "desc_en" }}{{ end }}
         <a class="quicklink-card" href="{{ .href | relLangURL }}">
           <span class="quicklink-icon"><img src="{{ .icon | relURL }}" alt="" width="24" height="24" loading="lazy" decoding="async"></span>
-          <span class="quicklink-copy"><strong>{{ $label }}</strong><small>{{ $description }}</small></span>
+          <span class="quicklink-copy"><strong>{{ $label }}</strong> <small>{{ $description }}</small></span>
           <span class="quicklink-arrow" aria-hidden="true">→</span>
         </a>
       {{ end }}
