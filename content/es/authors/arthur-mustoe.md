@@ -46,7 +46,7 @@ Reseñas de casinos y slots, reglas de juego, información de proveedores y cont
 ### Contexto del perfil
 Este perfil resume información profesional disponible públicamente. Las áreas indicadas describen la trayectoria profesional; no acreditan pruebas personales, resultados de juego ni una recomendación de ningún operador.
 
-Este perfil se incluye únicamente como referencia profesional pública. El editor ha confirmado que esta persona forma parte del equipo de colaboradores editoriales y ha autorizado la publicación de este perfil. Esta confirmación procede de Beef Casino y no constituye una auditoría independiente de credenciales. Su inclusión no implica que contribuya a este sitio, lo respalde o haya revisado alguna página.
+El editor confirma que Arthur Mustoe forma parte del equipo editorial de Beef Casino y ha autorizado la publicación de este perfil. El perfil describe su trayectoria y su función editorial; no significa que haya probado o revisado personalmente todas las páginas.
 ### Cómo interpretar este perfil
 
 Al comparar juegos y ofertas de casino importan las condiciones completas, la versión concreta del juego y las reglas que aparecen para cada cuenta. Las comparativas editoriales deben distinguir los datos registrados de la interpretación y enlazar a páginas de detalle y fuentes primarias. Este perfil describe el ámbito profesional, pero no sustituye la lectura de las condiciones de una oferta concreta.
