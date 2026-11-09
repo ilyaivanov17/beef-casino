@@ -1,0 +1,16 @@
+name: Temporary runner allocation diagnostic
+
+on:
+  push:
+    branches:
+      - 'fix/**'
+
+permissions:
+  contents: read
+
+jobs:
+  runner-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Confirm GitHub-hosted runner allocation
+        run: echo "GitHub-hosted ubuntu-latest runner started successfully."
