@@ -44,7 +44,7 @@ Multilingual iGaming content, casino reviews, bonuses, game descriptions and SEO
 ### Profile context
 This profile summarises publicly available professional information. The listed subject areas describe professional background; they do not verify personal testing, game outcomes or an endorsement of any operator.
 
-This profile is included as a public professional reference only. The publisher has confirmed this person as an editorial contributor and approved publication of this profile. This confirmation is provided by Beef Casino; it is not an independent credential audit. Listing does not imply that the person contributes to, endorses or reviewed this website or any page.
+The publisher confirms that Cristina Tudose is part of the Beef Casino editorial team and has approved publication of this profile. The profile describes her professional focus and editorial role; it does not imply that she personally tested or reviewed every page.
 ### How to use this profile
 
 When comparing casino games and offers, the full terms, the specific game version and the rules shown for the relevant account matter. Editorial comparisons should separate recorded figures from interpretation and link to relevant detail pages and primary information. This profile describes professional subject areas; it does not replace checking the terms of an individual offer.
