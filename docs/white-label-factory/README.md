@@ -51,7 +51,9 @@ docs/white-label-factory/
 ├── ARCHITECTURE.md
 ├── TECHNICAL-ROADMAP.md
 ├── RUN-REPORT-TEMPLATE.md
+├── PROMPT-CATALOG.md
 ├── brand-profile.example.yaml
+├── brand-profile.schema.json
 └── prompts/
     ├── 00-orchestrator.md
     ├── 01-brand-intake.md
