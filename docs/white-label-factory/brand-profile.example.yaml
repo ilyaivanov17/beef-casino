@@ -1,0 +1,113 @@
+# Пример входного профиля. Не заполнять выдуманными юридическими фактами.
+# Публичные значения могут попадать в HTML. Не хранить здесь секреты или пароли.
+
+schema_version: "1.0"
+run:
+  id: "brand-slug-001"
+  mode: "autonomous"
+  output_branch: "brand/brand-slug/run-001"
+  base_branch: "main"
+
+brand:
+  name: "NEW CASINO"
+  slug: "new-casino"
+  tagline: ""
+  publisher_name: ""
+  public_email: "info@example.com"
+  public_phone: ""
+  public_address: ""
+  production_domain: "example.com"
+  site_type: "affiliate_publisher"
+  site_description: ""
+  primary_language: "en"
+  languages: ["de", "en", "pl", "es", "pt", "ja"]
+
+markets:
+  target_countries: []
+  restricted_countries: []
+  market_status: "not_specified"
+  currency: "EUR"
+  age_notice_policy: "adult_only"
+  local_legal_review: "pending"
+
+business:
+  publisher_legal_entity: ""
+  publisher_registration_country: ""
+  publisher_registration_number: ""
+  operator_relationship: "independent_affiliate_publisher"
+  operator_name: ""
+  operator_legal_entity: ""
+  operator_licence_number: ""
+  operator_regulator: ""
+  operator_authorised_domains: []
+  primary_sources: []
+
+affiliate:
+  programme_name: ""
+  programme_operator: ""
+  tracking_url: ""
+  approved_cta_url: ""
+  disclosure_required: true
+  disclosure_text_by_locale: {}
+  verification_status: "not_provided"
+
+brand_strategy:
+  positioning: ""
+  audience: ""
+  differentiators: []
+  voice: ""
+  prohibited_claims: []
+  design_direction: "unique"
+  avoid_visual_similarity_to_source: true
+
+design:
+  concept_name: ""
+  art_direction: ""
+  logo_direction: ""
+  typography_direction: ""
+  color_palette: {}
+  shape_language: ""
+  icon_style: ""
+  motion_policy: "subtle_accessible"
+  responsive_strategy: "mobile_first"
+  accessibility_target: "WCAG_2_2_AA"
+  asset_rights_status: "must_be_verified"
+
+content:
+  strategy: "selective"
+  keep_existing_urls_by_default: true
+  page_decisions: {}
+  factual_sources: []
+  authors:
+    reuse_existing: false
+    verified_permissions: []
+  first_hand_testing_claims:
+    allowed_only_with_evidence: true
+
+seo:
+  canonical_domain: "https://example.com/"
+  preserve_existing_urls: true
+  redirect_policy: "301_only_when_approved"
+  indexable_languages: ["en"]
+  sitemap_enabled: true
+  hreflang_enabled: true
+  analytics_provider: ""
+  analytics_id: ""
+  consent_required: true
+
+responsible_gambling:
+  age_gate_policy: "adult_only"
+  risk_warning_required: true
+  self_exclusion_information: "market_specific_source_required"
+  support_services: []
+  no_loss_chasing_language: true
+  no_guaranteed_win_claims: true
+
+approval:
+  code_preview_approval: "required"
+  content_approval: "required"
+  legal_review: "required_for_market_claims"
+  production_deploy: "human_only"
+
+# Values left blank or marked not_provided remain unknown.
+# The agent must not fill them from the Beef Casino operator/publisher records.
